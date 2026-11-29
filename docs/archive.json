@@ -47588,6 +47588,14 @@
     {
       "id": "df92af035398e44acde0a659c4c84180bbebf5f33ecf64d69c155f1665ab6743",
       "text": "Just nu: Flera tusen utan ström"
+    },
+    {
+      "id": "8c8fa56a545dd90a2f7b73850ff33b34254e4e3d37e5815c2356d2c9e8bad5f2",
+      "text": "Just nu: Partido Popular utropar sig till segrare"
+    },
+    {
+      "id": "ac5dfecf88c14f163f85e67a522e557c5bf34f0c6e5988fa6afef16b609f538f",
+      "text": "Just nu: Olycka i Laholm – en till sjukhus"
     }
   ],
   "captures": [
@@ -118966,6 +118974,18 @@
       "headlineId": "df92af035398e44acde0a659c4c84180bbebf5f33ecf64d69c155f1665ab6743",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-tusen-utan-strom-i-nynashamn-och-vasterhaninge",
       "capturedAt": "2026-11-29T19:27:38.875Z"
+    },
+    {
+      "filename": "1795987956114_0.webp",
+      "headlineId": "ac5dfecf88c14f163f85e67a522e557c5bf34f0c6e5988fa6afef16b609f538f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pakord-person-i-vaxtorp-utanfor-laholm",
+      "capturedAt": "2026-11-29T21:32:36.114Z"
+    },
+    {
+      "filename": "1795987956114_1.webp",
+      "headlineId": "8c8fa56a545dd90a2f7b73850ff33b34254e4e3d37e5815c2356d2c9e8bad5f2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/partido-popular-utropar-sig-till-segrare-i-spanien",
+      "capturedAt": "2026-11-29T21:32:36.114Z"
     }
   ]
 }
