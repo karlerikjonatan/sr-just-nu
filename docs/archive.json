@@ -47536,6 +47536,10 @@
     {
       "id": "dc44417d56266eb6a089087a07a0951ff06dce6436be0b634b8cf10bfc2a7552",
       "text": "Just nu: Dramaten utrymd"
+    },
+    {
+      "id": "f58ccd71eaad63cc5cf96e2c69b19a59f579235108df3a76cdb1d8163fb10157",
+      "text": "Just nu: E18 i Stockholm blockerad"
     }
   ],
   "captures": [
@@ -118836,6 +118840,12 @@
       "headlineId": "dc44417d56266eb6a089087a07a0951ff06dce6436be0b634b8cf10bfc2a7552",
       "articleUrl": "https://www.sverigesradio.se/artikel/dramaten-utrymd-efter-brandlarm",
       "capturedAt": "2026-11-28T19:47:27.232Z"
+    },
+    {
+      "filename": "1795912662081_0.webp",
+      "headlineId": "f58ccd71eaad63cc5cf96e2c69b19a59f579235108df3a76cdb1d8163fb10157",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-krockade-med-trad-e18-blockerad",
+      "capturedAt": "2026-11-29T00:37:42.081Z"
     }
   ]
 }
