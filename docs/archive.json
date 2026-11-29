@@ -47560,6 +47560,10 @@
     {
       "id": "1123514b3c69cc0614a80d0dc8248cd34200457d79e91bb5d17f321e9d7d96f7",
       "text": "Just nu: Följ herrarnas masstart"
+    },
+    {
+      "id": "1b1a18caaa5841aa38bcf85148a45ddd508a462a605069da2e2b7789bd108b31",
+      "text": "Just nu: Kvinna hittad död på hotell i Stockholm"
     }
   ],
   "captures": [
@@ -118896,6 +118900,12 @@
       "headlineId": "1123514b3c69cc0614a80d0dc8248cd34200457d79e91bb5d17f321e9d7d96f7",
       "articleUrl": null,
       "capturedAt": "2026-11-29T09:27:31.130Z"
+    },
+    {
+      "filename": "1795947151538_0.webp",
+      "headlineId": "1b1a18caaa5841aa38bcf85148a45ddd508a462a605069da2e2b7789bd108b31",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hittad-dod-pa-hotell-fem-gripna",
+      "capturedAt": "2026-11-29T10:12:31.538Z"
     }
   ]
 }
