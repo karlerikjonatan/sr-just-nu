@@ -47540,6 +47540,10 @@
     {
       "id": "f58ccd71eaad63cc5cf96e2c69b19a59f579235108df3a76cdb1d8163fb10157",
       "text": "Just nu: E18 i Stockholm blockerad"
+    },
+    {
+      "id": "ac0ed053b674b9b4c3863e7392290fef783131682d0930ce5ef77231cea0ed12",
+      "text": "Just nu: Man till sjukhus efter slagsmål"
     }
   ],
   "captures": [
@@ -118846,6 +118850,12 @@
       "headlineId": "f58ccd71eaad63cc5cf96e2c69b19a59f579235108df3a76cdb1d8163fb10157",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-krockade-med-trad-e18-blockerad",
       "capturedAt": "2026-11-29T00:37:42.081Z"
+    },
+    {
+      "filename": "1795919852344_0.webp",
+      "headlineId": "ac0ed053b674b9b4c3863e7392290fef783131682d0930ce5ef77231cea0ed12",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-till-sjukhus-efter-slagsmal-i-ostersund",
+      "capturedAt": "2026-11-29T02:37:32.344Z"
     }
   ]
 }
