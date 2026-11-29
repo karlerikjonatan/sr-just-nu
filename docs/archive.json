@@ -47544,6 +47544,10 @@
     {
       "id": "ac0ed053b674b9b4c3863e7392290fef783131682d0930ce5ef77231cea0ed12",
       "text": "Just nu: Man till sjukhus efter slagsmål"
+    },
+    {
+      "id": "5b5b034e8999c696c79480219f58dde1390f83bd0fb1ecb010fecf4ada5e3632",
+      "text": "Just nu: E4 avstängd – lastbil i mitträcket"
     }
   ],
   "captures": [
@@ -118856,6 +118860,12 @@
       "headlineId": "ac0ed053b674b9b4c3863e7392290fef783131682d0930ce5ef77231cea0ed12",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-till-sjukhus-efter-slagsmal-i-ostersund",
       "capturedAt": "2026-11-29T02:37:32.344Z"
+    },
+    {
+      "filename": "1795921352434_0.webp",
+      "headlineId": "5b5b034e8999c696c79480219f58dde1390f83bd0fb1ecb010fecf4ada5e3632",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-lastbil-i-mittracket",
+      "capturedAt": "2026-11-29T03:02:32.434Z"
     }
   ]
 }
