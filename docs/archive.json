@@ -47584,6 +47584,10 @@
     {
       "id": "4420d8bd927819b8d4aaa372ae32b434d78aa56d53e46f437a8773bb29236bd1",
       "text": "Just nu: Buss och A-traktor i krock"
+    },
+    {
+      "id": "df92af035398e44acde0a659c4c84180bbebf5f33ecf64d69c155f1665ab6743",
+      "text": "Just nu: Flera tusen utan ström"
     }
   ],
   "captures": [
@@ -118956,6 +118960,12 @@
       "headlineId": "4420d8bd927819b8d4aaa372ae32b434d78aa56d53e46f437a8773bb29236bd1",
       "articleUrl": "https://www.sverigesradio.se/artikel/buss-och-a-traktor-i-krock-vag-avstangd",
       "capturedAt": "2026-11-29T18:52:29.968Z"
+    },
+    {
+      "filename": "1795980458875_0.webp",
+      "headlineId": "df92af035398e44acde0a659c4c84180bbebf5f33ecf64d69c155f1665ab6743",
+      "articleUrl": "https://www.sverigesradio.se/artikel/flera-tusen-utan-strom-i-nynashamn-och-vasterhaninge",
+      "capturedAt": "2026-11-29T19:27:38.875Z"
     }
   ]
 }
