@@ -47564,6 +47564,10 @@
     {
       "id": "1b1a18caaa5841aa38bcf85148a45ddd508a462a605069da2e2b7789bd108b31",
       "text": "Just nu: Kvinna hittad död på hotell i Stockholm"
+    },
+    {
+      "id": "047960f2fbccb7d0c2c910bfa87f767cae136ea048431f927851fbaf898c7fe5",
+      "text": "Just nu: Stor svensk skräll i masstarten"
     }
   ],
   "captures": [
@@ -118906,6 +118910,12 @@
       "headlineId": "1b1a18caaa5841aa38bcf85148a45ddd508a462a605069da2e2b7789bd108b31",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hittad-dod-pa-hotell-fem-gripna",
       "capturedAt": "2026-11-29T10:12:31.538Z"
+    },
+    {
+      "filename": "1795954654158_0.webp",
+      "headlineId": "047960f2fbccb7d0c2c910bfa87f767cae136ea048431f927851fbaf898c7fe5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/linn-svahn-vann-masstarten",
+      "capturedAt": "2026-11-29T12:17:34.158Z"
     }
   ]
 }
