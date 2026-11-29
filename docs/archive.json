@@ -47572,6 +47572,10 @@
     {
       "id": "7ee55a9acb54911437d43a2b7f5fa25149d4af694a467ed8193eca20fd397eb2",
       "text": "Just nu: Suzanne Axell är död"
+    },
+    {
+      "id": "6fc4801cc7caebd1b60d80d0bbd079a21ad0ca74358c901ed736620090a29cbb",
+      "text": "Just nu: Tv-profilen Suzanne Axell är död"
     }
   ],
   "captures": [
@@ -118926,6 +118930,12 @@
       "headlineId": "7ee55a9acb54911437d43a2b7f5fa25149d4af694a467ed8193eca20fd397eb2",
       "articleUrl": "https://www.sverigesradio.se/artikel/suzanne-axell-ar-dod",
       "capturedAt": "2026-11-29T14:32:38.901Z"
+    },
+    {
+      "filename": "1795963049612_0.webp",
+      "headlineId": "6fc4801cc7caebd1b60d80d0bbd079a21ad0ca74358c901ed736620090a29cbb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/suzanne-axell-ar-dod",
+      "capturedAt": "2026-11-29T14:37:29.612Z"
     }
   ]
 }
