@@ -47556,6 +47556,10 @@
     {
       "id": "782b3245203e38eb04ef3fa9e2b39dfcda0d615f2715bbcaecff7477f24e1ff2",
       "text": "Just nu: Flera bilar i brand – hus evakuerade"
+    },
+    {
+      "id": "1123514b3c69cc0614a80d0dc8248cd34200457d79e91bb5d17f321e9d7d96f7",
+      "text": "Just nu: Följ herrarnas masstart"
     }
   ],
   "captures": [
@@ -118886,6 +118890,12 @@
       "headlineId": "782b3245203e38eb04ef3fa9e2b39dfcda0d615f2715bbcaecff7477f24e1ff2",
       "articleUrl": "https://www.sverigesradio.se/artikel/storbrand-i-carport",
       "capturedAt": "2026-11-29T06:57:31.658Z"
+    },
+    {
+      "filename": "1795944451130_0.webp",
+      "headlineId": "1123514b3c69cc0614a80d0dc8248cd34200457d79e91bb5d17f321e9d7d96f7",
+      "articleUrl": null,
+      "capturedAt": "2026-11-29T09:27:31.130Z"
     }
   ]
 }
