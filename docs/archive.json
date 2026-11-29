@@ -47576,6 +47576,10 @@
     {
       "id": "6fc4801cc7caebd1b60d80d0bbd079a21ad0ca74358c901ed736620090a29cbb",
       "text": "Just nu: Tv-profilen Suzanne Axell är död"
+    },
+    {
+      "id": "7ae5d63a19251e5475e36b91f5a2678ee5dec34928316b11ef3da1b5daa9f691",
+      "text": "Just nu: SMHI varnar för ishalka"
     }
   ],
   "captures": [
@@ -118936,6 +118940,12 @@
       "headlineId": "6fc4801cc7caebd1b60d80d0bbd079a21ad0ca74358c901ed736620090a29cbb",
       "articleUrl": "https://www.sverigesradio.se/artikel/suzanne-axell-ar-dod",
       "capturedAt": "2026-11-29T14:37:29.612Z"
+    },
+    {
+      "filename": "1795969047329_0.webp",
+      "headlineId": "7ae5d63a19251e5475e36b91f5a2678ee5dec34928316b11ef3da1b5daa9f691",
+      "articleUrl": "https://www.sverigesradio.se/artikel/smhi-varnar-for-ishalka-vid-norra-kusten",
+      "capturedAt": "2026-11-29T16:17:27.329Z"
     }
   ]
 }
