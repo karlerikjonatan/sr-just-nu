@@ -47580,6 +47580,10 @@
     {
       "id": "7ae5d63a19251e5475e36b91f5a2678ee5dec34928316b11ef3da1b5daa9f691",
       "text": "Just nu: SMHI varnar för ishalka"
+    },
+    {
+      "id": "4420d8bd927819b8d4aaa372ae32b434d78aa56d53e46f437a8773bb29236bd1",
+      "text": "Just nu: Buss och A-traktor i krock"
     }
   ],
   "captures": [
@@ -118946,6 +118950,12 @@
       "headlineId": "7ae5d63a19251e5475e36b91f5a2678ee5dec34928316b11ef3da1b5daa9f691",
       "articleUrl": "https://www.sverigesradio.se/artikel/smhi-varnar-for-ishalka-vid-norra-kusten",
       "capturedAt": "2026-11-29T16:17:27.329Z"
+    },
+    {
+      "filename": "1795978349968_0.webp",
+      "headlineId": "4420d8bd927819b8d4aaa372ae32b434d78aa56d53e46f437a8773bb29236bd1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/buss-och-a-traktor-i-krock-vag-avstangd",
+      "capturedAt": "2026-11-29T18:52:29.968Z"
     }
   ]
 }
