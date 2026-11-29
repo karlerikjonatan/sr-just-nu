@@ -47552,6 +47552,10 @@
     {
       "id": "d3233ae7caac7dc1454d7e7d9d11f5b8563a1343bdb20d1b6175257fee9c795a",
       "text": "Just nu: Mike Love död"
+    },
+    {
+      "id": "782b3245203e38eb04ef3fa9e2b39dfcda0d615f2715bbcaecff7477f24e1ff2",
+      "text": "Just nu: Flera bilar i brand – hus evakuerade"
     }
   ],
   "captures": [
@@ -118876,6 +118880,12 @@
       "headlineId": "d3233ae7caac7dc1454d7e7d9d11f5b8563a1343bdb20d1b6175257fee9c795a",
       "articleUrl": "https://www.sverigesradio.se/artikel/beach-boys-sangaren-mike-love-dod",
       "capturedAt": "2026-11-29T05:12:30.034Z"
+    },
+    {
+      "filename": "1795935451658_0.webp",
+      "headlineId": "782b3245203e38eb04ef3fa9e2b39dfcda0d615f2715bbcaecff7477f24e1ff2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/storbrand-i-carport",
+      "capturedAt": "2026-11-29T06:57:31.658Z"
     }
   ]
 }
