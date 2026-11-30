@@ -47664,6 +47664,10 @@
     {
       "id": "2249311aa1a5a18e4e557bd1c0ee5c1461a4c4cde504916975bf75cb06729031",
       "text": "Just nu: Delar av valfuskutredning läggs ner"
+    },
+    {
+      "id": "3cc6ed80cacfbb17fe54de3ca339a3c4c5bea0aef80445d8092d8d1bbbcf62e0",
+      "text": "Just nu: 76-åring åtalas för våldtäkt mot barn"
     }
   ],
   "captures": [
@@ -119156,6 +119160,12 @@
       "headlineId": "2249311aa1a5a18e4e557bd1c0ee5c1461a4c4cde504916975bf75cb06729031",
       "articleUrl": "https://www.sverigesradio.se/artikel/delar-av-forundersokningen-om-valfusk-i-borlange-laggs-ner",
       "capturedAt": "2026-11-30T12:57:37.750Z"
+    },
+    {
+      "filename": "1796051248513_0.webp",
+      "headlineId": "3cc6ed80cacfbb17fe54de3ca339a3c4c5bea0aef80445d8092d8d1bbbcf62e0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/76-arig-atalas-for-grov-valdtakt-mot-barn",
+      "capturedAt": "2026-11-30T15:07:28.513Z"
     }
   ]
 }
