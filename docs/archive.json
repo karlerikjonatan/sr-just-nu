@@ -47624,6 +47624,10 @@
     {
       "id": "64b7fffb462551cf7b8d99c4c613d121082d1f6e34caefdce70e0acd2071b30d",
       "text": "Just nu: 17-åringar skadade – krock med buss"
+    },
+    {
+      "id": "37a0545b463fdcb8830590fc80cf1a61ba9093696a02b5d03800d3c90bdbe965",
+      "text": "Just nu: Olycka stänger E18 vid Stockholm"
     }
   ],
   "captures": [
@@ -119056,6 +119060,12 @@
       "headlineId": "64b7fffb462551cf7b8d99c4c613d121082d1f6e34caefdce70e0acd2071b30d",
       "articleUrl": "https://www.sverigesradio.se/artikel/17-arig-flicka-allvarlig-skadad-efter-krock-mellan-buss-och-a-traktor",
       "capturedAt": "2026-11-30T06:52:29.434Z"
+    },
+    {
+      "filename": "1796025754927_0.webp",
+      "headlineId": "37a0545b463fdcb8830590fc80cf1a61ba9093696a02b5d03800d3c90bdbe965",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-med-lastbil-stanger-e18",
+      "capturedAt": "2026-11-30T08:02:34.927Z"
     }
   ]
 }
