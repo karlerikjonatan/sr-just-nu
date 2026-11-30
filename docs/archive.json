@@ -47600,6 +47600,14 @@
     {
       "id": "18447ae4485898af730295ae4f6295d1e8680afd992a2ceb9440484a35258cd9",
       "text": "Just nu: Olycka stänger E18"
+    },
+    {
+      "id": "43ed5e770610518f66c7d5303c5844fc19f99188ce09f24a5daa7f4a9e60819c",
+      "text": "Just nu: Varnade för tsunami av misstag"
+    },
+    {
+      "id": "a229083b6bc12983e5664417cc994f132c81d4b7d1813c8d3fd973e1550a0aa8",
+      "text": "Just nu: Lastbilsolycka på E4 vid Mjölby"
     }
   ],
   "captures": [
@@ -118996,6 +119004,18 @@
       "headlineId": "18447ae4485898af730295ae4f6295d1e8680afd992a2ceb9440484a35258cd9",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-stanger-e18",
       "capturedAt": "2026-11-30T00:47:32.284Z"
+    },
+    {
+      "filename": "1796016452793_0.webp",
+      "headlineId": "a229083b6bc12983e5664417cc994f132c81d4b7d1813c8d3fd973e1550a0aa8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-utanfor-mjolby",
+      "capturedAt": "2026-11-30T05:27:32.793Z"
+    },
+    {
+      "filename": "1796016452793_1.webp",
+      "headlineId": "43ed5e770610518f66c7d5303c5844fc19f99188ce09f24a5daa7f4a9e60819c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/varnade-for-tsunami-av-misstag-efter-jatteskalv",
+      "capturedAt": "2026-11-30T05:27:32.793Z"
     }
   ]
 }
