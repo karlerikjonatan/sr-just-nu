@@ -47644,6 +47644,10 @@
     {
       "id": "d983a29a2d0a1fdcdd563678c197aa65777317df42486906717609e91bd5177e",
       "text": "Just nu: Pedro Sánchez avgår"
+    },
+    {
+      "id": "c955fd16b5871e103e685180c8016241c81289b6b90321126dd006d33c746447",
+      "text": "Just nu: SMHI varnar för blixthalka"
     }
   ],
   "captures": [
@@ -119106,6 +119110,12 @@
       "headlineId": "d983a29a2d0a1fdcdd563678c197aa65777317df42486906717609e91bd5177e",
       "articleUrl": "https://www.sverigesradio.se/artikel/pedro-sanchez-avgar-som-partiledare",
       "capturedAt": "2026-11-30T10:47:29.565Z"
+    },
+    {
+      "filename": "1796038653439_0.webp",
+      "headlineId": "c955fd16b5871e103e685180c8016241c81289b6b90321126dd006d33c746447",
+      "articleUrl": "https://www.sverigesradio.se/artikel/smhi-varnar-risk-for-blixthalka-under-tisdagen",
+      "capturedAt": "2026-11-30T11:37:33.439Z"
     }
   ]
 }
