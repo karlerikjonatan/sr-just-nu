@@ -47684,6 +47684,10 @@
     {
       "id": "a8b65de2bd5343dd8e2c6f4713d97ba13174c0a5718350cd6c089e51b7a2035a",
       "text": "Just nu: Person påkörd på Bokenäset"
+    },
+    {
+      "id": "254a12e39855206c50421c6fbb791bfae26ae0490e0bc6d8dec37d8285ae6abf",
+      "text": "Just nu: Melania har pyntat Vita huset"
     }
   ],
   "captures": [
@@ -119206,6 +119210,12 @@
       "headlineId": "a8b65de2bd5343dd8e2c6f4713d97ba13174c0a5718350cd6c089e51b7a2035a",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-pa-vag-161-ambulans-pa-plats",
       "capturedAt": "2026-11-30T18:32:35.414Z"
+    },
+    {
+      "filename": "1796068653733_0.webp",
+      "headlineId": "254a12e39855206c50421c6fbb791bfae26ae0490e0bc6d8dec37d8285ae6abf",
+      "articleUrl": "https://www.sverigesradio.se/artikel/melania-trump-julpyntar-vita-huset",
+      "capturedAt": "2026-11-30T19:57:33.733Z"
     }
   ]
 }
