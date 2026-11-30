@@ -47636,6 +47636,10 @@
     {
       "id": "fc6f2d96f6eccbd65997b7b6c216c40ced95c2f3a3a688e21df5c72e1514bb43",
       "text": "Just nu: Så mycket kan du få i elstöd"
+    },
+    {
+      "id": "7a2987033f25092d916f7e325de9eab9cd5624c9cf9f797394cdcfcc69be815f",
+      "text": "Just nu: Fem åtalas för mord på badplats"
     }
   ],
   "captures": [
@@ -119086,6 +119090,12 @@
       "headlineId": "fc6f2d96f6eccbd65997b7b6c216c40ced95c2f3a3a688e21df5c72e1514bb43",
       "articleUrl": "https://www.sverigesradio.se/artikel/klart-sa-mycket-kan-du-fa-i-elstod-i-november",
       "capturedAt": "2026-11-30T09:47:27.872Z"
+    },
+    {
+      "filename": "1796032352522_0.webp",
+      "headlineId": "7a2987033f25092d916f7e325de9eab9cd5624c9cf9f797394cdcfcc69be815f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fem-atalas-for-mordet-pa-badplatsen-hawaii",
+      "capturedAt": "2026-11-30T09:52:32.522Z"
     }
   ]
 }
