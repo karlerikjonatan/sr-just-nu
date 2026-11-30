@@ -47596,6 +47596,10 @@
     {
       "id": "ac5dfecf88c14f163f85e67a522e557c5bf34f0c6e5988fa6afef16b609f538f",
       "text": "Just nu: Olycka i Laholm – en till sjukhus"
+    },
+    {
+      "id": "18447ae4485898af730295ae4f6295d1e8680afd992a2ceb9440484a35258cd9",
+      "text": "Just nu: Olycka stänger E18"
     }
   ],
   "captures": [
@@ -118986,6 +118990,12 @@
       "headlineId": "8c8fa56a545dd90a2f7b73850ff33b34254e4e3d37e5815c2356d2c9e8bad5f2",
       "articleUrl": "https://www.sverigesradio.se/artikel/partido-popular-utropar-sig-till-segrare-i-spanien",
       "capturedAt": "2026-11-29T21:32:36.114Z"
+    },
+    {
+      "filename": "1795999652284_0.webp",
+      "headlineId": "18447ae4485898af730295ae4f6295d1e8680afd992a2ceb9440484a35258cd9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-stanger-e18",
+      "capturedAt": "2026-11-30T00:47:32.284Z"
     }
   ]
 }
