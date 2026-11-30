@@ -47616,6 +47616,10 @@
     {
       "id": "509a81c798f1528431e7851bdaf6c09e1f785218a0f80fecb83145b5a3627be6",
       "text": "Just nu: Ukraina begränsar nyhetsrapportering"
+    },
+    {
+      "id": "0ea06d64330a52a8da592bf6a8381740e5be12b7a7f15206ccf85ef1046606ec",
+      "text": "Just nu: Rättegången mot Sigtunaelever inleds"
     }
   ],
   "captures": [
@@ -119036,6 +119040,12 @@
       "headlineId": "509a81c798f1528431e7851bdaf6c09e1f785218a0f80fecb83145b5a3627be6",
       "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-begransar-mediernas-rapportering-om-attacker",
       "capturedAt": "2026-11-30T05:42:37.288Z"
+    },
+    {
+      "filename": "1796021253653_0.webp",
+      "headlineId": "0ea06d64330a52a8da592bf6a8381740e5be12b7a7f15206ccf85ef1046606ec",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nu-inleds-rattegangen-mot-eleverna-pa-sigtunainternatet",
+      "capturedAt": "2026-11-30T06:47:33.653Z"
     }
   ]
 }
