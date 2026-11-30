@@ -47632,6 +47632,10 @@
     {
       "id": "ba544b13d0d66f054310127470c09c5ec4e9fc07a6b63315ad175f6247189472",
       "text": "Just nu: Han får ringa in nyåret på Skansen"
+    },
+    {
+      "id": "fc6f2d96f6eccbd65997b7b6c216c40ced95c2f3a3a688e21df5c72e1514bb43",
+      "text": "Just nu: Så mycket kan du få i elstöd"
     }
   ],
   "captures": [
@@ -119076,6 +119080,12 @@
       "headlineId": "ba544b13d0d66f054310127470c09c5ec4e9fc07a6b63315ad175f6247189472",
       "articleUrl": "https://www.sverigesradio.se/artikel/gustaf-hammarsten-laser-nyarsklockan-pa-skansen",
       "capturedAt": "2026-11-30T09:22:49.215Z"
+    },
+    {
+      "filename": "1796032047872_0.webp",
+      "headlineId": "fc6f2d96f6eccbd65997b7b6c216c40ced95c2f3a3a688e21df5c72e1514bb43",
+      "articleUrl": "https://www.sverigesradio.se/artikel/klart-sa-mycket-kan-du-fa-i-elstod-i-november",
+      "capturedAt": "2026-11-30T09:47:27.872Z"
     }
   ]
 }
