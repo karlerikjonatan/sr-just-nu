@@ -47608,6 +47608,10 @@
     {
       "id": "a229083b6bc12983e5664417cc994f132c81d4b7d1813c8d3fd973e1550a0aa8",
       "text": "Just nu: Lastbilsolycka på E4 vid Mjölby"
+    },
+    {
+      "id": "346f9dcbcc8dc76570a6ac708cf31524c981ce697ec7fca10f4e5e02e53a7450",
+      "text": "Just nu: Begränsar rapportering om ryska attacker"
     }
   ],
   "captures": [
@@ -119016,6 +119020,12 @@
       "headlineId": "43ed5e770610518f66c7d5303c5844fc19f99188ce09f24a5daa7f4a9e60819c",
       "articleUrl": "https://www.sverigesradio.se/artikel/varnade-for-tsunami-av-misstag-efter-jatteskalv",
       "capturedAt": "2026-11-30T05:27:32.793Z"
+    },
+    {
+      "filename": "1796017049152_0.webp",
+      "headlineId": "346f9dcbcc8dc76570a6ac708cf31524c981ce697ec7fca10f4e5e02e53a7450",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-begransar-mediernas-rapportering-om-attacker",
+      "capturedAt": "2026-11-30T05:37:29.152Z"
     }
   ]
 }
