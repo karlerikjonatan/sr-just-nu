@@ -47768,6 +47768,10 @@
     {
       "id": "7068fa3e46f0c7cd5159c76f6a3d8dc1b4a459bd930e2d86c88eebc7b3d40222",
       "text": "Just nu: Miljonböter efter penisskämt"
+    },
+    {
+      "id": "19f2d55fcbbf6c931f0334cebbb996d2a942f82ac6e8b1916e775b71435a2812",
+      "text": "Just nu: Så startar Sverige i VM-playoffet"
     }
   ],
   "captures": [
@@ -119416,6 +119420,12 @@
       "headlineId": "7068fa3e46f0c7cd5159c76f6a3d8dc1b4a459bd930e2d86c88eebc7b3d40222",
       "articleUrl": "https://www.sverigesradio.se/artikel/netflix-tvingas-bota-efter-penisskamt",
       "capturedAt": "2026-12-01T15:02:37.020Z"
+    },
+    {
+      "filename": "1796148761415_0.webp",
+      "headlineId": "19f2d55fcbbf6c931f0334cebbb996d2a942f82ac6e8b1916e775b71435a2812",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sa-startar-sverige-mot-skottland-i-vm-playoffet",
+      "capturedAt": "2026-12-01T18:12:41.415Z"
     }
   ]
 }
