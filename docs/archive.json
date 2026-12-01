@@ -47700,6 +47700,10 @@
     {
       "id": "5290748953c98dafe5196f7f2cad69729d9d6b5927df386ea649c844a54a4e69",
       "text": "Just nu: Mordförsök i Staffanstorp"
+    },
+    {
+      "id": "9622ce5cdc1c1d6acad7bfcb480ec15649f637976d863d65add2475f4dea5ac0",
+      "text": "Just nu: Tågstopp mellan Arlanda och Uppsala"
     }
   ],
   "captures": [
@@ -119246,6 +119250,12 @@
       "headlineId": "5290748953c98dafe5196f7f2cad69729d9d6b5927df386ea649c844a54a4e69",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-i-25-arsaldern-utsatt-for-mordforsok-i-staffanstorp",
       "capturedAt": "2026-12-01T03:52:28.249Z"
+    },
+    {
+      "filename": "1796100759704_0.webp",
+      "headlineId": "9622ce5cdc1c1d6acad7bfcb480ec15649f637976d863d65add2475f4dea5ac0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pendelstopp-mellan-arlanda-och-uppsala",
+      "capturedAt": "2026-12-01T04:52:39.704Z"
     }
   ]
 }
