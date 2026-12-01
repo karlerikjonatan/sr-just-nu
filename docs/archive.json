@@ -47764,6 +47764,10 @@
     {
       "id": "b75e36577fcb1b855e024b38de123a5619a69f91dbe59108c68522a8a52e0860",
       "text": "Just nu: Döms till miljonböter efter penisskämt"
+    },
+    {
+      "id": "7068fa3e46f0c7cd5159c76f6a3d8dc1b4a459bd930e2d86c88eebc7b3d40222",
+      "text": "Just nu: Miljonböter efter penisskämt"
     }
   ],
   "captures": [
@@ -119406,6 +119410,12 @@
       "headlineId": "b75e36577fcb1b855e024b38de123a5619a69f91dbe59108c68522a8a52e0860",
       "articleUrl": "https://www.sverigesradio.se/artikel/netflix-tvingas-bota-efter-penisskamt",
       "capturedAt": "2026-12-01T14:57:29.936Z"
+    },
+    {
+      "filename": "1796137357020_0.webp",
+      "headlineId": "7068fa3e46f0c7cd5159c76f6a3d8dc1b4a459bd930e2d86c88eebc7b3d40222",
+      "articleUrl": "https://www.sverigesradio.se/artikel/netflix-tvingas-bota-efter-penisskamt",
+      "capturedAt": "2026-12-01T15:02:37.020Z"
     }
   ]
 }
