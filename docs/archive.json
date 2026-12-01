@@ -47780,6 +47780,10 @@
     {
       "id": "91482afe78676a66fd8b2a70966b6c6b4ba6a687f747f8b2fa8a16392749d385",
       "text": "Just nu: Detta blev årets ord"
+    },
+    {
+      "id": "b1a370a2dc2c0ee2eecd1d8c613f9eabcead66b271dc5519e6ec611779a27c49",
+      "text": "Just nu: Populära bokserien blir tv-serie"
     }
   ],
   "captures": [
@@ -119446,6 +119450,12 @@
       "headlineId": "91482afe78676a66fd8b2a70966b6c6b4ba6a687f747f8b2fa8a16392749d385",
       "articleUrl": "https://www.sverigesradio.se/artikel/slopaganda-ar-arets-ord",
       "capturedAt": "2026-12-01T19:07:29.077Z"
+    },
+    {
+      "filename": "1796161350757_0.webp",
+      "headlineId": "b1a370a2dc2c0ee2eecd1d8c613f9eabcead66b271dc5519e6ec611779a27c49",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sagan-om-isfolket-blir-tv-serie-med-hjalp-av-ai",
+      "capturedAt": "2026-12-01T21:42:30.757Z"
     }
   ]
 }
