@@ -47724,6 +47724,10 @@
     {
       "id": "dc5cf7e97f2671f457c09cd2c76f36fdf05b5b2ed4cc2be3dca81189201237af",
       "text": "Just nu: Totalt tågstopp Uppsala-Stockholm"
+    },
+    {
+      "id": "e449f5ec2f0685258079fa6c171ff436663a5ac1d0420ac1336e41384958c22f",
+      "text": "Just nu: Tågstopp Uppsala-Stockholm"
     }
   ],
   "captures": [
@@ -119306,6 +119310,12 @@
       "headlineId": "7f86d60e1ae8af7e9deb9cb83e9f9749ec7f09bcac93671c1e1c96541e5e217a",
       "articleUrl": "https://www.sverigesradio.se/artikel/ringhals-4-stoppas-igen-vantas-sa-still-i-tva-veckor",
       "capturedAt": "2026-12-01T08:47:27.630Z"
+    },
+    {
+      "filename": "1796116350159_0.webp",
+      "headlineId": "e449f5ec2f0685258079fa6c171ff436663a5ac1d0420ac1336e41384958c22f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pendelstopp-mellan-arlanda-och-uppsala",
+      "capturedAt": "2026-12-01T09:12:30.159Z"
     }
   ]
 }
