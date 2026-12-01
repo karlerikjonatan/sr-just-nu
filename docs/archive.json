@@ -47744,6 +47744,10 @@
     {
       "id": "f132769c81ad3d17a1a241fa5e501482bc110c63faa447e75c38a980cdce5348",
       "text": "Just nu: Polisinsats på rysskopplade fartyget"
+    },
+    {
+      "id": "905b3b99d36c349cca58d24921013f031a2987d8c80140d192e4688f78ca8462",
+      "text": "Just nu: Länsväg avstängd – lastbil brinner"
     }
   ],
   "captures": [
@@ -119356,6 +119360,12 @@
       "headlineId": "f132769c81ad3d17a1a241fa5e501482bc110c63faa447e75c38a980cdce5348",
       "articleUrl": "https://www.sverigesradio.se/artikel/polis-genomfor-insats-ombord-pa-rysskopplat-fartyget",
       "capturedAt": "2026-12-01T12:27:33.311Z"
+    },
+    {
+      "filename": "1796130453007_0.webp",
+      "headlineId": "905b3b99d36c349cca58d24921013f031a2987d8c80140d192e4688f78ca8462",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lansvag-701-avstangd-lastbil-brinner-med-oppna-lagor",
+      "capturedAt": "2026-12-01T13:07:33.007Z"
     }
   ]
 }
