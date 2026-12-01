@@ -47692,6 +47692,10 @@
     {
       "id": "f7e5bd8695e900bc2c25a327da15a1682a0dab545c59e8019d69f6c9d4ce3cd7",
       "text": "Just nu: Sex döda i amerikansk båtattack"
+    },
+    {
+      "id": "7aad2586ab020a0bb0d73e3360144299b3e8308c1494e55530d40e7af0adc51a",
+      "text": "Just nu: ”Slopaganda” är årets ord"
     }
   ],
   "captures": [
@@ -119226,6 +119230,12 @@
       "headlineId": "f7e5bd8695e900bc2c25a327da15a1682a0dab545c59e8019d69f6c9d4ce3cd7",
       "articleUrl": "https://www.sverigesradio.se/artikel/sex-dodade-i-amerikansk-batattack-i-karibien",
       "capturedAt": "2026-12-01T02:17:43.902Z"
+    },
+    {
+      "filename": "1796095047185_0.webp",
+      "headlineId": "7aad2586ab020a0bb0d73e3360144299b3e8308c1494e55530d40e7af0adc51a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/slopaganda-ar-arets-ord-i-storbritannien",
+      "capturedAt": "2026-12-01T03:17:27.185Z"
     }
   ]
 }
