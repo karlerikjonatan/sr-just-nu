@@ -47752,6 +47752,10 @@
     {
       "id": "1e0765c1762d72d202145be73417125de2e4b6627bd975569e65f6f943828e18",
       "text": "Just nu: Olof Lundhs hedras med nytt pris"
+    },
+    {
+      "id": "5d60a7c236450300f32c17dbf0ff2c56bbafba259f0df6b65d3f43cd87c80e43",
+      "text": "Just nu: Olof Lundh hedras med nytt pris"
     }
   ],
   "captures": [
@@ -119376,6 +119380,12 @@
       "headlineId": "1e0765c1762d72d202145be73417125de2e4b6627bd975569e65f6f943828e18",
       "articleUrl": "https://www.sverigesradio.se/artikel/nytt-journalistpris-instiftas-for-att-hedra-olof-lundhs-garning",
       "capturedAt": "2026-12-01T13:22:30.353Z"
+    },
+    {
+      "filename": "1796131657421_0.webp",
+      "headlineId": "5d60a7c236450300f32c17dbf0ff2c56bbafba259f0df6b65d3f43cd87c80e43",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nytt-journalistpris-instiftas-for-att-hedra-olof-lundhs-garning",
+      "capturedAt": "2026-12-01T13:27:37.421Z"
     }
   ]
 }
