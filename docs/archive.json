@@ -47696,6 +47696,10 @@
     {
       "id": "7aad2586ab020a0bb0d73e3360144299b3e8308c1494e55530d40e7af0adc51a",
       "text": "Just nu: ”Slopaganda” är årets ord"
+    },
+    {
+      "id": "5290748953c98dafe5196f7f2cad69729d9d6b5927df386ea649c844a54a4e69",
+      "text": "Just nu: Mordförsök i Staffanstorp"
     }
   ],
   "captures": [
@@ -119236,6 +119240,12 @@
       "headlineId": "7aad2586ab020a0bb0d73e3360144299b3e8308c1494e55530d40e7af0adc51a",
       "articleUrl": "https://www.sverigesradio.se/artikel/slopaganda-ar-arets-ord-i-storbritannien",
       "capturedAt": "2026-12-01T03:17:27.185Z"
+    },
+    {
+      "filename": "1796097148249_0.webp",
+      "headlineId": "5290748953c98dafe5196f7f2cad69729d9d6b5927df386ea649c844a54a4e69",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-i-25-arsaldern-utsatt-for-mordforsok-i-staffanstorp",
+      "capturedAt": "2026-12-01T03:52:28.249Z"
     }
   ]
 }
