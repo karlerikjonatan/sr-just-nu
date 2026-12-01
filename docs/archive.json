@@ -47740,6 +47740,10 @@
     {
       "id": "0922afd31e6a2fdd67bd047fe321e60877b5eb2bfbc343b78d8347844c53664b",
       "text": "Just nu: Polisinsats ombord på rysskopplade fartyget"
+    },
+    {
+      "id": "f132769c81ad3d17a1a241fa5e501482bc110c63faa447e75c38a980cdce5348",
+      "text": "Just nu: Polisinsats på rysskopplade fartyget"
     }
   ],
   "captures": [
@@ -119346,6 +119350,12 @@
       "headlineId": "c9c9452c0d1817a2952fad2f10775b97f1ae010cb9d97926e1a7ae868bc37e15",
       "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-alla-som-tavlar-i-melodifestivalen-2027",
       "capturedAt": "2026-12-01T11:47:29.992Z"
+    },
+    {
+      "filename": "1796128053311_0.webp",
+      "headlineId": "f132769c81ad3d17a1a241fa5e501482bc110c63faa447e75c38a980cdce5348",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polis-genomfor-insats-ombord-pa-rysskopplat-fartyget",
+      "capturedAt": "2026-12-01T12:27:33.311Z"
     }
   ]
 }
