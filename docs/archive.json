@@ -47756,6 +47756,10 @@
     {
       "id": "5d60a7c236450300f32c17dbf0ff2c56bbafba259f0df6b65d3f43cd87c80e43",
       "text": "Just nu: Olof Lundh hedras med nytt pris"
+    },
+    {
+      "id": "b58a85dd20e4f77240aec064aaf1cf5335c4b87f6438712234a5cff64cd69fb7",
+      "text": "Just nu: Två svenskar gripna i Spanien"
     }
   ],
   "captures": [
@@ -119386,6 +119390,12 @@
       "headlineId": "5d60a7c236450300f32c17dbf0ff2c56bbafba259f0df6b65d3f43cd87c80e43",
       "articleUrl": "https://www.sverigesradio.se/artikel/nytt-journalistpris-instiftas-for-att-hedra-olof-lundhs-garning",
       "capturedAt": "2026-12-01T13:27:37.421Z"
+    },
+    {
+      "filename": "1796134652768_0.webp",
+      "headlineId": "b58a85dd20e4f77240aec064aaf1cf5335c4b87f6438712234a5cff64cd69fb7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-svenskar-gripna-i-spanien-misstanks-for-manniskohandel",
+      "capturedAt": "2026-12-01T14:17:32.768Z"
     }
   ]
 }
