@@ -47728,6 +47728,10 @@
     {
       "id": "e449f5ec2f0685258079fa6c171ff436663a5ac1d0420ac1336e41384958c22f",
       "text": "Just nu: Tågstopp Uppsala-Stockholm"
+    },
+    {
+      "id": "13d46a47bc3a9df1ee425556ef346661da6f81ded22cd777c2c20c9ca4bf3696",
+      "text": "Just nu: Halva Sveriges kärnkraft ligger nere"
     }
   ],
   "captures": [
@@ -119316,6 +119320,12 @@
       "headlineId": "e449f5ec2f0685258079fa6c171ff436663a5ac1d0420ac1336e41384958c22f",
       "articleUrl": "https://www.sverigesradio.se/artikel/pendelstopp-mellan-arlanda-och-uppsala",
       "capturedAt": "2026-12-01T09:12:30.159Z"
+    },
+    {
+      "filename": "1796123258543_0.webp",
+      "headlineId": "13d46a47bc3a9df1ee425556ef346661da6f81ded22cd777c2c20c9ca4bf3696",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ringhals-reaktor-4-ur-drift-efter-lacka-i-kylpumpen",
+      "capturedAt": "2026-12-01T11:07:38.543Z"
     }
   ]
 }
