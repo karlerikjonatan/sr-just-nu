@@ -47748,6 +47748,10 @@
     {
       "id": "905b3b99d36c349cca58d24921013f031a2987d8c80140d192e4688f78ca8462",
       "text": "Just nu: Länsväg avstängd – lastbil brinner"
+    },
+    {
+      "id": "1e0765c1762d72d202145be73417125de2e4b6627bd975569e65f6f943828e18",
+      "text": "Just nu: Olof Lundhs hedras med nytt pris"
     }
   ],
   "captures": [
@@ -119366,6 +119370,12 @@
       "headlineId": "905b3b99d36c349cca58d24921013f031a2987d8c80140d192e4688f78ca8462",
       "articleUrl": "https://www.sverigesradio.se/artikel/lansvag-701-avstangd-lastbil-brinner-med-oppna-lagor",
       "capturedAt": "2026-12-01T13:07:33.007Z"
+    },
+    {
+      "filename": "1796131350353_0.webp",
+      "headlineId": "1e0765c1762d72d202145be73417125de2e4b6627bd975569e65f6f943828e18",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nytt-journalistpris-instiftas-for-att-hedra-olof-lundhs-garning",
+      "capturedAt": "2026-12-01T13:22:30.353Z"
     }
   ]
 }
