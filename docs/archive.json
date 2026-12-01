@@ -47732,6 +47732,14 @@
     {
       "id": "13d46a47bc3a9df1ee425556ef346661da6f81ded22cd777c2c20c9ca4bf3696",
       "text": "Just nu: Halva Sveriges kärnkraft ligger nere"
+    },
+    {
+      "id": "c9c9452c0d1817a2952fad2f10775b97f1ae010cb9d97926e1a7ae868bc37e15",
+      "text": "Just nu: De tävlar i Melodifestivalen 2027"
+    },
+    {
+      "id": "0922afd31e6a2fdd67bd047fe321e60877b5eb2bfbc343b78d8347844c53664b",
+      "text": "Just nu: Polisinsats ombord på rysskopplade fartyget"
     }
   ],
   "captures": [
@@ -119326,6 +119334,18 @@
       "headlineId": "13d46a47bc3a9df1ee425556ef346661da6f81ded22cd777c2c20c9ca4bf3696",
       "articleUrl": "https://www.sverigesradio.se/artikel/ringhals-reaktor-4-ur-drift-efter-lacka-i-kylpumpen",
       "capturedAt": "2026-12-01T11:07:38.543Z"
+    },
+    {
+      "filename": "1796125649992_0.webp",
+      "headlineId": "0922afd31e6a2fdd67bd047fe321e60877b5eb2bfbc343b78d8347844c53664b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polis-genomfor-insats-ombord-pa-rysskopplat-fartyget",
+      "capturedAt": "2026-12-01T11:47:29.992Z"
+    },
+    {
+      "filename": "1796125649992_1.webp",
+      "headlineId": "c9c9452c0d1817a2952fad2f10775b97f1ae010cb9d97926e1a7ae868bc37e15",
+      "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-alla-som-tavlar-i-melodifestivalen-2027",
+      "capturedAt": "2026-12-01T11:47:29.992Z"
     }
   ]
 }
