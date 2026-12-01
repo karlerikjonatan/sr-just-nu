@@ -47712,6 +47712,10 @@
     {
       "id": "e529144eee285f18eb09dc49dc105fc9960f2fd71608f80d82298bf09036368e",
       "text": "Just nu: Skola i Malmö stängd efter hot"
+    },
+    {
+      "id": "17a959a8a5427e96c6b4cfb45057f2443dadd6740a68db86d876e5d6e0eaba15",
+      "text": "Just nu: Äggröra efter lastbilsolycka"
     }
   ],
   "captures": [
@@ -119276,6 +119280,12 @@
       "headlineId": "e529144eee285f18eb09dc49dc105fc9960f2fd71608f80d82298bf09036368e",
       "articleUrl": "https://www.sverigesradio.se/artikel/ostra-skolan-i-malmo-haller-stangt-efter-hot",
       "capturedAt": "2026-12-01T07:32:34.436Z"
+    },
+    {
+      "filename": "1796112151944_0.webp",
+      "headlineId": "17a959a8a5427e96c6b4cfb45057f2443dadd6740a68db86d876e5d6e0eaba15",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-med-tjugo-ton-agg-i-diket-vdn-kristian-en-aggrora",
+      "capturedAt": "2026-12-01T08:02:31.944Z"
     }
   ]
 }
