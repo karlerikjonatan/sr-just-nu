@@ -47776,6 +47776,10 @@
     {
       "id": "a0a33c983d63b6ef83e652995d8df434e904549735c26917f1ffaf5d3db9abe0",
       "text": "Just nu: Lastbilsolycka  stoppar bilar och tåg"
+    },
+    {
+      "id": "91482afe78676a66fd8b2a70966b6c6b4ba6a687f747f8b2fa8a16392749d385",
+      "text": "Just nu: Detta blev årets ord"
     }
   ],
   "captures": [
@@ -119436,6 +119440,12 @@
       "headlineId": "a0a33c983d63b6ef83e652995d8df434e904549735c26917f1ffaf5d3db9abe0",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-har-kort-ner-vagportal-stoppar-bilar-och-tag",
       "capturedAt": "2026-12-01T18:52:31.426Z"
+    },
+    {
+      "filename": "1796152049077_0.webp",
+      "headlineId": "91482afe78676a66fd8b2a70966b6c6b4ba6a687f747f8b2fa8a16392749d385",
+      "articleUrl": "https://www.sverigesradio.se/artikel/slopaganda-ar-arets-ord",
+      "capturedAt": "2026-12-01T19:07:29.077Z"
     }
   ]
 }
