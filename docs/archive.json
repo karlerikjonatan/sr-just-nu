@@ -47716,6 +47716,14 @@
     {
       "id": "17a959a8a5427e96c6b4cfb45057f2443dadd6740a68db86d876e5d6e0eaba15",
       "text": "Just nu: Äggröra efter lastbilsolycka"
+    },
+    {
+      "id": "7f86d60e1ae8af7e9deb9cb83e9f9749ec7f09bcac93671c1e1c96541e5e217a",
+      "text": "Just nu: Ringhals 4 stoppas igen"
+    },
+    {
+      "id": "dc5cf7e97f2671f457c09cd2c76f36fdf05b5b2ed4cc2be3dca81189201237af",
+      "text": "Just nu: Totalt tågstopp Uppsala-Stockholm"
     }
   ],
   "captures": [
@@ -119286,6 +119294,18 @@
       "headlineId": "17a959a8a5427e96c6b4cfb45057f2443dadd6740a68db86d876e5d6e0eaba15",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-med-tjugo-ton-agg-i-diket-vdn-kristian-en-aggrora",
       "capturedAt": "2026-12-01T08:02:31.944Z"
+    },
+    {
+      "filename": "1796114847630_0.webp",
+      "headlineId": "dc5cf7e97f2671f457c09cd2c76f36fdf05b5b2ed4cc2be3dca81189201237af",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pendelstopp-mellan-arlanda-och-uppsala",
+      "capturedAt": "2026-12-01T08:47:27.630Z"
+    },
+    {
+      "filename": "1796114847630_1.webp",
+      "headlineId": "7f86d60e1ae8af7e9deb9cb83e9f9749ec7f09bcac93671c1e1c96541e5e217a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ringhals-4-stoppas-igen-vantas-sa-still-i-tva-veckor",
+      "capturedAt": "2026-12-01T08:47:27.630Z"
     }
   ]
 }
