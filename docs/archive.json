@@ -47760,6 +47760,10 @@
     {
       "id": "b58a85dd20e4f77240aec064aaf1cf5335c4b87f6438712234a5cff64cd69fb7",
       "text": "Just nu: Två svenskar gripna i Spanien"
+    },
+    {
+      "id": "b75e36577fcb1b855e024b38de123a5619a69f91dbe59108c68522a8a52e0860",
+      "text": "Just nu: Döms till miljonböter efter penisskämt"
     }
   ],
   "captures": [
@@ -119396,6 +119400,12 @@
       "headlineId": "b58a85dd20e4f77240aec064aaf1cf5335c4b87f6438712234a5cff64cd69fb7",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-svenskar-gripna-i-spanien-misstanks-for-manniskohandel",
       "capturedAt": "2026-12-01T14:17:32.768Z"
+    },
+    {
+      "filename": "1796137049936_0.webp",
+      "headlineId": "b75e36577fcb1b855e024b38de123a5619a69f91dbe59108c68522a8a52e0860",
+      "articleUrl": "https://www.sverigesradio.se/artikel/netflix-tvingas-bota-efter-penisskamt",
+      "capturedAt": "2026-12-01T14:57:29.936Z"
     }
   ]
 }
