@@ -47708,6 +47708,10 @@
     {
       "id": "c39f0d847124abedb37d7de2777475e11b49a4e1126fa120e293e9b42dabdee2",
       "text": "Just nu: Dubbla mordförsök i natt"
+    },
+    {
+      "id": "e529144eee285f18eb09dc49dc105fc9960f2fd71608f80d82298bf09036368e",
+      "text": "Just nu: Skola i Malmö stängd efter hot"
     }
   ],
   "captures": [
@@ -119266,6 +119270,12 @@
       "headlineId": "c39f0d847124abedb37d7de2777475e11b49a4e1126fa120e293e9b42dabdee2",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-i-25-arsaldern-utsatt-for-mordforsok-i-staffanstorp",
       "capturedAt": "2026-12-01T06:17:32.023Z"
+    },
+    {
+      "filename": "1796110354436_0.webp",
+      "headlineId": "e529144eee285f18eb09dc49dc105fc9960f2fd71608f80d82298bf09036368e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ostra-skolan-i-malmo-haller-stangt-efter-hot",
+      "capturedAt": "2026-12-01T07:32:34.436Z"
     }
   ]
 }
