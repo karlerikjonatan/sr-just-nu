@@ -47772,6 +47772,10 @@
     {
       "id": "19f2d55fcbbf6c931f0334cebbb996d2a942f82ac6e8b1916e775b71435a2812",
       "text": "Just nu: Så startar Sverige i VM-playoffet"
+    },
+    {
+      "id": "a0a33c983d63b6ef83e652995d8df434e904549735c26917f1ffaf5d3db9abe0",
+      "text": "Just nu: Lastbilsolycka  stoppar bilar och tåg"
     }
   ],
   "captures": [
@@ -119426,6 +119430,12 @@
       "headlineId": "19f2d55fcbbf6c931f0334cebbb996d2a942f82ac6e8b1916e775b71435a2812",
       "articleUrl": "https://www.sverigesradio.se/artikel/sa-startar-sverige-mot-skottland-i-vm-playoffet",
       "capturedAt": "2026-12-01T18:12:41.415Z"
+    },
+    {
+      "filename": "1796151151426_0.webp",
+      "headlineId": "a0a33c983d63b6ef83e652995d8df434e904549735c26917f1ffaf5d3db9abe0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-har-kort-ner-vagportal-stoppar-bilar-och-tag",
+      "capturedAt": "2026-12-01T18:52:31.426Z"
     }
   ]
 }
