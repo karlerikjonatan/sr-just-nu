@@ -47864,6 +47864,10 @@
     {
       "id": "7dddd36ecc20eee69f22c78cfb76be58aa7716d583e58f5c154b3e21af0a483f",
       "text": "Just nu: Tyska ambassaden i Kyjiv skadad"
+    },
+    {
+      "id": "79b7620a1c8c9a5ee50ac9ed81bd7414953eb41a722a74b40ad55faf0ec97362",
+      "text": "Just nu: Tågstopp Göteborg–Kalmar"
     }
   ],
   "captures": [
@@ -119656,6 +119660,12 @@
       "headlineId": "7dddd36ecc20eee69f22c78cfb76be58aa7716d583e58f5c154b3e21af0a483f",
       "articleUrl": "https://www.sverigesradio.se/artikel/atta-doda-i-ryska-dronarattacker-mot-kyjiv",
       "capturedAt": "2026-12-02T16:17:35.248Z"
+    },
+    {
+      "filename": "1796234850009_0.webp",
+      "headlineId": "79b7620a1c8c9a5ee50ac9ed81bd7414953eb41a722a74b40ad55faf0ec97362",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-efter-olycka--4",
+      "capturedAt": "2026-12-02T18:07:30.009Z"
     }
   ]
 }
