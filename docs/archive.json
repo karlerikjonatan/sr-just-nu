@@ -47788,6 +47788,10 @@
     {
       "id": "712055075d11803ac7d81024aa6d4ff105f5f3f5a8864fad451be3df3f0445d4",
       "text": "Just nu: Prister för Outlook-problemen"
+    },
+    {
+      "id": "50d3d24902c9d4d5c1665b52a2cc5195a2141ff557bc8641bff9cefa6432825b",
+      "text": "Just nu: Priset för Outlook-problemen"
     }
   ],
   "captures": [
@@ -119466,6 +119470,12 @@
       "headlineId": "712055075d11803ac7d81024aa6d4ff105f5f3f5a8864fad451be3df3f0445d4",
       "articleUrl": "https://www.sverigesradio.se/artikel/storningarna-i-outlook-kan-kosta-microsoft-miljarder",
       "capturedAt": "2026-12-02T01:37:34.036Z"
+    },
+    {
+      "filename": "1796175754642_0.webp",
+      "headlineId": "50d3d24902c9d4d5c1665b52a2cc5195a2141ff557bc8641bff9cefa6432825b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/storningarna-i-outlook-kan-kosta-microsoft-miljarder",
+      "capturedAt": "2026-12-02T01:42:34.642Z"
     }
   ]
 }
