@@ -47828,6 +47828,10 @@
     {
       "id": "796b23642006a420722dd58c70a057e405da215c8f0378f82c27d0684b0efb7a",
       "text": "Just nu: Två elever misstänkta för skolbrand"
+    },
+    {
+      "id": "ca652d728708ff3a435c9219973a3b4f44f3f042ae2ee602b2d12ed50f477346",
+      "text": "Just nu: Henok Goitom lämnar Degerfors"
     }
   ],
   "captures": [
@@ -119566,6 +119570,12 @@
       "headlineId": "796b23642006a420722dd58c70a057e405da215c8f0378f82c27d0684b0efb7a",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-elever-misstankta-efter-skolbranden-i-gnarp",
       "capturedAt": "2026-12-02T10:37:34.033Z"
+    },
+    {
+      "filename": "1796214151050_0.webp",
+      "headlineId": "ca652d728708ff3a435c9219973a3b4f44f3f042ae2ee602b2d12ed50f477346",
+      "articleUrl": "https://www.sverigesradio.se/artikel/henok-goitom-lamnar-degerfors",
+      "capturedAt": "2026-12-02T12:22:31.050Z"
     }
   ]
 }
