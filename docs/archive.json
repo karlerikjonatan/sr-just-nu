@@ -47836,6 +47836,10 @@
     {
       "id": "6de17a60303d2b59e1bdffbed66e4b9ded0c2fe300feb61c4835d284a501ff6d",
       "text": "Just nu: Silver för Junevik i 50 meter fjäril"
+    },
+    {
+      "id": "7507b53e4b488a2115c7d593e38503af2f9734c3bd0018474dc1968fdce54099",
+      "text": "Just nu: Silver för Junevik i kortbane-VM"
     }
   ],
   "captures": [
@@ -119586,6 +119590,12 @@
       "headlineId": "6de17a60303d2b59e1bdffbed66e4b9ded0c2fe300feb61c4835d284a501ff6d",
       "articleUrl": "https://www.sverigesradio.se/artikel/sara-juneviks-medaljsucce-i-vm-silver-pa-50-meter-fjaril",
       "capturedAt": "2026-12-02T12:27:29.912Z"
+    },
+    {
+      "filename": "1796216257210_0.webp",
+      "headlineId": "7507b53e4b488a2115c7d593e38503af2f9734c3bd0018474dc1968fdce54099",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sara-juneviks-medaljsucce-i-vm-silver-pa-50-meter-fjaril",
+      "capturedAt": "2026-12-02T12:57:37.210Z"
     }
   ]
 }
