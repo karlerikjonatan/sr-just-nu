@@ -47812,6 +47812,10 @@
     {
       "id": "2a78bbf874684ff78b150e4ee6b619117e21ad510a4a8ab1f0dac1835e0ac08b",
       "text": "Just nu: Frontalkrock på riksväg 32"
+    },
+    {
+      "id": "55ccd652048f31b78f597f0a6c6538a079eb823b53bac998862039da5545c15d",
+      "text": "Just nu: NHL-spelarens tänder utslagna"
     }
   ],
   "captures": [
@@ -119526,6 +119530,12 @@
       "headlineId": "2a78bbf874684ff78b150e4ee6b619117e21ad510a4a8ab1f0dac1835e0ac08b",
       "articleUrl": "https://www.sverigesradio.se/artikel/frontalkrock-pa-riksvag-32-koer-mellan-boxholm-och-mjolby",
       "capturedAt": "2026-12-02T07:07:32.536Z"
+    },
+    {
+      "filename": "1796195557244_0.webp",
+      "headlineId": "55ccd652048f31b78f597f0a6c6538a079eb823b53bac998862039da5545c15d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bratts-tander-utslagna-lamnade-isen",
+      "capturedAt": "2026-12-02T07:12:37.244Z"
     }
   ]
 }
