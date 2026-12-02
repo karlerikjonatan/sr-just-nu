@@ -47832,6 +47832,10 @@
     {
       "id": "ca652d728708ff3a435c9219973a3b4f44f3f042ae2ee602b2d12ed50f477346",
       "text": "Just nu: Henok Goitom lämnar Degerfors"
+    },
+    {
+      "id": "6de17a60303d2b59e1bdffbed66e4b9ded0c2fe300feb61c4835d284a501ff6d",
+      "text": "Just nu: Silver för Junevik i 50 meter fjäril"
     }
   ],
   "captures": [
@@ -119576,6 +119580,12 @@
       "headlineId": "ca652d728708ff3a435c9219973a3b4f44f3f042ae2ee602b2d12ed50f477346",
       "articleUrl": "https://www.sverigesradio.se/artikel/henok-goitom-lamnar-degerfors",
       "capturedAt": "2026-12-02T12:22:31.050Z"
+    },
+    {
+      "filename": "1796214449912_0.webp",
+      "headlineId": "6de17a60303d2b59e1bdffbed66e4b9ded0c2fe300feb61c4835d284a501ff6d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sara-juneviks-medaljsucce-i-vm-silver-pa-50-meter-fjaril",
+      "capturedAt": "2026-12-02T12:27:29.912Z"
     }
   ]
 }
