@@ -47784,6 +47784,10 @@
     {
       "id": "b1a370a2dc2c0ee2eecd1d8c613f9eabcead66b271dc5519e6ec611779a27c49",
       "text": "Just nu: Populära bokserien blir tv-serie"
+    },
+    {
+      "id": "712055075d11803ac7d81024aa6d4ff105f5f3f5a8864fad451be3df3f0445d4",
+      "text": "Just nu: Prister för Outlook-problemen"
     }
   ],
   "captures": [
@@ -119456,6 +119460,12 @@
       "headlineId": "b1a370a2dc2c0ee2eecd1d8c613f9eabcead66b271dc5519e6ec611779a27c49",
       "articleUrl": "https://www.sverigesradio.se/artikel/sagan-om-isfolket-blir-tv-serie-med-hjalp-av-ai",
       "capturedAt": "2026-12-01T21:42:30.757Z"
+    },
+    {
+      "filename": "1796175454036_0.webp",
+      "headlineId": "712055075d11803ac7d81024aa6d4ff105f5f3f5a8864fad451be3df3f0445d4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/storningarna-i-outlook-kan-kosta-microsoft-miljarder",
+      "capturedAt": "2026-12-02T01:37:34.036Z"
     }
   ]
 }
