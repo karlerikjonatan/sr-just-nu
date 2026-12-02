@@ -47796,6 +47796,10 @@
     {
       "id": "6f5bf356a0c5978dfff664578346e5682b35539059b8b0311e783e0c8046c2ea",
       "text": "Just nu: Villabrand i Åmotsfors"
+    },
+    {
+      "id": "ee1559920d766b1418ad7b0e41e4f298684dd1ad99ce2b43061163ef078ba9bb",
+      "text": "Just nu: Finansmannen Warren Buffett död"
     }
   ],
   "captures": [
@@ -119486,6 +119490,12 @@
       "headlineId": "6f5bf356a0c5978dfff664578346e5682b35539059b8b0311e783e0c8046c2ea",
       "articleUrl": "https://www.sverigesradio.se/artikel/villa-totalskadad-efter-brand-i-amotsfors",
       "capturedAt": "2026-12-02T05:22:31.329Z"
+    },
+    {
+      "filename": "1796190155734_0.webp",
+      "headlineId": "ee1559920d766b1418ad7b0e41e4f298684dd1ad99ce2b43061163ef078ba9bb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/finansmannen-warren-buffet-ar-dod",
+      "capturedAt": "2026-12-02T05:42:35.734Z"
     }
   ]
 }
