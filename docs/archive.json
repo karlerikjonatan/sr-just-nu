@@ -47820,6 +47820,10 @@
     {
       "id": "e003885f48bee37b580940daceff25d025d3625b08bc5397c8fd66a94e775e18",
       "text": "Just nu: Tre begärs häktade efter hotellmord"
+    },
+    {
+      "id": "a3220f36a45f82340e3353b69fa55de64c6e90e144b6241fd0535b6255cab206",
+      "text": "Just nu: Tränaren lämnar Mjällby"
     }
   ],
   "captures": [
@@ -119546,6 +119550,12 @@
       "headlineId": "e003885f48bee37b580940daceff25d025d3625b08bc5397c8fd66a94e775e18",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-personer-begars-haktade-misstankta-for-hotellmord-i-stockholm",
       "capturedAt": "2026-12-02T08:52:50.467Z"
+    },
+    {
+      "filename": "1796203958204_0.webp",
+      "headlineId": "a3220f36a45f82340e3353b69fa55de64c6e90e144b6241fd0535b6255cab206",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brannstrom-lamnar-mjallby",
+      "capturedAt": "2026-12-02T09:32:38.204Z"
     }
   ]
 }
