@@ -47860,6 +47860,10 @@
     {
       "id": "6410a4e34ad2b2384362341af5fd2ef73fc2084ea1ca074616a9038c069644cf",
       "text": "Just nu: Maceo Parker död"
+    },
+    {
+      "id": "7dddd36ecc20eee69f22c78cfb76be58aa7716d583e58f5c154b3e21af0a483f",
+      "text": "Just nu: Tyska ambassaden i Kyjiv skadad"
     }
   ],
   "captures": [
@@ -119646,6 +119650,12 @@
       "headlineId": "6410a4e34ad2b2384362341af5fd2ef73fc2084ea1ca074616a9038c069644cf",
       "articleUrl": "https://www.sverigesradio.se/artikel/saxofonisten-maceo-parker-dod",
       "capturedAt": "2026-12-02T15:52:33.817Z"
+    },
+    {
+      "filename": "1796228255248_0.webp",
+      "headlineId": "7dddd36ecc20eee69f22c78cfb76be58aa7716d583e58f5c154b3e21af0a483f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/atta-doda-i-ryska-dronarattacker-mot-kyjiv",
+      "capturedAt": "2026-12-02T16:17:35.248Z"
     }
   ]
 }
