@@ -47804,6 +47804,10 @@
     {
       "id": "053b37395443c7c9afd1b7194ded17ac9aa288ac17233977f81ff9df171105ec",
       "text": "Just nu: Brand i radhus i Malmö"
+    },
+    {
+      "id": "947bceede142c0acadbdbcbb8e5b5e7d58c4f66c4494e0ab892abca38900b365",
+      "text": "Just nu: Radhusbrand i Malmö – en skadad"
     }
   ],
   "captures": [
@@ -119506,6 +119510,12 @@
       "headlineId": "053b37395443c7c9afd1b7194ded17ac9aa288ac17233977f81ff9df171105ec",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-i-malmo-rokdykare-har-gatt-in",
       "capturedAt": "2026-12-02T06:37:30.729Z"
+    },
+    {
+      "filename": "1796194349980_0.webp",
+      "headlineId": "947bceede142c0acadbdbcbb8e5b5e7d58c4f66c4494e0ab892abca38900b365",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-i-malmo-rokdykare-har-gatt-in",
+      "capturedAt": "2026-12-02T06:52:29.980Z"
     }
   ]
 }
