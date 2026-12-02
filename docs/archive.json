@@ -47824,6 +47824,10 @@
     {
       "id": "a3220f36a45f82340e3353b69fa55de64c6e90e144b6241fd0535b6255cab206",
       "text": "Just nu: Tränaren lämnar Mjällby"
+    },
+    {
+      "id": "796b23642006a420722dd58c70a057e405da215c8f0378f82c27d0684b0efb7a",
+      "text": "Just nu: Två elever misstänkta för skolbrand"
     }
   ],
   "captures": [
@@ -119556,6 +119560,12 @@
       "headlineId": "a3220f36a45f82340e3353b69fa55de64c6e90e144b6241fd0535b6255cab206",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brannstrom-lamnar-mjallby",
       "capturedAt": "2026-12-02T09:32:38.204Z"
+    },
+    {
+      "filename": "1796207854033_0.webp",
+      "headlineId": "796b23642006a420722dd58c70a057e405da215c8f0378f82c27d0684b0efb7a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-elever-misstankta-efter-skolbranden-i-gnarp",
+      "capturedAt": "2026-12-02T10:37:34.033Z"
     }
   ]
 }
