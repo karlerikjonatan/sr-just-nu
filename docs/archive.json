@@ -47856,6 +47856,10 @@
     {
       "id": "284ca7b45098dae3bc994de1c4da5b1d0aa5a6875ba08cfb60cffc68a5a5f14c",
       "text": "Just nu: Tre häktas misstänkta för hotellmord"
+    },
+    {
+      "id": "6410a4e34ad2b2384362341af5fd2ef73fc2084ea1ca074616a9038c069644cf",
+      "text": "Just nu: Maceo Parker död"
     }
   ],
   "captures": [
@@ -119636,6 +119640,12 @@
       "headlineId": "284ca7b45098dae3bc994de1c4da5b1d0aa5a6875ba08cfb60cffc68a5a5f14c",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-personer-begars-haktade-misstankta-for-hotellmord-i-stockholm",
       "capturedAt": "2026-12-02T15:47:28.690Z"
+    },
+    {
+      "filename": "1796226753817_0.webp",
+      "headlineId": "6410a4e34ad2b2384362341af5fd2ef73fc2084ea1ca074616a9038c069644cf",
+      "articleUrl": "https://www.sverigesradio.se/artikel/saxofonisten-maceo-parker-dod",
+      "capturedAt": "2026-12-02T15:52:33.817Z"
     }
   ]
 }
