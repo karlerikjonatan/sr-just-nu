@@ -47800,6 +47800,10 @@
     {
       "id": "ee1559920d766b1418ad7b0e41e4f298684dd1ad99ce2b43061163ef078ba9bb",
       "text": "Just nu: Finansmannen Warren Buffett död"
+    },
+    {
+      "id": "053b37395443c7c9afd1b7194ded17ac9aa288ac17233977f81ff9df171105ec",
+      "text": "Just nu: Brand i radhus i Malmö"
     }
   ],
   "captures": [
@@ -119496,6 +119500,12 @@
       "headlineId": "ee1559920d766b1418ad7b0e41e4f298684dd1ad99ce2b43061163ef078ba9bb",
       "articleUrl": "https://www.sverigesradio.se/artikel/finansmannen-warren-buffet-ar-dod",
       "capturedAt": "2026-12-02T05:42:35.734Z"
+    },
+    {
+      "filename": "1796193450729_0.webp",
+      "headlineId": "053b37395443c7c9afd1b7194ded17ac9aa288ac17233977f81ff9df171105ec",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-i-malmo-rokdykare-har-gatt-in",
+      "capturedAt": "2026-12-02T06:37:30.729Z"
     }
   ]
 }
