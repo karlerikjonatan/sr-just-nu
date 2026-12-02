@@ -47848,6 +47848,10 @@
     {
       "id": "abc33f10b9c120a7bdb509ce37d3812651f99e104e629794ec75f16711c3585c",
       "text": "Just nu: Tullens knarklarm i Skåne"
+    },
+    {
+      "id": "a07bc3fc884f2b2b896b10c096a8ca6367455fbb01f231750896ba859bb523d5",
+      "text": "Just nu: Masskrock på E16"
     }
   ],
   "captures": [
@@ -119616,6 +119620,12 @@
       "headlineId": "abc33f10b9c120a7bdb509ce37d3812651f99e104e629794ec75f16711c3585c",
       "articleUrl": "https://www.sverigesradio.se/artikel/insmugglade-ecstasytabletter-var-spetsade-med-giftigt-amne",
       "capturedAt": "2026-12-02T14:12:38.451Z"
+    },
+    {
+      "filename": "1796224654396_0.webp",
+      "headlineId": "a07bc3fc884f2b2b896b10c096a8ca6367455fbb01f231750896ba859bb523d5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e16-avstangd-efter-att-flera-fordon-krockat",
+      "capturedAt": "2026-12-02T15:17:34.396Z"
     }
   ]
 }
