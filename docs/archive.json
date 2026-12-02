@@ -47792,6 +47792,10 @@
     {
       "id": "50d3d24902c9d4d5c1665b52a2cc5195a2141ff557bc8641bff9cefa6432825b",
       "text": "Just nu: Priset för Outlook-problemen"
+    },
+    {
+      "id": "6f5bf356a0c5978dfff664578346e5682b35539059b8b0311e783e0c8046c2ea",
+      "text": "Just nu: Villabrand i Åmotsfors"
     }
   ],
   "captures": [
@@ -119476,6 +119480,12 @@
       "headlineId": "50d3d24902c9d4d5c1665b52a2cc5195a2141ff557bc8641bff9cefa6432825b",
       "articleUrl": "https://www.sverigesradio.se/artikel/storningarna-i-outlook-kan-kosta-microsoft-miljarder",
       "capturedAt": "2026-12-02T01:42:34.642Z"
+    },
+    {
+      "filename": "1796188951329_0.webp",
+      "headlineId": "6f5bf356a0c5978dfff664578346e5682b35539059b8b0311e783e0c8046c2ea",
+      "articleUrl": "https://www.sverigesradio.se/artikel/villa-totalskadad-efter-brand-i-amotsfors",
+      "capturedAt": "2026-12-02T05:22:31.329Z"
     }
   ]
 }
