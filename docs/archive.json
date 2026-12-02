@@ -47852,6 +47852,10 @@
     {
       "id": "a07bc3fc884f2b2b896b10c096a8ca6367455fbb01f231750896ba859bb523d5",
       "text": "Just nu: Masskrock på E16"
+    },
+    {
+      "id": "284ca7b45098dae3bc994de1c4da5b1d0aa5a6875ba08cfb60cffc68a5a5f14c",
+      "text": "Just nu: Tre häktas misstänkta för hotellmord"
     }
   ],
   "captures": [
@@ -119626,6 +119630,12 @@
       "headlineId": "a07bc3fc884f2b2b896b10c096a8ca6367455fbb01f231750896ba859bb523d5",
       "articleUrl": "https://www.sverigesradio.se/artikel/e16-avstangd-efter-att-flera-fordon-krockat",
       "capturedAt": "2026-12-02T15:17:34.396Z"
+    },
+    {
+      "filename": "1796226448690_0.webp",
+      "headlineId": "284ca7b45098dae3bc994de1c4da5b1d0aa5a6875ba08cfb60cffc68a5a5f14c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tre-personer-begars-haktade-misstankta-for-hotellmord-i-stockholm",
+      "capturedAt": "2026-12-02T15:47:28.690Z"
     }
   ]
 }
