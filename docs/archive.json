@@ -47924,6 +47924,10 @@
     {
       "id": "79ad113c52a37ced028615404009182fbf9d4acfc8935d6a7dbf8777dc1a51fb",
       "text": "Just nu: Elpriset rusar"
+    },
+    {
+      "id": "d0b5c353da62582b38bda4dcf115ee2d613471e1d41e5b17ff26bbe778388b33",
+      "text": "Just nu: Brynäs sparkar tränaren"
     }
   ],
   "captures": [
@@ -119806,6 +119810,12 @@
       "headlineId": "79ad113c52a37ced028615404009182fbf9d4acfc8935d6a7dbf8777dc1a51fb",
       "articleUrl": "https://www.sverigesradio.se/artikel/elpriset-rusar-i-soder-imorgon-over-5-kronor",
       "capturedAt": "2026-12-03T12:57:26.263Z"
+    },
+    {
+      "filename": "1796307165613_0.webp",
+      "headlineId": "d0b5c353da62582b38bda4dcf115ee2d613471e1d41e5b17ff26bbe778388b33",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brynas-sparkar-tranaren-trots-att-laget-toppar-sdhl",
+      "capturedAt": "2026-12-03T14:12:45.613Z"
     }
   ]
 }
