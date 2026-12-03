@@ -47948,6 +47948,10 @@
     {
       "id": "ff28bdbc781b2811f5c807efeba0ef48de4dbfc410ef33dcf3730c3adefb9596",
       "text": "Just nu: Tredje man misstänks i Onlyfans-härvan"
+    },
+    {
+      "id": "728da849df919fabb6d020202145246b87c8cc0afc5069998afc6ae90dd32551",
+      "text": "Just nu: Varnar för ”snorhala” vägar"
     }
   ],
   "captures": [
@@ -119866,6 +119870,12 @@
       "headlineId": "ff28bdbc781b2811f5c807efeba0ef48de4dbfc410ef33dcf3730c3adefb9596",
       "articleUrl": "https://www.sverigesradio.se/artikel/tredje-man-gripen-i-onlyfans-utredningen",
       "capturedAt": "2026-12-03T15:07:32.444Z"
+    },
+    {
+      "filename": "1796311049747_0.webp",
+      "headlineId": "728da849df919fabb6d020202145246b87c8cc0afc5069998afc6ae90dd32551",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisen-snorhalt-varnar-for-halka-pa-vagarna",
+      "capturedAt": "2026-12-03T15:17:29.747Z"
     }
   ]
 }
