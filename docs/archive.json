@@ -47932,6 +47932,10 @@
     {
       "id": "10bb5d6a5469edbb998a2a21631ad2bae7aa14060980d14fef036c7e8a960c51",
       "text": "Just nu: Attackerade valarbetare – döms"
+    },
+    {
+      "id": "4c589bf8d89f5425b4ab464ea597e3be6784287855c585aa389860ada034063d",
+      "text": "Just nu: Filmfotografen Jörgen Persson är död"
     }
   ],
   "captures": [
@@ -119826,6 +119830,12 @@
       "headlineId": "10bb5d6a5469edbb998a2a21631ad2bae7aa14060980d14fef036c7e8a960c51",
       "articleUrl": "https://www.sverigesradio.se/artikel/rattspsykiatrisk-vard-for-misshandel-av-valarbetare-i-bromolla",
       "capturedAt": "2026-12-03T14:42:34.197Z"
+    },
+    {
+      "filename": "1796309558429_0.webp",
+      "headlineId": "4c589bf8d89f5425b4ab464ea597e3be6784287855c585aa389860ada034063d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/filmfotografen-jorgen-persson-ar-dod-blev-90-ar",
+      "capturedAt": "2026-12-03T14:52:38.429Z"
     }
   ]
 }
