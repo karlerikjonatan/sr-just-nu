@@ -47928,6 +47928,10 @@
     {
       "id": "d0b5c353da62582b38bda4dcf115ee2d613471e1d41e5b17ff26bbe778388b33",
       "text": "Just nu: Brynäs sparkar tränaren"
+    },
+    {
+      "id": "10bb5d6a5469edbb998a2a21631ad2bae7aa14060980d14fef036c7e8a960c51",
+      "text": "Just nu: Attackerade valarbetare – döms"
     }
   ],
   "captures": [
@@ -119816,6 +119820,12 @@
       "headlineId": "d0b5c353da62582b38bda4dcf115ee2d613471e1d41e5b17ff26bbe778388b33",
       "articleUrl": "https://www.sverigesradio.se/artikel/brynas-sparkar-tranaren-trots-att-laget-toppar-sdhl",
       "capturedAt": "2026-12-03T14:12:45.613Z"
+    },
+    {
+      "filename": "1796308954197_0.webp",
+      "headlineId": "10bb5d6a5469edbb998a2a21631ad2bae7aa14060980d14fef036c7e8a960c51",
+      "articleUrl": "https://www.sverigesradio.se/artikel/rattspsykiatrisk-vard-for-misshandel-av-valarbetare-i-bromolla",
+      "capturedAt": "2026-12-03T14:42:34.197Z"
     }
   ]
 }
