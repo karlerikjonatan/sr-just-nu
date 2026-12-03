@@ -47920,6 +47920,10 @@
     {
       "id": "ac47a1a4fbfb74b23fd32ceb9f5dd92b19cf3685c79c4cf0910819c3abf25ef4",
       "text": "Just nu: Elpriset rusar i söder imorgon"
+    },
+    {
+      "id": "79ad113c52a37ced028615404009182fbf9d4acfc8935d6a7dbf8777dc1a51fb",
+      "text": "Just nu: Elpriset rusar"
     }
   ],
   "captures": [
@@ -119796,6 +119800,12 @@
       "headlineId": "ac47a1a4fbfb74b23fd32ceb9f5dd92b19cf3685c79c4cf0910819c3abf25ef4",
       "articleUrl": "https://www.sverigesradio.se/artikel/elpriset-rusar-i-soder-imorgon-over-5-kronor",
       "capturedAt": "2026-12-03T12:52:53.282Z"
+    },
+    {
+      "filename": "1796302646263_0.webp",
+      "headlineId": "79ad113c52a37ced028615404009182fbf9d4acfc8935d6a7dbf8777dc1a51fb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/elpriset-rusar-i-soder-imorgon-over-5-kronor",
+      "capturedAt": "2026-12-03T12:57:26.263Z"
     }
   ]
 }
