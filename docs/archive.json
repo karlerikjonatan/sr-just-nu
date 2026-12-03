@@ -47880,6 +47880,10 @@
     {
       "id": "4f896efee3bf9f12b819370d2ebacccb799eaa0a05cdd5982cd670c9addca5a3",
       "text": "Just nu: Masskrock på E6 vid Kungsbacka"
+    },
+    {
+      "id": "793c2155e2eddfbd3efeb2cc45656e0ce59317e2284e0beac4d509a76ab7c0e6",
+      "text": "Just nu: Masskrock på E6: ”En isbana”"
     }
   ],
   "captures": [
@@ -119696,6 +119700,12 @@
       "headlineId": "4f896efee3bf9f12b819370d2ebacccb799eaa0a05cdd5982cd670c9addca5a3",
       "articleUrl": "https://www.sverigesradio.se/artikel/masskrock-pa-e6-vid-kungsbacka",
       "capturedAt": "2026-12-03T05:37:34.113Z"
+    },
+    {
+      "filename": "1796280168778_0.webp",
+      "headlineId": "793c2155e2eddfbd3efeb2cc45656e0ce59317e2284e0beac4d509a76ab7c0e6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/masskrock-pa-e6-vid-kungsbacka-som-en-isbana",
+      "capturedAt": "2026-12-03T06:42:48.778Z"
     }
   ]
 }
