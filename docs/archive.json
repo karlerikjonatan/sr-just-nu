@@ -47904,6 +47904,10 @@
     {
       "id": "a498799010e229742ac9be94f5d4df299dc1966284c884aa8f4daff1cfc9c96c",
       "text": "Just nu: 1 000 tjänster ska bort på Husqvarna"
+    },
+    {
+      "id": "24798c4d77eccfc2e4e0d7d67d1754a5b5531cc028d82f3b4f6c4e3aa062a2b0",
+      "text": "Just nu: Husqvarna varslar 1 000 tjänster"
     }
   ],
   "captures": [
@@ -119756,6 +119760,12 @@
       "headlineId": "a498799010e229742ac9be94f5d4df299dc1966284c884aa8f4daff1cfc9c96c",
       "articleUrl": "https://www.sverigesradio.se/artikel/1000-tjanster-ska-bort-pa-husqvarna",
       "capturedAt": "2026-12-03T10:17:33.046Z"
+    },
+    {
+      "filename": "1796293351011_0.webp",
+      "headlineId": "24798c4d77eccfc2e4e0d7d67d1754a5b5531cc028d82f3b4f6c4e3aa062a2b0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/1000-tjanster-ska-bort-pa-husqvarna",
+      "capturedAt": "2026-12-03T10:22:31.011Z"
     }
   ]
 }
