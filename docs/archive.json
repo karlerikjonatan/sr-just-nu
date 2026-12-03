@@ -47884,6 +47884,10 @@
     {
       "id": "793c2155e2eddfbd3efeb2cc45656e0ce59317e2284e0beac4d509a76ab7c0e6",
       "text": "Just nu: Masskrock på E6: ”En isbana”"
+    },
+    {
+      "id": "0b5aba81acb6c2d8cc55ff42de0a614ab79f8fff0bc0cf87410bdf83b3ea5b20",
+      "text": "Just nu: Brinnande elsparkcykel stoppar tåg"
     }
   ],
   "captures": [
@@ -119706,6 +119710,12 @@
       "headlineId": "793c2155e2eddfbd3efeb2cc45656e0ce59317e2284e0beac4d509a76ab7c0e6",
       "articleUrl": "https://www.sverigesradio.se/artikel/masskrock-pa-e6-vid-kungsbacka-som-en-isbana",
       "capturedAt": "2026-12-03T06:42:48.778Z"
+    },
+    {
+      "filename": "1796282252929_0.webp",
+      "headlineId": "0b5aba81acb6c2d8cc55ff42de0a614ab79f8fff0bc0cf87410bdf83b3ea5b20",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brinnande-elsparkcykel-stoppar-tagen-vid-alvsjo",
+      "capturedAt": "2026-12-03T07:17:32.929Z"
     }
   ]
 }
