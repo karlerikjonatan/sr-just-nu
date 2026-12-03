@@ -47900,6 +47900,10 @@
     {
       "id": "bea9adfe5ba915d56f93a89f50aec2dcb8260a2b1cf571bc3dbfeaabee829ec0",
       "text": "Just nu: Hotbild mot Uppsala tingsrätt"
+    },
+    {
+      "id": "a498799010e229742ac9be94f5d4df299dc1966284c884aa8f4daff1cfc9c96c",
+      "text": "Just nu: 1 000 tjänster ska bort på Husqvarna"
     }
   ],
   "captures": [
@@ -119746,6 +119750,12 @@
       "headlineId": "bea9adfe5ba915d56f93a89f50aec2dcb8260a2b1cf571bc3dbfeaabee829ec0",
       "articleUrl": "https://www.sverigesradio.se/artikel/okad-hotbild-mot-uppsala-tingsratt-polisen-bevakar",
       "capturedAt": "2026-12-03T09:32:36.096Z"
+    },
+    {
+      "filename": "1796293053046_0.webp",
+      "headlineId": "a498799010e229742ac9be94f5d4df299dc1966284c884aa8f4daff1cfc9c96c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/1000-tjanster-ska-bort-pa-husqvarna",
+      "capturedAt": "2026-12-03T10:17:33.046Z"
     }
   ]
 }
