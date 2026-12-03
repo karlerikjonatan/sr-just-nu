@@ -47916,6 +47916,10 @@
     {
       "id": "08d409bc24eeb57ecec6da6000066d13c673b19f43388fd389bd61deb5f7b6b3",
       "text": "Just nu: Polis döms – tafsade på studenter"
+    },
+    {
+      "id": "ac47a1a4fbfb74b23fd32ceb9f5dd92b19cf3685c79c4cf0910819c3abf25ef4",
+      "text": "Just nu: Elpriset rusar i söder imorgon"
     }
   ],
   "captures": [
@@ -119786,6 +119790,12 @@
       "headlineId": "08d409bc24eeb57ecec6da6000066d13c673b19f43388fd389bd61deb5f7b6b3",
       "articleUrl": "https://www.sverigesradio.se/artikel/polis-doms-tafsade-pa-studenter-under-examensfest",
       "capturedAt": "2026-12-03T12:37:34.130Z"
+    },
+    {
+      "filename": "1796302373282_0.webp",
+      "headlineId": "ac47a1a4fbfb74b23fd32ceb9f5dd92b19cf3685c79c4cf0910819c3abf25ef4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/elpriset-rusar-i-soder-imorgon-over-5-kronor",
+      "capturedAt": "2026-12-03T12:52:53.282Z"
     }
   ]
 }
