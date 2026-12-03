@@ -47964,6 +47964,10 @@
     {
       "id": "be8ea9e35061f1d3a23bd636744ca699f14ecf87a1a61c12b3c85269b1e58539",
       "text": "Just nu: Ekot kvart i fem"
+    },
+    {
+      "id": "5debaef62ffad56bb5ff302ed1ff2951ea8e55c87d4e6d84448b0db3de5aa089",
+      "text": "Just nu: Misstänks planerat mörda sina barn"
     }
   ],
   "captures": [
@@ -119906,6 +119910,12 @@
       "headlineId": "be8ea9e35061f1d3a23bd636744ca699f14ecf87a1a61c12b3c85269b1e58539",
       "articleUrl": null,
       "capturedAt": "2026-12-03T15:47:28.569Z"
+    },
+    {
+      "filename": "1796314950059_0.webp",
+      "headlineId": "5debaef62ffad56bb5ff302ed1ff2951ea8e55c87d4e6d84448b0db3de5aa089",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-i-stockholm-misstanks-ha-planerat-barnmord",
+      "capturedAt": "2026-12-03T16:22:30.059Z"
     }
   ]
 }
