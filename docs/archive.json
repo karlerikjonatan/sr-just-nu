@@ -47868,6 +47868,10 @@
     {
       "id": "79b7620a1c8c9a5ee50ac9ed81bd7414953eb41a722a74b40ad55faf0ec97362",
       "text": "Just nu: Tågstopp Göteborg–Kalmar"
+    },
+    {
+      "id": "8a8ad129335eace5e180be1447eda2dc5629d33fea87dc82b1984e2ef9b6b6a6",
+      "text": "Just nu: Hasan avrättas på lördag"
     }
   ],
   "captures": [
@@ -119666,6 +119670,12 @@
       "headlineId": "79b7620a1c8c9a5ee50ac9ed81bd7414953eb41a722a74b40ad55faf0ec97362",
       "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-efter-olycka--4",
       "capturedAt": "2026-12-02T18:07:30.009Z"
+    },
+    {
+      "filename": "1796272049737_0.webp",
+      "headlineId": "8a8ad129335eace5e180be1447eda2dc5629d33fea87dc82b1984e2ef9b6b6a6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppmarksammade-avrattningen-av-hasan-faststalld",
+      "capturedAt": "2026-12-03T04:27:29.737Z"
     }
   ]
 }
