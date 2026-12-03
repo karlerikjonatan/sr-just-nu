@@ -47936,6 +47936,14 @@
     {
       "id": "4c589bf8d89f5425b4ab464ea597e3be6784287855c585aa389860ada034063d",
       "text": "Just nu: Filmfotografen Jörgen Persson är död"
+    },
+    {
+      "id": "fb34beee467f363927bc9de0f9f3280f16c206f1f7abcf752bee2b1b60249838",
+      "text": "Just nu: Legendariska filmfotografen död"
+    },
+    {
+      "id": "0f03bb022e3916e30d795df4d2eb9001b30bab5ad1007656d8c84cc75c5423a2",
+      "text": "Just nu: Tredje man gripen i Onlyfans-utredningen"
     }
   ],
   "captures": [
@@ -119836,6 +119844,18 @@
       "headlineId": "4c589bf8d89f5425b4ab464ea597e3be6784287855c585aa389860ada034063d",
       "articleUrl": "https://www.sverigesradio.se/artikel/filmfotografen-jorgen-persson-ar-dod-blev-90-ar",
       "capturedAt": "2026-12-03T14:52:38.429Z"
+    },
+    {
+      "filename": "1796310177692_0.webp",
+      "headlineId": "0f03bb022e3916e30d795df4d2eb9001b30bab5ad1007656d8c84cc75c5423a2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tredje-man-gripen-i-onlyfans-utredningen",
+      "capturedAt": "2026-12-03T15:02:57.692Z"
+    },
+    {
+      "filename": "1796310177692_1.webp",
+      "headlineId": "fb34beee467f363927bc9de0f9f3280f16c206f1f7abcf752bee2b1b60249838",
+      "articleUrl": "https://www.sverigesradio.se/artikel/filmfotografen-jorgen-persson-ar-dod-blev-90-ar",
+      "capturedAt": "2026-12-03T15:02:57.692Z"
     }
   ]
 }
