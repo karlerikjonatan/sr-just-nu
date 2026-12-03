@@ -47872,6 +47872,10 @@
     {
       "id": "8a8ad129335eace5e180be1447eda2dc5629d33fea87dc82b1984e2ef9b6b6a6",
       "text": "Just nu: Hasan avrättas på lördag"
+    },
+    {
+      "id": "5d3068c3d92c377d156b4fe65ec729ef0f99b887ff8aab9083c570ebf0607d55",
+      "text": "Just nu: Uppmärksammad avrättning fastställd"
     }
   ],
   "captures": [
@@ -119676,6 +119680,12 @@
       "headlineId": "8a8ad129335eace5e180be1447eda2dc5629d33fea87dc82b1984e2ef9b6b6a6",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppmarksammade-avrattningen-av-hasan-faststalld",
       "capturedAt": "2026-12-03T04:27:29.737Z"
+    },
+    {
+      "filename": "1796275958481_0.webp",
+      "headlineId": "5d3068c3d92c377d156b4fe65ec729ef0f99b887ff8aab9083c570ebf0607d55",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppmarksammade-avrattningen-av-hasan-faststalld",
+      "capturedAt": "2026-12-03T05:32:38.481Z"
     }
   ]
 }
