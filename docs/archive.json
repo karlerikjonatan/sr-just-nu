@@ -47912,6 +47912,10 @@
     {
       "id": "f1cc56ea89e8f94abde03605773422bedf8ab604fe3c9107c96629b4a8e97afa",
       "text": "Just nu: Efter bussmordet: Sju åtalas för mordförberedelse"
+    },
+    {
+      "id": "08d409bc24eeb57ecec6da6000066d13c673b19f43388fd389bd61deb5f7b6b3",
+      "text": "Just nu: Polis döms – tafsade på studenter"
     }
   ],
   "captures": [
@@ -119776,6 +119780,12 @@
       "headlineId": "f1cc56ea89e8f94abde03605773422bedf8ab604fe3c9107c96629b4a8e97afa",
       "articleUrl": "https://www.sverigesradio.se/artikel/efter-bussmordet-atalas-for-mordforberedelse-pa-egentliga-maltavlan",
       "capturedAt": "2026-12-03T11:02:34.872Z"
+    },
+    {
+      "filename": "1796301454130_0.webp",
+      "headlineId": "08d409bc24eeb57ecec6da6000066d13c673b19f43388fd389bd61deb5f7b6b3",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polis-doms-tafsade-pa-studenter-under-examensfest",
+      "capturedAt": "2026-12-03T12:37:34.130Z"
     }
   ]
 }
