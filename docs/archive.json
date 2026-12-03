@@ -47908,6 +47908,10 @@
     {
       "id": "24798c4d77eccfc2e4e0d7d67d1754a5b5531cc028d82f3b4f6c4e3aa062a2b0",
       "text": "Just nu: Husqvarna varslar 1 000 tjänster"
+    },
+    {
+      "id": "f1cc56ea89e8f94abde03605773422bedf8ab604fe3c9107c96629b4a8e97afa",
+      "text": "Just nu: Efter bussmordet: Sju åtalas för mordförberedelse"
     }
   ],
   "captures": [
@@ -119766,6 +119770,12 @@
       "headlineId": "24798c4d77eccfc2e4e0d7d67d1754a5b5531cc028d82f3b4f6c4e3aa062a2b0",
       "articleUrl": "https://www.sverigesradio.se/artikel/1000-tjanster-ska-bort-pa-husqvarna",
       "capturedAt": "2026-12-03T10:22:31.011Z"
+    },
+    {
+      "filename": "1796295754872_0.webp",
+      "headlineId": "f1cc56ea89e8f94abde03605773422bedf8ab604fe3c9107c96629b4a8e97afa",
+      "articleUrl": "https://www.sverigesradio.se/artikel/efter-bussmordet-atalas-for-mordforberedelse-pa-egentliga-maltavlan",
+      "capturedAt": "2026-12-03T11:02:34.872Z"
     }
   ]
 }
