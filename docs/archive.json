@@ -48052,6 +48052,10 @@
     {
       "id": "38d910893a929f02367a8c129fded2bf7f4198a167086e02fcb1e7418afc48bc",
       "text": "Just nu: Misstänks ha lurat Ica på miljoner"
+    },
+    {
+      "id": "98438b0746fbe51de0e9bc682a57acbce49830dfb679112c5f92c41e73cfdc4a",
+      "text": "Just nu: Kökrock – E6 avstängd i Trelleborg"
     }
   ],
   "captures": [
@@ -120126,6 +120130,12 @@
       "headlineId": "38d910893a929f02367a8c129fded2bf7f4198a167086e02fcb1e7418afc48bc",
       "articleUrl": "https://www.sverigesradio.se/artikel/atta-atalas-for-miljonkupp-mot-icas-lager-i-vasteras",
       "capturedAt": "2026-12-04T14:47:30.207Z"
+    },
+    {
+      "filename": "1796398976635_0.webp",
+      "headlineId": "98438b0746fbe51de0e9bc682a57acbce49830dfb679112c5f92c41e73cfdc4a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-i-trelleborg-flerbilskrock",
+      "capturedAt": "2026-12-04T15:42:56.635Z"
     }
   ]
 }
