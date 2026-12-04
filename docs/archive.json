@@ -48048,6 +48048,10 @@
     {
       "id": "8bf26aee092b4867267689a523608572c678040cd5bbf3f7bc6f49abc979c393",
       "text": "Just nu: Influencer rekryterar tjejer till Onlyfans-agenturen"
+    },
+    {
+      "id": "38d910893a929f02367a8c129fded2bf7f4198a167086e02fcb1e7418afc48bc",
+      "text": "Just nu: Misstänks ha lurat Ica på miljoner"
     }
   ],
   "captures": [
@@ -120116,6 +120120,12 @@
       "headlineId": "8bf26aee092b4867267689a523608572c678040cd5bbf3f7bc6f49abc979c393",
       "articleUrl": "https://www.sverigesradio.se/artikel/kand-influencer-rekryterar-tjejer-till-onlyfans-agenturen",
       "capturedAt": "2026-12-04T14:07:33.785Z"
+    },
+    {
+      "filename": "1796395650207_0.webp",
+      "headlineId": "38d910893a929f02367a8c129fded2bf7f4198a167086e02fcb1e7418afc48bc",
+      "articleUrl": "https://www.sverigesradio.se/artikel/atta-atalas-for-miljonkupp-mot-icas-lager-i-vasteras",
+      "capturedAt": "2026-12-04T14:47:30.207Z"
     }
   ]
 }
