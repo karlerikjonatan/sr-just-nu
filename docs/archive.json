@@ -48040,6 +48040,10 @@
     {
       "id": "69546dc71b7bae49a449763210711976eb31b4d136546ef979c9eab8c7485a48",
       "text": "Just nu: Platt fall för Elvira Öberg"
+    },
+    {
+      "id": "74418840cf68f12531147032d67cd5d1f4b703fa220dce365361b8b99737539a",
+      "text": "Just nu: Mogren hyllar Myhlback"
     }
   ],
   "captures": [
@@ -120096,6 +120100,12 @@
       "headlineId": "69546dc71b7bae49a449763210711976eb31b4d136546ef979c9eab8c7485a48",
       "articleUrl": "https://www.sverigesradio.se/artikel/platt-fall-for-elvira-oberg-hemskt-att-se",
       "capturedAt": "2026-12-04T11:47:36.032Z"
+    },
+    {
+      "filename": "1796389655418_0.webp",
+      "headlineId": "74418840cf68f12531147032d67cd5d1f4b703fa220dce365361b8b99737539a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/mogrens-hyllning-till-myhlback-makalos-avslutning",
+      "capturedAt": "2026-12-04T13:07:35.418Z"
     }
   ]
 }
