@@ -48032,6 +48032,10 @@
     {
       "id": "ac85c114b62f512fd3c86b4b424252461a7003631554b3b8743954f7861c3de2",
       "text": "Just nu: Stopp i tågtrafiken mellan Jönköping och Värnamo"
+    },
+    {
+      "id": "9d1306ea691b9dff08faff61d254a9447a63a240bfef3f21215dcf450efe8ca5",
+      "text": "Just nu: Stopp i tågtrafiken Jönköping-Värnamo"
     }
   ],
   "captures": [
@@ -120076,6 +120080,12 @@
       "headlineId": "3956657a11ded4a96a6168c7202c53bbd536363011ec40235655c1d4f5657671",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-svenskar-gripna-for-mordplaner-i-cypern",
       "capturedAt": "2026-12-04T10:42:35.304Z"
+    },
+    {
+      "filename": "1796381255191_0.webp",
+      "headlineId": "9d1306ea691b9dff08faff61d254a9447a63a240bfef3f21215dcf450efe8ca5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-mellan-jonkoping-och-varnamo-efter-lovhalka",
+      "capturedAt": "2026-12-04T10:47:35.191Z"
     }
   ]
 }
