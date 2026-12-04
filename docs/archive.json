@@ -48036,6 +48036,10 @@
     {
       "id": "9d1306ea691b9dff08faff61d254a9447a63a240bfef3f21215dcf450efe8ca5",
       "text": "Just nu: Stopp i tågtrafiken Jönköping-Värnamo"
+    },
+    {
+      "id": "69546dc71b7bae49a449763210711976eb31b4d136546ef979c9eab8c7485a48",
+      "text": "Just nu: Platt fall för Elvira Öberg"
     }
   ],
   "captures": [
@@ -120086,6 +120090,12 @@
       "headlineId": "9d1306ea691b9dff08faff61d254a9447a63a240bfef3f21215dcf450efe8ca5",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-mellan-jonkoping-och-varnamo-efter-lovhalka",
       "capturedAt": "2026-12-04T10:47:35.191Z"
+    },
+    {
+      "filename": "1796384856032_0.webp",
+      "headlineId": "69546dc71b7bae49a449763210711976eb31b4d136546ef979c9eab8c7485a48",
+      "articleUrl": "https://www.sverigesradio.se/artikel/platt-fall-for-elvira-oberg-hemskt-att-se",
+      "capturedAt": "2026-12-04T11:47:36.032Z"
     }
   ]
 }
