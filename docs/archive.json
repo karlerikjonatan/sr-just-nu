@@ -48004,6 +48004,10 @@
     {
       "id": "590e3a4b5ba224d2c5406656dd6e2b9a58ce5b09b1f8ce4d15f61ad81d8786f2",
       "text": "Just nu: Nya regeringen presenteras"
+    },
+    {
+      "id": "9fa38eb4e9531b693ee964257c580115ad1b57e616c6d50ca902e307a7175c5f",
+      "text": "Just nu: Här är årets Nobelkock och konditor"
     }
   ],
   "captures": [
@@ -120006,6 +120010,12 @@
       "headlineId": "590e3a4b5ba224d2c5406656dd6e2b9a58ce5b09b1f8ce4d15f61ad81d8786f2",
       "articleUrl": null,
       "capturedAt": "2026-12-04T08:02:36.079Z"
+    },
+    {
+      "filename": "1796372848533_0.webp",
+      "headlineId": "9fa38eb4e9531b693ee964257c580115ad1b57e616c6d50ca902e307a7175c5f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/arets-nobelkock-2026",
+      "capturedAt": "2026-12-04T08:27:28.533Z"
     }
   ]
 }
