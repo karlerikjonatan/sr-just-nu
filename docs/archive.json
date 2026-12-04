@@ -48016,6 +48016,10 @@
     {
       "id": "d8f1d462f90ba82bcc6d3337a3929be2078487a91f1ece10895b8074aa633fe6",
       "text": "Just nu: Här är nya ministrarna"
+    },
+    {
+      "id": "a26e40d037b0a116ba0476e29295c300b6c53f1ab93b2502415851141dbbb231",
+      "text": "Just nu: Alla ministrar"
     }
   ],
   "captures": [
@@ -120036,6 +120040,12 @@
       "headlineId": "d8f1d462f90ba82bcc6d3337a3929be2078487a91f1ece10895b8074aa633fe6",
       "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
       "capturedAt": "2026-12-04T08:47:30.140Z"
+    },
+    {
+      "filename": "1796376450830_0.webp",
+      "headlineId": "a26e40d037b0a116ba0476e29295c300b6c53f1ab93b2502415851141dbbb231",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-04T09:27:30.830Z"
     }
   ]
 }
