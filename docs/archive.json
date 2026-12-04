@@ -47976,6 +47976,10 @@
     {
       "id": "9ec72f95d4da1498b68df603b2e0b7500678bcf510664696a750c8e023370d71",
       "text": "Just nu: Studentsång i Musikhjälpen"
+    },
+    {
+      "id": "8ccf0e1ef4d0094b8a20c4de95e90f858f09f7dbf91a23a2f50cce1a8ca1be1d",
+      "text": "Just nu: Studentkör i Musikhjälpen"
     }
   ],
   "captures": [
@@ -119936,6 +119940,12 @@
       "headlineId": "9ec72f95d4da1498b68df603b2e0b7500678bcf510664696a750c8e023370d71",
       "articleUrl": null,
       "capturedAt": "2026-12-04T00:07:28.150Z"
+    },
+    {
+      "filename": "1796343154515_0.webp",
+      "headlineId": "8ccf0e1ef4d0094b8a20c4de95e90f858f09f7dbf91a23a2f50cce1a8ca1be1d",
+      "articleUrl": null,
+      "capturedAt": "2026-12-04T00:12:34.515Z"
     }
   ]
 }
