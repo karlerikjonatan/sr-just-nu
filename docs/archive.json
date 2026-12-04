@@ -47984,6 +47984,10 @@
     {
       "id": "33abff3ff858826c4d7590367bdb60afede5f3c937aa53f6a79517ac730e0a6a",
       "text": "Just nu: Musikhjälpen – hela ntten"
+    },
+    {
+      "id": "ae7a708f24ac6c5288d4bdf9f4d1de83bacdd403ee89960fff183c0b484434c5",
+      "text": "Just nu: Musikhjälpen – hela natten"
     }
   ],
   "captures": [
@@ -119956,6 +119960,12 @@
       "headlineId": "33abff3ff858826c4d7590367bdb60afede5f3c937aa53f6a79517ac730e0a6a",
       "articleUrl": null,
       "capturedAt": "2026-12-04T00:27:32.419Z"
+    },
+    {
+      "filename": "1796344360739_0.webp",
+      "headlineId": "ae7a708f24ac6c5288d4bdf9f4d1de83bacdd403ee89960fff183c0b484434c5",
+      "articleUrl": null,
+      "capturedAt": "2026-12-04T00:32:40.739Z"
     }
   ]
 }
