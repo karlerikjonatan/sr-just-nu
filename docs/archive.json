@@ -48060,6 +48060,10 @@
     {
       "id": "ab7be0b6282bf823c08189154c0ffc2ccb617e36f93bc7c79f18ef3f8c479583",
       "text": "Just nu: Bussolycka på E6 vid Helsingborg"
+    },
+    {
+      "id": "5d152b05312b1054dd5142e88fc87e39c973bb6f72ba15e4a9f75473471e84b7",
+      "text": "Just nu: Masskrock i Trelleborg – E6 avstängd"
     }
   ],
   "captures": [
@@ -120146,6 +120150,12 @@
       "headlineId": "ab7be0b6282bf823c08189154c0ffc2ccb617e36f93bc7c79f18ef3f8c479583",
       "articleUrl": "https://www.sverigesradio.se/artikel/bussolycka-pa-e6-vid-helsingborg",
       "capturedAt": "2026-12-04T15:52:34.726Z"
+    },
+    {
+      "filename": "1796404964830_0.webp",
+      "headlineId": "5d152b05312b1054dd5142e88fc87e39c973bb6f72ba15e4a9f75473471e84b7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-i-trelleborg-flerbilskrock",
+      "capturedAt": "2026-12-04T17:22:44.830Z"
     }
   ]
 }
