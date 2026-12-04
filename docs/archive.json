@@ -48044,6 +48044,10 @@
     {
       "id": "74418840cf68f12531147032d67cd5d1f4b703fa220dce365361b8b99737539a",
       "text": "Just nu: Mogren hyllar Myhlback"
+    },
+    {
+      "id": "8bf26aee092b4867267689a523608572c678040cd5bbf3f7bc6f49abc979c393",
+      "text": "Just nu: Influencer rekryterar tjejer till Onlyfans-agenturen"
     }
   ],
   "captures": [
@@ -120106,6 +120110,12 @@
       "headlineId": "74418840cf68f12531147032d67cd5d1f4b703fa220dce365361b8b99737539a",
       "articleUrl": "https://www.sverigesradio.se/artikel/mogrens-hyllning-till-myhlback-makalos-avslutning",
       "capturedAt": "2026-12-04T13:07:35.418Z"
+    },
+    {
+      "filename": "1796393253785_0.webp",
+      "headlineId": "8bf26aee092b4867267689a523608572c678040cd5bbf3f7bc6f49abc979c393",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kand-influencer-rekryterar-tjejer-till-onlyfans-agenturen",
+      "capturedAt": "2026-12-04T14:07:33.785Z"
     }
   ]
 }
