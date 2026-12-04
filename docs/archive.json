@@ -48088,6 +48088,10 @@
     {
       "id": "f90dcb899e1924ab3bb6a57e91c673d1c6c2e9352ad79b077141b6d60fa6d30c",
       "text": "Just nu: 23 migranter har dött i Medelhavet"
+    },
+    {
+      "id": "7ddfcc6ddf20c5f24de723d881c0f4fdaa8c9572d1d652a321a72e73d6d493d1",
+      "text": "Just nu: Ryska luftattacker i Kiyv – två döda"
     }
   ],
   "captures": [
@@ -120216,6 +120220,12 @@
       "headlineId": "f90dcb899e1924ab3bb6a57e91c673d1c6c2e9352ad79b077141b6d60fa6d30c",
       "articleUrl": "https://www.sverigesradio.se/artikel/minst-23-migranter-doda-efter-forlisning-utanfor-tunisien",
       "capturedAt": "2026-12-04T21:12:34.105Z"
+    },
+    {
+      "filename": "1796422950977_0.webp",
+      "headlineId": "7ddfcc6ddf20c5f24de723d881c0f4fdaa8c9572d1d652a321a72e73d6d493d1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ryska-luftattacker-mot-kyiv-tva-personer-har-dodats",
+      "capturedAt": "2026-12-04T22:22:30.977Z"
     }
   ]
 }
