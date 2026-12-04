@@ -48064,6 +48064,10 @@
     {
       "id": "5d152b05312b1054dd5142e88fc87e39c973bb6f72ba15e4a9f75473471e84b7",
       "text": "Just nu: Masskrock i Trelleborg – E6 avstängd"
+    },
+    {
+      "id": "7fa75bb249719ffc9259fcd7323913fba78048af9b1b19a9de08dee141163b25",
+      "text": "Just nu: Flera kökrockar – köer i Helsingborg"
     }
   ],
   "captures": [
@@ -120156,6 +120160,12 @@
       "headlineId": "5d152b05312b1054dd5142e88fc87e39c973bb6f72ba15e4a9f75473471e84b7",
       "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-i-trelleborg-flerbilskrock",
       "capturedAt": "2026-12-04T17:22:44.830Z"
+    },
+    {
+      "filename": "1796405849730_0.webp",
+      "headlineId": "7fa75bb249719ffc9259fcd7323913fba78048af9b1b19a9de08dee141163b25",
+      "articleUrl": "https://www.sverigesradio.se/artikel/flera-kokrockar-langa-koer-i-helsingborg",
+      "capturedAt": "2026-12-04T17:37:29.730Z"
     }
   ]
 }
