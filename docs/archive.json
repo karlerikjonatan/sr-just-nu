@@ -48000,6 +48000,10 @@
     {
       "id": "dfc9907785438fd5e60dccb028a8d85f0a415b95cbba68f2dfe2c69438163bb8",
       "text": "Just nu: Biljakt med spikmatta inatt"
+    },
+    {
+      "id": "590e3a4b5ba224d2c5406656dd6e2b9a58ce5b09b1f8ce4d15f61ad81d8786f2",
+      "text": "Just nu: Nya regeringen presenteras"
     }
   ],
   "captures": [
@@ -119996,6 +120000,12 @@
       "headlineId": "dfc9907785438fd5e60dccb028a8d85f0a415b95cbba68f2dfe2c69438163bb8",
       "articleUrl": "https://www.sverigesradio.se/artikel/biljakt-med-spikmatta-stoppades-pa-alvsborgsbron",
       "capturedAt": "2026-12-04T05:22:38.672Z"
+    },
+    {
+      "filename": "1796371356079_0.webp",
+      "headlineId": "590e3a4b5ba224d2c5406656dd6e2b9a58ce5b09b1f8ce4d15f61ad81d8786f2",
+      "articleUrl": null,
+      "capturedAt": "2026-12-04T08:02:36.079Z"
     }
   ]
 }
