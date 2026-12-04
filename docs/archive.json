@@ -48092,6 +48092,10 @@
     {
       "id": "7ddfcc6ddf20c5f24de723d881c0f4fdaa8c9572d1d652a321a72e73d6d493d1",
       "text": "Just nu: Ryska luftattacker i Kiyv – två döda"
+    },
+    {
+      "id": "311ce25d5e0cb1caab8cef0bd8c9a6e40956c00958a72297a17cd7d7446cab9f",
+      "text": "Just nu: Stämmer Fifa på 560 miljoner kronor"
     }
   ],
   "captures": [
@@ -120226,6 +120230,12 @@
       "headlineId": "7ddfcc6ddf20c5f24de723d881c0f4fdaa8c9572d1d652a321a72e73d6d493d1",
       "articleUrl": "https://www.sverigesradio.se/artikel/ryska-luftattacker-mot-kyiv-tva-personer-har-dodats",
       "capturedAt": "2026-12-04T22:22:30.977Z"
+    },
+    {
+      "filename": "1796427153512_0.webp",
+      "headlineId": "311ce25d5e0cb1caab8cef0bd8c9a6e40956c00958a72297a17cd7d7446cab9f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/michel-platini-stammer-fifa-pa-50-miljoner-euro",
+      "capturedAt": "2026-12-04T23:32:33.512Z"
     }
   ]
 }
