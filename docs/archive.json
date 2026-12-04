@@ -47992,6 +47992,10 @@
     {
       "id": "eb578dcbd5db05fc7df32acb5c10e20988652d69ab931a5df69b4b5c10e4de8d",
       "text": "Just nu: Brand i industrilokal i Södertälje"
+    },
+    {
+      "id": "6590cdb00307055103c4236487a64b8ae3a25e1f516a34e781987656ff2d4dfe",
+      "text": "Just nu: Kraftig brand i Södertälje"
     }
   ],
   "captures": [
@@ -119976,6 +119980,12 @@
       "headlineId": "eb578dcbd5db05fc7df32acb5c10e20988652d69ab931a5df69b4b5c10e4de8d",
       "articleUrl": "https://www.sverigesradio.se/artikel/stor-brand-i-industrilokal-i-sodertalje-byggnad-brinner-ner",
       "capturedAt": "2026-12-04T03:57:28.838Z"
+    },
+    {
+      "filename": "1796357250364_0.webp",
+      "headlineId": "6590cdb00307055103c4236487a64b8ae3a25e1f516a34e781987656ff2d4dfe",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stor-brand-i-industrilokal-i-sodertalje-byggnad-brinner-ner",
+      "capturedAt": "2026-12-04T04:07:30.364Z"
     }
   ]
 }
