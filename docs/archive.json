@@ -48012,6 +48012,10 @@
     {
       "id": "39d5e6825df4b17d42b727299805efac37ff78d6c48ab7f3445bac8eeb664646",
       "text": "Just nu: De lagar årets Nobelmiddag"
+    },
+    {
+      "id": "d8f1d462f90ba82bcc6d3337a3929be2078487a91f1ece10895b8074aa633fe6",
+      "text": "Just nu: Här är nya ministrarna"
     }
   ],
   "captures": [
@@ -120026,6 +120030,12 @@
       "headlineId": "39d5e6825df4b17d42b727299805efac37ff78d6c48ab7f3445bac8eeb664646",
       "articleUrl": "https://www.sverigesradio.se/artikel/arets-nobelkock-2026",
       "capturedAt": "2026-12-04T08:32:38.984Z"
+    },
+    {
+      "filename": "1796374050140_0.webp",
+      "headlineId": "d8f1d462f90ba82bcc6d3337a3929be2078487a91f1ece10895b8074aa633fe6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-04T08:47:30.140Z"
     }
   ]
 }
