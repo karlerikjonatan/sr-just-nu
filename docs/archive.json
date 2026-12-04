@@ -48068,6 +48068,10 @@
     {
       "id": "7fa75bb249719ffc9259fcd7323913fba78048af9b1b19a9de08dee141163b25",
       "text": "Just nu: Flera kökrockar – köer i Helsingborg"
+    },
+    {
+      "id": "485635b63102002ef27713c93e10a5439b7b0031a2d1665193d3ac5282fb67a7",
+      "text": "Just nu: Skjutning i USA – tre barn skadade"
     }
   ],
   "captures": [
@@ -120166,6 +120170,12 @@
       "headlineId": "7fa75bb249719ffc9259fcd7323913fba78048af9b1b19a9de08dee141163b25",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-kokrockar-langa-koer-i-helsingborg",
       "capturedAt": "2026-12-04T17:37:29.730Z"
+    },
+    {
+      "filename": "1796407653975_0.webp",
+      "headlineId": "485635b63102002ef27713c93e10a5439b7b0031a2d1665193d3ac5282fb67a7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skjutning-i-houston-minst-atta-skadade",
+      "capturedAt": "2026-12-04T18:07:33.975Z"
     }
   ]
 }
