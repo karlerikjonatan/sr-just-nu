@@ -48080,6 +48080,10 @@
     {
       "id": "2160d8dbdac99d53af0e4b2b1a2e7a375ef10136cc81f4e38121c4d1f72377ee",
       "text": "Just nu: Jysk återkallar dekorationstomte"
+    },
+    {
+      "id": "d6ae7ff6ce94272708f3584489c2d70b0d9decd4de9641bbe46453a59ceb483c",
+      "text": "Just nu: Westman historisk vinnare"
     }
   ],
   "captures": [
@@ -120196,6 +120200,12 @@
       "headlineId": "6e1e6561f23b65dc04e7249e54737c5a90072aca21bff4d68653915ec169f247",
       "articleUrl": "https://www.sverigesradio.se/artikel/skjutning-i-houston-minst-atta-skadade",
       "capturedAt": "2026-12-04T18:37:34.304Z"
+    },
+    {
+      "filename": "1796417849116_0.webp",
+      "headlineId": "d6ae7ff6ce94272708f3584489c2d70b0d9decd4de9641bbe46453a59ceb483c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/westman-historisk-vinnare-i-varldscupen-stolt",
+      "capturedAt": "2026-12-04T20:57:29.116Z"
     }
   ]
 }
