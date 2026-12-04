@@ -48084,6 +48084,10 @@
     {
       "id": "d6ae7ff6ce94272708f3584489c2d70b0d9decd4de9641bbe46453a59ceb483c",
       "text": "Just nu: Westman historisk vinnare"
+    },
+    {
+      "id": "f90dcb899e1924ab3bb6a57e91c673d1c6c2e9352ad79b077141b6d60fa6d30c",
+      "text": "Just nu: 23 migranter har dött i Medelhavet"
     }
   ],
   "captures": [
@@ -120206,6 +120210,12 @@
       "headlineId": "d6ae7ff6ce94272708f3584489c2d70b0d9decd4de9641bbe46453a59ceb483c",
       "articleUrl": "https://www.sverigesradio.se/artikel/westman-historisk-vinnare-i-varldscupen-stolt",
       "capturedAt": "2026-12-04T20:57:29.116Z"
+    },
+    {
+      "filename": "1796418754105_0.webp",
+      "headlineId": "f90dcb899e1924ab3bb6a57e91c673d1c6c2e9352ad79b077141b6d60fa6d30c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/minst-23-migranter-doda-efter-forlisning-utanfor-tunisien",
+      "capturedAt": "2026-12-04T21:12:34.105Z"
     }
   ]
 }
