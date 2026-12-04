@@ -48024,6 +48024,14 @@
     {
       "id": "7bd595599136e65f378e6200c796707a19cc3248e90e5412ff882dc44488887c",
       "text": "Just nu: Två svenskar gripna för mordplaner i Cypern"
+    },
+    {
+      "id": "3956657a11ded4a96a6168c7202c53bbd536363011ec40235655c1d4f5657671",
+      "text": "Just nu: Två gripna för mordplaner i Cypern"
+    },
+    {
+      "id": "ac85c114b62f512fd3c86b4b424252461a7003631554b3b8743954f7861c3de2",
+      "text": "Just nu: Stopp i tågtrafiken mellan Jönköping och Värnamo"
     }
   ],
   "captures": [
@@ -120056,6 +120064,18 @@
       "headlineId": "7bd595599136e65f378e6200c796707a19cc3248e90e5412ff882dc44488887c",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-svenskar-gripna-for-mordplaner-i-cypern",
       "capturedAt": "2026-12-04T10:32:36.129Z"
+    },
+    {
+      "filename": "1796380955304_0.webp",
+      "headlineId": "ac85c114b62f512fd3c86b4b424252461a7003631554b3b8743954f7861c3de2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-mellan-jonkoping-och-varnamo-efter-lovhalka",
+      "capturedAt": "2026-12-04T10:42:35.304Z"
+    },
+    {
+      "filename": "1796380955304_1.webp",
+      "headlineId": "3956657a11ded4a96a6168c7202c53bbd536363011ec40235655c1d4f5657671",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-svenskar-gripna-for-mordplaner-i-cypern",
+      "capturedAt": "2026-12-04T10:42:35.304Z"
     }
   ]
 }
