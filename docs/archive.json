@@ -47988,6 +47988,10 @@
     {
       "id": "ae7a708f24ac6c5288d4bdf9f4d1de83bacdd403ee89960fff183c0b484434c5",
       "text": "Just nu: Musikhjälpen – hela natten"
+    },
+    {
+      "id": "eb578dcbd5db05fc7df32acb5c10e20988652d69ab931a5df69b4b5c10e4de8d",
+      "text": "Just nu: Brand i industrilokal i Södertälje"
     }
   ],
   "captures": [
@@ -119966,6 +119970,12 @@
       "headlineId": "ae7a708f24ac6c5288d4bdf9f4d1de83bacdd403ee89960fff183c0b484434c5",
       "articleUrl": null,
       "capturedAt": "2026-12-04T00:32:40.739Z"
+    },
+    {
+      "filename": "1796356648838_0.webp",
+      "headlineId": "eb578dcbd5db05fc7df32acb5c10e20988652d69ab931a5df69b4b5c10e4de8d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stor-brand-i-industrilokal-i-sodertalje-byggnad-brinner-ner",
+      "capturedAt": "2026-12-04T03:57:28.838Z"
     }
   ]
 }
