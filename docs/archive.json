@@ -48072,6 +48072,14 @@
     {
       "id": "485635b63102002ef27713c93e10a5439b7b0031a2d1665193d3ac5282fb67a7",
       "text": "Just nu: Skjutning i USA – tre barn skadade"
+    },
+    {
+      "id": "6e1e6561f23b65dc04e7249e54737c5a90072aca21bff4d68653915ec169f247",
+      "text": "Just nu: Skjutning i USA – flera skadade"
+    },
+    {
+      "id": "2160d8dbdac99d53af0e4b2b1a2e7a375ef10136cc81f4e38121c4d1f72377ee",
+      "text": "Just nu: Jysk återkallar dekorationstomte"
     }
   ],
   "captures": [
@@ -120176,6 +120184,18 @@
       "headlineId": "485635b63102002ef27713c93e10a5439b7b0031a2d1665193d3ac5282fb67a7",
       "articleUrl": "https://www.sverigesradio.se/artikel/skjutning-i-houston-minst-atta-skadade",
       "capturedAt": "2026-12-04T18:07:33.975Z"
+    },
+    {
+      "filename": "1796409454304_0.webp",
+      "headlineId": "2160d8dbdac99d53af0e4b2b1a2e7a375ef10136cc81f4e38121c4d1f72377ee",
+      "articleUrl": "https://www.sverigesradio.se/artikel/jysk-aterkallar-dekorationstomte-kan-innehalla-asbest",
+      "capturedAt": "2026-12-04T18:37:34.304Z"
+    },
+    {
+      "filename": "1796409454304_1.webp",
+      "headlineId": "6e1e6561f23b65dc04e7249e54737c5a90072aca21bff4d68653915ec169f247",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skjutning-i-houston-minst-atta-skadade",
+      "capturedAt": "2026-12-04T18:37:34.304Z"
     }
   ]
 }
