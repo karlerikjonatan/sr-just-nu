@@ -48100,6 +48100,10 @@
     {
       "id": "c311b3c2ea71743fdc42e26328c20a6bb1c7db552bb9c93775d706d57d1b96b2",
       "text": "Just nu: Gisslandrama vid gruva i Pakistan"
+    },
+    {
+      "id": "744004b179414f6aebfbce3de21004cfdf0db9fc3cdb116f0d583adcd8b7776d",
+      "text": "Just nu: Tunnelbrand i Kina – minst 22 döda"
     }
   ],
   "captures": [
@@ -120246,6 +120250,12 @@
       "headlineId": "c311b3c2ea71743fdc42e26328c20a6bb1c7db552bb9c93775d706d57d1b96b2",
       "articleUrl": "https://www.sverigesradio.se/artikel/gisslan-tagen-vid-gruva-i-pakistan",
       "capturedAt": "2026-12-05T01:17:28.813Z"
+    },
+    {
+      "filename": "1796436467763_0.webp",
+      "headlineId": "744004b179414f6aebfbce3de21004cfdf0db9fc3cdb116f0d583adcd8b7776d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kina-minst-22-doda-efter-brand-i-tunnel",
+      "capturedAt": "2026-12-05T02:07:47.763Z"
     }
   ]
 }
