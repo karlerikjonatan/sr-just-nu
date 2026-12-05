@@ -6,12 +6,7 @@ const { ARCHIVE_PATH, capturedAt, headlineId, loadArchive, saveArchive, validate
 const URL = 'https://www.sverigesradio.se';
 const OUTPUT_DIR = path.join(__dirname, 'docs', 'screenshots');
 const HEADING_SELECTOR = 'h1, h2, h3, h4, h5, h6';
-const HEADLINE_TERMS = [
-  'Just nu:', 'Analys:', 'Avslöjar:', 'Debatt:', 'Detta har hänt:', 'Direktrapport:',
-  'Essä:', 'Exklusivt:', 'Fördjupning:', 'Grafik:', 'Granskning:', 'Guide:',
-  'Här hittar du:', 'Intervju:', 'Lyssna nu:', 'Missa inte:', 'På plats:', 'Panel:',
-  'Recension:', 'Reportage:', 'Senaste nytt:', 'Strax:', 'Uppgifter:', 'Ur arkivet:',
-];
+const HEADLINE_TERM = 'Just nu:';
 
 async function getElements(page, seenTexts) {
   // Remove Sveriges Radio's cookie/consent dialog overlays ([data-open]) so they
@@ -54,7 +49,7 @@ async function getElements(page, seenTexts) {
   const elements = [];
   for (let i = 0; i < headings.length; i++) {
     const { text, href } = info[i];
-    if (!seenTexts.has(text) && HEADLINE_TERMS.some(term => text.includes(term))) {
+    if (!seenTexts.has(text) && text.includes(HEADLINE_TERM)) {
       seenTexts.add(text);
       elements.push({ element: headings[i], text, href });
     }

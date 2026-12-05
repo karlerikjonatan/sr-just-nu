@@ -1,9 +1,9 @@
 # sr-just-nu
 
 An automated archive of **"Just nu:"** (Swedish for *"Right now:"*) breaking-news
-flashes and other headlines from [Sveriges Radio](https://www.sverigesradio.se).
-A scheduled job screenshots each new matching headline and publishes it in a
-static gallery on GitHub Pages, alongside an analytics dashboard.
+flashes from [Sveriges Radio](https://www.sverigesradio.se). A scheduled job
+screenshots each new flash and publishes them as a static gallery on GitHub Pages,
+alongside an analytics dashboard.
 
 - **Gallery:** https://karlerikjonatan.github.io/sr-just-nu/
 - **Analytics:** https://karlerikjonatan.github.io/sr-just-nu/analytics
@@ -18,7 +18,7 @@ the schedule through workflow dispatch.
 cron (cron-job.org, every 5 min) → GitHub Actions workflow dispatch
   └─ node index.js
        ├─ Puppeteer loads sverigesradio.se
-       ├─ finds new h1–h6 headlines containing one of the search terms
+       ├─ finds new h1–h6 headlines containing "Just nu:"
        ├─ screenshots each one → docs/screenshots/<timestamp>_<i>.webp
        ├─ atomically updates docs/archive.json (headlines + captures)
        └─ regenerates docs/index.html
@@ -31,14 +31,9 @@ cron (cron-job.org, every 5 min) → GitHub Actions workflow dispatch
    texts to avoid re-capturing. Missing, invalid, or unsupported storage fails
    the run rather than silently starting an empty archive.
 2. Launches headless Chrome via Puppeteer and opens `sverigesradio.se`.
-3. Scans `<h1>` through `<h6>` and keeps unseen headings containing any of the
-   following case-sensitive labels, each including its required colon: `Just nu:`,
-   `Analys:`, `Avslöjar:`, `Debatt:`, `Detta har hänt:`, `Direktrapport:`,
-   `Essä:`, `Exklusivt:`, `Fördjupning:`, `Grafik:`, `Granskning:`, `Guide:`,
-   `Här hittar du:`, `Intervju:`, `Lyssna nu:`, `Missa inte:`, `På plats:`,
-   `Panel:`, `Recension:`, `Reportage:`, `Senaste nytt:`, `Strax:`, `Uppgifter:`,
-   `Ur arkivet:`. Each match is linked to its source article when a nearby link
-   is available.
+3. Scans `<h1>` through `<h6>` and keeps unseen headings containing the
+   case-sensitive string `Just nu:`. Each match is linked to its source article
+   when a nearby link is available.
 4. Screenshots each matching element, encodes it as lossless WebP in a staging
    directory, and records its headline reference, article link (when available),
    and capture time.

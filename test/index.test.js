@@ -129,7 +129,7 @@ test('missing and malformed storage fail rather than initialize empty state', t 
   assert.throws(() => loadArchive(missing), SyntaxError);
 });
 
-test('getElements matches terms across heading levels and deduplicates by exact text', async () => {
+test('getElements only matches Just nu across heading levels and deduplicates exact text', async () => {
   const info = [
     { tag: 'h1', text: 'Just nu: New' },
     { tag: 'h2', text: 'Analys: och Debatt:' },
@@ -140,7 +140,8 @@ test('getElements matches terms across heading levels and deduplicates by exact 
     { tag: 'p', text: 'Guide: i brödtext' },
     { tag: 'h3', text: 'Just nu: Seen', href: 'https://example.com/different-article' },
     { tag: 'h4', text: 'Just nu: New', href: 'https://example.com/another' },
-    { tag: 'h2', text: 'Analys utan kolon' },
+    { tag: 'h2', text: 'Analys: ohne Just nu' },
+    { tag: 'h2', text: 'just nu: lowercase' },
     { tag: 'h2', text: 'Just nu: new' },
     { tag: 'h6', text: 'Ordinary news' },
   ];
@@ -150,10 +151,7 @@ test('getElements matches terms across heading levels and deduplicates by exact 
     $$eval: async selector => select(selector),
   };
   const items = await getElements(page, new Set(['Just nu: Seen']));
-  assert.deepEqual(items.map(i => i.text), [
-    'Just nu: New', 'Analys: och Debatt:', 'Detta har hänt: i dag', 'Veckans Essä:',
-    'Panel: om valet', 'Ur arkivet:', 'Just nu: new',
-  ]);
+  assert.deepEqual(items.map(i => i.text), ['Just nu: New', 'Just nu: new']);
 });
 
 test('successful batch links captures and preserves headline insertion order', async t => {
