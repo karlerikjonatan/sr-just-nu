@@ -48200,6 +48200,10 @@
     {
       "id": "4ca2883c6bbeac18f02b2a7a93b4611d8abc1145f130da39d2feab5e0d9a199a",
       "text": "Just nu: Regeringen överens om ny budget"
+    },
+    {
+      "id": "0101329e652cc42620608c1d863ded650c2203779be5e989d164e1e74ddb359b",
+      "text": "Just nu: Little Jinder live"
     }
   ],
   "captures": [
@@ -120496,6 +120500,12 @@
       "headlineId": "4ca2883c6bbeac18f02b2a7a93b4611d8abc1145f130da39d2feab5e0d9a199a",
       "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
       "capturedAt": "2026-12-05T19:52:33.570Z"
+    },
+    {
+      "filename": "1796500971156_0.webp",
+      "headlineId": "0101329e652cc42620608c1d863ded650c2203779be5e989d164e1e74ddb359b",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T20:02:51.156Z"
     }
   ]
 }
