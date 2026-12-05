@@ -48184,6 +48184,10 @@
     {
       "id": "c50df37eba1ae5ae2d00b4a183a77eb426b07fc4d0c70bd7423f4c4e77bcdf05",
       "text": "Just nu: Joshua Idehen live i buren"
+    },
+    {
+      "id": "8241513bba96910dcc5cf18fd261c3dc7e23ba41fb1aacf4cadff09f55d64e18",
+      "text": "Just nu: Polisjakt efter älg med pil i magen"
     }
   ],
   "captures": [
@@ -120456,6 +120460,12 @@
       "headlineId": "3357a43709924eb9439107476d381bb1cccbb1f650a163fd7ed792d597ff277b",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisen-jagar-alg-med-pil-i-magen",
       "capturedAt": "2026-12-05T18:12:31.102Z"
+    },
+    {
+      "filename": "1796494651135_0.webp",
+      "headlineId": "8241513bba96910dcc5cf18fd261c3dc7e23ba41fb1aacf4cadff09f55d64e18",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisen-jagar-alg-med-pil-i-magen",
+      "capturedAt": "2026-12-05T18:17:31.135Z"
     }
   ]
 }
