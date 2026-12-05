@@ -5,6 +5,13 @@ const { ARCHIVE_PATH, capturedAt, headlineId, loadArchive, saveArchive, validate
 
 const URL = 'https://www.sverigesradio.se';
 const OUTPUT_DIR = path.join(__dirname, 'docs', 'screenshots');
+const HEADING_SELECTOR = 'h1, h2, h3, h4, h5, h6';
+const HEADLINE_TERMS = [
+  'Just nu:', 'Analys:', 'Avslöjar:', 'Debatt:', 'Detta har hänt:', 'Direktrapport:',
+  'Essä:', 'Exklusivt:', 'Fördjupning:', 'Grafik:', 'Granskning:', 'Guide:',
+  'Här hittar du:', 'Intervju:', 'Lyssna nu:', 'Missa inte:', 'På plats:', 'Panel:',
+  'Recension:', 'Reportage:', 'Senaste nytt:', 'Strax:', 'Uppgifter:', 'Ur arkivet:',
+];
 
 async function getElements(page, seenTexts) {
   // Remove Sveriges Radio's cookie/consent dialog overlays ([data-open]) so they
@@ -16,8 +23,8 @@ async function getElements(page, seenTexts) {
   // Query the handles (needed for element.screenshot()) and the derived
   // { text, href } data in one round-trip each. Both use the same selector, so
   // the arrays line up by index.
-  const headings = await page.$$('h2');
-  const info = await page.$$eval('h2', els => els.map(el => {
+  const headings = await page.$$(HEADING_SELECTOR);
+  const info = await page.$$eval(HEADING_SELECTOR, els => els.map(el => {
     const toAbsoluteUrl = rawHref => {
       if (!rawHref) return null;
       try {
@@ -27,8 +34,7 @@ async function getElements(page, seenTexts) {
       }
     };
 
-    // A "Just nu:" <h2> may or may not be wrapped in a link: prefer the heading's
-    // own anchor, else the first link in its nearest container, made absolute.
+    // Prefer the heading's own anchor, else the first link in its nearest container.
     const resolveHref = () => {
       const ownAnchor = el.closest('a[href]');
       if (ownAnchor) return toAbsoluteUrl(ownAnchor.getAttribute('href'));
@@ -48,7 +54,7 @@ async function getElements(page, seenTexts) {
   const elements = [];
   for (let i = 0; i < headings.length; i++) {
     const { text, href } = info[i];
-    if (text.includes('Just nu:') && !seenTexts.has(text)) {
+    if (!seenTexts.has(text) && HEADLINE_TERMS.some(term => text.includes(term))) {
       seenTexts.add(text);
       elements.push({ element: headings[i], text, href });
     }

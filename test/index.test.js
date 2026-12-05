@@ -129,20 +129,31 @@ test('missing and malformed storage fail rather than initialize empty state', t 
   assert.throws(() => loadArchive(missing), SyntaxError);
 });
 
-test('getElements deduplicates exact text within a run without normalizing it', async () => {
+test('getElements matches terms across heading levels and deduplicates by exact text', async () => {
   const info = [
-    { text: 'Just nu: Seen', href: 'https://example.com/different-article' },
-    { text: 'Just nu: New', href: null },
-    { text: 'Just nu: New', href: 'https://example.com/another' },
-    { text: 'Just nu: new', href: null },
-    { text: 'Ordinary news', href: null },
+    { tag: 'h1', text: 'Just nu: New' },
+    { tag: 'h2', text: 'Analys: och Debatt:' },
+    { tag: 'h3', text: 'Detta har hänt: i dag' },
+    { tag: 'h4', text: 'Veckans Essä:' },
+    { tag: 'h5', text: 'Panel: om valet' },
+    { tag: 'h6', text: 'Ur arkivet:' },
+    { tag: 'p', text: 'Guide: i brödtext' },
+    { tag: 'h3', text: 'Just nu: Seen', href: 'https://example.com/different-article' },
+    { tag: 'h4', text: 'Just nu: New', href: 'https://example.com/another' },
+    { tag: 'h2', text: 'Analys utan kolon' },
+    { tag: 'h2', text: 'Just nu: new' },
+    { tag: 'h6', text: 'Ordinary news' },
   ];
+  const select = selector => info.filter(({ tag }) => selector.split(/\s*,\s*/).includes(tag));
   const page = {
-    $$: async () => info.map(() => ({})),
-    $$eval: async selector => selector === 'h2' ? info : undefined,
+    $$: async selector => select(selector),
+    $$eval: async selector => select(selector),
   };
   const items = await getElements(page, new Set(['Just nu: Seen']));
-  assert.deepEqual(items.map(i => i.text), ['Just nu: New', 'Just nu: new']);
+  assert.deepEqual(items.map(i => i.text), [
+    'Just nu: New', 'Analys: och Debatt:', 'Detta har hänt: i dag', 'Veckans Essä:',
+    'Panel: om valet', 'Ur arkivet:', 'Just nu: new',
+  ]);
 });
 
 test('successful batch links captures and preserves headline insertion order', async t => {
@@ -298,8 +309,8 @@ test('main captures new exact headlines once and preserves run ordering end to e
       newPage: async () => ({
         goto: async () => {},
         $$: async () => handles,
-        $$eval: async selector => selector === 'h2'
-          ? texts.map(text => ({ text, href: 'https://example.com/article' })) : undefined,
+        $$eval: async selector => selector === '[data-open]' ? [] :
+          texts.map(text => ({ text, href: 'https://example.com/article' })),
       }),
     }),
     generatePage: () => generateHTML(path.join(directory, 'index.html')),
