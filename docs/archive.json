@@ -48172,6 +48172,10 @@
     {
       "id": "e4942640290df2f4d4ba16c58f08c8193c23fa59683315a0adb8b1b44a917e6b",
       "text": "Just nu: Trolleri i buren: ”Det här är bromance”"
+    },
+    {
+      "id": "cfadae372b2a8fe35889d58b1c0bfb322fddff904e352b8d4a91f56f15c7f046",
+      "text": "Just nu: Joshua Idehen live"
     }
   ],
   "captures": [
@@ -120426,6 +120430,12 @@
       "headlineId": "e4942640290df2f4d4ba16c58f08c8193c23fa59683315a0adb8b1b44a917e6b",
       "articleUrl": null,
       "capturedAt": "2026-12-05T17:52:29.628Z"
+    },
+    {
+      "filename": "1796494049567_0.webp",
+      "headlineId": "cfadae372b2a8fe35889d58b1c0bfb322fddff904e352b8d4a91f56f15c7f046",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T18:07:29.567Z"
     }
   ]
 }
