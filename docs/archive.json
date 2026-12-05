@@ -48136,6 +48136,10 @@
     {
       "id": "6b6d2cca27bb6fba885a01e0ccdb8b0669d554d0a249357e898f05c6dd1f65d2",
       "text": "Just nu: Hampus får födelsedagstårta"
+    },
+    {
+      "id": "0c7487cf1ea0950ba9c9f45da966eff9f2e1bf6d5676a76c3d6362c8ace36aa6",
+      "text": "Just nu: Svahn vinnare i Trondheim"
     }
   ],
   "captures": [
@@ -120336,6 +120340,12 @@
       "headlineId": "6b6d2cca27bb6fba885a01e0ccdb8b0669d554d0a249357e898f05c6dd1f65d2",
       "articleUrl": null,
       "capturedAt": "2026-12-05T11:32:39.182Z"
+    },
+    {
+      "filename": "1796476968734_0.webp",
+      "headlineId": "0c7487cf1ea0950ba9c9f45da966eff9f2e1bf6d5676a76c3d6362c8ace36aa6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ny-svensk-sprintsucce-svahn-starkast-i-trondheim",
+      "capturedAt": "2026-12-05T13:22:48.734Z"
     }
   ]
 }
