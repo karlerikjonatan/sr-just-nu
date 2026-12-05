@@ -48188,6 +48188,10 @@
     {
       "id": "8241513bba96910dcc5cf18fd261c3dc7e23ba41fb1aacf4cadff09f55d64e18",
       "text": "Just nu: Polisjakt efter älg med pil i magen"
+    },
+    {
+      "id": "4407960dda4a0f56298f7730be459c0d8b1de6e74b50ac4bff88a96c8ef67338",
+      "text": "Just nu: Regeringen överens om budgeten"
     }
   ],
   "captures": [
@@ -120466,6 +120470,12 @@
       "headlineId": "8241513bba96910dcc5cf18fd261c3dc7e23ba41fb1aacf4cadff09f55d64e18",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisen-jagar-alg-med-pil-i-magen",
       "capturedAt": "2026-12-05T18:17:31.135Z"
+    },
+    {
+      "filename": "1796498855413_0.webp",
+      "headlineId": "4407960dda4a0f56298f7730be459c0d8b1de6e74b50ac4bff88a96c8ef67338",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-05T19:27:35.413Z"
     }
   ]
 }
