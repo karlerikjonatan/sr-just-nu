@@ -48104,6 +48104,10 @@
     {
       "id": "744004b179414f6aebfbce3de21004cfdf0db9fc3cdb116f0d583adcd8b7776d",
       "text": "Just nu: Tunnelbrand i Kina – minst 22 döda"
+    },
+    {
+      "id": "ca224b83247c9d45e70181521d118cf2afdd8a9129cc655f752919bdf9fe93a4",
+      "text": "Just nu: Lastbilsolycka – E6 avstängd"
     }
   ],
   "captures": [
@@ -120256,6 +120260,12 @@
       "headlineId": "744004b179414f6aebfbce3de21004cfdf0db9fc3cdb116f0d583adcd8b7776d",
       "articleUrl": "https://www.sverigesradio.se/artikel/kina-minst-22-doda-efter-brand-i-tunnel",
       "capturedAt": "2026-12-05T02:07:47.763Z"
+    },
+    {
+      "filename": "1796444848586_0.webp",
+      "headlineId": "ca224b83247c9d45e70181521d118cf2afdd8a9129cc655f752919bdf9fe93a4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-vid-tanumshede--2",
+      "capturedAt": "2026-12-05T04:27:28.586Z"
     }
   ]
 }
