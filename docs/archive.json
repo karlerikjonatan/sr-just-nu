@@ -48152,6 +48152,10 @@
     {
       "id": "713cf37697dd55d431098622519cf885fb04f42f056b41714d17c3f616187c79",
       "text": "Just nu: Valter Nilsson live i buren"
+    },
+    {
+      "id": "02c9fd4ce217b30cbb10ae16727e1ed6b9b66199fbf080ac572dc2b277f8123e",
+      "text": "Just nu: Valter Nilsson live"
     }
   ],
   "captures": [
@@ -120376,6 +120380,12 @@
       "headlineId": "7ab6877128bc453ca83a226d617e7bd8e048288decfc139193b270f8e206a563",
       "articleUrl": "https://www.sverigesradio.se/artikel/sa-startar-sverige-mot-skottland-schroder-pa-banken",
       "capturedAt": "2026-12-05T14:07:29.385Z"
+    },
+    {
+      "filename": "1796479948640_0.webp",
+      "headlineId": "02c9fd4ce217b30cbb10ae16727e1ed6b9b66199fbf080ac572dc2b277f8123e",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T14:12:28.640Z"
     }
   ]
 }
