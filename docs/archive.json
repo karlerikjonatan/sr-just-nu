@@ -48116,6 +48116,10 @@
     {
       "id": "c2b830e47a455c108bb0773d2240274cf04b8192d43cd17575a22d9d3c4fed01",
       "text": "Just nu: Man påkörd – livshotande skadad"
+    },
+    {
+      "id": "e1b92711d394ed64f88cc50f92fac0306af3f9ee7fa12deab2991bfb434b8c33",
+      "text": "Just nu: Skabb tillbaka på Chalmers"
     }
   ],
   "captures": [
@@ -120286,6 +120290,12 @@
       "headlineId": "c2b830e47a455c108bb0773d2240274cf04b8192d43cd17575a22d9d3c4fed01",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-i-30-arsaldern-pakord-har-livshotande-skador",
       "capturedAt": "2026-12-05T06:27:32.464Z"
+    },
+    {
+      "filename": "1796453250440_0.webp",
+      "headlineId": "e1b92711d394ed64f88cc50f92fac0306af3f9ee7fa12deab2991bfb434b8c33",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skabb-tillbaka-pa-chalmers-byggnad-stangs-till-februari",
+      "capturedAt": "2026-12-05T06:47:30.440Z"
     }
   ]
 }
