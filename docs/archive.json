@@ -48204,6 +48204,10 @@
     {
       "id": "0101329e652cc42620608c1d863ded650c2203779be5e989d164e1e74ddb359b",
       "text": "Just nu: Little Jinder live"
+    },
+    {
+      "id": "c5ecd68df87f6294bc3e77f603f79ac917576defe53666f8b1f3c11dfc9c0fca",
+      "text": "Just nu: Två tågsträckor stoppade efter olyckor"
     }
   ],
   "captures": [
@@ -120506,6 +120510,12 @@
       "headlineId": "0101329e652cc42620608c1d863ded650c2203779be5e989d164e1e74ddb359b",
       "articleUrl": null,
       "capturedAt": "2026-12-05T20:02:51.156Z"
+    },
+    {
+      "filename": "1796503947544_0.webp",
+      "headlineId": "c5ecd68df87f6294bc3e77f603f79ac917576defe53666f8b1f3c11dfc9c0fca",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-tagstrackor-stoppade-efter-olyckor",
+      "capturedAt": "2026-12-05T20:52:27.544Z"
     }
   ]
 }
