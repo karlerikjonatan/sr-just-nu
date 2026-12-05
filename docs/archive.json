@@ -48176,6 +48176,14 @@
     {
       "id": "cfadae372b2a8fe35889d58b1c0bfb322fddff904e352b8d4a91f56f15c7f046",
       "text": "Just nu: Joshua Idehen live"
+    },
+    {
+      "id": "3357a43709924eb9439107476d381bb1cccbb1f650a163fd7ed792d597ff277b",
+      "text": "Just nu: Polis jagar älg med pil i magen"
+    },
+    {
+      "id": "c50df37eba1ae5ae2d00b4a183a77eb426b07fc4d0c70bd7423f4c4e77bcdf05",
+      "text": "Just nu: Joshua Idehen live i buren"
     }
   ],
   "captures": [
@@ -120436,6 +120444,18 @@
       "headlineId": "cfadae372b2a8fe35889d58b1c0bfb322fddff904e352b8d4a91f56f15c7f046",
       "articleUrl": null,
       "capturedAt": "2026-12-05T18:07:29.567Z"
+    },
+    {
+      "filename": "1796494351102_0.webp",
+      "headlineId": "c50df37eba1ae5ae2d00b4a183a77eb426b07fc4d0c70bd7423f4c4e77bcdf05",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T18:12:31.102Z"
+    },
+    {
+      "filename": "1796494351102_1.webp",
+      "headlineId": "3357a43709924eb9439107476d381bb1cccbb1f650a163fd7ed792d597ff277b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisen-jagar-alg-med-pil-i-magen",
+      "capturedAt": "2026-12-05T18:12:31.102Z"
     }
   ]
 }
