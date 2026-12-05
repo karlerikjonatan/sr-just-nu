@@ -48160,6 +48160,14 @@
     {
       "id": "7b0f42eabfeba9f84e76cd2939632fe54157cec83e2e131d7a7ed423664f53ed",
       "text": "Just nu: Valter Nilsson hänger kvar i buren"
+    },
+    {
+      "id": "a51e9984810e9671e5544180d5a3e0582aca25ba1876d2eb43b1b7c2f1de453b",
+      "text": "Just nu: Man knivskadad i Vårberg"
+    },
+    {
+      "id": "a7f0ad80e76d7a0b6d97c81e1a67474524f944430c38a871e6052023be2907c6",
+      "text": "Just nu: 1 688 743 kr i födelsedagsbössan"
     }
   ],
   "captures": [
@@ -120396,6 +120404,18 @@
       "headlineId": "7b0f42eabfeba9f84e76cd2939632fe54157cec83e2e131d7a7ed423664f53ed",
       "articleUrl": null,
       "capturedAt": "2026-12-05T14:27:26.980Z"
+    },
+    {
+      "filename": "1796491058879_0.webp",
+      "headlineId": "a7f0ad80e76d7a0b6d97c81e1a67474524f944430c38a871e6052023be2907c6",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T17:17:38.879Z"
+    },
+    {
+      "filename": "1796491058879_1.webp",
+      "headlineId": "a51e9984810e9671e5544180d5a3e0582aca25ba1876d2eb43b1b7c2f1de453b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-knivskadad-efter-brak-i-en-hiss-i-varberg",
+      "capturedAt": "2026-12-05T17:17:38.879Z"
     }
   ]
 }
