@@ -48208,6 +48208,10 @@
     {
       "id": "c5ecd68df87f6294bc3e77f603f79ac917576defe53666f8b1f3c11dfc9c0fca",
       "text": "Just nu: Två tågsträckor stoppade efter olyckor"
+    },
+    {
+      "id": "b23efefaa2338a5f0cf24c8e61b244014276f574834a5d90aea7b13080d8fd27",
+      "text": "Just nu: Söker efter älg med pil i magen"
     }
   ],
   "captures": [
@@ -120516,6 +120520,12 @@
       "headlineId": "c5ecd68df87f6294bc3e77f603f79ac917576defe53666f8b1f3c11dfc9c0fca",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-tagstrackor-stoppade-efter-olyckor",
       "capturedAt": "2026-12-05T20:52:27.544Z"
+    },
+    {
+      "filename": "1796506351385_0.webp",
+      "headlineId": "b23efefaa2338a5f0cf24c8e61b244014276f574834a5d90aea7b13080d8fd27",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisen-jagar-alg-med-pil-i-magen",
+      "capturedAt": "2026-12-05T21:32:31.385Z"
     }
   ]
 }
