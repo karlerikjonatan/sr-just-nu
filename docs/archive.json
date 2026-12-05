@@ -48108,6 +48108,10 @@
     {
       "id": "ca224b83247c9d45e70181521d118cf2afdd8a9129cc655f752919bdf9fe93a4",
       "text": "Just nu: Lastbilsolycka – E6 avstängd"
+    },
+    {
+      "id": "5667fbab6680ab58edbcf1e84b79636ba9699508d9cbbc390961a8b69896f04b",
+      "text": "Just nu: Blir Vita husets nye pressekreterare"
     }
   ],
   "captures": [
@@ -120266,6 +120270,12 @@
       "headlineId": "ca224b83247c9d45e70181521d118cf2afdd8a9129cc655f752919bdf9fe93a4",
       "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-vid-tanumshede--2",
       "capturedAt": "2026-12-05T04:27:28.586Z"
+    },
+    {
+      "filename": "1796446947648_0.webp",
+      "headlineId": "5667fbab6680ab58edbcf1e84b79636ba9699508d9cbbc390961a8b69896f04b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-mike-waltz-ny-pressekreterare-for-vita-huset",
+      "capturedAt": "2026-12-05T05:02:27.648Z"
     }
   ]
 }
