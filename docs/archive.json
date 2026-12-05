@@ -48156,6 +48156,10 @@
     {
       "id": "02c9fd4ce217b30cbb10ae16727e1ed6b9b66199fbf080ac572dc2b277f8123e",
       "text": "Just nu: Valter Nilsson live"
+    },
+    {
+      "id": "7b0f42eabfeba9f84e76cd2939632fe54157cec83e2e131d7a7ed423664f53ed",
+      "text": "Just nu: Valter Nilsson hänger kvar i buren"
     }
   ],
   "captures": [
@@ -120386,6 +120390,12 @@
       "headlineId": "02c9fd4ce217b30cbb10ae16727e1ed6b9b66199fbf080ac572dc2b277f8123e",
       "articleUrl": null,
       "capturedAt": "2026-12-05T14:12:28.640Z"
+    },
+    {
+      "filename": "1796480846980_0.webp",
+      "headlineId": "7b0f42eabfeba9f84e76cd2939632fe54157cec83e2e131d7a7ed423664f53ed",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T14:27:26.980Z"
     }
   ]
 }
