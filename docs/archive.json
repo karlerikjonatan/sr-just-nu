@@ -48096,6 +48096,10 @@
     {
       "id": "311ce25d5e0cb1caab8cef0bd8c9a6e40956c00958a72297a17cd7d7446cab9f",
       "text": "Just nu: Stämmer Fifa på 560 miljoner kronor"
+    },
+    {
+      "id": "c311b3c2ea71743fdc42e26328c20a6bb1c7db552bb9c93775d706d57d1b96b2",
+      "text": "Just nu: Gisslandrama vid gruva i Pakistan"
     }
   ],
   "captures": [
@@ -120236,6 +120240,12 @@
       "headlineId": "311ce25d5e0cb1caab8cef0bd8c9a6e40956c00958a72297a17cd7d7446cab9f",
       "articleUrl": "https://www.sverigesradio.se/artikel/michel-platini-stammer-fifa-pa-50-miljoner-euro",
       "capturedAt": "2026-12-04T23:32:33.512Z"
+    },
+    {
+      "filename": "1796433448813_0.webp",
+      "headlineId": "c311b3c2ea71743fdc42e26328c20a6bb1c7db552bb9c93775d706d57d1b96b2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gisslan-tagen-vid-gruva-i-pakistan",
+      "capturedAt": "2026-12-05T01:17:28.813Z"
     }
   ]
 }
