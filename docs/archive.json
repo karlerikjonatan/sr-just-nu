@@ -48126,42 +48126,6 @@
       "text": "Just nu: Person hittad död i övertänd lastbil"
     },
     {
-      "id": "71927876cd43830c941732017869d2450735a7b89657267b5587f1c9e27049f3",
-      "text": "Uppgifter: Kraschat USA-flyg kan ha blivit nedskjutet"
-    },
-    {
-      "id": "5d6b8174d26f953fa04d46bdad8fc9c434e97171a19a89bf4698d065dbaeb03f",
-      "text": "Lyssna nu: ”De kallade mig äcklig, kom inte nära oss”"
-    },
-    {
-      "id": "3ebd87257b2e5447f0bf9a151280f3d7dc063604eb8be0740ece2d697929883e",
-      "text": "Direktrapport: Andersson och Thand Ringqvist tappar i mätning"
-    },
-    {
-      "id": "b529db7f93ca42d0a04c5ccd9974412f09be461cefca2be6554a177ade0eb811",
-      "text": "Lyssna nu: Elias Wahlberg guidar dig genom nyheterna"
-    },
-    {
-      "id": "4616b0288e4ff3f84a429e01bdfe54692798b25bf5a55520e2681bca0fffe02e",
-      "text": "På plats: Här byggs det gigantiska datacentret"
-    },
-    {
-      "id": "38c1dfce2a18670e9d33817314b2fb73d6f31b098699023cf41c8c52871e0431",
-      "text": "Debatt: Är aktivismen effektiv?"
-    },
-    {
-      "id": "30fcf264962ef0cc93c152f908a3f025b7237825676751ca4b68d9feb455fa9e",
-      "text": "Recension: ”Jag saknar Gösta Ekmans Sickan”"
-    },
-    {
-      "id": "d28bcbc8d3b918b0a95b084269e4ef07564d355605e9a7073f81325feb1b2f35",
-      "text": "Missa inte: Mest lyssnat på Spotify i år"
-    },
-    {
-      "id": "6b327fb1f81ac226b044c939f64bd809e47e32d290454d77e6f812f4f68c9bd6",
-      "text": "Guide: Här är alla artisterna"
-    },
-    {
       "id": "1120587a714e7acc04e12e97b88cd0d25500def23e047f51eda81a39cd441b45",
       "text": "Just nu: Födelsedagsbarnet Hampus har vaknat i buren"
     }
@@ -120340,60 +120304,6 @@
       "headlineId": "e1b92711d394ed64f88cc50f92fac0306af3f9ee7fa12deab2991bfb434b8c33",
       "articleUrl": "https://www.sverigesradio.se/artikel/skabb-tillbaka-pa-chalmers-byggnad-stangs-till-februari",
       "capturedAt": "2026-12-05T06:47:30.440Z"
-    },
-    {
-      "filename": "1796455654517_0.webp",
-      "headlineId": "6b327fb1f81ac226b044c939f64bd809e47e32d290454d77e6f812f4f68c9bd6",
-      "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-alla-som-tavlar-i-melodifestivalen-2027",
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_1.webp",
-      "headlineId": "d28bcbc8d3b918b0a95b084269e4ef07564d355605e9a7073f81325feb1b2f35",
-      "articleUrl": "https://www.sverigesradio.se/artikel/spotify-om-musikaret-2026-zara-larsson-toppar",
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_2.webp",
-      "headlineId": "30fcf264962ef0cc93c152f908a3f025b7237825676751ca4b68d9feb455fa9e",
-      "articleUrl": "https://www.sverigesradio.se/artikel/recension-jonssonligan-och-wall-enberg-for-plottrigt",
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_3.webp",
-      "headlineId": "38c1dfce2a18670e9d33817314b2fb73d6f31b098699023cf41c8c52871e0431",
-      "articleUrl": "https://www.sverigesradio.se/artikel/fargaktion-pa-nationalmuseum-skapar-debatt",
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_4.webp",
-      "headlineId": "4616b0288e4ff3f84a429e01bdfe54692798b25bf5a55520e2681bca0fffe02e",
-      "articleUrl": "https://www.sverigesradio.se/artikel/google-bygger-sitt-forsta-svenska-datacenter-i-horndal",
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_5.webp",
-      "headlineId": "b529db7f93ca42d0a04c5ccd9974412f09be461cefca2be6554a177ade0eb811",
-      "articleUrl": null,
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_6.webp",
-      "headlineId": "3ebd87257b2e5447f0bf9a151280f3d7dc063604eb8be0740ece2d697929883e",
-      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_7.webp",
-      "headlineId": "5d6b8174d26f953fa04d46bdad8fc9c434e97171a19a89bf4698d065dbaeb03f",
-      "articleUrl": null,
-      "capturedAt": "2026-12-05T07:27:34.517Z"
-    },
-    {
-      "filename": "1796455654517_8.webp",
-      "headlineId": "71927876cd43830c941732017869d2450735a7b89657267b5587f1c9e27049f3",
-      "articleUrl": "https://www.sverigesradio.se/artikel/amerikanskt-stridsflyg-har-kraschat-vid-hormuzsundet",
-      "capturedAt": "2026-12-05T07:27:34.517Z"
     },
     {
       "filename": "1796455654517_9.webp",
