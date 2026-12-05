@@ -48128,6 +48128,10 @@
     {
       "id": "1120587a714e7acc04e12e97b88cd0d25500def23e047f51eda81a39cd441b45",
       "text": "Just nu: Födelsedagsbarnet Hampus har vaknat i buren"
+    },
+    {
+      "id": "558b7ae59aae8f7a7e7b4ddb0d391365694d43a330359116c8fb8e1909b96045",
+      "text": "Just nu: Hampus firar födelsedag i  buren"
     }
   ],
   "captures": [
@@ -120316,6 +120320,12 @@
       "headlineId": "1120587a714e7acc04e12e97b88cd0d25500def23e047f51eda81a39cd441b45",
       "articleUrl": null,
       "capturedAt": "2026-12-05T07:32:41.578Z"
+    },
+    {
+      "filename": "1796456552406_0.webp",
+      "headlineId": "558b7ae59aae8f7a7e7b4ddb0d391365694d43a330359116c8fb8e1909b96045",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T07:42:32.406Z"
     }
   ]
 }
