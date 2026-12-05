@@ -48168,6 +48168,10 @@
     {
       "id": "a7f0ad80e76d7a0b6d97c81e1a67474524f944430c38a871e6052023be2907c6",
       "text": "Just nu: 1 688 743 kr i födelsedagsbössan"
+    },
+    {
+      "id": "e4942640290df2f4d4ba16c58f08c8193c23fa59683315a0adb8b1b44a917e6b",
+      "text": "Just nu: Trolleri i buren: ”Det här är bromance”"
     }
   ],
   "captures": [
@@ -120416,6 +120420,12 @@
       "headlineId": "a51e9984810e9671e5544180d5a3e0582aca25ba1876d2eb43b1b7c2f1de453b",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-knivskadad-efter-brak-i-en-hiss-i-varberg",
       "capturedAt": "2026-12-05T17:17:38.879Z"
+    },
+    {
+      "filename": "1796493149628_0.webp",
+      "headlineId": "e4942640290df2f4d4ba16c58f08c8193c23fa59683315a0adb8b1b44a917e6b",
+      "articleUrl": null,
+      "capturedAt": "2026-12-05T17:52:29.628Z"
     }
   ]
 }
