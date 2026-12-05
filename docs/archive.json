@@ -48072,6 +48072,54 @@
     {
       "id": "485635b63102002ef27713c93e10a5439b7b0031a2d1665193d3ac5282fb67a7",
       "text": "Just nu: Skjutning i USA – tre barn skadade"
+    },
+    {
+      "id": "6e1e6561f23b65dc04e7249e54737c5a90072aca21bff4d68653915ec169f247",
+      "text": "Just nu: Skjutning i USA – flera skadade"
+    },
+    {
+      "id": "2160d8dbdac99d53af0e4b2b1a2e7a375ef10136cc81f4e38121c4d1f72377ee",
+      "text": "Just nu: Jysk återkallar dekorationstomte"
+    },
+    {
+      "id": "d6ae7ff6ce94272708f3584489c2d70b0d9decd4de9641bbe46453a59ceb483c",
+      "text": "Just nu: Westman historisk vinnare"
+    },
+    {
+      "id": "f90dcb899e1924ab3bb6a57e91c673d1c6c2e9352ad79b077141b6d60fa6d30c",
+      "text": "Just nu: 23 migranter har dött i Medelhavet"
+    },
+    {
+      "id": "7ddfcc6ddf20c5f24de723d881c0f4fdaa8c9572d1d652a321a72e73d6d493d1",
+      "text": "Just nu: Ryska luftattacker i Kiyv – två döda"
+    },
+    {
+      "id": "311ce25d5e0cb1caab8cef0bd8c9a6e40956c00958a72297a17cd7d7446cab9f",
+      "text": "Just nu: Stämmer Fifa på 560 miljoner kronor"
+    },
+    {
+      "id": "c311b3c2ea71743fdc42e26328c20a6bb1c7db552bb9c93775d706d57d1b96b2",
+      "text": "Just nu: Gisslandrama vid gruva i Pakistan"
+    },
+    {
+      "id": "744004b179414f6aebfbce3de21004cfdf0db9fc3cdb116f0d583adcd8b7776d",
+      "text": "Just nu: Tunnelbrand i Kina – minst 22 döda"
+    },
+    {
+      "id": "ca224b83247c9d45e70181521d118cf2afdd8a9129cc655f752919bdf9fe93a4",
+      "text": "Just nu: Lastbilsolycka – E6 avstängd"
+    },
+    {
+      "id": "5667fbab6680ab58edbcf1e84b79636ba9699508d9cbbc390961a8b69896f04b",
+      "text": "Just nu: Blir Vita husets nye pressekreterare"
+    },
+    {
+      "id": "c2b830e47a455c108bb0773d2240274cf04b8192d43cd17575a22d9d3c4fed01",
+      "text": "Just nu: Man påkörd – livshotande skadad"
+    },
+    {
+      "id": "e1b92711d394ed64f88cc50f92fac0306af3f9ee7fa12deab2991bfb434b8c33",
+      "text": "Just nu: Skabb tillbaka på Chalmers"
     }
   ],
   "captures": [
@@ -120176,6 +120224,78 @@
       "headlineId": "485635b63102002ef27713c93e10a5439b7b0031a2d1665193d3ac5282fb67a7",
       "articleUrl": "https://www.sverigesradio.se/artikel/skjutning-i-houston-minst-atta-skadade",
       "capturedAt": "2026-12-04T18:07:33.975Z"
+    },
+    {
+      "filename": "1796409454304_0.webp",
+      "headlineId": "2160d8dbdac99d53af0e4b2b1a2e7a375ef10136cc81f4e38121c4d1f72377ee",
+      "articleUrl": "https://www.sverigesradio.se/artikel/jysk-aterkallar-dekorationstomte-kan-innehalla-asbest",
+      "capturedAt": "2026-12-04T18:37:34.304Z"
+    },
+    {
+      "filename": "1796409454304_1.webp",
+      "headlineId": "6e1e6561f23b65dc04e7249e54737c5a90072aca21bff4d68653915ec169f247",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skjutning-i-houston-minst-atta-skadade",
+      "capturedAt": "2026-12-04T18:37:34.304Z"
+    },
+    {
+      "filename": "1796417849116_0.webp",
+      "headlineId": "d6ae7ff6ce94272708f3584489c2d70b0d9decd4de9641bbe46453a59ceb483c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/westman-historisk-vinnare-i-varldscupen-stolt",
+      "capturedAt": "2026-12-04T20:57:29.116Z"
+    },
+    {
+      "filename": "1796418754105_0.webp",
+      "headlineId": "f90dcb899e1924ab3bb6a57e91c673d1c6c2e9352ad79b077141b6d60fa6d30c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/minst-23-migranter-doda-efter-forlisning-utanfor-tunisien",
+      "capturedAt": "2026-12-04T21:12:34.105Z"
+    },
+    {
+      "filename": "1796422950977_0.webp",
+      "headlineId": "7ddfcc6ddf20c5f24de723d881c0f4fdaa8c9572d1d652a321a72e73d6d493d1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ryska-luftattacker-mot-kyiv-tva-personer-har-dodats",
+      "capturedAt": "2026-12-04T22:22:30.977Z"
+    },
+    {
+      "filename": "1796427153512_0.webp",
+      "headlineId": "311ce25d5e0cb1caab8cef0bd8c9a6e40956c00958a72297a17cd7d7446cab9f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/michel-platini-stammer-fifa-pa-50-miljoner-euro",
+      "capturedAt": "2026-12-04T23:32:33.512Z"
+    },
+    {
+      "filename": "1796433448813_0.webp",
+      "headlineId": "c311b3c2ea71743fdc42e26328c20a6bb1c7db552bb9c93775d706d57d1b96b2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gisslan-tagen-vid-gruva-i-pakistan",
+      "capturedAt": "2026-12-05T01:17:28.813Z"
+    },
+    {
+      "filename": "1796436467763_0.webp",
+      "headlineId": "744004b179414f6aebfbce3de21004cfdf0db9fc3cdb116f0d583adcd8b7776d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kina-minst-22-doda-efter-brand-i-tunnel",
+      "capturedAt": "2026-12-05T02:07:47.763Z"
+    },
+    {
+      "filename": "1796444848586_0.webp",
+      "headlineId": "ca224b83247c9d45e70181521d118cf2afdd8a9129cc655f752919bdf9fe93a4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-vid-tanumshede--2",
+      "capturedAt": "2026-12-05T04:27:28.586Z"
+    },
+    {
+      "filename": "1796446947648_0.webp",
+      "headlineId": "5667fbab6680ab58edbcf1e84b79636ba9699508d9cbbc390961a8b69896f04b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-mike-waltz-ny-pressekreterare-for-vita-huset",
+      "capturedAt": "2026-12-05T05:02:27.648Z"
+    },
+    {
+      "filename": "1796452052464_0.webp",
+      "headlineId": "c2b830e47a455c108bb0773d2240274cf04b8192d43cd17575a22d9d3c4fed01",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-i-30-arsaldern-pakord-har-livshotande-skador",
+      "capturedAt": "2026-12-05T06:27:32.464Z"
+    },
+    {
+      "filename": "1796453250440_0.webp",
+      "headlineId": "e1b92711d394ed64f88cc50f92fac0306af3f9ee7fa12deab2991bfb434b8c33",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skabb-tillbaka-pa-chalmers-byggnad-stangs-till-februari",
+      "capturedAt": "2026-12-05T06:47:30.440Z"
     }
   ]
 }
