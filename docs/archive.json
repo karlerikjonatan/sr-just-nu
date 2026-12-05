@@ -48196,6 +48196,10 @@
     {
       "id": "c2b95920912d23aee49ffc59627a78cd02dfae53364e16142e49efc12e24597a",
       "text": "Just nu: Bröllop i buren"
+    },
+    {
+      "id": "4ca2883c6bbeac18f02b2a7a93b4611d8abc1145f130da39d2feab5e0d9a199a",
+      "text": "Just nu: Regeringen överens om ny budget"
     }
   ],
   "captures": [
@@ -120486,6 +120490,12 @@
       "headlineId": "c2b95920912d23aee49ffc59627a78cd02dfae53364e16142e49efc12e24597a",
       "articleUrl": null,
       "capturedAt": "2026-12-05T19:37:27.468Z"
+    },
+    {
+      "filename": "1796500353570_0.webp",
+      "headlineId": "4ca2883c6bbeac18f02b2a7a93b4611d8abc1145f130da39d2feab5e0d9a199a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-05T19:52:33.570Z"
     }
   ]
 }
