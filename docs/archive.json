@@ -48268,6 +48268,10 @@
     {
       "id": "2fb520d6f38fe102ed113689117332830cef55e77c522cafb8d8ee7c09b6e791",
       "text": "Just nu: Örgryte är klart för allsvenskan 2027"
+    },
+    {
+      "id": "053ea66bde851c03a23a94ba0fb7f06582e08e3ff667fb7d38d5df93d34e4f31",
+      "text": "Just nu: Fullt utvecklad villabrand i Bålsta"
     }
   ],
   "captures": [
@@ -120666,6 +120670,12 @@
       "headlineId": "2fb520d6f38fe102ed113689117332830cef55e77c522cafb8d8ee7c09b6e791",
       "articleUrl": "https://www.sverigesradio.se/artikel/orgryte-klart-for-allsvenskan-2027",
       "capturedAt": "2026-12-06T14:57:29.848Z"
+    },
+    {
+      "filename": "1796570850585_0.webp",
+      "headlineId": "053ea66bde851c03a23a94ba0fb7f06582e08e3ff667fb7d38d5df93d34e4f31",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-villa-i-balsta",
+      "capturedAt": "2026-12-06T15:27:30.585Z"
     }
   ]
 }
