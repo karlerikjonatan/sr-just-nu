@@ -48324,6 +48324,10 @@
     {
       "id": "b65267c65e7899610ba6d4f84d622519fe4b5673c5eab835e6692c7ce350ea17",
       "text": "Just nu: Programledarna avslöjar allt!"
+    },
+    {
+      "id": "bccc85d0935ff6bbc9c905709b063c178a95676b3344c975e96f3c8cc7a3b1a3",
+      "text": "Just nu: 71 586 556 kronor insamlat"
     }
   ],
   "captures": [
@@ -120806,6 +120810,12 @@
       "headlineId": "b65267c65e7899610ba6d4f84d622519fe4b5673c5eab835e6692c7ce350ea17",
       "articleUrl": null,
       "capturedAt": "2026-12-06T19:37:46.654Z"
+    },
+    {
+      "filename": "1796586754096_0.webp",
+      "headlineId": "bccc85d0935ff6bbc9c905709b063c178a95676b3344c975e96f3c8cc7a3b1a3",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T19:52:34.096Z"
     }
   ]
 }
