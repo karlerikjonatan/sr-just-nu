@@ -48244,6 +48244,10 @@
     {
       "id": "beaf5690cb00f07e0aabacdf0878cf57e9af94738dc31fb5b6affbf702fe9899",
       "text": "Just nu: Över 2 miljoner i Hampus bössa!"
+    },
+    {
+      "id": "a8c8570c14d343acf6b2789904a8bbca29178f0054762899b3f9f2286a7e60ee",
+      "text": "Just nu: Pojke allvarligt skadad"
     }
   ],
   "captures": [
@@ -120606,6 +120610,12 @@
       "headlineId": "beaf5690cb00f07e0aabacdf0878cf57e9af94738dc31fb5b6affbf702fe9899",
       "articleUrl": null,
       "capturedAt": "2026-12-06T13:27:28.768Z"
+    },
+    {
+      "filename": "1796565452329_0.webp",
+      "headlineId": "a8c8570c14d343acf6b2789904a8bbca29178f0054762899b3f9f2286a7e60ee",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-pa-motocrossbana-allvarligt-skadad",
+      "capturedAt": "2026-12-06T13:57:32.329Z"
     }
   ]
 }
