@@ -48284,6 +48284,10 @@
     {
       "id": "ffb07c22425f46b027d7088f65b5a59ec00c47abb16635179fb0d527fed47796",
       "text": "Just nu: Cowboy-timme i buren!"
+    },
+    {
+      "id": "2984d0e8a68d21206d7a600d59e57b87dc7c95ed04168cc46e7ee4918b55a495",
+      "text": "Just nu: Ekot kvart i sex"
     }
   ],
   "captures": [
@@ -120706,6 +120710,12 @@
       "headlineId": "ffb07c22425f46b027d7088f65b5a59ec00c47abb16635179fb0d527fed47796",
       "articleUrl": null,
       "capturedAt": "2026-12-06T16:32:32.907Z"
+    },
+    {
+      "filename": "1796575665973_0.webp",
+      "headlineId": "2984d0e8a68d21206d7a600d59e57b87dc7c95ed04168cc46e7ee4918b55a495",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T16:47:45.973Z"
     }
   ]
 }
