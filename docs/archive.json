@@ -48224,6 +48224,10 @@
     {
       "id": "54fa23fd0677b824ffe0ca6ff8cdb2e0ddabe8c748a37b65d5d2e1434411e4df",
       "text": "Just nu: Misstänkt farligt föremål i Märsta"
+    },
+    {
+      "id": "a030d2a14f17a716513ef9b86ca1d57109955153bc1480cfb237d9ab4d47be9c",
+      "text": "Just nu: Man död efter villabrand i Uppland"
     }
   ],
   "captures": [
@@ -120556,6 +120560,12 @@
       "headlineId": "54fa23fd0677b824ffe0ca6ff8cdb2e0ddabe8c748a37b65d5d2e1434411e4df",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-farligt-foremal-hittat-i-marsta",
       "capturedAt": "2026-12-06T03:27:33.769Z"
+    },
+    {
+      "filename": "1796529753936_0.webp",
+      "headlineId": "a030d2a14f17a716513ef9b86ca1d57109955153bc1480cfb237d9ab4d47be9c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/villabrand-i-osterbybruk-en-person-evakuerad",
+      "capturedAt": "2026-12-06T04:02:33.936Z"
     }
   ]
 }
