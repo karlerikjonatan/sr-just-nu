@@ -48252,6 +48252,10 @@
     {
       "id": "ad4d4e608401852419ad7bc576335a11d528491cc414d60729373f7aa0b5fe51",
       "text": "Just nu: Trasig bil stoppar trafik på E18"
+    },
+    {
+      "id": "0702bf7333e6c077e2ac3d3d1a646c27ed7e6e4373bfe53c324f2546807e5c65",
+      "text": "Just nu: Man har tagit sig in hos Ebba Busch"
     }
   ],
   "captures": [
@@ -120626,6 +120630,12 @@
       "headlineId": "ad4d4e608401852419ad7bc576335a11d528491cc414d60729373f7aa0b5fe51",
       "articleUrl": "https://www.sverigesradio.se/artikel/trasig-bil-stoppar-trafik-pa-e18-vid-brottby",
       "capturedAt": "2026-12-06T14:17:32.042Z"
+    },
+    {
+      "filename": "1796567853146_0.webp",
+      "headlineId": "0702bf7333e6c077e2ac3d3d1a646c27ed7e6e4373bfe53c324f2546807e5c65",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-man-har-tagit-sig-in-hos-ebba-busch",
+      "capturedAt": "2026-12-06T14:37:33.146Z"
     }
   ]
 }
