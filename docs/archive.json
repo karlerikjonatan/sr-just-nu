@@ -48228,6 +48228,10 @@
     {
       "id": "a030d2a14f17a716513ef9b86ca1d57109955153bc1480cfb237d9ab4d47be9c",
       "text": "Just nu: Man död efter villabrand i Uppland"
+    },
+    {
+      "id": "1890cedcdfdddd64bca88ce5d8570ccc00f1968b8df12aa81f60b57e98fe0f4c",
+      "text": "Just nu: Villabrand i Eskilstuna"
     }
   ],
   "captures": [
@@ -120566,6 +120570,12 @@
       "headlineId": "a030d2a14f17a716513ef9b86ca1d57109955153bc1480cfb237d9ab4d47be9c",
       "articleUrl": "https://www.sverigesradio.se/artikel/villabrand-i-osterbybruk-en-person-evakuerad",
       "capturedAt": "2026-12-06T04:02:33.936Z"
+    },
+    {
+      "filename": "1796561850650_0.webp",
+      "headlineId": "1890cedcdfdddd64bca88ce5d8570ccc00f1968b8df12aa81f60b57e98fe0f4c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/villabrand-i-eskilstuna",
+      "capturedAt": "2026-12-06T12:57:30.650Z"
     }
   ]
 }
