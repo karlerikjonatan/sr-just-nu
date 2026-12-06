@@ -48220,6 +48220,10 @@
     {
       "id": "20fdc105d8d7b2ff9f3973d969cf62d7466c1dc102656ffcf1ecc10f513dadd5",
       "text": "Just nu: Fredspristagare attackerad med sten"
+    },
+    {
+      "id": "54fa23fd0677b824ffe0ca6ff8cdb2e0ddabe8c748a37b65d5d2e1434411e4df",
+      "text": "Just nu: Misstänkt farligt föremål i Märsta"
     }
   ],
   "captures": [
@@ -120546,6 +120550,12 @@
       "headlineId": "20fdc105d8d7b2ff9f3973d969cf62d7466c1dc102656ffcf1ecc10f513dadd5",
       "articleUrl": "https://www.sverigesradio.se/artikel/fredspristagaren-corina-machado-attackerad-med-sten",
       "capturedAt": "2026-12-06T02:47:28.768Z"
+    },
+    {
+      "filename": "1796527653769_0.webp",
+      "headlineId": "54fa23fd0677b824ffe0ca6ff8cdb2e0ddabe8c748a37b65d5d2e1434411e4df",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-farligt-foremal-hittat-i-marsta",
+      "capturedAt": "2026-12-06T03:27:33.769Z"
     }
   ]
 }
