@@ -48248,6 +48248,10 @@
     {
       "id": "a8c8570c14d343acf6b2789904a8bbca29178f0054762899b3f9f2286a7e60ee",
       "text": "Just nu: Pojke allvarligt skadad"
+    },
+    {
+      "id": "ad4d4e608401852419ad7bc576335a11d528491cc414d60729373f7aa0b5fe51",
+      "text": "Just nu: Trasig bil stoppar trafik på E18"
     }
   ],
   "captures": [
@@ -120616,6 +120620,12 @@
       "headlineId": "a8c8570c14d343acf6b2789904a8bbca29178f0054762899b3f9f2286a7e60ee",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-pa-motocrossbana-allvarligt-skadad",
       "capturedAt": "2026-12-06T13:57:32.329Z"
+    },
+    {
+      "filename": "1796566652042_0.webp",
+      "headlineId": "ad4d4e608401852419ad7bc576335a11d528491cc414d60729373f7aa0b5fe51",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trasig-bil-stoppar-trafik-pa-e18-vid-brottby",
+      "capturedAt": "2026-12-06T14:17:32.042Z"
     }
   ]
 }
