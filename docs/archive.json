@@ -48240,6 +48240,10 @@
     {
       "id": "d3089e0e90cb94b81cb7e0fac77fba706a0c80e1dd81c28b71ab06e7cbe6edd7",
       "text": "Just nu: Nya sjukdomsfall på stålverksbygget"
+    },
+    {
+      "id": "beaf5690cb00f07e0aabacdf0878cf57e9af94738dc31fb5b6affbf702fe9899",
+      "text": "Just nu: Över 2 miljoner i Hampus bössa!"
     }
   ],
   "captures": [
@@ -120596,6 +120600,12 @@
       "headlineId": "d3089e0e90cb94b81cb7e0fac77fba706a0c80e1dd81c28b71ab06e7cbe6edd7",
       "articleUrl": "https://www.sverigesradio.se/artikel/nya-sjukdomsfall-pa-ssabs-stalverksbygge-i-lulea",
       "capturedAt": "2026-12-06T13:22:30.274Z"
+    },
+    {
+      "filename": "1796563648768_0.webp",
+      "headlineId": "beaf5690cb00f07e0aabacdf0878cf57e9af94738dc31fb5b6affbf702fe9899",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T13:27:28.768Z"
     }
   ]
 }
