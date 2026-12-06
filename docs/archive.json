@@ -48304,6 +48304,14 @@
     {
       "id": "89f61cf4ff5ae998dca279c5246b981f233d42769ea3cd2fe0e1606e644b52b3",
       "text": "Just nu: Love Lyssarides om känslosamma mötet"
+    },
+    {
+      "id": "cd3f797c712af80cbf613ff790b129c216dc9b4cfa440b38d072197d785b2db9",
+      "text": "Just nu: Eisenkot: Kan bilda regering"
+    },
+    {
+      "id": "0a517dbf3daca4377aa48868e1734d1b4fb9f719153b95967943d29764bb0041",
+      "text": "Just nu: Över 5 miljoner i Sista rycket-bössan!"
     }
   ],
   "captures": [
@@ -120756,6 +120764,18 @@
       "headlineId": "89f61cf4ff5ae998dca279c5246b981f233d42769ea3cd2fe0e1606e644b52b3",
       "articleUrl": null,
       "capturedAt": "2026-12-06T18:17:33.722Z"
+    },
+    {
+      "filename": "1796584955252_0.webp",
+      "headlineId": "0a517dbf3daca4377aa48868e1734d1b4fb9f719153b95967943d29764bb0041",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T19:22:35.252Z"
+    },
+    {
+      "filename": "1796584955252_1.webp",
+      "headlineId": "cd3f797c712af80cbf613ff790b129c216dc9b4cfa440b38d072197d785b2db9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/eisenkot-kan-bilda-regering",
+      "capturedAt": "2026-12-06T19:22:35.252Z"
     }
   ]
 }
