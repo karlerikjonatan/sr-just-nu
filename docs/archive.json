@@ -48236,6 +48236,10 @@
     {
       "id": "7dff1cf074d179340d48bb7103dc5b26c56d4b842ee9c029f5b9322d9ccf31b6",
       "text": "Just nu: Europe live"
+    },
+    {
+      "id": "d3089e0e90cb94b81cb7e0fac77fba706a0c80e1dd81c28b71ab06e7cbe6edd7",
+      "text": "Just nu: Nya sjukdomsfall på stålverksbygget"
     }
   ],
   "captures": [
@@ -120586,6 +120590,12 @@
       "headlineId": "7dff1cf074d179340d48bb7103dc5b26c56d4b842ee9c029f5b9322d9ccf31b6",
       "articleUrl": null,
       "capturedAt": "2026-12-06T13:07:28.084Z"
+    },
+    {
+      "filename": "1796563350274_0.webp",
+      "headlineId": "d3089e0e90cb94b81cb7e0fac77fba706a0c80e1dd81c28b71ab06e7cbe6edd7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nya-sjukdomsfall-pa-ssabs-stalverksbygge-i-lulea",
+      "capturedAt": "2026-12-06T13:22:30.274Z"
     }
   ]
 }
