@@ -48260,6 +48260,10 @@
     {
       "id": "74e3038b5e3e61f8925aea3e2f284eea90673814ca6abe10c1deb292ee9ed090",
       "text": "Just nu: Motocrossolycka – pojke allvarligt skadad"
+    },
+    {
+      "id": "df3be2fb8d540e1d3d91feabae76a9c172e0ce9283212f4b78bda6adbd2342ba",
+      "text": "Just nu: Pojke allvarligt skadad i motocrossolycka"
     }
   ],
   "captures": [
@@ -120646,6 +120650,12 @@
       "headlineId": "74e3038b5e3e61f8925aea3e2f284eea90673814ca6abe10c1deb292ee9ed090",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-pa-motocrossbana-allvarligt-skadad",
       "capturedAt": "2026-12-06T14:42:45.611Z"
+    },
+    {
+      "filename": "1796568464626_0.webp",
+      "headlineId": "df3be2fb8d540e1d3d91feabae76a9c172e0ce9283212f4b78bda6adbd2342ba",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-pa-motocrossbana-allvarligt-skadad",
+      "capturedAt": "2026-12-06T14:47:44.626Z"
     }
   ]
 }
