@@ -48316,6 +48316,10 @@
     {
       "id": "1f29f2653c2e373c1502c83517d90ad8bde714d007b986a536a45481be699b46",
       "text": "Just nu: ”Jag gjorde det”"
+    },
+    {
+      "id": "09cc67381bd4fe8d574bc769a10eef8a38b6184ae9cd43c3a57530fe926c7fef",
+      "text": "Just nu: Över 6 miljoner i Sista rycket-bössan!"
     }
   ],
   "captures": [
@@ -120786,6 +120790,12 @@
       "headlineId": "1f29f2653c2e373c1502c83517d90ad8bde714d007b986a536a45481be699b46",
       "articleUrl": "https://www.sverigesradio.se/artikel/eisenkot-kan-bilda-regering",
       "capturedAt": "2026-12-06T19:27:26.386Z"
+    },
+    {
+      "filename": "1796585550055_0.webp",
+      "headlineId": "09cc67381bd4fe8d574bc769a10eef8a38b6184ae9cd43c3a57530fe926c7fef",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T19:32:30.055Z"
     }
   ]
 }
