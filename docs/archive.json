@@ -48328,6 +48328,10 @@
     {
       "id": "bccc85d0935ff6bbc9c905709b063c178a95676b3344c975e96f3c8cc7a3b1a3",
       "text": "Just nu: 71 586 556 kronor insamlat"
+    },
+    {
+      "id": "267ee78d0d3a642a0967b69b2aef63d2c6cc56d1b19b24e109e53e2e1a7834b6",
+      "text": "Just nu: C-ledaren: ”Borde varit tydligare”"
     }
   ],
   "captures": [
@@ -120816,6 +120820,12 @@
       "headlineId": "bccc85d0935ff6bbc9c905709b063c178a95676b3344c975e96f3c8cc7a3b1a3",
       "articleUrl": null,
       "capturedAt": "2026-12-06T19:52:34.096Z"
+    },
+    {
+      "filename": "1796587658128_0.webp",
+      "headlineId": "267ee78d0d3a642a0967b69b2aef63d2c6cc56d1b19b24e109e53e2e1a7834b6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-06T20:07:38.128Z"
     }
   ]
 }
