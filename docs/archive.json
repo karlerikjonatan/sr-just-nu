@@ -48264,6 +48264,10 @@
     {
       "id": "df3be2fb8d540e1d3d91feabae76a9c172e0ce9283212f4b78bda6adbd2342ba",
       "text": "Just nu: Pojke allvarligt skadad i motocrossolycka"
+    },
+    {
+      "id": "2fb520d6f38fe102ed113689117332830cef55e77c522cafb8d8ee7c09b6e791",
+      "text": "Just nu: Örgryte är klart för allsvenskan 2027"
     }
   ],
   "captures": [
@@ -120656,6 +120660,12 @@
       "headlineId": "df3be2fb8d540e1d3d91feabae76a9c172e0ce9283212f4b78bda6adbd2342ba",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-pa-motocrossbana-allvarligt-skadad",
       "capturedAt": "2026-12-06T14:47:44.626Z"
+    },
+    {
+      "filename": "1796569049848_0.webp",
+      "headlineId": "2fb520d6f38fe102ed113689117332830cef55e77c522cafb8d8ee7c09b6e791",
+      "articleUrl": "https://www.sverigesradio.se/artikel/orgryte-klart-for-allsvenskan-2027",
+      "capturedAt": "2026-12-06T14:57:29.848Z"
     }
   ]
 }
