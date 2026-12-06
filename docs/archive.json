@@ -48256,6 +48256,10 @@
     {
       "id": "0702bf7333e6c077e2ac3d3d1a646c27ed7e6e4373bfe53c324f2546807e5c65",
       "text": "Just nu: Man har tagit sig in hos Ebba Busch"
+    },
+    {
+      "id": "74e3038b5e3e61f8925aea3e2f284eea90673814ca6abe10c1deb292ee9ed090",
+      "text": "Just nu: Motocrossolycka – pojke allvarligt skadad"
     }
   ],
   "captures": [
@@ -120636,6 +120640,12 @@
       "headlineId": "0702bf7333e6c077e2ac3d3d1a646c27ed7e6e4373bfe53c324f2546807e5c65",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-man-har-tagit-sig-in-hos-ebba-busch",
       "capturedAt": "2026-12-06T14:37:33.146Z"
+    },
+    {
+      "filename": "1796568165611_0.webp",
+      "headlineId": "74e3038b5e3e61f8925aea3e2f284eea90673814ca6abe10c1deb292ee9ed090",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-pa-motocrossbana-allvarligt-skadad",
+      "capturedAt": "2026-12-06T14:42:45.611Z"
     }
   ]
 }
