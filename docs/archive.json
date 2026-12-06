@@ -48320,6 +48320,10 @@
     {
       "id": "09cc67381bd4fe8d574bc769a10eef8a38b6184ae9cd43c3a57530fe926c7fef",
       "text": "Just nu: Över 6 miljoner i Sista rycket-bössan!"
+    },
+    {
+      "id": "b65267c65e7899610ba6d4f84d622519fe4b5673c5eab835e6692c7ce350ea17",
+      "text": "Just nu: Programledarna avslöjar allt!"
     }
   ],
   "captures": [
@@ -120796,6 +120800,12 @@
       "headlineId": "09cc67381bd4fe8d574bc769a10eef8a38b6184ae9cd43c3a57530fe926c7fef",
       "articleUrl": null,
       "capturedAt": "2026-12-06T19:32:30.055Z"
+    },
+    {
+      "filename": "1796585866654_0.webp",
+      "headlineId": "b65267c65e7899610ba6d4f84d622519fe4b5673c5eab835e6692c7ce350ea17",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T19:37:46.654Z"
     }
   ]
 }
