@@ -48336,6 +48336,10 @@
     {
       "id": "28b44acb6407f845d794b94a6d46ec769f33c628e88e99b8518006fe18fcf153",
       "text": "Just nu: Larm om skjuten person i Jordbro"
+    },
+    {
+      "id": "23fb70e76f75fee593be3b9575d224dc192e035b40806d56993c9c3bebb240f5",
+      "text": "Just nu: Person skjuten i Jordbro"
     }
   ],
   "captures": [
@@ -120836,6 +120840,12 @@
       "headlineId": "28b44acb6407f845d794b94a6d46ec769f33c628e88e99b8518006fe18fcf153",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-skjuten-person-i-jordbro",
       "capturedAt": "2026-12-06T20:22:41.633Z"
+    },
+    {
+      "filename": "1796589751437_0.webp",
+      "headlineId": "23fb70e76f75fee593be3b9575d224dc192e035b40806d56993c9c3bebb240f5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-skjuten-person-i-jordbro",
+      "capturedAt": "2026-12-06T20:42:31.437Z"
     }
   ]
 }
