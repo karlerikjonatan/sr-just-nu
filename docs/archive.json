@@ -48296,6 +48296,10 @@
     {
       "id": "48eaaa1022ba69273d7a565fa76eb4375d942accaa912f05a7148ab817b03b75",
       "text": "Just nu: Tufft motstånd väntar Sverige i kvalet"
+    },
+    {
+      "id": "5385764e4ce62c85ad05bfa5090a6f282447eab44363aac0b427bf1ed7a540d3",
+      "text": "Just nu: Orkesterkamp i buren"
     }
   ],
   "captures": [
@@ -120736,6 +120740,12 @@
       "headlineId": "48eaaa1022ba69273d7a565fa76eb4375d942accaa912f05a7148ab817b03b75",
       "articleUrl": "https://www.sverigesradio.se/artikel/sverige-stalls-mot-norge-eller-england-har-ar-gruppen-i-em-kvalet",
       "capturedAt": "2026-12-06T18:02:35.710Z"
+    },
+    {
+      "filename": "1796580751551_0.webp",
+      "headlineId": "5385764e4ce62c85ad05bfa5090a6f282447eab44363aac0b427bf1ed7a540d3",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T18:12:31.551Z"
     }
   ]
 }
