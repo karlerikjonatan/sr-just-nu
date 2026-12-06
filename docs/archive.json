@@ -48216,6 +48216,10 @@
     {
       "id": "1540787d72019bf2f751e1e471da8139ed005cab5a5aa6d4944837423d491f6f",
       "text": "Just nu: Kraftig villabrand i Österbybruk"
+    },
+    {
+      "id": "20fdc105d8d7b2ff9f3973d969cf62d7466c1dc102656ffcf1ecc10f513dadd5",
+      "text": "Just nu: Fredspristagare attackerad med sten"
     }
   ],
   "captures": [
@@ -120536,6 +120540,12 @@
       "headlineId": "1540787d72019bf2f751e1e471da8139ed005cab5a5aa6d4944837423d491f6f",
       "articleUrl": "https://www.sverigesradio.se/artikel/villabrand-i-osterbybruk-en-person-evakuerad",
       "capturedAt": "2026-12-05T23:47:26.812Z"
+    },
+    {
+      "filename": "1796525248768_0.webp",
+      "headlineId": "20fdc105d8d7b2ff9f3973d969cf62d7466c1dc102656ffcf1ecc10f513dadd5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fredspristagaren-corina-machado-attackerad-med-sten",
+      "capturedAt": "2026-12-06T02:47:28.768Z"
     }
   ]
 }
