@@ -48300,6 +48300,10 @@
     {
       "id": "5385764e4ce62c85ad05bfa5090a6f282447eab44363aac0b427bf1ed7a540d3",
       "text": "Just nu: Orkesterkamp i buren"
+    },
+    {
+      "id": "89f61cf4ff5ae998dca279c5246b981f233d42769ea3cd2fe0e1606e644b52b3",
+      "text": "Just nu: Love Lyssarides om känslosamma mötet"
     }
   ],
   "captures": [
@@ -120746,6 +120750,12 @@
       "headlineId": "5385764e4ce62c85ad05bfa5090a6f282447eab44363aac0b427bf1ed7a540d3",
       "articleUrl": null,
       "capturedAt": "2026-12-06T18:12:31.551Z"
+    },
+    {
+      "filename": "1796581053722_0.webp",
+      "headlineId": "89f61cf4ff5ae998dca279c5246b981f233d42769ea3cd2fe0e1606e644b52b3",
+      "articleUrl": null,
+      "capturedAt": "2026-12-06T18:17:33.722Z"
     }
   ]
 }
