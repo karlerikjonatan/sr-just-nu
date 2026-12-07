@@ -48380,6 +48380,10 @@
     {
       "id": "e8657e5323de0364a91f7b2c7d3cdd121387d2e2bada14912ac76ad11b24d271",
       "text": "Just nu: ”Något som återstår att besluta”"
+    },
+    {
+      "id": "77fc72aea234b7b328907be49f52d9abda2d3c2c47d36e6deb2ecc469a345f3d",
+      "text": "Just nu: Alla skolor i Fagersta stängs efter hot"
     }
   ],
   "captures": [
@@ -120946,6 +120950,12 @@
       "headlineId": "e8657e5323de0364a91f7b2c7d3cdd121387d2e2bada14912ac76ad11b24d271",
       "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
       "capturedAt": "2026-12-07T07:02:32.569Z"
+    },
+    {
+      "filename": "1796630556357_0.webp",
+      "headlineId": "77fc72aea234b7b328907be49f52d9abda2d3c2c47d36e6deb2ecc469a345f3d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skolor-i-fagersta-haller-stangt-efter-hot",
+      "capturedAt": "2026-12-07T08:02:36.357Z"
     }
   ]
 }
