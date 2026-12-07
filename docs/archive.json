@@ -48376,6 +48376,10 @@
     {
       "id": "a72a8e384cc53ffdb6f12f9c8f2721e70d5b3a9d5f5e97962e43d00a4d165273",
       "text": "Just nu: Fängelse efter köttattack mot mormor"
+    },
+    {
+      "id": "e8657e5323de0364a91f7b2c7d3cdd121387d2e2bada14912ac76ad11b24d271",
+      "text": "Just nu: ”Något som återstår att besluta”"
     }
   ],
   "captures": [
@@ -120936,6 +120940,12 @@
       "headlineId": "a72a8e384cc53ffdb6f12f9c8f2721e70d5b3a9d5f5e97962e43d00a4d165273",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-i-sala-doms-till-fangelse-for-att-ha-forfoljt-sin-mormor",
       "capturedAt": "2026-12-07T06:47:25.804Z"
+    },
+    {
+      "filename": "1796626952569_0.webp",
+      "headlineId": "e8657e5323de0364a91f7b2c7d3cdd121387d2e2bada14912ac76ad11b24d271",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-07T07:02:32.569Z"
     }
   ]
 }
