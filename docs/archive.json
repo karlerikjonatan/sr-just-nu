@@ -48476,6 +48476,10 @@
     {
       "id": "28546083c2b73c29e88ea7c0e17dbb8580721e03f2a963d316a0b2fb0b4942ab",
       "text": "Just nu: Ny svensk seger i VM"
+    },
+    {
+      "id": "fe2ac66acd517a6a3e20cafb4d031752d72be7d3688427daaef2acaa39b005e4",
+      "text": "Just nu: Jacka såld för 137 miljoner"
     }
   ],
   "captures": [
@@ -121186,6 +121190,12 @@
       "headlineId": "28546083c2b73c29e88ea7c0e17dbb8580721e03f2a963d316a0b2fb0b4942ab",
       "articleUrl": "https://www.sverigesradio.se/artikel/stjarnan-bjod-pa-delikatess-mot-tjeckien-sverige-toppar-gruppen",
       "capturedAt": "2026-12-07T21:47:26.420Z"
+    },
+    {
+      "filename": "1796681552532_0.webp",
+      "headlineId": "fe2ac66acd517a6a3e20cafb4d031752d72be7d3688427daaef2acaa39b005e4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/michael-jacksons-ikoniska-plagg-sald-for-miljonbelopp",
+      "capturedAt": "2026-12-07T22:12:32.532Z"
     }
   ]
 }
