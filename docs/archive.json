@@ -48364,6 +48364,10 @@
     {
       "id": "6b8d247b2fdb62d0f36a964a0d881850cfd083715031f3f73c122d9f389c37ed",
       "text": "Just nu: Tonårspojke död efter skjutning i Jordbro"
+    },
+    {
+      "id": "d87738df8c3dd169753e9e14dc1fdbeffc6b9eccc112717fc6bf86dedc2f3cbb",
+      "text": "Just nu: Tonårspojke död efter skjutning utanför butik"
     }
   ],
   "captures": [
@@ -120906,6 +120910,12 @@
       "headlineId": "6b8d247b2fdb62d0f36a964a0d881850cfd083715031f3f73c122d9f389c37ed",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-skjuten-person-i-jordbro",
       "capturedAt": "2026-12-07T05:07:29.686Z"
+    },
+    {
+      "filename": "1796620353426_0.webp",
+      "headlineId": "d87738df8c3dd169753e9e14dc1fdbeffc6b9eccc112717fc6bf86dedc2f3cbb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-skjuten-person-i-jordbro",
+      "capturedAt": "2026-12-07T05:12:33.426Z"
     }
   ]
 }
