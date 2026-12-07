@@ -48440,6 +48440,10 @@
     {
       "id": "acbf4a94ec506a9563e5e6747a1d9ab930eb6b9bcf8dfd57e12b7cc788c6cc5a",
       "text": "Just nu: Ebba Busch första ord om intrånget"
+    },
+    {
+      "id": "15a8f59821c2047dbe0beadd5f0b3c9fe193ef44814f76ad304a61e2fe676290",
+      "text": "Just nu: Ebba Busch talar ut"
     }
   ],
   "captures": [
@@ -121096,6 +121100,12 @@
       "headlineId": "2ad59605c3fe51cf87b37fccf50a66ac748c2be3589417d583e93b65c278f421",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-gripna-for-misstankt-terrorfinansiering",
       "capturedAt": "2026-12-07T14:22:30.746Z"
+    },
+    {
+      "filename": "1796653962913_0.webp",
+      "headlineId": "15a8f59821c2047dbe0beadd5f0b3c9fe193ef44814f76ad304a61e2fe676290",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ebba-busch-forsta-ord-om-intranget",
+      "capturedAt": "2026-12-07T14:32:42.913Z"
     }
   ]
 }
