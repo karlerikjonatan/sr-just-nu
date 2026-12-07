@@ -48404,6 +48404,10 @@
     {
       "id": "d9f775aa2cc8d9e941f1269395c6d5dca0f40c86a052c1468ec4d805e5dc9757",
       "text": "Just nu: En gripen efter dödsskjutning i Jordbro"
+    },
+    {
+      "id": "34b99a9767e28d24c48ce7ae3f8ce0d0c6dcdcfe20e7887a10bfbd599462c0c5",
+      "text": "Just nu: Pojke gripen efter dödsskjutning i Jordbro"
     }
   ],
   "captures": [
@@ -121006,6 +121010,12 @@
       "headlineId": "d9f775aa2cc8d9e941f1269395c6d5dca0f40c86a052c1468ec4d805e5dc9757",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-gripen-efter-dodskjutningen-i-jordbro",
       "capturedAt": "2026-12-07T09:02:27.701Z"
+    },
+    {
+      "filename": "1796634758354_0.webp",
+      "headlineId": "34b99a9767e28d24c48ce7ae3f8ce0d0c6dcdcfe20e7887a10bfbd599462c0c5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-gripen-efter-dodskjutningen-i-jordbro",
+      "capturedAt": "2026-12-07T09:12:38.354Z"
     }
   ]
 }
