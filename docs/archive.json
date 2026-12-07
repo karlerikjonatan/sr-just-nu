@@ -48408,6 +48408,10 @@
     {
       "id": "34b99a9767e28d24c48ce7ae3f8ce0d0c6dcdcfe20e7887a10bfbd599462c0c5",
       "text": "Just nu: Pojke gripen efter dödsskjutning i Jordbro"
+    },
+    {
+      "id": "bda8bcb6dbc7e5e2eb67026b30c9c831c3ea4926317cb5c4624c309c88661b96",
+      "text": "Just nu: Misstänkt brott mot Ebba Busch"
     }
   ],
   "captures": [
@@ -121016,6 +121020,12 @@
       "headlineId": "34b99a9767e28d24c48ce7ae3f8ce0d0c6dcdcfe20e7887a10bfbd599462c0c5",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-gripen-efter-dodskjutningen-i-jordbro",
       "capturedAt": "2026-12-07T09:12:38.354Z"
+    },
+    {
+      "filename": "1796638350066_0.webp",
+      "headlineId": "bda8bcb6dbc7e5e2eb67026b30c9c831c3ea4926317cb5c4624c309c88661b96",
+      "articleUrl": "https://www.sverigesradio.se/artikel/aklagare-bekraftar-misstankt-brott-mot-ebba-busch",
+      "capturedAt": "2026-12-07T10:12:30.066Z"
     }
   ]
 }
