@@ -48472,6 +48472,10 @@
     {
       "id": "6443db58040d34aa8fbe67a3ede95b18177ebd2654202163caad23e7bbedbcd2",
       "text": "Just nu: Bjussade på delikatess mot Tjeckien"
+    },
+    {
+      "id": "28546083c2b73c29e88ea7c0e17dbb8580721e03f2a963d316a0b2fb0b4942ab",
+      "text": "Just nu: Ny svensk seger i VM"
     }
   ],
   "captures": [
@@ -121176,6 +121180,12 @@
       "headlineId": "6443db58040d34aa8fbe67a3ede95b18177ebd2654202163caad23e7bbedbcd2",
       "articleUrl": "https://www.sverigesradio.se/artikel/stjarnan-bjod-pa-delikatess-mot-tjeckien-sverige-toppar-gruppen",
       "capturedAt": "2026-12-07T20:12:54.431Z"
+    },
+    {
+      "filename": "1796680046420_0.webp",
+      "headlineId": "28546083c2b73c29e88ea7c0e17dbb8580721e03f2a963d316a0b2fb0b4942ab",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stjarnan-bjod-pa-delikatess-mot-tjeckien-sverige-toppar-gruppen",
+      "capturedAt": "2026-12-07T21:47:26.420Z"
     }
   ]
 }
