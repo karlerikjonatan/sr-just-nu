@@ -48420,6 +48420,10 @@
     {
       "id": "3e0e14aef6cb84411c7fdad0c39d38f544d48d7698b165491139d0055282544b",
       "text": "Just nu: Yvonne Lombard är död"
+    },
+    {
+      "id": "c5077412f27548621349628c6deaebe07704f9acdac9699f63fdb26d4c4f5225",
+      "text": "Just nu: Gekås drabbat av dataintrång"
     }
   ],
   "captures": [
@@ -121046,6 +121050,12 @@
       "headlineId": "3e0e14aef6cb84411c7fdad0c39d38f544d48d7698b165491139d0055282544b",
       "articleUrl": "https://www.sverigesradio.se/artikel/skadespelaren-yvonne-lombard-ar-dod",
       "capturedAt": "2026-12-07T12:42:41.800Z"
+    },
+    {
+      "filename": "1796651552836_0.webp",
+      "headlineId": "c5077412f27548621349628c6deaebe07704f9acdac9699f63fdb26d4c4f5225",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gekas-drabbat-av-dataintrang",
+      "capturedAt": "2026-12-07T13:52:32.836Z"
     }
   ]
 }
