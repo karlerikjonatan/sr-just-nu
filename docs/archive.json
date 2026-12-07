@@ -48392,6 +48392,10 @@
     {
       "id": "1513857f0cb6d61cd1e4dc3a3234bdffd36c1389d560f514a3a7a78bde3d8300",
       "text": "Just nu: Skolor i Fagersta håller stängt efter hot"
+    },
+    {
+      "id": "b7e4ea12067d19e0e4a8869df84720701f6ee27315fe33caac46f14bf5938467",
+      "text": "Just nu: Man skjuten av polis i Surahammar"
     }
   ],
   "captures": [
@@ -120976,6 +120980,12 @@
       "headlineId": "b01d6888e1657ad33bf02d5a3be7b68bd743aea56d9d0b95ad5d6e702d28bcf4",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-sitter-fast-under-brygga-vid-scaniabadet-i-malmo",
       "capturedAt": "2026-12-07T08:07:32.137Z"
+    },
+    {
+      "filename": "1796632063898_0.webp",
+      "headlineId": "b7e4ea12067d19e0e4a8869df84720701f6ee27315fe33caac46f14bf5938467",
+      "articleUrl": "https://www.sverigesradio.se/artikel/surahammar-man-skjuten-av-polis",
+      "capturedAt": "2026-12-07T08:27:43.898Z"
     }
   ]
 }
