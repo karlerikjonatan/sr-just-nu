@@ -48412,6 +48412,10 @@
     {
       "id": "bda8bcb6dbc7e5e2eb67026b30c9c831c3ea4926317cb5c4624c309c88661b96",
       "text": "Just nu: Misstänkt brott mot Ebba Busch"
+    },
+    {
+      "id": "69e4754568e61f70844084c66cb0ba6d63b4ebac06d977320beec1fca9ba8f03",
+      "text": "Just nu: Kräkkaos efter julbord i Jönköping"
     }
   ],
   "captures": [
@@ -121026,6 +121030,12 @@
       "headlineId": "bda8bcb6dbc7e5e2eb67026b30c9c831c3ea4926317cb5c4624c309c88661b96",
       "articleUrl": "https://www.sverigesradio.se/artikel/aklagare-bekraftar-misstankt-brott-mot-ebba-busch",
       "capturedAt": "2026-12-07T10:12:30.066Z"
+    },
+    {
+      "filename": "1796639247786_0.webp",
+      "headlineId": "69e4754568e61f70844084c66cb0ba6d63b4ebac06d977320beec1fca9ba8f03",
+      "articleUrl": "https://www.sverigesradio.se/artikel/krakkaos-efter-julbord-halva-personalstyrkan-hemma-med-magsjuka",
+      "capturedAt": "2026-12-07T10:27:27.786Z"
     }
   ]
 }
