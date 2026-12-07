@@ -48424,6 +48424,10 @@
     {
       "id": "c5077412f27548621349628c6deaebe07704f9acdac9699f63fdb26d4c4f5225",
       "text": "Just nu: Gekås drabbat av dataintrång"
+    },
+    {
+      "id": "bebcd6f653b3d93063c1ea9c972db183562cb9ed410a54d183c79b7048f5ff85",
+      "text": "Just nu: Tre gripna för misstänkt terrorfinansiering"
     }
   ],
   "captures": [
@@ -121056,6 +121060,12 @@
       "headlineId": "c5077412f27548621349628c6deaebe07704f9acdac9699f63fdb26d4c4f5225",
       "articleUrl": "https://www.sverigesradio.se/artikel/gekas-drabbat-av-dataintrang",
       "capturedAt": "2026-12-07T13:52:32.836Z"
+    },
+    {
+      "filename": "1796651854320_0.webp",
+      "headlineId": "bebcd6f653b3d93063c1ea9c972db183562cb9ed410a54d183c79b7048f5ff85",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tre-gripna-for-misstankt-terrorfinansiering",
+      "capturedAt": "2026-12-07T13:57:34.320Z"
     }
   ]
 }
