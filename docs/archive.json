@@ -48368,6 +48368,10 @@
     {
       "id": "d87738df8c3dd169753e9e14dc1fdbeffc6b9eccc112717fc6bf86dedc2f3cbb",
       "text": "Just nu: Tonårspojke död efter skjutning utanför butik"
+    },
+    {
+      "id": "09f1182b218eb967920849883b876ba3e6689b7c4c628e7fe106864cf8bf09a6",
+      "text": "Just nu: Martin Ådahl (C) lämnar politiska uppdrag"
     }
   ],
   "captures": [
@@ -120916,6 +120920,12 @@
       "headlineId": "d87738df8c3dd169753e9e14dc1fdbeffc6b9eccc112717fc6bf86dedc2f3cbb",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-skjuten-person-i-jordbro",
       "capturedAt": "2026-12-07T05:12:33.426Z"
+    },
+    {
+      "filename": "1796625149231_0.webp",
+      "headlineId": "09f1182b218eb967920849883b876ba3e6689b7c4c628e7fe106864cf8bf09a6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-07T06:32:29.231Z"
     }
   ]
 }
