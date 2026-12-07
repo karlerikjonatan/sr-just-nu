@@ -48468,6 +48468,10 @@
     {
       "id": "2a39a801361e49be6b784e5d2db30915c38bcf44ba69ef86e48cabc80b23610e",
       "text": "Just nu: Lastbil i diket – bärgare timmar bort"
+    },
+    {
+      "id": "6443db58040d34aa8fbe67a3ede95b18177ebd2654202163caad23e7bbedbcd2",
+      "text": "Just nu: Bjussade på delikatess mot Tjeckien"
     }
   ],
   "captures": [
@@ -121166,6 +121170,12 @@
       "headlineId": "2a39a801361e49be6b784e5d2db30915c38bcf44ba69ef86e48cabc80b23610e",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-med-slap-i-diket-vag-314-avstangd",
       "capturedAt": "2026-12-07T18:32:37.529Z"
+    },
+    {
+      "filename": "1796674374431_0.webp",
+      "headlineId": "6443db58040d34aa8fbe67a3ede95b18177ebd2654202163caad23e7bbedbcd2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stjarnan-bjod-pa-delikatess-mot-tjeckien-sverige-toppar-gruppen",
+      "capturedAt": "2026-12-07T20:12:54.431Z"
     }
   ]
 }
