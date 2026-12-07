@@ -48396,6 +48396,10 @@
     {
       "id": "b7e4ea12067d19e0e4a8869df84720701f6ee27315fe33caac46f14bf5938467",
       "text": "Just nu: Man skjuten av polis i Surahammar"
+    },
+    {
+      "id": "1eb845c62438b7a6b3bf71be9b868c42c10bb30e75414dc52266ddc10d9647ad",
+      "text": "Just nu: En gripen efter dödskjutning i Jordbro"
     }
   ],
   "captures": [
@@ -120986,6 +120990,12 @@
       "headlineId": "b7e4ea12067d19e0e4a8869df84720701f6ee27315fe33caac46f14bf5938467",
       "articleUrl": "https://www.sverigesradio.se/artikel/surahammar-man-skjuten-av-polis",
       "capturedAt": "2026-12-07T08:27:43.898Z"
+    },
+    {
+      "filename": "1796633552533_0.webp",
+      "headlineId": "1eb845c62438b7a6b3bf71be9b868c42c10bb30e75414dc52266ddc10d9647ad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-gripen-efter-dodskjutningen-i-jordbro",
+      "capturedAt": "2026-12-07T08:52:32.533Z"
     }
   ]
 }
