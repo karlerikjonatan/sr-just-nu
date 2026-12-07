@@ -48460,6 +48460,10 @@
     {
       "id": "eeff3b03acd2166a62703bf793453cea76834239d59b5d9f6dac695cda16b6bf",
       "text": "Just nu: Licensjakt på varg överklagas – igen"
+    },
+    {
+      "id": "49f92020995cda91442b71974031da9280c6c53c2562d07edcb919f284c2d099",
+      "text": "Just nu: E12 blockerad – ny lastbilsincident"
     }
   ],
   "captures": [
@@ -121146,6 +121150,12 @@
       "headlineId": "eeff3b03acd2166a62703bf793453cea76834239d59b5d9f6dac695cda16b6bf",
       "articleUrl": "https://www.sverigesradio.se/artikel/domstol-ger-gront-ljus-for-licensjakt-pa-varg-overklagas-igen",
       "capturedAt": "2026-12-07T16:47:45.450Z"
+    },
+    {
+      "filename": "1796664750301_0.webp",
+      "headlineId": "49f92020995cda91442b71974031da9280c6c53c2562d07edcb919f284c2d099",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e12-blockerad-utanfor-slussfors-ny-lastbilsincident",
+      "capturedAt": "2026-12-07T17:32:30.301Z"
     }
   ]
 }
