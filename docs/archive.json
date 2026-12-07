@@ -48448,6 +48448,14 @@
     {
       "id": "b3f9b4804ab56f21f31a7c3838d4d0f2c24836e7fff4f313f3ec877ebc15e4d6",
       "text": "Just nu: Brattåsdömd släpps ur häktet"
+    },
+    {
+      "id": "2ecee824fbe817688ef3e1ea7f42d90c9269f0daa4d3294e6cca8ee262f0eaa5",
+      "text": "Just nu: Lastbil har vält – E12 avstängd"
+    },
+    {
+      "id": "7545147301d92444461cdae7573457bab538fe3f67b103e6f229f873e773f7e7",
+      "text": "Just nu: 13-åring tog sitt liv – man döms"
     }
   ],
   "captures": [
@@ -121116,6 +121124,18 @@
       "headlineId": "b3f9b4804ab56f21f31a7c3838d4d0f2c24836e7fff4f313f3ec877ebc15e4d6",
       "articleUrl": "https://www.sverigesradio.se/artikel/brattasdomd-slapps-ur-haktet",
       "capturedAt": "2026-12-07T15:02:44.383Z"
+    },
+    {
+      "filename": "1796661753919_0.webp",
+      "headlineId": "7545147301d92444461cdae7573457bab538fe3f67b103e6f229f873e773f7e7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/22-arig-tysk-man-doms-fick-13-aring-att-ta-sitt-liv",
+      "capturedAt": "2026-12-07T16:42:33.919Z"
+    },
+    {
+      "filename": "1796661753919_1.webp",
+      "headlineId": "2ecee824fbe817688ef3e1ea7f42d90c9269f0daa4d3294e6cca8ee262f0eaa5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-har-valt-e12-avstangd",
+      "capturedAt": "2026-12-07T16:42:33.919Z"
     }
   ]
 }
