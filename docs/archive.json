@@ -48444,6 +48444,10 @@
     {
       "id": "15a8f59821c2047dbe0beadd5f0b3c9fe193ef44814f76ad304a61e2fe676290",
       "text": "Just nu: Ebba Busch talar ut"
+    },
+    {
+      "id": "b3f9b4804ab56f21f31a7c3838d4d0f2c24836e7fff4f313f3ec877ebc15e4d6",
+      "text": "Just nu: Brattåsdömd släpps ur häktet"
     }
   ],
   "captures": [
@@ -121106,6 +121110,12 @@
       "headlineId": "15a8f59821c2047dbe0beadd5f0b3c9fe193ef44814f76ad304a61e2fe676290",
       "articleUrl": "https://www.sverigesradio.se/artikel/ebba-busch-forsta-ord-om-intranget",
       "capturedAt": "2026-12-07T14:32:42.913Z"
+    },
+    {
+      "filename": "1796655764383_0.webp",
+      "headlineId": "b3f9b4804ab56f21f31a7c3838d4d0f2c24836e7fff4f313f3ec877ebc15e4d6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brattasdomd-slapps-ur-haktet",
+      "capturedAt": "2026-12-07T15:02:44.383Z"
     }
   ]
 }
