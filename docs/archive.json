@@ -48352,6 +48352,10 @@
     {
       "id": "9f9836dde2c7e466ecb783a1381b4e038bf3784ccebf1c936db3ce4c2dd8fdb9",
       "text": "Just nu: Tonårspojke död i skjutning i Jordbro"
+    },
+    {
+      "id": "78224a36d4f2838650c5c8e4e9af17413db016f9c54720ebdae4e7dde77f3798",
+      "text": "Just nu: Drönarattack i Sudan – minst 23 döda"
     }
   ],
   "captures": [
@@ -120876,6 +120880,12 @@
       "headlineId": "9f9836dde2c7e466ecb783a1381b4e038bf3784ccebf1c936db3ce4c2dd8fdb9",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-skjuten-person-i-jordbro",
       "capturedAt": "2026-12-06T23:47:24.460Z"
+    },
+    {
+      "filename": "1796605354446_0.webp",
+      "headlineId": "78224a36d4f2838650c5c8e4e9af17413db016f9c54720ebdae4e7dde77f3798",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dronarattack-i-sudan-minst-23-doda",
+      "capturedAt": "2026-12-07T01:02:34.446Z"
     }
   ]
 }
