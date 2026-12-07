@@ -48428,6 +48428,18 @@
     {
       "id": "bebcd6f653b3d93063c1ea9c972db183562cb9ed410a54d183c79b7048f5ff85",
       "text": "Just nu: Tre gripna för misstänkt terrorfinansiering"
+    },
+    {
+      "id": "2ad59605c3fe51cf87b37fccf50a66ac748c2be3589417d583e93b65c278f421",
+      "text": "Just nu: Misstänkt terrorfinansiering"
+    },
+    {
+      "id": "e17434e57d7f250296f35e6c494f8737a777ec012ab67b47c567e707123b8e21",
+      "text": "Just nu: Tågvärdar smugglade kokain – döms"
+    },
+    {
+      "id": "acbf4a94ec506a9563e5e6747a1d9ab930eb6b9bcf8dfd57e12b7cc788c6cc5a",
+      "text": "Just nu: Ebba Busch första ord om intrånget"
     }
   ],
   "captures": [
@@ -121066,6 +121078,24 @@
       "headlineId": "bebcd6f653b3d93063c1ea9c972db183562cb9ed410a54d183c79b7048f5ff85",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-gripna-for-misstankt-terrorfinansiering",
       "capturedAt": "2026-12-07T13:57:34.320Z"
+    },
+    {
+      "filename": "1796653350746_0.webp",
+      "headlineId": "acbf4a94ec506a9563e5e6747a1d9ab930eb6b9bcf8dfd57e12b7cc788c6cc5a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ebba-busch-forsta-ord-om-intranget",
+      "capturedAt": "2026-12-07T14:22:30.746Z"
+    },
+    {
+      "filename": "1796653350746_1.webp",
+      "headlineId": "e17434e57d7f250296f35e6c494f8737a777ec012ab67b47c567e707123b8e21",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tagvardar-pa-eurostar-smugglade-32-kokain-togs-av-tullen-i-malmo",
+      "capturedAt": "2026-12-07T14:22:30.746Z"
+    },
+    {
+      "filename": "1796653350746_2.webp",
+      "headlineId": "2ad59605c3fe51cf87b37fccf50a66ac748c2be3589417d583e93b65c278f421",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tre-gripna-for-misstankt-terrorfinansiering",
+      "capturedAt": "2026-12-07T14:22:30.746Z"
     }
   ]
 }
