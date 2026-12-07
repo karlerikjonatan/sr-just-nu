@@ -48384,6 +48384,14 @@
     {
       "id": "77fc72aea234b7b328907be49f52d9abda2d3c2c47d36e6deb2ecc469a345f3d",
       "text": "Just nu: Alla skolor i Fagersta stängs efter hot"
+    },
+    {
+      "id": "b01d6888e1657ad33bf02d5a3be7b68bd743aea56d9d0b95ad5d6e702d28bcf4",
+      "text": "Just nu: Person fast under brygga i Malmö"
+    },
+    {
+      "id": "1513857f0cb6d61cd1e4dc3a3234bdffd36c1389d560f514a3a7a78bde3d8300",
+      "text": "Just nu: Skolor i Fagersta håller stängt efter hot"
     }
   ],
   "captures": [
@@ -120956,6 +120964,18 @@
       "headlineId": "77fc72aea234b7b328907be49f52d9abda2d3c2c47d36e6deb2ecc469a345f3d",
       "articleUrl": "https://www.sverigesradio.se/artikel/skolor-i-fagersta-haller-stangt-efter-hot",
       "capturedAt": "2026-12-07T08:02:36.357Z"
+    },
+    {
+      "filename": "1796630852137_0.webp",
+      "headlineId": "1513857f0cb6d61cd1e4dc3a3234bdffd36c1389d560f514a3a7a78bde3d8300",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skolor-i-fagersta-haller-stangt-efter-hot",
+      "capturedAt": "2026-12-07T08:07:32.137Z"
+    },
+    {
+      "filename": "1796630852137_1.webp",
+      "headlineId": "b01d6888e1657ad33bf02d5a3be7b68bd743aea56d9d0b95ad5d6e702d28bcf4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/person-sitter-fast-under-brygga-vid-scaniabadet-i-malmo",
+      "capturedAt": "2026-12-07T08:07:32.137Z"
     }
   ]
 }
