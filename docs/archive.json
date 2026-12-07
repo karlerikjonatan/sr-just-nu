@@ -48360,6 +48360,10 @@
     {
       "id": "4e2b3a27cd3b4ea9610bc27160f33c85cf2ed00c3a298c28b3939d500b4691dd",
       "text": "Just nu: Batterijätte utsatt för cyberattack"
+    },
+    {
+      "id": "6b8d247b2fdb62d0f36a964a0d881850cfd083715031f3f73c122d9f389c37ed",
+      "text": "Just nu: Tonårspojke död efter skjutning i Jordbro"
     }
   ],
   "captures": [
@@ -120896,6 +120900,12 @@
       "headlineId": "4e2b3a27cd3b4ea9610bc27160f33c85cf2ed00c3a298c28b3939d500b4691dd",
       "articleUrl": "https://www.sverigesradio.se/artikel/cyberattack-mot-lg-energy-solutions-produktionsstopp",
       "capturedAt": "2026-12-07T04:02:42.264Z"
+    },
+    {
+      "filename": "1796620049686_0.webp",
+      "headlineId": "6b8d247b2fdb62d0f36a964a0d881850cfd083715031f3f73c122d9f389c37ed",
+      "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-skjuten-person-i-jordbro",
+      "capturedAt": "2026-12-07T05:07:29.686Z"
     }
   ]
 }
