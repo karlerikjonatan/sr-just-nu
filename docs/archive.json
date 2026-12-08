@@ -48488,6 +48488,10 @@
     {
       "id": "46f4e5a12665563427379fab354e7ed0c5ed729e1c0f801f136ef79d79764c75",
       "text": "Just nu: Släpper bilder från rymden"
+    },
+    {
+      "id": "1fb69da4b015792e0c77012ceb633a97819cf551f0a96ca9cf504b1745cbe64c",
+      "text": "Just nu: Landslagssimmare avslutar karriären"
     }
   ],
   "captures": [
@@ -121216,6 +121220,12 @@
       "headlineId": "46f4e5a12665563427379fab354e7ed0c5ed729e1c0f801f136ef79d79764c75",
       "articleUrl": "https://www.sverigesradio.se/artikel/nasa-slapper-bilder-fran-nytt-rymdteleskop",
       "capturedAt": "2026-12-08T05:32:28.989Z"
+    },
+    {
+      "filename": "1796709749825_0.webp",
+      "headlineId": "1fb69da4b015792e0c77012ceb633a97819cf551f0a96ca9cf504b1745cbe64c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/simmaren-sophie-hansson-fran-helsingborg-avslutar-karriaren",
+      "capturedAt": "2026-12-08T06:02:29.825Z"
     }
   ]
 }
