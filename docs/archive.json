@@ -48480,6 +48480,10 @@
     {
       "id": "fe2ac66acd517a6a3e20cafb4d031752d72be7d3688427daaef2acaa39b005e4",
       "text": "Just nu: Jacka såld för 137 miljoner"
+    },
+    {
+      "id": "12920c57f222ca04f4383be97a2dded5032025a010b35318914ccc406fe462e6",
+      "text": "Just nu: Nya förseningar för svensk kärnkraft"
     }
   ],
   "captures": [
@@ -121196,6 +121200,12 @@
       "headlineId": "fe2ac66acd517a6a3e20cafb4d031752d72be7d3688427daaef2acaa39b005e4",
       "articleUrl": "https://www.sverigesradio.se/artikel/michael-jacksons-ikoniska-plagg-sald-for-miljonbelopp",
       "capturedAt": "2026-12-07T22:12:32.532Z"
+    },
+    {
+      "filename": "1796707045556_0.webp",
+      "headlineId": "12920c57f222ca04f4383be97a2dded5032025a010b35318914ccc406fe462e6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nya-forseningar-pa-ringhals-aterstarten-flyttas-fram",
+      "capturedAt": "2026-12-08T05:17:25.556Z"
     }
   ]
 }
