@@ -48556,6 +48556,10 @@
     {
       "id": "e32d541c42d1c886a6c5de50924644cbcd8ec87bc785d0f65ffc79199ef1c017",
       "text": "Just nu: Man allvarligt skadad – fastklämd på jobbet"
+    },
+    {
+      "id": "2f6f02b29000177f5a754679c32d9afd482af7019031ba799f0ccd788e9baf82",
+      "text": "Just nu: Kvinna påkörd – livshotande skadad"
     }
   ],
   "captures": [
@@ -121386,6 +121390,12 @@
       "headlineId": "e32d541c42d1c886a6c5de50924644cbcd8ec87bc785d0f65ffc79199ef1c017",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-fastklamd-i-misstankt-arbetsplatsolycka-i-lomma",
       "capturedAt": "2026-12-08T13:42:37.461Z"
+    },
+    {
+      "filename": "1796743356628_0.webp",
+      "headlineId": "2f6f02b29000177f5a754679c32d9afd482af7019031ba799f0ccd788e9baf82",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ung-kvinna-livshotande-skadad-efter-att-ha-blivit-pakord",
+      "capturedAt": "2026-12-08T15:22:36.628Z"
     }
   ]
 }
