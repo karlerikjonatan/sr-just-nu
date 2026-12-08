@@ -48516,6 +48516,14 @@
     {
       "id": "5fc77f3419233a4b4a27f3240ba01c074319c9d1b946f9a374fc221b61482788",
       "text": "Just nu: Sjuklarm från SSAB – nytt område stängs"
+    },
+    {
+      "id": "5a1cf8f5f539a2143d2e27267c645853fc7c4cb6161e1ab695edd2eac24c18b9",
+      "text": "Just nu: Nytt sjukdomslarm på SSAB"
+    },
+    {
+      "id": "49c5e409247f0e0442bb8059d75162203c55e3cd068d93a2c0b9046166f401ac",
+      "text": "Just nu: 26 åtalas – ska ha arrangerat slagsmål"
     }
   ],
   "captures": [
@@ -121286,6 +121294,18 @@
       "headlineId": "5fc77f3419233a4b4a27f3240ba01c074319c9d1b946f9a374fc221b61482788",
       "articleUrl": "https://www.sverigesradio.se/artikel/fler-sjukdomsfall-pa-ssab-tva-omraden-stangda",
       "capturedAt": "2026-12-08T10:22:39.873Z"
+    },
+    {
+      "filename": "1796725651260_0.webp",
+      "headlineId": "49c5e409247f0e0442bb8059d75162203c55e3cd068d93a2c0b9046166f401ac",
+      "articleUrl": "https://www.sverigesradio.se/artikel/26-man-atalas-i-goteborg-for-organiserade-slagsmal",
+      "capturedAt": "2026-12-08T10:27:31.260Z"
+    },
+    {
+      "filename": "1796725651260_1.webp",
+      "headlineId": "5a1cf8f5f539a2143d2e27267c645853fc7c4cb6161e1ab695edd2eac24c18b9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fler-sjukdomsfall-pa-ssab-tva-omraden-stangda",
+      "capturedAt": "2026-12-08T10:27:31.260Z"
     }
   ]
 }
