@@ -48548,6 +48548,10 @@
     {
       "id": "27ae7d048e3d6e3f8eec3e76dcffc73649b756626dbf2ae36086114180647a13",
       "text": "Just nu: Kvinna död efter olycka – körde in i träd"
+    },
+    {
+      "id": "6b8aa2143fc4ac4fa772302e7488011de0595cacf3431dd54d43682c177f959f",
+      "text": "Just nu: Kvinna död – körde in i träd"
     }
   ],
   "captures": [
@@ -121366,6 +121370,12 @@
       "headlineId": "27ae7d048e3d6e3f8eec3e76dcffc73649b756626dbf2ae36086114180647a13",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-dod-i-trafikolycka-mellan-sturefors-och-bestorp",
       "capturedAt": "2026-12-08T12:37:39.260Z"
+    },
+    {
+      "filename": "1796734058636_0.webp",
+      "headlineId": "6b8aa2143fc4ac4fa772302e7488011de0595cacf3431dd54d43682c177f959f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-dod-i-trafikolycka-mellan-sturefors-och-bestorp",
+      "capturedAt": "2026-12-08T12:47:38.636Z"
     }
   ]
 }
