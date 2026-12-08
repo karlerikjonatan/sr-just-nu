@@ -48500,6 +48500,10 @@
     {
       "id": "dff0a0bdc0588cc67b5b1d2127df252d1f3bb195e218761b3bf5a974b0e72f55",
       "text": "Just nu: Skickade AI-video till frun – greps"
+    },
+    {
+      "id": "ab36ff2d2a64d1365416861e01e6884831945658568e54a573209984a7280552",
+      "text": "Just nu: Riksbankens it-chef avgår efter Ekots avslöjande"
     }
   ],
   "captures": [
@@ -121246,6 +121250,12 @@
       "headlineId": "dff0a0bdc0588cc67b5b1d2127df252d1f3bb195e218761b3bf5a974b0e72f55",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-gripen-i-bro-efter-video-med-hot-om-att-branna-hemmet",
       "capturedAt": "2026-12-08T07:47:31.027Z"
+    },
+    {
+      "filename": "1796719053666_0.webp",
+      "headlineId": "ab36ff2d2a64d1365416861e01e6884831945658568e54a573209984a7280552",
+      "articleUrl": "https://www.sverigesradio.se/artikel/riksbankens-it-chef-mats-eklund-avgar-efter-ekots-granskning",
+      "capturedAt": "2026-12-08T08:37:33.666Z"
     }
   ]
 }
