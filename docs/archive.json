@@ -48552,6 +48552,10 @@
     {
       "id": "6b8aa2143fc4ac4fa772302e7488011de0595cacf3431dd54d43682c177f959f",
       "text": "Just nu: Kvinna död – körde in i träd"
+    },
+    {
+      "id": "e32d541c42d1c886a6c5de50924644cbcd8ec87bc785d0f65ffc79199ef1c017",
+      "text": "Just nu: Man allvarligt skadad – fastklämd på jobbet"
     }
   ],
   "captures": [
@@ -121376,6 +121380,12 @@
       "headlineId": "6b8aa2143fc4ac4fa772302e7488011de0595cacf3431dd54d43682c177f959f",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-dod-i-trafikolycka-mellan-sturefors-och-bestorp",
       "capturedAt": "2026-12-08T12:47:38.636Z"
+    },
+    {
+      "filename": "1796737357461_0.webp",
+      "headlineId": "e32d541c42d1c886a6c5de50924644cbcd8ec87bc785d0f65ffc79199ef1c017",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-fastklamd-i-misstankt-arbetsplatsolycka-i-lomma",
+      "capturedAt": "2026-12-08T13:42:37.461Z"
     }
   ]
 }
