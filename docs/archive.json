@@ -48512,6 +48512,10 @@
     {
       "id": "e67eaa5ee31b692c33f36dcd95cc568249a42df55b21402c843f2915cb2b51ed",
       "text": "Just nu: Ännu en misstänkt efter mordet i Jordbro"
+    },
+    {
+      "id": "5fc77f3419233a4b4a27f3240ba01c074319c9d1b946f9a374fc221b61482788",
+      "text": "Just nu: Sjuklarm från SSAB – nytt område stängs"
     }
   ],
   "captures": [
@@ -121276,6 +121280,12 @@
       "headlineId": "e67eaa5ee31b692c33f36dcd95cc568249a42df55b21402c843f2915cb2b51ed",
       "articleUrl": "https://www.sverigesradio.se/artikel/ny-misstankt-efter-mordet-i-jordbro",
       "capturedAt": "2026-12-08T09:32:36.513Z"
+    },
+    {
+      "filename": "1796725359873_0.webp",
+      "headlineId": "5fc77f3419233a4b4a27f3240ba01c074319c9d1b946f9a374fc221b61482788",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fler-sjukdomsfall-pa-ssab-tva-omraden-stangda",
+      "capturedAt": "2026-12-08T10:22:39.873Z"
     }
   ]
 }
