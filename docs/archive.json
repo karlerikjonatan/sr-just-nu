@@ -48528,6 +48528,10 @@
     {
       "id": "ac25101f0463460fb8abb23eeec8be3f9eaa3b4d955ed55bb7adcf53cf608ed9",
       "text": "Just nu: Storseger för AFD:s Ulrich Siegmund"
+    },
+    {
+      "id": "056266a4df26af0e3c5c4ae9d70bcd0bc77fbb850040f93a70b6d68ab6b3f564",
+      "text": "Just nu: Storseger för AFD:s Ulrich Siegmund i Tyskland"
     }
   ],
   "captures": [
@@ -121316,6 +121320,12 @@
       "headlineId": "ac25101f0463460fb8abb23eeec8be3f9eaa3b4d955ed55bb7adcf53cf608ed9",
       "articleUrl": "https://www.sverigesradio.se/artikel/ulrich-siegmund-afds-forsta-regeringschef-i-en-tysk-delstat",
       "capturedAt": "2026-12-08T11:37:35.283Z"
+    },
+    {
+      "filename": "1796730447302_0.webp",
+      "headlineId": "056266a4df26af0e3c5c4ae9d70bcd0bc77fbb850040f93a70b6d68ab6b3f564",
+      "articleUrl": null,
+      "capturedAt": "2026-12-08T11:47:27.302Z"
     }
   ]
 }
