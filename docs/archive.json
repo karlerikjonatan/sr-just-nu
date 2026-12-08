@@ -48580,6 +48580,10 @@
     {
       "id": "29b8c164a132e89002e98b84773f0e1909a8ac6b4c02fce350b236df1c5dad0f",
       "text": "Just nu: Gul varning för snö i Stockholm"
+    },
+    {
+      "id": "ce8ef8e79920c39d12d5a3f0c0b4c08cfaf56cc556ff1c1f6fa632ddb2022aee",
+      "text": "Just nu: Saab i nytt miljardavtal"
     }
   ],
   "captures": [
@@ -121446,6 +121450,12 @@
       "headlineId": "29b8c164a132e89002e98b84773f0e1909a8ac6b4c02fce350b236df1c5dad0f",
       "articleUrl": "https://www.sverigesradio.se/artikel/gul-varning-for-sno-i-stockholm",
       "capturedAt": "2026-12-08T18:47:28.149Z"
+    },
+    {
+      "filename": "1796758650211_0.webp",
+      "headlineId": "ce8ef8e79920c39d12d5a3f0c0b4c08cfaf56cc556ff1c1f6fa632ddb2022aee",
+      "articleUrl": "https://www.sverigesradio.se/artikel/saab-i-miljardavtal-med-usas-marinkar",
+      "capturedAt": "2026-12-08T19:37:30.211Z"
     }
   ]
 }
