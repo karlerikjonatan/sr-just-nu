@@ -48504,6 +48504,10 @@
     {
       "id": "ab36ff2d2a64d1365416861e01e6884831945658568e54a573209984a7280552",
       "text": "Just nu: Riksbankens it-chef avgår efter Ekots avslöjande"
+    },
+    {
+      "id": "65a4b634a040129f75f2915f1b63f2f9a8c4829e1381ca1a5b5689d2c654ab09",
+      "text": "Just nu: Åtalas för terrorplaner mot synagoga"
     }
   ],
   "captures": [
@@ -121256,6 +121260,12 @@
       "headlineId": "ab36ff2d2a64d1365416861e01e6884831945658568e54a573209984a7280552",
       "articleUrl": "https://www.sverigesradio.se/artikel/riksbankens-it-chef-mats-eklund-avgar-efter-ekots-granskning",
       "capturedAt": "2026-12-08T08:37:33.666Z"
+    },
+    {
+      "filename": "1796720247033_0.webp",
+      "headlineId": "65a4b634a040129f75f2915f1b63f2f9a8c4829e1381ca1a5b5689d2c654ab09",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-atalas-for-terrorplaner-mot-synagoga-i-malmo",
+      "capturedAt": "2026-12-08T08:57:27.033Z"
     }
   ]
 }
