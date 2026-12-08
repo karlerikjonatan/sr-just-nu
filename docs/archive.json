@@ -48596,6 +48596,10 @@
     {
       "id": "d7169a3098488f8c741929d6d90c2ecc2e61dfa60f4b379651c73b0fe841d46a",
       "text": "Just nu: Guldtränaren lämnar Mjällby"
+    },
+    {
+      "id": "fed4515d5d83455de407b49914a0012de56605b36b32b3e2a740f48e777409b4",
+      "text": "Just nu: Timmerbil i krock – flera till sjukhus"
     }
   ],
   "captures": [
@@ -121486,6 +121490,12 @@
       "headlineId": "d7169a3098488f8c741929d6d90c2ecc2e61dfa60f4b379651c73b0fe841d46a",
       "articleUrl": "https://www.sverigesradio.se/artikel/guldtranaren-lamnar-mjallby-har-olika-meningar",
       "capturedAt": "2026-12-08T20:57:31.487Z"
+    },
+    {
+      "filename": "1796763755000_0.webp",
+      "headlineId": "fed4515d5d83455de407b49914a0012de56605b36b32b3e2a740f48e777409b4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/timmerbil-och-skapbil-i-krock-i-asele-kommun",
+      "capturedAt": "2026-12-08T21:02:35.000Z"
     }
   ]
 }
