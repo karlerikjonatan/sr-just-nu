@@ -48584,6 +48584,10 @@
     {
       "id": "ce8ef8e79920c39d12d5a3f0c0b4c08cfaf56cc556ff1c1f6fa632ddb2022aee",
       "text": "Just nu: Saab i nytt miljardavtal"
+    },
+    {
+      "id": "55e61e6dd53e17216ca6d62cc64ded43b907c538f514a0fc7dc117bdb0b0af91",
+      "text": "Just nu: Trumps kommunikationschef avgår"
     }
   ],
   "captures": [
@@ -121456,6 +121460,12 @@
       "headlineId": "ce8ef8e79920c39d12d5a3f0c0b4c08cfaf56cc556ff1c1f6fa632ddb2022aee",
       "articleUrl": "https://www.sverigesradio.se/artikel/saab-i-miljardavtal-med-usas-marinkar",
       "capturedAt": "2026-12-08T19:37:30.211Z"
+    },
+    {
+      "filename": "1796759855461_0.webp",
+      "headlineId": "55e61e6dd53e17216ca6d62cc64ded43b907c538f514a0fc7dc117bdb0b0af91",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-kommunikationschef-avgar",
+      "capturedAt": "2026-12-08T19:57:35.461Z"
     }
   ]
 }
