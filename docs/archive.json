@@ -48492,6 +48492,10 @@
     {
       "id": "1fb69da4b015792e0c77012ceb633a97819cf551f0a96ca9cf504b1745cbe64c",
       "text": "Just nu: Landslagssimmare avslutar karriären"
+    },
+    {
+      "id": "5ac1443714988b42adef57cb00ccbc58fb41aaebc67b98e543522a6c332721a8",
+      "text": "Just nu: Köer på E22 efter olycka"
     }
   ],
   "captures": [
@@ -121226,6 +121230,12 @@
       "headlineId": "1fb69da4b015792e0c77012ceb633a97819cf551f0a96ca9cf504b1745cbe64c",
       "articleUrl": "https://www.sverigesradio.se/artikel/simmaren-sophie-hansson-fran-helsingborg-avslutar-karriaren",
       "capturedAt": "2026-12-08T06:02:29.825Z"
+    },
+    {
+      "filename": "1796715767491_0.webp",
+      "headlineId": "5ac1443714988b42adef57cb00ccbc58fb41aaebc67b98e543522a6c332721a8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e22-avstangd-lund-malmo",
+      "capturedAt": "2026-12-08T07:42:47.491Z"
     }
   ]
 }
