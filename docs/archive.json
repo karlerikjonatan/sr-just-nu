@@ -48564,6 +48564,10 @@
     {
       "id": "0bafa8f59f5e8afc90da7fbe5c6949d1acfe4bc9877dde3336b299fcc54b96d0",
       "text": "Just nu: L utesluter tidigare partiledaren"
+    },
+    {
+      "id": "2f20fd2978e9bacecbba1d8063b27dec9299dce141fe258986c11054059504de",
+      "text": "Just nu: Dubbla krockar på E18 – långa köer"
     }
   ],
   "captures": [
@@ -121406,6 +121410,12 @@
       "headlineId": "0bafa8f59f5e8afc90da7fbe5c6949d1acfe4bc9877dde3336b299fcc54b96d0",
       "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
       "capturedAt": "2026-12-08T16:02:35.681Z"
+    },
+    {
+      "filename": "1796748150481_0.webp",
+      "headlineId": "2f20fd2978e9bacecbba1d8063b27dec9299dce141fe258986c11054059504de",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dubbla-krockar-pa-e18-langa-koer",
+      "capturedAt": "2026-12-08T16:42:30.481Z"
     }
   ]
 }
