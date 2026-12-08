@@ -48524,6 +48524,10 @@
     {
       "id": "49c5e409247f0e0442bb8059d75162203c55e3cd068d93a2c0b9046166f401ac",
       "text": "Just nu: 26 åtalas – ska ha arrangerat slagsmål"
+    },
+    {
+      "id": "ac25101f0463460fb8abb23eeec8be3f9eaa3b4d955ed55bb7adcf53cf608ed9",
+      "text": "Just nu: Storseger för AFD:s Ulrich Siegmund"
     }
   ],
   "captures": [
@@ -121306,6 +121310,12 @@
       "headlineId": "5a1cf8f5f539a2143d2e27267c645853fc7c4cb6161e1ab695edd2eac24c18b9",
       "articleUrl": "https://www.sverigesradio.se/artikel/fler-sjukdomsfall-pa-ssab-tva-omraden-stangda",
       "capturedAt": "2026-12-08T10:27:31.260Z"
+    },
+    {
+      "filename": "1796729855283_0.webp",
+      "headlineId": "ac25101f0463460fb8abb23eeec8be3f9eaa3b4d955ed55bb7adcf53cf608ed9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ulrich-siegmund-afds-forsta-regeringschef-i-en-tysk-delstat",
+      "capturedAt": "2026-12-08T11:37:35.283Z"
     }
   ]
 }
