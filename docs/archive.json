@@ -48600,6 +48600,10 @@
     {
       "id": "fed4515d5d83455de407b49914a0012de56605b36b32b3e2a740f48e777409b4",
       "text": "Just nu: Timmerbil i krock – flera till sjukhus"
+    },
+    {
+      "id": "fbdf7d94b41e68f1ff7285f900cb88cbf6a634560a4d332049739747ec0a7c40",
+      "text": "Just nu: Skyskrapa träffad i Riyad"
     }
   ],
   "captures": [
@@ -121496,6 +121500,12 @@
       "headlineId": "fed4515d5d83455de407b49914a0012de56605b36b32b3e2a740f48e777409b4",
       "articleUrl": "https://www.sverigesradio.se/artikel/timmerbil-och-skapbil-i-krock-i-asele-kommun",
       "capturedAt": "2026-12-08T21:02:35.000Z"
+    },
+    {
+      "filename": "1796770350776_0.webp",
+      "headlineId": "fbdf7d94b41e68f1ff7285f900cb88cbf6a634560a4d332049739747ec0a7c40",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skyskrapa-traffad-i-riyad",
+      "capturedAt": "2026-12-08T22:52:30.776Z"
     }
   ]
 }
