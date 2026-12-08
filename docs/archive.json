@@ -48592,6 +48592,10 @@
     {
       "id": "c61ed78593bb6ce0887051d9ce836bb667b9b1f703b85eee3634fffaeb7b80c4",
       "text": "Just nu: Saab i miljardavtal med USA:s försvar"
+    },
+    {
+      "id": "d7169a3098488f8c741929d6d90c2ecc2e61dfa60f4b379651c73b0fe841d46a",
+      "text": "Just nu: Guldtränaren lämnar Mjällby"
     }
   ],
   "captures": [
@@ -121476,6 +121480,12 @@
       "headlineId": "c61ed78593bb6ce0887051d9ce836bb667b9b1f703b85eee3634fffaeb7b80c4",
       "articleUrl": "https://www.sverigesradio.se/artikel/saab-i-miljardavtal-med-usas-marinkar",
       "capturedAt": "2026-12-08T20:42:36.011Z"
+    },
+    {
+      "filename": "1796763451487_0.webp",
+      "headlineId": "d7169a3098488f8c741929d6d90c2ecc2e61dfa60f4b379651c73b0fe841d46a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/guldtranaren-lamnar-mjallby-har-olika-meningar",
+      "capturedAt": "2026-12-08T20:57:31.487Z"
     }
   ]
 }
