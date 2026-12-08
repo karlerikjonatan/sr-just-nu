@@ -48532,6 +48532,10 @@
     {
       "id": "056266a4df26af0e3c5c4ae9d70bcd0bc77fbb850040f93a70b6d68ab6b3f564",
       "text": "Just nu: Storseger för AFD:s Ulrich Siegmund i Tyskland"
+    },
+    {
+      "id": "6f8b627d42fbbd4c6ac9af49c1068c0b2ce85d0f3eb744ed866dab3277631511",
+      "text": "Just nu: Frida Karlsson saknas landslagstruppen"
     }
   ],
   "captures": [
@@ -121326,6 +121330,12 @@
       "headlineId": "056266a4df26af0e3c5c4ae9d70bcd0bc77fbb850040f93a70b6d68ab6b3f564",
       "articleUrl": null,
       "capturedAt": "2026-12-08T11:47:27.302Z"
+    },
+    {
+      "filename": "1796731671569_0.webp",
+      "headlineId": "6f8b627d42fbbd4c6ac9af49c1068c0b2ce85d0f3eb744ed866dab3277631511",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sundling-tillbaka-karlsson-saknas-i-truppen-till-davos",
+      "capturedAt": "2026-12-08T12:07:51.569Z"
     }
   ]
 }
