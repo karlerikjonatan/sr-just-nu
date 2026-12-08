@@ -48540,6 +48540,10 @@
     {
       "id": "a12b9356d737e62129640ca5d0d06df0f87ac31c89c78d1b8c6fae7b4bd24184",
       "text": "Just nu: Frida Karlsson saknas i svenska truppen"
+    },
+    {
+      "id": "4b8fec5f7f86902144a0ada7b89f8d64c9e7a2eaeb0384f7f5971eee311fbcd9",
+      "text": "Just nu: Frida Karlsson saknas i truppen"
     }
   ],
   "captures": [
@@ -121346,6 +121350,12 @@
       "headlineId": "a12b9356d737e62129640ca5d0d06df0f87ac31c89c78d1b8c6fae7b4bd24184",
       "articleUrl": "https://www.sverigesradio.se/artikel/sundling-tillbaka-karlsson-saknas-i-truppen-till-davos",
       "capturedAt": "2026-12-08T12:12:30.153Z"
+    },
+    {
+      "filename": "1796732251438_0.webp",
+      "headlineId": "4b8fec5f7f86902144a0ada7b89f8d64c9e7a2eaeb0384f7f5971eee311fbcd9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sundling-tillbaka-karlsson-saknas-i-truppen-till-davos",
+      "capturedAt": "2026-12-08T12:17:31.438Z"
     }
   ]
 }
