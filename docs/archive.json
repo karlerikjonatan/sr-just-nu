@@ -48568,6 +48568,10 @@
     {
       "id": "2f20fd2978e9bacecbba1d8063b27dec9299dce141fe258986c11054059504de",
       "text": "Just nu: Dubbla krockar på E18 – långa köer"
+    },
+    {
+      "id": "865e4c9a883c5ae08be6f2c193e55e1787e4e6b9f73f40aeabc3efd3ba7078ad",
+      "text": "Just nu: Frank Miller är död"
     }
   ],
   "captures": [
@@ -121416,6 +121420,12 @@
       "headlineId": "2f20fd2978e9bacecbba1d8063b27dec9299dce141fe258986c11054059504de",
       "articleUrl": "https://www.sverigesradio.se/artikel/dubbla-krockar-pa-e18-langa-koer",
       "capturedAt": "2026-12-08T16:42:30.481Z"
+    },
+    {
+      "filename": "1796753852346_0.webp",
+      "headlineId": "865e4c9a883c5ae08be6f2c193e55e1787e4e6b9f73f40aeabc3efd3ba7078ad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/serieskaparen-frank-miller-ar-dod-tecknade-batman",
+      "capturedAt": "2026-12-08T18:17:32.346Z"
     }
   ]
 }
