@@ -48544,6 +48544,10 @@
     {
       "id": "4b8fec5f7f86902144a0ada7b89f8d64c9e7a2eaeb0384f7f5971eee311fbcd9",
       "text": "Just nu: Frida Karlsson saknas i truppen"
+    },
+    {
+      "id": "27ae7d048e3d6e3f8eec3e76dcffc73649b756626dbf2ae36086114180647a13",
+      "text": "Just nu: Kvinna död efter olycka – körde in i träd"
     }
   ],
   "captures": [
@@ -121356,6 +121360,12 @@
       "headlineId": "4b8fec5f7f86902144a0ada7b89f8d64c9e7a2eaeb0384f7f5971eee311fbcd9",
       "articleUrl": "https://www.sverigesradio.se/artikel/sundling-tillbaka-karlsson-saknas-i-truppen-till-davos",
       "capturedAt": "2026-12-08T12:17:31.438Z"
+    },
+    {
+      "filename": "1796733459260_0.webp",
+      "headlineId": "27ae7d048e3d6e3f8eec3e76dcffc73649b756626dbf2ae36086114180647a13",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-dod-i-trafikolycka-mellan-sturefors-och-bestorp",
+      "capturedAt": "2026-12-08T12:37:39.260Z"
     }
   ]
 }
