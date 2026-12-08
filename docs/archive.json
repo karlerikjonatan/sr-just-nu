@@ -48576,6 +48576,10 @@
     {
       "id": "4a1f60c10780f4eddf75d557872438f3de9905ccc09f89fc5752d00010457373",
       "text": "Just nu: Svensk mardröm inför ödesmatchen"
+    },
+    {
+      "id": "29b8c164a132e89002e98b84773f0e1909a8ac6b4c02fce350b236df1c5dad0f",
+      "text": "Just nu: Gul varning för snö i Stockholm"
     }
   ],
   "captures": [
@@ -121436,6 +121440,12 @@
       "headlineId": "4a1f60c10780f4eddf75d557872438f3de9905ccc09f89fc5752d00010457373",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-mardrom-tva-spelare-saknas-kvar-pa-hotellet",
       "capturedAt": "2026-12-08T18:22:32.750Z"
+    },
+    {
+      "filename": "1796755648149_0.webp",
+      "headlineId": "29b8c164a132e89002e98b84773f0e1909a8ac6b4c02fce350b236df1c5dad0f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gul-varning-for-sno-i-stockholm",
+      "capturedAt": "2026-12-08T18:47:28.149Z"
     }
   ]
 }
