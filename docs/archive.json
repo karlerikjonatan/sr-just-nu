@@ -48604,6 +48604,10 @@
     {
       "id": "fbdf7d94b41e68f1ff7285f900cb88cbf6a634560a4d332049739747ec0a7c40",
       "text": "Just nu: Skyskrapa träffad i Riyad"
+    },
+    {
+      "id": "0e4870d1b27dffb3ff65d9e850c826b0a8a112f7544911adc507badee4ebd6eb",
+      "text": "Just nu: Attacker mot Pakistan, enligt uppgifter"
     }
   ],
   "captures": [
@@ -121506,6 +121510,12 @@
       "headlineId": "fbdf7d94b41e68f1ff7285f900cb88cbf6a634560a4d332049739747ec0a7c40",
       "articleUrl": "https://www.sverigesradio.se/artikel/skyskrapa-traffad-i-riyad",
       "capturedAt": "2026-12-08T22:52:30.776Z"
+    },
+    {
+      "filename": "1796777245075_0.webp",
+      "headlineId": "0e4870d1b27dffb3ff65d9e850c826b0a8a112f7544911adc507badee4ebd6eb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-afghanistan-attackerar-pakistan",
+      "capturedAt": "2026-12-09T00:47:25.075Z"
     }
   ]
 }
