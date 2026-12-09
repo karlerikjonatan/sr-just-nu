@@ -48664,6 +48664,10 @@
     {
       "id": "4cd68202c469dc0293999796b6b90327db33a38fbde7b40b346fcfa08b2d4abb",
       "text": "Just nu: Nytt sjukdomsfall i EM-truppen"
+    },
+    {
+      "id": "f4bcafea346e7f81cb7a4a0767be27cd6bc590678d160d85a9fd7a2ac48ff3f9",
+      "text": "Just nu: Vilma Andersson förhörs"
     }
   ],
   "captures": [
@@ -121656,6 +121660,12 @@
       "headlineId": "4cd68202c469dc0293999796b6b90327db33a38fbde7b40b346fcfa08b2d4abb",
       "articleUrl": "https://www.sverigesradio.se/artikel/handbollslandslaget-mathilda-lundstrom-har-insjuknat",
       "capturedAt": "2026-12-09T09:27:30.727Z"
+    },
+    {
+      "filename": "1796808764000_0.webp",
+      "headlineId": "f4bcafea346e7f81cb7a4a0767be27cd6bc590678d160d85a9fd7a2ac48ff3f9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vilma-andersson-forhors-i-rattegangen-pa-ronningemordet",
+      "capturedAt": "2026-12-09T09:32:44.000Z"
     }
   ]
 }
