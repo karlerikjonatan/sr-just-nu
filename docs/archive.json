@@ -48668,6 +48668,14 @@
     {
       "id": "f4bcafea346e7f81cb7a4a0767be27cd6bc590678d160d85a9fd7a2ac48ff3f9",
       "text": "Just nu: Vilma Andersson förhörs"
+    },
+    {
+      "id": "05a5014db29c5306a0285354313adf22fe07cb3a857fc37aa42e1338e46876c7",
+      "text": "Just nu: Svenska stjärnan på Obamas årslista"
+    },
+    {
+      "id": "aafb13f6ac409db0eea136eb175330fecee8cd0e9d45414c6d0dec1053d98b4d",
+      "text": "Just nu: Vilma Anderssons ord om planen"
     }
   ],
   "captures": [
@@ -121666,6 +121674,18 @@
       "headlineId": "f4bcafea346e7f81cb7a4a0767be27cd6bc590678d160d85a9fd7a2ac48ff3f9",
       "articleUrl": "https://www.sverigesradio.se/artikel/vilma-andersson-forhors-i-rattegangen-pa-ronningemordet",
       "capturedAt": "2026-12-09T09:32:44.000Z"
+    },
+    {
+      "filename": "1796811148910_0.webp",
+      "headlineId": "aafb13f6ac409db0eea136eb175330fecee8cd0e9d45414c6d0dec1053d98b4d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vilma-andersson-forhors-i-rattegangen-pa-ronningemordet",
+      "capturedAt": "2026-12-09T10:12:28.910Z"
+    },
+    {
+      "filename": "1796811148910_1.webp",
+      "headlineId": "05a5014db29c5306a0285354313adf22fe07cb3a857fc37aa42e1338e46876c7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/zara-larsson-med-pa-barack-obamas-latlista-for-2026",
+      "capturedAt": "2026-12-09T10:12:28.910Z"
     }
   ]
 }
