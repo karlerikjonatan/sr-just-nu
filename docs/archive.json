@@ -48724,6 +48724,10 @@
     {
       "id": "ca6fb78d69cbdc6abb2e04b3be2a59d67febbb5ced42a6f1b8dac37a84be458f",
       "text": "Just nu: Stopp i Mälartågen"
+    },
+    {
+      "id": "fbe1c4e9ab2a211eaa536c3d21dba47e182978b224648040797672b7c68dd769",
+      "text": "Just nu: Ukrainsk attack i Ryssland"
     }
   ],
   "captures": [
@@ -121806,6 +121810,12 @@
       "headlineId": "ca6fb78d69cbdc6abb2e04b3be2a59d67febbb5ced42a6f1b8dac37a84be458f",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-malartagen",
       "capturedAt": "2026-12-09T17:37:30.709Z"
+    },
+    {
+      "filename": "1796838757093_0.webp",
+      "headlineId": "fbe1c4e9ab2a211eaa536c3d21dba47e182978b224648040797672b7c68dd769",
+      "articleUrl": "https://www.sverigesradio.se/artikel/atta-doda-i-ukrainsk-attack-mot-ryska-staden-taganrog",
+      "capturedAt": "2026-12-09T17:52:37.093Z"
     }
   ]
 }
