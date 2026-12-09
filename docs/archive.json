@@ -48692,6 +48692,10 @@
     {
       "id": "153a46f0f4f3574bd6efbb5ce1c762e46d14fb64e285dd3fa01b3ae03e7dab9b",
       "text": "Just nu: Christian Eriksen avslutar karriären"
+    },
+    {
+      "id": "89775d2451f157762802202c23125e1fd906800a59719351213ffdc4d0a6280d",
+      "text": "Just nu: Siw Malmkvist blir riddare"
     }
   ],
   "captures": [
@@ -121726,6 +121730,12 @@
       "headlineId": "153a46f0f4f3574bd6efbb5ce1c762e46d14fb64e285dd3fa01b3ae03e7dab9b",
       "articleUrl": "https://www.sverigesradio.se/artikel/christian-eriksen-avslutar-karriaren",
       "capturedAt": "2026-12-09T12:32:43.424Z"
+    },
+    {
+      "filename": "1796820453922_0.webp",
+      "headlineId": "89775d2451f157762802202c23125e1fd906800a59719351213ffdc4d0a6280d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/siw-malmkvist-blir-riddare-belonas-av-kungen",
+      "capturedAt": "2026-12-09T12:47:33.922Z"
     }
   ]
 }
