@@ -48728,6 +48728,10 @@
     {
       "id": "fbe1c4e9ab2a211eaa536c3d21dba47e182978b224648040797672b7c68dd769",
       "text": "Just nu: Ukrainsk attack i Ryssland"
+    },
+    {
+      "id": "c51056de1052b014dfcd54bcc9f3f9b2e6005b21a97ead1abd26ca6fda5fa57b",
+      "text": "Just nu: Landslagsstjärnan lämnar New York"
     }
   ],
   "captures": [
@@ -121816,6 +121820,12 @@
       "headlineId": "fbe1c4e9ab2a211eaa536c3d21dba47e182978b224648040797672b7c68dd769",
       "articleUrl": "https://www.sverigesradio.se/artikel/atta-doda-i-ukrainsk-attack-mot-ryska-staden-taganrog",
       "capturedAt": "2026-12-09T17:52:37.093Z"
+    },
+    {
+      "filename": "1796842952581_0.webp",
+      "headlineId": "c51056de1052b014dfcd54bcc9f3f9b2e6005b21a97ead1abd26ca6fda5fa57b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/emil-forsberg-lamnar-new-york-allsvenskan-nasta",
+      "capturedAt": "2026-12-09T19:02:32.581Z"
     }
   ]
 }
