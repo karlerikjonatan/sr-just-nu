@@ -48660,6 +48660,10 @@
     {
       "id": "a8b2418dd95055c3ba3f64a53b29f6275576c5cdf7a1f1d1cf571bd1a1bbd4a1",
       "text": "Just nu: Då kommer David Druid tillbaka"
+    },
+    {
+      "id": "4cd68202c469dc0293999796b6b90327db33a38fbde7b40b346fcfa08b2d4abb",
+      "text": "Just nu: Nytt sjukdomsfall i EM-truppen"
     }
   ],
   "captures": [
@@ -121646,6 +121650,12 @@
       "headlineId": "a8b2418dd95055c3ba3f64a53b29f6275576c5cdf7a1f1d1cf571bd1a1bbd4a1",
       "articleUrl": "https://www.sverigesradio.se/artikel/da-kommer-david-druid-tillbaka-till-morgonpasset",
       "capturedAt": "2026-12-09T09:12:38.235Z"
+    },
+    {
+      "filename": "1796808450727_0.webp",
+      "headlineId": "4cd68202c469dc0293999796b6b90327db33a38fbde7b40b346fcfa08b2d4abb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/handbollslandslaget-mathilda-lundstrom-har-insjuknat",
+      "capturedAt": "2026-12-09T09:27:30.727Z"
     }
   ]
 }
