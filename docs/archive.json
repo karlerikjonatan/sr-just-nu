@@ -48652,6 +48652,10 @@
     {
       "id": "68fccca8a54b8c57725d37e34d6c8b01630b8735c5b08f6cff284039314d3bf0",
       "text": "Just nu: Försvunnen 84-åring hittad vid liv"
+    },
+    {
+      "id": "144f9d38b8d2e49a3fed06c373faef681aea0b49ca307b4b587403a538c00aa5",
+      "text": "Just nu: David Druid kommer tillbaka"
     }
   ],
   "captures": [
@@ -121626,6 +121630,12 @@
       "headlineId": "68fccca8a54b8c57725d37e34d6c8b01630b8735c5b08f6cff284039314d3bf0",
       "articleUrl": "https://www.sverigesradio.se/artikel/aldre-man-forsvunnen-i-boras-polis-soker",
       "capturedAt": "2026-12-09T08:57:30.477Z"
+    },
+    {
+      "filename": "1796806955476_0.webp",
+      "headlineId": "144f9d38b8d2e49a3fed06c373faef681aea0b49ca307b4b587403a538c00aa5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/da-kommer-david-druid-tillbaka-till-morgonpasset",
+      "capturedAt": "2026-12-09T09:02:35.476Z"
     }
   ]
 }
