@@ -48712,6 +48712,10 @@
     {
       "id": "e310626828141096a60068aa724fc2892e775fc0eab9679d5016dbf10e4901a6",
       "text": "Just nu: Två till sjukhus efter krock vid påfart"
+    },
+    {
+      "id": "dbc4f7c6bc94b449623c7769c421130ca1e12529214ff177178625974039de4a",
+      "text": "Just nu: Runt 20 arbetare sjuka på SSAB"
     }
   ],
   "captures": [
@@ -121776,6 +121780,12 @@
       "headlineId": "e310626828141096a60068aa724fc2892e775fc0eab9679d5016dbf10e4901a6",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-till-sjukhus-kollision-vid-pafarten-till-e16-fran-valbo-kopcentrum",
       "capturedAt": "2026-12-09T16:27:32.900Z"
+    },
+    {
+      "filename": "1796834284454_0.webp",
+      "headlineId": "dbc4f7c6bc94b449623c7769c421130ca1e12529214ff177178625974039de4a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ssab-om-nya-stoppet-sakerheten-ar-viktigast",
+      "capturedAt": "2026-12-09T16:38:04.454Z"
     }
   ]
 }
