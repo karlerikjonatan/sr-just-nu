@@ -48628,6 +48628,10 @@
     {
       "id": "d46cddf3f01c98ff59583236f1b1079c1c5bfe1f361e4d2a5205f6b12716666f",
       "text": "Just nu: Attack mot skyskrapa"
+    },
+    {
+      "id": "343b260d8109aa89454e3d5b9db0f8bad56888f9c0d4365c75bcaf6c0dec7c96",
+      "text": "Just nu: Hackerattack mot matjätte i Australien"
     }
   ],
   "captures": [
@@ -121566,6 +121570,12 @@
       "headlineId": "d46cddf3f01c98ff59583236f1b1079c1c5bfe1f361e4d2a5205f6b12716666f",
       "articleUrl": "https://www.sverigesradio.se/artikel/skyskrapa-traffad-i-riyad",
       "capturedAt": "2026-12-09T05:17:37.342Z"
+    },
+    {
+      "filename": "1796794951292_0.webp",
+      "headlineId": "343b260d8109aa89454e3d5b9db0f8bad56888f9c0d4365c75bcaf6c0dec7c96",
+      "articleUrl": "https://www.sverigesradio.se/artikel/woolworths-fem-miljoner-kunders-personuppgifter-lackta",
+      "capturedAt": "2026-12-09T05:42:31.292Z"
     }
   ]
 }
