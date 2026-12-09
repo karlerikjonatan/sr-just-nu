@@ -48744,6 +48744,10 @@
     {
       "id": "b21d20b55f652433e4c828b6ce230bc6293f4c398b103bafa3b38be7167ee07e",
       "text": "Just nu: Förrymd tiger jagas med elefanter"
+    },
+    {
+      "id": "0c61ef96e822d488bc381eeb83e3a279711f0a1663bef970adb97345cf6abf52",
+      "text": "Just nu: Lastbil i diket på riksväg 28"
     }
   ],
   "captures": [
@@ -121856,6 +121860,12 @@
       "headlineId": "b21d20b55f652433e4c828b6ce230bc6293f4c398b103bafa3b38be7167ee07e",
       "articleUrl": "https://www.sverigesradio.se/artikel/tiger-rymde-fran-ariganar-anna-zoological-park-i-indien",
       "capturedAt": "2026-12-09T20:02:36.041Z"
+    },
+    {
+      "filename": "1796853446086_0.webp",
+      "headlineId": "0c61ef96e822d488bc381eeb83e3a279711f0a1663bef970adb97345cf6abf52",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-i-diket-slap-blockerar-riksvag-28",
+      "capturedAt": "2026-12-09T21:57:26.086Z"
     }
   ]
 }
