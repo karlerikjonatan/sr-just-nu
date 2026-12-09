@@ -48640,6 +48640,10 @@
     {
       "id": "89d56a51f626a49e7435a55a6c7ceb5a308b28d3e14ad813d75404745ff7596a",
       "text": "Just nu: Järvaveckan ställs in"
+    },
+    {
+      "id": "d05392876584227bf5a35c646fb38e1c60471a8149f553b8d95126916756e193",
+      "text": "Just nu: Spotify varslar"
     }
   ],
   "captures": [
@@ -121596,6 +121600,12 @@
       "headlineId": "89d56a51f626a49e7435a55a6c7ceb5a308b28d3e14ad813d75404745ff7596a",
       "articleUrl": "https://www.sverigesradio.se/artikel/jarvaveckan-stalls-in-nasta-ar",
       "capturedAt": "2026-12-09T06:42:29.932Z"
+    },
+    {
+      "filename": "1796801251665_0.webp",
+      "headlineId": "d05392876584227bf5a35c646fb38e1c60471a8149f553b8d95126916756e193",
+      "articleUrl": "https://www.sverigesradio.se/artikel/spotify-sager-upp-fem-procent-av-personalen",
+      "capturedAt": "2026-12-09T07:27:31.665Z"
     }
   ]
 }
