@@ -48612,6 +48612,10 @@
     {
       "id": "f9a364897c64ebd0d638f920fbeb9f29a93d54d3b173ae88bd9e0036c1b2d07f",
       "text": "Just nu: Attacker mot Pakistan, hävdar Afghanisan"
+    },
+    {
+      "id": "06fc5b4ee0298f4fa19e9d2968311603c282bd83815b37186b8d8c63012d2bc0",
+      "text": "Just nu: 13 skadade i attack mot skyskrapa"
     }
   ],
   "captures": [
@@ -121526,6 +121530,12 @@
       "headlineId": "f9a364897c64ebd0d638f920fbeb9f29a93d54d3b173ae88bd9e0036c1b2d07f",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-afghanistan-attackerar-pakistan",
       "capturedAt": "2026-12-09T01:17:28.235Z"
+    },
+    {
+      "filename": "1796782047380_0.webp",
+      "headlineId": "06fc5b4ee0298f4fa19e9d2968311603c282bd83815b37186b8d8c63012d2bc0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skyskrapa-traffad-i-riyad",
+      "capturedAt": "2026-12-09T02:07:27.380Z"
     }
   ]
 }
