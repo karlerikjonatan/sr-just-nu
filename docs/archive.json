@@ -48732,6 +48732,10 @@
     {
       "id": "c51056de1052b014dfcd54bcc9f3f9b2e6005b21a97ead1abd26ca6fda5fa57b",
       "text": "Just nu: Landslagsstjärnan lämnar New York"
+    },
+    {
+      "id": "64e89f3a4b5e57c072a2086d9c3d0ece0cc53d1c540d79ab13c09d30ded6480e",
+      "text": "Just nu: USA höjer styrräntan"
     }
   ],
   "captures": [
@@ -121826,6 +121830,12 @@
       "headlineId": "c51056de1052b014dfcd54bcc9f3f9b2e6005b21a97ead1abd26ca6fda5fa57b",
       "articleUrl": "https://www.sverigesradio.se/artikel/emil-forsberg-lamnar-new-york-allsvenskan-nasta",
       "capturedAt": "2026-12-09T19:02:32.581Z"
+    },
+    {
+      "filename": "1796843248957_0.webp",
+      "headlineId": "64e89f3a4b5e57c072a2086d9c3d0ece0cc53d1c540d79ab13c09d30ded6480e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/federal-reserve-hojer-styrrantan-till-4-4-25-procent",
+      "capturedAt": "2026-12-09T19:07:28.957Z"
     }
   ]
 }
