@@ -48608,6 +48608,10 @@
     {
       "id": "0e4870d1b27dffb3ff65d9e850c826b0a8a112f7544911adc507badee4ebd6eb",
       "text": "Just nu: Attacker mot Pakistan, enligt uppgifter"
+    },
+    {
+      "id": "f9a364897c64ebd0d638f920fbeb9f29a93d54d3b173ae88bd9e0036c1b2d07f",
+      "text": "Just nu: Attacker mot Pakistan, hävdar Afghanisan"
     }
   ],
   "captures": [
@@ -121516,6 +121520,12 @@
       "headlineId": "0e4870d1b27dffb3ff65d9e850c826b0a8a112f7544911adc507badee4ebd6eb",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-afghanistan-attackerar-pakistan",
       "capturedAt": "2026-12-09T00:47:25.075Z"
+    },
+    {
+      "filename": "1796779048235_0.webp",
+      "headlineId": "f9a364897c64ebd0d638f920fbeb9f29a93d54d3b173ae88bd9e0036c1b2d07f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-afghanistan-attackerar-pakistan",
+      "capturedAt": "2026-12-09T01:17:28.235Z"
     }
   ]
 }
