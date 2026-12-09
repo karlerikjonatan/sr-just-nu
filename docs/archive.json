@@ -48736,6 +48736,10 @@
     {
       "id": "64e89f3a4b5e57c072a2086d9c3d0ece0cc53d1c540d79ab13c09d30ded6480e",
       "text": "Just nu: USA höjer styrräntan"
+    },
+    {
+      "id": "e213c9d1fe42bef9c96ab49fa4fc22efd924834592e4856786514b8a63192544",
+      "text": "Just nu: Stort metallföremål på E20"
     }
   ],
   "captures": [
@@ -121836,6 +121840,12 @@
       "headlineId": "64e89f3a4b5e57c072a2086d9c3d0ece0cc53d1c540d79ab13c09d30ded6480e",
       "articleUrl": "https://www.sverigesradio.se/artikel/federal-reserve-hojer-styrrantan-till-4-4-25-procent",
       "capturedAt": "2026-12-09T19:07:28.957Z"
+    },
+    {
+      "filename": "1796845951875_0.webp",
+      "headlineId": "e213c9d1fe42bef9c96ab49fa4fc22efd924834592e4856786514b8a63192544",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stort-foremal-pa-e20-vid-lerum",
+      "capturedAt": "2026-12-09T19:52:31.875Z"
     }
   ]
 }
