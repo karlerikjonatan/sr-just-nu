@@ -48740,6 +48740,10 @@
     {
       "id": "e213c9d1fe42bef9c96ab49fa4fc22efd924834592e4856786514b8a63192544",
       "text": "Just nu: Stort metallföremål på E20"
+    },
+    {
+      "id": "b21d20b55f652433e4c828b6ce230bc6293f4c398b103bafa3b38be7167ee07e",
+      "text": "Just nu: Förrymd tiger jagas med elefanter"
     }
   ],
   "captures": [
@@ -121846,6 +121850,12 @@
       "headlineId": "e213c9d1fe42bef9c96ab49fa4fc22efd924834592e4856786514b8a63192544",
       "articleUrl": "https://www.sverigesradio.se/artikel/stort-foremal-pa-e20-vid-lerum",
       "capturedAt": "2026-12-09T19:52:31.875Z"
+    },
+    {
+      "filename": "1796846556041_0.webp",
+      "headlineId": "b21d20b55f652433e4c828b6ce230bc6293f4c398b103bafa3b38be7167ee07e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tiger-rymde-fran-ariganar-anna-zoological-park-i-indien",
+      "capturedAt": "2026-12-09T20:02:36.041Z"
     }
   ]
 }
