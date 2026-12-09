@@ -48648,6 +48648,10 @@
     {
       "id": "9c4c6723bcd4ea9d75134acefeffe379215b67e4579e6b24d5fb5408284579f7",
       "text": "Just nu: Stänger efter mystiska sjukdomsfall"
+    },
+    {
+      "id": "68fccca8a54b8c57725d37e34d6c8b01630b8735c5b08f6cff284039314d3bf0",
+      "text": "Just nu: Försvunnen 84-åring hittad vid liv"
     }
   ],
   "captures": [
@@ -121616,6 +121620,12 @@
       "headlineId": "9c4c6723bcd4ea9d75134acefeffe379215b67e4579e6b24d5fb5408284579f7",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-ssab-stanger-hela-byggarbetsplatsen",
       "capturedAt": "2026-12-09T08:47:31.073Z"
+    },
+    {
+      "filename": "1796806650477_0.webp",
+      "headlineId": "68fccca8a54b8c57725d37e34d6c8b01630b8735c5b08f6cff284039314d3bf0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/aldre-man-forsvunnen-i-boras-polis-soker",
+      "capturedAt": "2026-12-09T08:57:30.477Z"
     }
   ]
 }
