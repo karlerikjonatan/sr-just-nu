@@ -48616,6 +48616,10 @@
     {
       "id": "06fc5b4ee0298f4fa19e9d2968311603c282bd83815b37186b8d8c63012d2bc0",
       "text": "Just nu: 13 skadade i attack mot skyskrapa"
+    },
+    {
+      "id": "c9e09389e19dd8b6f032164484813791d8e17664459ebef818fe916853b4ca0a",
+      "text": "Just nu: E6 avstängd norrut efter olycka"
     }
   ],
   "captures": [
@@ -121536,6 +121540,12 @@
       "headlineId": "06fc5b4ee0298f4fa19e9d2968311603c282bd83815b37186b8d8c63012d2bc0",
       "articleUrl": "https://www.sverigesradio.se/artikel/skyskrapa-traffad-i-riyad",
       "capturedAt": "2026-12-09T02:07:27.380Z"
+    },
+    {
+      "filename": "1796785952043_0.webp",
+      "headlineId": "c9e09389e19dd8b6f032164484813791d8e17664459ebef818fe916853b4ca0a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-norrut-efter-olycka",
+      "capturedAt": "2026-12-09T03:12:32.043Z"
     }
   ]
 }
