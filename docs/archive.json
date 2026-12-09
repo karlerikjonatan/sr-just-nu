@@ -48704,6 +48704,10 @@
     {
       "id": "ba3824c8a0242fc1aba17d213c3448fe9befadb3f1d94d280cf94bfb679c3253",
       "text": "Just nu: Torbjörn Säfve är död"
+    },
+    {
+      "id": "d806a30d7b7ee96c1e2561d5c650296ee0e0cf2aa07f3e5d66747540a2bbee51",
+      "text": "Just nu: Riksdagen röstar ja till regeringens budget"
     }
   ],
   "captures": [
@@ -121756,6 +121760,12 @@
       "headlineId": "ba3824c8a0242fc1aba17d213c3448fe9befadb3f1d94d280cf94bfb679c3253",
       "articleUrl": "https://www.sverigesradio.se/artikel/forfattaren-och-dramatikern-torbjorn-safve-ar-dod",
       "capturedAt": "2026-12-09T14:22:36.895Z"
+    },
+    {
+      "filename": "1796829448355_0.webp",
+      "headlineId": "d806a30d7b7ee96c1e2561d5c650296ee0e0cf2aa07f3e5d66747540a2bbee51",
+      "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
+      "capturedAt": "2026-12-09T15:17:28.355Z"
     }
   ]
 }
