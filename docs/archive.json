@@ -48748,6 +48748,10 @@
     {
       "id": "0c61ef96e822d488bc381eeb83e3a279711f0a1663bef970adb97345cf6abf52",
       "text": "Just nu: Lastbil i diket på riksväg 28"
+    },
+    {
+      "id": "db2c243afdb6ae1313457860cdb67d998bc841ede36aedb01c3b8dbf060d909f",
+      "text": "Just nu: Riksväg 30 avstängd efter olycka"
     }
   ],
   "captures": [
@@ -121866,6 +121870,12 @@
       "headlineId": "0c61ef96e822d488bc381eeb83e3a279711f0a1663bef970adb97345cf6abf52",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-i-diket-slap-blockerar-riksvag-28",
       "capturedAt": "2026-12-09T21:57:26.086Z"
+    },
+    {
+      "filename": "1796854050730_0.webp",
+      "headlineId": "db2c243afdb6ae1313457860cdb67d998bc841ede36aedb01c3b8dbf060d909f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/riksvag-30-avstangd-efter-olycka-med-flera-bilar",
+      "capturedAt": "2026-12-09T22:07:30.730Z"
     }
   ]
 }
