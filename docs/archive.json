@@ -48752,6 +48752,10 @@
     {
       "id": "db2c243afdb6ae1313457860cdb67d998bc841ede36aedb01c3b8dbf060d909f",
       "text": "Just nu: Riksväg 30 avstängd efter olycka"
+    },
+    {
+      "id": "509037e246a8a5b89fcd5e03b4018e1deef48223f71d1f22c77718be62f06bfa",
+      "text": "Just nu: Glashalt i Jönköping"
     }
   ],
   "captures": [
@@ -121876,6 +121880,12 @@
       "headlineId": "db2c243afdb6ae1313457860cdb67d998bc841ede36aedb01c3b8dbf060d909f",
       "articleUrl": "https://www.sverigesradio.se/artikel/riksvag-30-avstangd-efter-olycka-med-flera-bilar",
       "capturedAt": "2026-12-09T22:07:30.730Z"
+    },
+    {
+      "filename": "1796857066757_0.webp",
+      "headlineId": "509037e246a8a5b89fcd5e03b4018e1deef48223f71d1f22c77718be62f06bfa",
+      "articleUrl": "https://www.sverigesradio.se/artikel/glashalt-i-jonkoping-lastbil-och-personbil-i-krock",
+      "capturedAt": "2026-12-09T22:57:46.757Z"
     }
   ]
 }
