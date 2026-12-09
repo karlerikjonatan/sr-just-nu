@@ -48676,6 +48676,10 @@
     {
       "id": "aafb13f6ac409db0eea136eb175330fecee8cd0e9d45414c6d0dec1053d98b4d",
       "text": "Just nu: Vilma Anderssons ord om planen"
+    },
+    {
+      "id": "441c192ead7ed713085b63718fc1d64672571850d1eb32ed70aed1778ad8be22",
+      "text": "Just nu: Zara Larsson på Obamas lista"
     }
   ],
   "captures": [
@@ -121686,6 +121690,12 @@
       "headlineId": "05a5014db29c5306a0285354313adf22fe07cb3a857fc37aa42e1338e46876c7",
       "articleUrl": "https://www.sverigesradio.se/artikel/zara-larsson-med-pa-barack-obamas-latlista-for-2026",
       "capturedAt": "2026-12-09T10:12:28.910Z"
+    },
+    {
+      "filename": "1796812354151_0.webp",
+      "headlineId": "441c192ead7ed713085b63718fc1d64672571850d1eb32ed70aed1778ad8be22",
+      "articleUrl": "https://www.sverigesradio.se/artikel/zara-larsson-med-pa-barack-obamas-latlista-for-2026",
+      "capturedAt": "2026-12-09T10:32:34.151Z"
     }
   ]
 }
