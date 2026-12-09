@@ -48636,6 +48636,10 @@
     {
       "id": "0a430fb4238958b9df7535a41cdabbcd9b67857ddca68dadcab70101ffbf8f86",
       "text": "Just nu: Polisen söker försvunnen äldre man"
+    },
+    {
+      "id": "89d56a51f626a49e7435a55a6c7ceb5a308b28d3e14ad813d75404745ff7596a",
+      "text": "Just nu: Järvaveckan ställs in"
     }
   ],
   "captures": [
@@ -121586,6 +121590,12 @@
       "headlineId": "0a430fb4238958b9df7535a41cdabbcd9b67857ddca68dadcab70101ffbf8f86",
       "articleUrl": "https://www.sverigesradio.se/artikel/aldre-man-forsvunnen-i-boras-polis-soker",
       "capturedAt": "2026-12-09T06:22:38.239Z"
+    },
+    {
+      "filename": "1796798549932_0.webp",
+      "headlineId": "89d56a51f626a49e7435a55a6c7ceb5a308b28d3e14ad813d75404745ff7596a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/jarvaveckan-stalls-in-nasta-ar",
+      "capturedAt": "2026-12-09T06:42:29.932Z"
     }
   ]
 }
