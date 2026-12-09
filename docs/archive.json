@@ -48680,6 +48680,10 @@
     {
       "id": "441c192ead7ed713085b63718fc1d64672571850d1eb32ed70aed1778ad8be22",
       "text": "Just nu: Zara Larsson på Obamas lista"
+    },
+    {
+      "id": "4f313d921045d2f9037742e85ccc837ee4545bfe6cd99580685a86deb3a909db",
+      "text": "Just nu: Tyska godisjätten stämmer Cloetta"
     }
   ],
   "captures": [
@@ -121696,6 +121700,12 @@
       "headlineId": "441c192ead7ed713085b63718fc1d64672571850d1eb32ed70aed1778ad8be22",
       "articleUrl": "https://www.sverigesradio.se/artikel/zara-larsson-med-pa-barack-obamas-latlista-for-2026",
       "capturedAt": "2026-12-09T10:32:34.151Z"
+    },
+    {
+      "filename": "1796815352230_0.webp",
+      "headlineId": "4f313d921045d2f9037742e85ccc837ee4545bfe6cd99580685a86deb3a909db",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skumtomtebraket-fortsatter-godisjattarna-stammer-varandra",
+      "capturedAt": "2026-12-09T11:22:32.230Z"
     }
   ]
 }
