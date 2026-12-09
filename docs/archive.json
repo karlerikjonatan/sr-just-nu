@@ -48708,6 +48708,10 @@
     {
       "id": "d806a30d7b7ee96c1e2561d5c650296ee0e0cf2aa07f3e5d66747540a2bbee51",
       "text": "Just nu: Riksdagen röstar ja till regeringens budget"
+    },
+    {
+      "id": "e310626828141096a60068aa724fc2892e775fc0eab9679d5016dbf10e4901a6",
+      "text": "Just nu: Två till sjukhus efter krock vid påfart"
     }
   ],
   "captures": [
@@ -121766,6 +121770,12 @@
       "headlineId": "d806a30d7b7ee96c1e2561d5c650296ee0e0cf2aa07f3e5d66747540a2bbee51",
       "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
       "capturedAt": "2026-12-09T15:17:28.355Z"
+    },
+    {
+      "filename": "1796833652900_0.webp",
+      "headlineId": "e310626828141096a60068aa724fc2892e775fc0eab9679d5016dbf10e4901a6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-till-sjukhus-kollision-vid-pafarten-till-e16-fran-valbo-kopcentrum",
+      "capturedAt": "2026-12-09T16:27:32.900Z"
     }
   ]
 }
