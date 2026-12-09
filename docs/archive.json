@@ -48684,6 +48684,10 @@
     {
       "id": "4f313d921045d2f9037742e85ccc837ee4545bfe6cd99580685a86deb3a909db",
       "text": "Just nu: Tyska godisjätten stämmer Cloetta"
+    },
+    {
+      "id": "2397f6d08ad6edbd1dadea6e2752e9c50709529232f47cda9f4557d3f48956a5",
+      "text": "Just nu: Cloetta stäms efter skumtomtebråket"
     }
   ],
   "captures": [
@@ -121706,6 +121710,12 @@
       "headlineId": "4f313d921045d2f9037742e85ccc837ee4545bfe6cd99580685a86deb3a909db",
       "articleUrl": "https://www.sverigesradio.se/artikel/skumtomtebraket-fortsatter-godisjattarna-stammer-varandra",
       "capturedAt": "2026-12-09T11:22:32.230Z"
+    },
+    {
+      "filename": "1796815650842_0.webp",
+      "headlineId": "2397f6d08ad6edbd1dadea6e2752e9c50709529232f47cda9f4557d3f48956a5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skumtomtebraket-fortsatter-godisjattarna-stammer-varandra",
+      "capturedAt": "2026-12-09T11:27:30.842Z"
     }
   ]
 }
