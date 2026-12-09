@@ -48620,6 +48620,10 @@
     {
       "id": "c9e09389e19dd8b6f032164484813791d8e17664459ebef818fe916853b4ca0a",
       "text": "Just nu: E6 avstängd norrut efter olycka"
+    },
+    {
+      "id": "2e364b2e467105e37692fb5053f22f26105ac0d19491db43b9ed9e243729d735",
+      "text": "Just nu: Brand i Ljungby – en till sjukhus"
     }
   ],
   "captures": [
@@ -121546,6 +121550,12 @@
       "headlineId": "c9e09389e19dd8b6f032164484813791d8e17664459ebef818fe916853b4ca0a",
       "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-norrut-efter-olycka",
       "capturedAt": "2026-12-09T03:12:32.043Z"
+    },
+    {
+      "filename": "1796792552000_0.webp",
+      "headlineId": "2e364b2e467105e37692fb5053f22f26105ac0d19491db43b9ed9e243729d735",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lagenhet-totalforstord-i-brand-en-person-till-sjukhus",
+      "capturedAt": "2026-12-09T05:02:32.000Z"
     }
   ]
 }
