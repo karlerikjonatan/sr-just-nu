@@ -48644,6 +48644,10 @@
     {
       "id": "d05392876584227bf5a35c646fb38e1c60471a8149f553b8d95126916756e193",
       "text": "Just nu: Spotify varslar"
+    },
+    {
+      "id": "9c4c6723bcd4ea9d75134acefeffe379215b67e4579e6b24d5fb5408284579f7",
+      "text": "Just nu: Stänger efter mystiska sjukdomsfall"
     }
   ],
   "captures": [
@@ -121606,6 +121610,12 @@
       "headlineId": "d05392876584227bf5a35c646fb38e1c60471a8149f553b8d95126916756e193",
       "articleUrl": "https://www.sverigesradio.se/artikel/spotify-sager-upp-fem-procent-av-personalen",
       "capturedAt": "2026-12-09T07:27:31.665Z"
+    },
+    {
+      "filename": "1796806051073_0.webp",
+      "headlineId": "9c4c6723bcd4ea9d75134acefeffe379215b67e4579e6b24d5fb5408284579f7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-ssab-stanger-hela-byggarbetsplatsen",
+      "capturedAt": "2026-12-09T08:47:31.073Z"
     }
   ]
 }
