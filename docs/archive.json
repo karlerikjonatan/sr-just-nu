@@ -48716,6 +48716,10 @@
     {
       "id": "dbc4f7c6bc94b449623c7769c421130ca1e12529214ff177178625974039de4a",
       "text": "Just nu: Runt 20 arbetare sjuka på SSAB"
+    },
+    {
+      "id": "8d1df9067477622fc474c7e056f662e9a4c46ef1d950ec16c774a2e9144be512",
+      "text": "Just nu: Andrew Tate åtalas"
     }
   ],
   "captures": [
@@ -121786,6 +121790,12 @@
       "headlineId": "dbc4f7c6bc94b449623c7769c421130ca1e12529214ff177178625974039de4a",
       "articleUrl": "https://www.sverigesradio.se/artikel/ssab-om-nya-stoppet-sakerheten-ar-viktigast",
       "capturedAt": "2026-12-09T16:38:04.454Z"
+    },
+    {
+      "filename": "1796834854327_0.webp",
+      "headlineId": "8d1df9067477622fc474c7e056f662e9a4c46ef1d950ec16c774a2e9144be512",
+      "articleUrl": "https://www.sverigesradio.se/artikel/andrew-tate-atalas-misstankt-for-att-ha-utnyttjat-15-aring",
+      "capturedAt": "2026-12-09T16:47:34.327Z"
     }
   ]
 }
