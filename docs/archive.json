@@ -48816,6 +48816,10 @@
     {
       "id": "ee78182fa8ecf8d1d0d1528f066c343e3af73149effd753d6a9304e79002652b",
       "text": "Just nu: Färjor ställs in – oväder på flera håll"
+    },
+    {
+      "id": "8009ce22e51f77f3abdde182158607ab5bb854f602b35e2dc4e39d9a4743e448",
+      "text": "Just nu: Bil kraschade i stolpe – E4 Timrå stängd"
     }
   ],
   "captures": [
@@ -122036,6 +122040,12 @@
       "headlineId": "ee78182fa8ecf8d1d0d1528f066c343e3af73149effd753d6a9304e79002652b",
       "articleUrl": "https://www.sverigesradio.se/artikel/destination-gotland-staller-in-farjeavgangar",
       "capturedAt": "2026-12-10T11:37:36.167Z"
+    },
+    {
+      "filename": "1796907461235_0.webp",
+      "headlineId": "8009ce22e51f77f3abdde182158607ab5bb854f602b35e2dc4e39d9a4743e448",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e4-timra-avstangd-efter-bil-kort-pa-lyktstolpe",
+      "capturedAt": "2026-12-10T12:57:41.235Z"
     }
   ]
 }
