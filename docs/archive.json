@@ -48876,6 +48876,10 @@
     {
       "id": "48ad7a994ae0c98af672989e16404a547b97cdd95d35377758982ddd253ef8f3",
       "text": "Just nu: Artisten Don McLean är död"
+    },
+    {
+      "id": "ec2e2aa82e6e6e815b5de293a6d57c564961350789893be6405d8ecbc632a8ad",
+      "text": "Just nu: Lägenhetsbrand i Tuve"
     }
   ],
   "captures": [
@@ -122186,6 +122190,12 @@
       "headlineId": "48ad7a994ae0c98af672989e16404a547b97cdd95d35377758982ddd253ef8f3",
       "articleUrl": "https://www.sverigesradio.se/artikel/singer-songwritern-don-mclean-ar-dod",
       "capturedAt": "2026-12-10T21:52:28.717Z"
+    },
+    {
+      "filename": "1796944652354_0.webp",
+      "headlineId": "ec2e2aa82e6e6e815b5de293a6d57c564961350789893be6405d8ecbc632a8ad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lagenhetsbrand-i-tuve-fastighet-utrymd",
+      "capturedAt": "2026-12-10T23:17:32.354Z"
     }
   ]
 }
