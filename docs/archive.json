@@ -48760,6 +48760,10 @@
     {
       "id": "524e3f2d2a979fbd576a4be755a3a1aa7a36fe2ea8a3d1f5d8fa06e35ebe6347",
       "text": "Just nu: Jensen Huangs nya lön klar"
+    },
+    {
+      "id": "a90bb47c2c5f1ac48487d6108d82f7fb234a2939fb5484eec0d91c0461856c11",
+      "text": "Just nu: Jensen Huangs nya lön: En dollar"
     }
   ],
   "captures": [
@@ -121896,6 +121900,12 @@
       "headlineId": "524e3f2d2a979fbd576a4be755a3a1aa7a36fe2ea8a3d1f5d8fa06e35ebe6347",
       "articleUrl": "https://www.sverigesradio.se/artikel/jensen-huangs-nya-lon-en-dollar",
       "capturedAt": "2026-12-10T00:07:28.912Z"
+    },
+    {
+      "filename": "1796863963609_0.webp",
+      "headlineId": "a90bb47c2c5f1ac48487d6108d82f7fb234a2939fb5484eec0d91c0461856c11",
+      "articleUrl": "https://www.sverigesradio.se/artikel/jensen-huangs-nya-lon-en-dollar",
+      "capturedAt": "2026-12-10T00:52:43.609Z"
     }
   ]
 }
