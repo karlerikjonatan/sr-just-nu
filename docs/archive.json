@@ -48764,6 +48764,10 @@
     {
       "id": "a90bb47c2c5f1ac48487d6108d82f7fb234a2939fb5484eec0d91c0461856c11",
       "text": "Just nu: Jensen Huangs nya lön: En dollar"
+    },
+    {
+      "id": "c40869a2fb3d90f958ea6ea934f486167d9388b02133a92b6a5897f8ce2dedd5",
+      "text": "Just nu: Livshotande skadad efter trafikolycka"
     }
   ],
   "captures": [
@@ -121906,6 +121910,12 @@
       "headlineId": "a90bb47c2c5f1ac48487d6108d82f7fb234a2939fb5484eec0d91c0461856c11",
       "articleUrl": "https://www.sverigesradio.se/artikel/jensen-huangs-nya-lon-en-dollar",
       "capturedAt": "2026-12-10T00:52:43.609Z"
+    },
+    {
+      "filename": "1796873250518_0.webp",
+      "headlineId": "c40869a2fb3d90f958ea6ea934f486167d9388b02133a92b6a5897f8ce2dedd5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/livshotande-skadad-efter-trafikolycka",
+      "capturedAt": "2026-12-10T03:27:30.518Z"
     }
   ]
 }
