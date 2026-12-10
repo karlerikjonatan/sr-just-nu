@@ -48808,6 +48808,10 @@
     {
       "id": "7d6fa06a58e0e1bdbccc254450a70b5b5494b4482b35386332a29edee8f90268",
       "text": "Just nu: Kaos på E4 – olyckor på flera håll"
+    },
+    {
+      "id": "14923cfbd290eddd52b610de74a74ab246c6c60d03a41ad251294a364e4b8739",
+      "text": "Just nu: Buss och bil i krock i Grythyttan"
     }
   ],
   "captures": [
@@ -122016,6 +122020,12 @@
       "headlineId": "7d6fa06a58e0e1bdbccc254450a70b5b5494b4482b35386332a29edee8f90268",
       "articleUrl": "https://www.sverigesradio.se/artikel/kaos-pa-e4an-efter-dubbla-olyckor-mycket-halt",
       "capturedAt": "2026-12-10T09:02:37.779Z"
+    },
+    {
+      "filename": "1796894852137_0.webp",
+      "headlineId": "14923cfbd290eddd52b610de74a74ab246c6c60d03a41ad251294a364e4b8739",
+      "articleUrl": "https://www.sverigesradio.se/artikel/buss-och-personbil-krockat-soder-om-grythyttan",
+      "capturedAt": "2026-12-10T09:27:32.137Z"
     }
   ]
 }
