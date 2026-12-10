@@ -48848,6 +48848,10 @@
     {
       "id": "895e9870023cc8c6975b8ea69ecee55f2c31347e9be69ab3ade10da1ef62d87f",
       "text": "Just nu: Här är menyn"
+    },
+    {
+      "id": "5e4b5d0313e5fce98927a6e997841f91aa762432ef7d01a63632b6b362807ba3",
+      "text": "Just nu: Bilbrand stänger E45"
     }
   ],
   "captures": [
@@ -122116,6 +122120,12 @@
       "headlineId": "895e9870023cc8c6975b8ea69ecee55f2c31347e9be69ab3ade10da1ef62d87f",
       "articleUrl": "https://www.sverigesradio.se/artikel/hallandsk-krabba-och-sydsvensk-vaktel-pa-nobelmenyn",
       "capturedAt": "2026-12-10T18:37:33.395Z"
+    },
+    {
+      "filename": "1796929047073_0.webp",
+      "headlineId": "5e4b5d0313e5fce98927a6e997841f91aa762432ef7d01a63632b6b362807ba3",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bilbrand-stanger-e45",
+      "capturedAt": "2026-12-10T18:57:27.073Z"
     }
   ]
 }
