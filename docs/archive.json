@@ -48756,6 +48756,10 @@
     {
       "id": "509037e246a8a5b89fcd5e03b4018e1deef48223f71d1f22c77718be62f06bfa",
       "text": "Just nu: Glashalt i Jönköping"
+    },
+    {
+      "id": "524e3f2d2a979fbd576a4be755a3a1aa7a36fe2ea8a3d1f5d8fa06e35ebe6347",
+      "text": "Just nu: Jensen Huangs nya lön klar"
     }
   ],
   "captures": [
@@ -121886,6 +121890,12 @@
       "headlineId": "509037e246a8a5b89fcd5e03b4018e1deef48223f71d1f22c77718be62f06bfa",
       "articleUrl": "https://www.sverigesradio.se/artikel/glashalt-i-jonkoping-lastbil-och-personbil-i-krock",
       "capturedAt": "2026-12-09T22:57:46.757Z"
+    },
+    {
+      "filename": "1796861248912_0.webp",
+      "headlineId": "524e3f2d2a979fbd576a4be755a3a1aa7a36fe2ea8a3d1f5d8fa06e35ebe6347",
+      "articleUrl": "https://www.sverigesradio.se/artikel/jensen-huangs-nya-lon-en-dollar",
+      "capturedAt": "2026-12-10T00:07:28.912Z"
     }
   ]
 }
