@@ -48780,6 +48780,10 @@
     {
       "id": "a84f9bd419b43c37db0b6dd72d5842abfcd8eb23c2cc8fc26caccfe4e3460d25",
       "text": "Just nu: Livshotande skador efter trafikolycka"
+    },
+    {
+      "id": "e0cdaa0466a1f0d9967850f0f51bd5f3a7d3ac44ff53fde1f83a0e1628478392",
+      "text": "Just nu: Tjuvar ångrade sig – sexstaty tillbaka"
     }
   ],
   "captures": [
@@ -121946,6 +121950,12 @@
       "headlineId": "ad2397399e94eb87a3745dd8a65998529c596235395d00b46a54eb2b7059a878",
       "articleUrl": "https://www.sverigesradio.se/artikel/nu-kommer-snon-gul-varning-fran-smhi--2",
       "capturedAt": "2026-12-10T05:27:33.703Z"
+    },
+    {
+      "filename": "1796884663133_0.webp",
+      "headlineId": "e0cdaa0466a1f0d9967850f0f51bd5f3a7d3ac44ff53fde1f83a0e1628478392",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stulen-sexstaty-tillbaka-pa-loppisen-i-malmo",
+      "capturedAt": "2026-12-10T06:37:43.133Z"
     }
   ]
 }
