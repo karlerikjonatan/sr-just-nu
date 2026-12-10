@@ -48844,6 +48844,10 @@
     {
       "id": "90be819453e4fe26596141bceef7bf618a747433ff8fd9135fb28cfc17859aca",
       "text": "Just nu: ”Hon följer klädkoden till punkt och pricka”"
+    },
+    {
+      "id": "895e9870023cc8c6975b8ea69ecee55f2c31347e9be69ab3ade10da1ef62d87f",
+      "text": "Just nu: Här är menyn"
     }
   ],
   "captures": [
@@ -122106,6 +122110,12 @@
       "headlineId": "90be819453e4fe26596141bceef7bf618a747433ff8fd9135fb28cfc17859aca",
       "articleUrl": "https://www.sverigesradio.se/artikel/anne-carsons-frack-infor-nobelmiddagen-foljer-kladkoden",
       "capturedAt": "2026-12-10T18:07:29.109Z"
+    },
+    {
+      "filename": "1796927853395_0.webp",
+      "headlineId": "895e9870023cc8c6975b8ea69ecee55f2c31347e9be69ab3ade10da1ef62d87f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hallandsk-krabba-och-sydsvensk-vaktel-pa-nobelmenyn",
+      "capturedAt": "2026-12-10T18:37:33.395Z"
     }
   ]
 }
