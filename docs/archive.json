@@ -48768,6 +48768,10 @@
     {
       "id": "c40869a2fb3d90f958ea6ea934f486167d9388b02133a92b6a5897f8ce2dedd5",
       "text": "Just nu: Livshotande skadad efter trafikolycka"
+    },
+    {
+      "id": "fdb917b92447a2aadb9153cb7c3bccf4751535320eb4ed1fe6ca296ccbbae08b",
+      "text": "Just nu: Druid inte i studion"
     }
   ],
   "captures": [
@@ -121916,6 +121920,12 @@
       "headlineId": "c40869a2fb3d90f958ea6ea934f486167d9388b02133a92b6a5897f8ce2dedd5",
       "articleUrl": "https://www.sverigesradio.se/artikel/livshotande-skadad-efter-trafikolycka",
       "capturedAt": "2026-12-10T03:27:30.518Z"
+    },
+    {
+      "filename": "1796879253074_0.webp",
+      "headlineId": "fdb917b92447a2aadb9153cb7c3bccf4751535320eb4ed1fe6ca296ccbbae08b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/david-druid-inte-tillbaka-i-morgonpasset",
+      "capturedAt": "2026-12-10T05:07:33.074Z"
     }
   ]
 }
