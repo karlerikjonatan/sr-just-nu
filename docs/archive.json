@@ -48784,6 +48784,10 @@
     {
       "id": "e0cdaa0466a1f0d9967850f0f51bd5f3a7d3ac44ff53fde1f83a0e1628478392",
       "text": "Just nu: Tjuvar ångrade sig – sexstaty tillbaka"
+    },
+    {
+      "id": "be6bbc36ea20d527c8fe63f67c7f803602fe81122fa0b2109d0cb367dd1285d2",
+      "text": "Just nu: Kanariefåglar räddade ur bil i lågor"
     }
   ],
   "captures": [
@@ -121956,6 +121960,12 @@
       "headlineId": "e0cdaa0466a1f0d9967850f0f51bd5f3a7d3ac44ff53fde1f83a0e1628478392",
       "articleUrl": "https://www.sverigesradio.se/artikel/stulen-sexstaty-tillbaka-pa-loppisen-i-malmo",
       "capturedAt": "2026-12-10T06:37:43.133Z"
+    },
+    {
+      "filename": "1796888847452_0.webp",
+      "headlineId": "be6bbc36ea20d527c8fe63f67c7f803602fe81122fa0b2109d0cb367dd1285d2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kanariefaglar-raddade-efter-trafikolycka-i-malmo",
+      "capturedAt": "2026-12-10T07:47:27.452Z"
     }
   ]
 }
