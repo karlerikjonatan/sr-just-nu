@@ -48772,6 +48772,14 @@
     {
       "id": "fdb917b92447a2aadb9153cb7c3bccf4751535320eb4ed1fe6ca296ccbbae08b",
       "text": "Just nu: Druid inte i studion"
+    },
+    {
+      "id": "ad2397399e94eb87a3745dd8a65998529c596235395d00b46a54eb2b7059a878",
+      "text": "Just nu: Snön kommer – gul vädervarning"
+    },
+    {
+      "id": "a84f9bd419b43c37db0b6dd72d5842abfcd8eb23c2cc8fc26caccfe4e3460d25",
+      "text": "Just nu: Livshotande skador efter trafikolycka"
     }
   ],
   "captures": [
@@ -121926,6 +121934,18 @@
       "headlineId": "fdb917b92447a2aadb9153cb7c3bccf4751535320eb4ed1fe6ca296ccbbae08b",
       "articleUrl": "https://www.sverigesradio.se/artikel/david-druid-inte-tillbaka-i-morgonpasset",
       "capturedAt": "2026-12-10T05:07:33.074Z"
+    },
+    {
+      "filename": "1796880453703_0.webp",
+      "headlineId": "a84f9bd419b43c37db0b6dd72d5842abfcd8eb23c2cc8fc26caccfe4e3460d25",
+      "articleUrl": "https://www.sverigesradio.se/artikel/livshotande-skadad-efter-trafikolycka",
+      "capturedAt": "2026-12-10T05:27:33.703Z"
+    },
+    {
+      "filename": "1796880453703_1.webp",
+      "headlineId": "ad2397399e94eb87a3745dd8a65998529c596235395d00b46a54eb2b7059a878",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nu-kommer-snon-gul-varning-fran-smhi--2",
+      "capturedAt": "2026-12-10T05:27:33.703Z"
     }
   ]
 }
