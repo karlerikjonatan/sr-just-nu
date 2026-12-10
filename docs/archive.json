@@ -48868,6 +48868,10 @@
     {
       "id": "0e5d70c6b8d685daffb2f8cf22c4737eaa0ef9087a2f80080255944db3660a4d",
       "text": "Just nu: Han tar över Israel efter Netanyahu"
+    },
+    {
+      "id": "516e403c3687aca373b40219fc0698ce953bbaece76b1cb3c59499ceec4a3905",
+      "text": "Just nu: Stor brand i norsk arena"
     }
   ],
   "captures": [
@@ -122166,6 +122170,12 @@
       "headlineId": "0e5d70c6b8d685daffb2f8cf22c4737eaa0ef9087a2f80080255944db3660a4d",
       "articleUrl": null,
       "capturedAt": "2026-12-10T20:27:32.099Z"
+    },
+    {
+      "filename": "1796937148090_0.webp",
+      "headlineId": "516e403c3687aca373b40219fc0698ce953bbaece76b1cb3c59499ceec4a3905",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stor-brand-i-norsk-handbollsarena-ar-en-chock",
+      "capturedAt": "2026-12-10T21:12:28.090Z"
     }
   ]
 }
