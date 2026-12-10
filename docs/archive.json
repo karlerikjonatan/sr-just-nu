@@ -48804,6 +48804,10 @@
     {
       "id": "855f187cc7c6b5b8a8c900340e82a194aee52fb56f6c541c4bdd209f13ad22df",
       "text": "Just nu: Rekordstor haj spåras"
+    },
+    {
+      "id": "7d6fa06a58e0e1bdbccc254450a70b5b5494b4482b35386332a29edee8f90268",
+      "text": "Just nu: Kaos på E4 – olyckor på flera håll"
     }
   ],
   "captures": [
@@ -122006,6 +122010,12 @@
       "headlineId": "855f187cc7c6b5b8a8c900340e82a194aee52fb56f6c541c4bdd209f13ad22df",
       "articleUrl": "https://www.sverigesradio.se/artikel/markning-av-rekordhaj-i-atlanten",
       "capturedAt": "2026-12-10T08:52:33.730Z"
+    },
+    {
+      "filename": "1796893357779_0.webp",
+      "headlineId": "7d6fa06a58e0e1bdbccc254450a70b5b5494b4482b35386332a29edee8f90268",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kaos-pa-e4an-efter-dubbla-olyckor-mycket-halt",
+      "capturedAt": "2026-12-10T09:02:37.779Z"
     }
   ]
 }
