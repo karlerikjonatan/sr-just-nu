@@ -48832,6 +48832,10 @@
     {
       "id": "31a9709ae660ad456e8e33852f5021db3b3b6dee14f9edbc46d1b2cc9a5ac149",
       "text": "Just nu: David Druid sjukskriven på ”obestämd tid”"
+    },
+    {
+      "id": "f848fe860c9c780d76ddda7329e51a6c76f7b27a9ae9bbe78efdd4c41b9251cd",
+      "text": "Just nu: Varnar för trippelsmocka till jul"
     }
   ],
   "captures": [
@@ -122076,6 +122080,12 @@
       "headlineId": "31a9709ae660ad456e8e33852f5021db3b3b6dee14f9edbc46d1b2cc9a5ac149",
       "articleUrl": "https://www.sverigesradio.se/artikel/david-druid-sjukskriven-pa-obestamd-tid",
       "capturedAt": "2026-12-10T14:52:32.654Z"
+    },
+    {
+      "filename": "1796916173511_0.webp",
+      "headlineId": "f848fe860c9c780d76ddda7329e51a6c76f7b27a9ae9bbe78efdd4c41b9251cd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/influensa-covid-och-vinterkraksjuka-samtidigt-i-jul",
+      "capturedAt": "2026-12-10T15:22:53.511Z"
     }
   ]
 }
