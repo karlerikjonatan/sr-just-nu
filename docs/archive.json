@@ -48828,6 +48828,10 @@
     {
       "id": "8ebecd0086eefb014504f4bb96aeaef1022037fe6dfd7c1184c80e3bf1dcbab6",
       "text": "Just nu: Druid sjukskriven på obestämd tid"
+    },
+    {
+      "id": "31a9709ae660ad456e8e33852f5021db3b3b6dee14f9edbc46d1b2cc9a5ac149",
+      "text": "Just nu: David Druid sjukskriven på ”obestämd tid”"
     }
   ],
   "captures": [
@@ -122066,6 +122070,12 @@
       "headlineId": "8ebecd0086eefb014504f4bb96aeaef1022037fe6dfd7c1184c80e3bf1dcbab6",
       "articleUrl": "https://www.sverigesradio.se/artikel/david-druid-sjukskriven-pa-obestamd-tid",
       "capturedAt": "2026-12-10T14:42:37.567Z"
+    },
+    {
+      "filename": "1796914352654_0.webp",
+      "headlineId": "31a9709ae660ad456e8e33852f5021db3b3b6dee14f9edbc46d1b2cc9a5ac149",
+      "articleUrl": "https://www.sverigesradio.se/artikel/david-druid-sjukskriven-pa-obestamd-tid",
+      "capturedAt": "2026-12-10T14:52:32.654Z"
     }
   ]
 }
