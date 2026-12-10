@@ -48788,6 +48788,10 @@
     {
       "id": "be6bbc36ea20d527c8fe63f67c7f803602fe81122fa0b2109d0cb367dd1285d2",
       "text": "Just nu: Kanariefåglar räddade ur bil i lågor"
+    },
+    {
+      "id": "c8fcef5f07acd4ac907e2ef2cd8e5e236e63bebb0ccbc1ec16d17b112f0abe81",
+      "text": "Just nu: Kanariefåglar räddade ur brinnande bil"
     }
   ],
   "captures": [
@@ -121966,6 +121970,12 @@
       "headlineId": "be6bbc36ea20d527c8fe63f67c7f803602fe81122fa0b2109d0cb367dd1285d2",
       "articleUrl": "https://www.sverigesradio.se/artikel/kanariefaglar-raddade-efter-trafikolycka-i-malmo",
       "capturedAt": "2026-12-10T07:47:27.452Z"
+    },
+    {
+      "filename": "1796890052632_0.webp",
+      "headlineId": "c8fcef5f07acd4ac907e2ef2cd8e5e236e63bebb0ccbc1ec16d17b112f0abe81",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kanariefaglar-raddade-efter-trafikolycka-i-malmo",
+      "capturedAt": "2026-12-10T08:07:32.632Z"
     }
   ]
 }
