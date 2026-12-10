@@ -48836,6 +48836,10 @@
     {
       "id": "f848fe860c9c780d76ddda7329e51a6c76f7b27a9ae9bbe78efdd4c41b9251cd",
       "text": "Just nu: Varnar för trippelsmocka till jul"
+    },
+    {
+      "id": "f90f38bb24b820a1113560b0ccbad7dceb76ce7d5ea54168c590c6003942c014",
+      "text": "Just nu: Carson äntrar scenen i cowboyboots"
     }
   ],
   "captures": [
@@ -122086,6 +122090,12 @@
       "headlineId": "f848fe860c9c780d76ddda7329e51a6c76f7b27a9ae9bbe78efdd4c41b9251cd",
       "articleUrl": "https://www.sverigesradio.se/artikel/influensa-covid-och-vinterkraksjuka-samtidigt-i-jul",
       "capturedAt": "2026-12-10T15:22:53.511Z"
+    },
+    {
+      "filename": "1796918551121_0.webp",
+      "headlineId": "f90f38bb24b820a1113560b0ccbad7dceb76ce7d5ea54168c590c6003942c014",
+      "articleUrl": "https://www.sverigesradio.se/artikel/anne-carsons-frack-infor-nobelmiddagen-foljer-kladkoden",
+      "capturedAt": "2026-12-10T16:02:31.121Z"
     }
   ]
 }
