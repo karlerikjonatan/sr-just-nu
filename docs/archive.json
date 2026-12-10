@@ -48800,6 +48800,10 @@
     {
       "id": "1cf5076c4db284080fbce1e0725ce74be2705d86eef3675720415e068b517634",
       "text": "Just nu: 100 fåglar räddade ur brinnande bil"
+    },
+    {
+      "id": "855f187cc7c6b5b8a8c900340e82a194aee52fb56f6c541c4bdd209f13ad22df",
+      "text": "Just nu: Rekordstor haj spåras"
     }
   ],
   "captures": [
@@ -121996,6 +122000,12 @@
       "headlineId": "4d6c4017c2ef72d20db23d57b0bd7315cdb5c51c3d1799087b9c666c28160a49",
       "articleUrl": "https://www.sverigesradio.se/artikel/manga-krockar-i-snoigt-stockholm",
       "capturedAt": "2026-12-10T08:42:31.206Z"
+    },
+    {
+      "filename": "1796892753730_0.webp",
+      "headlineId": "855f187cc7c6b5b8a8c900340e82a194aee52fb56f6c541c4bdd209f13ad22df",
+      "articleUrl": "https://www.sverigesradio.se/artikel/markning-av-rekordhaj-i-atlanten",
+      "capturedAt": "2026-12-10T08:52:33.730Z"
     }
   ]
 }
