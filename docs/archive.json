@@ -48852,6 +48852,10 @@
     {
       "id": "5e4b5d0313e5fce98927a6e997841f91aa762432ef7d01a63632b6b362807ba3",
       "text": "Just nu: Bilbrand stänger E45"
+    },
+    {
+      "id": "1d9ea9e3a84ee74afd21a52af9a29d52573a5924884ddfcba78ffb2c6dec12b8",
+      "text": "Just nu: E45 öppen igen efter brand – men långa köer"
     }
   ],
   "captures": [
@@ -122126,6 +122130,12 @@
       "headlineId": "5e4b5d0313e5fce98927a6e997841f91aa762432ef7d01a63632b6b362807ba3",
       "articleUrl": "https://www.sverigesradio.se/artikel/bilbrand-stanger-e45",
       "capturedAt": "2026-12-10T18:57:27.073Z"
+    },
+    {
+      "filename": "1796929959387_0.webp",
+      "headlineId": "1d9ea9e3a84ee74afd21a52af9a29d52573a5924884ddfcba78ffb2c6dec12b8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bilbrand-stanger-e45",
+      "capturedAt": "2026-12-10T19:12:39.387Z"
     }
   ]
 }
