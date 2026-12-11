@@ -48960,6 +48960,10 @@
     {
       "id": "fd1e40561f172e9b96babcfe619473cfd3b33568eefff81dd8a7bad365565480",
       "text": "Just nu: Det låg bakom kräkkaoset i Jönköping"
+    },
+    {
+      "id": "571f71e9d9212c209be30ab06ea1c32554f95a7d2931ab44d206bc8a2e53fd3b",
+      "text": "Just nu: Krock med lastbil – köer på E20"
     }
   ],
   "captures": [
@@ -122396,6 +122400,12 @@
       "headlineId": "fc443c079434c57eaaa1d9eacfd8dd69d0e00a184d5b95b9cda79f78b4a88d62",
       "articleUrl": "https://www.sverigesradio.se/artikel/pojke-gick-igenom-isen-ford-till-sjukhus",
       "capturedAt": "2026-12-11T11:32:38.217Z"
+    },
+    {
+      "filename": "1796990852920_0.webp",
+      "headlineId": "571f71e9d9212c209be30ab06ea1c32554f95a7d2931ab44d206bc8a2e53fd3b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/koer-pa-e20-i-orebro-efter-krock-med-lastbil",
+      "capturedAt": "2026-12-11T12:07:32.920Z"
     }
   ]
 }
