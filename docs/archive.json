@@ -48916,6 +48916,10 @@
     {
       "id": "dd77914957d5cdf67877f3bcee2ac43b39c4f1cdfef16cb6c2b2a8393dc3141d",
       "text": "Just nu: Renoverade källaren – hittade skelett"
+    },
+    {
+      "id": "b83e6409a47cb43c89197e6735b377cae607dc358911b2119b650945d57336b2",
+      "text": "Just nu: Spårvagn har spårat ur i Stockholm"
     }
   ],
   "captures": [
@@ -122286,6 +122290,12 @@
       "headlineId": "dd77914957d5cdf67877f3bcee2ac43b39c4f1cdfef16cb6c2b2a8393dc3141d",
       "articleUrl": "https://www.sverigesradio.se/artikel/renoverade-kallaren-i-kungsholmen-hittade-skelett",
       "capturedAt": "2026-12-11T06:02:39.472Z"
+    },
+    {
+      "filename": "1796970151856_0.webp",
+      "headlineId": "b83e6409a47cb43c89197e6735b377cae607dc358911b2119b650945d57336b2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ursparning-stoppar-hela-linje-7",
+      "capturedAt": "2026-12-11T06:22:31.856Z"
     }
   ]
 }
