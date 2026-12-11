@@ -48908,6 +48908,10 @@
     {
       "id": "8a74b795618e4d1543b504368fc8fea8b3bfbe8b24859e23cbdfb1a1de2f3d7b",
       "text": "Just nu: Lastbilskrock på E4 utanför Umeå"
+    },
+    {
+      "id": "9878216cf62593de68a4ebef0ec285ffba4a64fb7afe33b64ff53208426d59d1",
+      "text": "Just nu: Lastbilsdäck orsakade olycka på E4"
     }
   ],
   "captures": [
@@ -122266,6 +122270,12 @@
       "headlineId": "5fa5ef2d616ff0bea3e919d8f8305a342b76cd7b28a9a5ad97758d703d7e9fcd",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-allvarligt-skadad-i-misstankt-grovt-brott-i-uddevalla",
       "capturedAt": "2026-12-11T04:47:31.294Z"
+    },
+    {
+      "filename": "1796965647216_0.webp",
+      "headlineId": "9878216cf62593de68a4ebef0ec285ffba4a64fb7afe33b64ff53208426d59d1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsdack-orsakade-olycka-pa-e4",
+      "capturedAt": "2026-12-11T05:07:27.216Z"
     }
   ]
 }
