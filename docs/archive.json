@@ -49016,6 +49016,10 @@
     {
       "id": "5cb8f9d415bd1121c7462ff4eff0478e5a27fd51e466938b20decf850745fe43",
       "text": "Just nu: Svensk seger i sprintstafetten"
+    },
+    {
+      "id": "30fed6eab689df4d304ef706d1b19605b0093873994eaba6632c0c9407a52381",
+      "text": "Just nu: Sverige får möta USA"
     }
   ],
   "captures": [
@@ -122536,6 +122540,12 @@
       "headlineId": "5cb8f9d415bd1121c7462ff4eff0478e5a27fd51e466938b20decf850745fe43",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-seger-i-sprintstafetten-svahn-starkast-i-davos",
       "capturedAt": "2026-12-11T17:27:35.713Z"
+    },
+    {
+      "filename": "1797010952899_0.webp",
+      "headlineId": "30fed6eab689df4d304ef706d1b19605b0093873994eaba6632c0c9407a52381",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-far-mota-usa-i-fotbolls-vm",
+      "capturedAt": "2026-12-11T17:42:32.899Z"
     }
   ]
 }
