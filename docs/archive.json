@@ -48952,6 +48952,14 @@
     {
       "id": "9ec9ff50194945b9e6bda0dbe3b804f1dbda45ed9ca263aaa8ba77671e4959dd",
       "text": "Just nu: Busch (KD) kritisk efter intrånget"
+    },
+    {
+      "id": "fc443c079434c57eaaa1d9eacfd8dd69d0e00a184d5b95b9cda79f78b4a88d62",
+      "text": "Just nu: Pojke gick igenom isen i Haninge"
+    },
+    {
+      "id": "fd1e40561f172e9b96babcfe619473cfd3b33568eefff81dd8a7bad365565480",
+      "text": "Just nu: Det låg bakom kräkkaoset i Jönköping"
     }
   ],
   "captures": [
@@ -122376,6 +122384,18 @@
       "headlineId": "9ec9ff50194945b9e6bda0dbe3b804f1dbda45ed9ca263aaa8ba77671e4959dd",
       "articleUrl": "https://www.sverigesradio.se/artikel/regeringsbildningen-efter-valet-2026",
       "capturedAt": "2026-12-11T10:52:27.829Z"
+    },
+    {
+      "filename": "1796988758217_0.webp",
+      "headlineId": "fd1e40561f172e9b96babcfe619473cfd3b33568eefff81dd8a7bad365565480",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bekraftat-det-lag-bakom-krakkaoset-efter-julbordet",
+      "capturedAt": "2026-12-11T11:32:38.217Z"
+    },
+    {
+      "filename": "1796988758217_1.webp",
+      "headlineId": "fc443c079434c57eaaa1d9eacfd8dd69d0e00a184d5b95b9cda79f78b4a88d62",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pojke-gick-igenom-isen-ford-till-sjukhus",
+      "capturedAt": "2026-12-11T11:32:38.217Z"
     }
   ]
 }
