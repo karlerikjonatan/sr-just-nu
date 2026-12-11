@@ -48912,6 +48912,10 @@
     {
       "id": "9878216cf62593de68a4ebef0ec285ffba4a64fb7afe33b64ff53208426d59d1",
       "text": "Just nu: Lastbilsdäck orsakade olycka på E4"
+    },
+    {
+      "id": "dd77914957d5cdf67877f3bcee2ac43b39c4f1cdfef16cb6c2b2a8393dc3141d",
+      "text": "Just nu: Renoverade källaren – hittade skelett"
     }
   ],
   "captures": [
@@ -122276,6 +122280,12 @@
       "headlineId": "9878216cf62593de68a4ebef0ec285ffba4a64fb7afe33b64ff53208426d59d1",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsdack-orsakade-olycka-pa-e4",
       "capturedAt": "2026-12-11T05:07:27.216Z"
+    },
+    {
+      "filename": "1796968959472_0.webp",
+      "headlineId": "dd77914957d5cdf67877f3bcee2ac43b39c4f1cdfef16cb6c2b2a8393dc3141d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/renoverade-kallaren-i-kungsholmen-hittade-skelett",
+      "capturedAt": "2026-12-11T06:02:39.472Z"
     }
   ]
 }
