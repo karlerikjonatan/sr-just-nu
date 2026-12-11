@@ -49012,6 +49012,10 @@
     {
       "id": "7e76ff24e2cc6081ec07900de9aaa7ccf6fc73cfa767cb9c34d2053a60d8ddef",
       "text": "Just nu: Trump: Putin med på nyårsvapenvila"
+    },
+    {
+      "id": "5cb8f9d415bd1121c7462ff4eff0478e5a27fd51e466938b20decf850745fe43",
+      "text": "Just nu: Svensk seger i sprintstafetten"
     }
   ],
   "captures": [
@@ -122526,6 +122530,12 @@
       "headlineId": "7e76ff24e2cc6081ec07900de9aaa7ccf6fc73cfa767cb9c34d2053a60d8ddef",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-havdar-att-putin-gatt-med-pa-vapenvila-over-nyar",
       "capturedAt": "2026-12-11T17:17:32.483Z"
+    },
+    {
+      "filename": "1797010055713_0.webp",
+      "headlineId": "5cb8f9d415bd1121c7462ff4eff0478e5a27fd51e466938b20decf850745fe43",
+      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-seger-i-sprintstafetten-svahn-starkast-i-davos",
+      "capturedAt": "2026-12-11T17:27:35.713Z"
     }
   ]
 }
