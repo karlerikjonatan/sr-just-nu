@@ -48892,6 +48892,10 @@
     {
       "id": "d72fe15816c9ae8c070400d1873271c0748f9fa7d191f7dcec254d110dc139f1",
       "text": "Just nu: E4 avstängt efter lastbilskrock"
+    },
+    {
+      "id": "c98a676e647c04b514b88d1459f3a0daeda202f22120e0bd1c5440ef58ff026c",
+      "text": "Just nu: E4 avstängd efter lastbilskrock"
     }
   ],
   "captures": [
@@ -122226,6 +122230,12 @@
       "headlineId": "d72fe15816c9ae8c070400d1873271c0748f9fa7d191f7dcec254d110dc139f1",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilskrock-pa-e4-helt-avstangt-vid-taftebole",
       "capturedAt": "2026-12-11T03:37:27.506Z"
+    },
+    {
+      "filename": "1796961156346_0.webp",
+      "headlineId": "c98a676e647c04b514b88d1459f3a0daeda202f22120e0bd1c5440ef58ff026c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilskrock-pa-e4-helt-avstangt-vid-taftebole",
+      "capturedAt": "2026-12-11T03:52:36.346Z"
     }
   ]
 }
