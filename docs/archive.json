@@ -49040,6 +49040,10 @@
     {
       "id": "5d116eb6fbec6abe5ead281a19a4c54b8b90afabecc57ebb8dfe1324c16b3ca6",
       "text": "Just nu: En till sjukhus efter krock på E4"
+    },
+    {
+      "id": "5ebf9792edaacfb59860e4260a79afb246b09ca8eeac52c3d1bb3473397c2d0b",
+      "text": "Just nu: Världens äldsta person död – blev 117 år"
     }
   ],
   "captures": [
@@ -122596,6 +122600,12 @@
       "headlineId": "5d116eb6fbec6abe5ead281a19a4c54b8b90afabecc57ebb8dfe1324c16b3ca6",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-till-sjukhus-efter-krock-pa-e4-norr-om-gavle",
       "capturedAt": "2026-12-11T21:17:32.805Z"
+    },
+    {
+      "filename": "1797025667164_0.webp",
+      "headlineId": "5ebf9792edaacfb59860e4260a79afb246b09ca8eeac52c3d1bb3473397c2d0b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/varldens-aldsta-manniska-ethel-caterham-dod-blev-117-ar",
+      "capturedAt": "2026-12-11T21:47:47.164Z"
     }
   ]
 }
