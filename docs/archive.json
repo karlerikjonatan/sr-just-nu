@@ -49008,6 +49008,10 @@
     {
       "id": "a70e5da3559d689bffdcb48c228ca82abcd26ed41454e8109f35d6143edd4f9c",
       "text": "Just nu: Husbrand i Töcksfors"
+    },
+    {
+      "id": "7e76ff24e2cc6081ec07900de9aaa7ccf6fc73cfa767cb9c34d2053a60d8ddef",
+      "text": "Just nu: Trump: Putin med på nyårsvapenvila"
     }
   ],
   "captures": [
@@ -122516,6 +122520,12 @@
       "headlineId": "a70e5da3559d689bffdcb48c228ca82abcd26ed41454e8109f35d6143edd4f9c",
       "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-tocksfors",
       "capturedAt": "2026-12-11T17:12:27.562Z"
+    },
+    {
+      "filename": "1797009452483_0.webp",
+      "headlineId": "7e76ff24e2cc6081ec07900de9aaa7ccf6fc73cfa767cb9c34d2053a60d8ddef",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-havdar-att-putin-gatt-med-pa-vapenvila-over-nyar",
+      "capturedAt": "2026-12-11T17:17:32.483Z"
     }
   ]
 }
