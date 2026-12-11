@@ -48972,6 +48972,10 @@
     {
       "id": "c9ab7c1f56f9969d253fa89115c53ae83d3269df533856b0f4bba4ee045bee02",
       "text": "Just nu: Svensk succé i världscupen"
+    },
+    {
+      "id": "7bc5da4c53057becf14db3362cde19c920ce021de4b96fed7bf17239f995eb1c",
+      "text": "Just nu: Sture Bergwall är död"
     }
   ],
   "captures": [
@@ -122426,6 +122430,12 @@
       "headlineId": "c9ab7c1f56f9969d253fa89115c53ae83d3269df533856b0f4bba4ee045bee02",
       "articleUrl": "https://www.sverigesradio.se/artikel/sebastian-samuelsson-vinner-i-varldscupen-i-skidskytte",
       "capturedAt": "2026-12-11T14:22:49.115Z"
+    },
+    {
+      "filename": "1797000447033_0.webp",
+      "headlineId": "7bc5da4c53057becf14db3362cde19c920ce021de4b96fed7bf17239f995eb1c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sture-bergwall-dod",
+      "capturedAt": "2026-12-11T14:47:27.033Z"
     }
   ]
 }
