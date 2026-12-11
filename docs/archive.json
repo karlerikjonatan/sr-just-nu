@@ -49032,6 +49032,10 @@
     {
       "id": "cf8dbbaa20d9d08783d9bb0b8de4163939930273d579809c5a08dd1f19e6b5a4",
       "text": "Just nu: Skjutning vid moské i USA"
+    },
+    {
+      "id": "4e3eb3c4715403423571d04ae8ef9fc83ab78af22f401703eef6c82aaae6e550",
+      "text": "Just nu: Skjutning vid muslimskt center i USA"
     }
   ],
   "captures": [
@@ -122576,6 +122580,12 @@
       "headlineId": "cf8dbbaa20d9d08783d9bb0b8de4163939930273d579809c5a08dd1f19e6b5a4",
       "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-vid-moske-i-usa",
       "capturedAt": "2026-12-11T20:12:29.752Z"
+    },
+    {
+      "filename": "1797022055519_0.webp",
+      "headlineId": "4e3eb3c4715403423571d04ae8ef9fc83ab78af22f401703eef6c82aaae6e550",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-vid-moske-i-usa",
+      "capturedAt": "2026-12-11T20:47:35.519Z"
     }
   ]
 }
