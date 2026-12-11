@@ -49004,6 +49004,10 @@
     {
       "id": "7893ebd4df7ddd2c0d1fed250c29351a8e4e65c78277486ffe9dab13e81c6b28",
       "text": "Just nu: En till sjukhus efter bilbrand i Nässjö"
+    },
+    {
+      "id": "a70e5da3559d689bffdcb48c228ca82abcd26ed41454e8109f35d6143edd4f9c",
+      "text": "Just nu: Husbrand i Töcksfors"
     }
   ],
   "captures": [
@@ -122506,6 +122510,12 @@
       "headlineId": "7893ebd4df7ddd2c0d1fed250c29351a8e4e65c78277486ffe9dab13e81c6b28",
       "articleUrl": "https://www.sverigesradio.se/artikel/bilbrand-norr-om-anneberg-tva-personer-brannskadade",
       "capturedAt": "2026-12-11T16:37:31.275Z"
+    },
+    {
+      "filename": "1797009147562_0.webp",
+      "headlineId": "a70e5da3559d689bffdcb48c228ca82abcd26ed41454e8109f35d6143edd4f9c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-tocksfors",
+      "capturedAt": "2026-12-11T17:12:27.562Z"
     }
   ]
 }
