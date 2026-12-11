@@ -48884,6 +48884,10 @@
     {
       "id": "1793573a263525ed36f8077db9fd1d65b938743cde4cce6a702719aab4da23d6",
       "text": "Just nu: Stor polisinsats – en allvarligt skadad"
+    },
+    {
+      "id": "86a5890a66df219b3e42e6400c16c1259eded84bd45105d9504a017871516a5f",
+      "text": "Just nu: Misstänkt mordförsök i Uddevalla – man gripen"
     }
   ],
   "captures": [
@@ -122206,6 +122210,12 @@
       "headlineId": "1793573a263525ed36f8077db9fd1d65b938743cde4cce6a702719aab4da23d6",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-allvarligt-skadad-i-misstankt-grovt-brott-i-uddevalla",
       "capturedAt": "2026-12-11T00:02:30.981Z"
+    },
+    {
+      "filename": "1796951854359_0.webp",
+      "headlineId": "86a5890a66df219b3e42e6400c16c1259eded84bd45105d9504a017871516a5f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-allvarligt-skadad-i-misstankt-grovt-brott-i-uddevalla",
+      "capturedAt": "2026-12-11T01:17:34.359Z"
     }
   ]
 }
