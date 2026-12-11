@@ -49020,6 +49020,10 @@
     {
       "id": "30fed6eab689df4d304ef706d1b19605b0093873994eaba6632c0c9407a52381",
       "text": "Just nu: Sverige får möta USA"
+    },
+    {
+      "id": "94567a5a3e8efca8c75ec18ea7b20cb94e41e3df7b335889e76f1c2af0f8d642",
+      "text": "Just nu: Tuff VM-grupp för Sverige"
     }
   ],
   "captures": [
@@ -122546,6 +122550,12 @@
       "headlineId": "30fed6eab689df4d304ef706d1b19605b0093873994eaba6632c0c9407a52381",
       "articleUrl": "https://www.sverigesradio.se/artikel/sverige-far-mota-usa-i-fotbolls-vm",
       "capturedAt": "2026-12-11T17:42:32.899Z"
+    },
+    {
+      "filename": "1797013048833_0.webp",
+      "headlineId": "94567a5a3e8efca8c75ec18ea7b20cb94e41e3df7b335889e76f1c2af0f8d642",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-far-mota-usa-i-fotbolls-vm",
+      "capturedAt": "2026-12-11T18:17:28.833Z"
     }
   ]
 }
