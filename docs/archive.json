@@ -49000,6 +49000,10 @@
     {
       "id": "e57b13ac1e232009248ef41592929f2c0fa6ed1e375dba4eb07daa618b1574e6",
       "text": "Just nu: SVT slutar direktsända Guldbaggen"
+    },
+    {
+      "id": "7893ebd4df7ddd2c0d1fed250c29351a8e4e65c78277486ffe9dab13e81c6b28",
+      "text": "Just nu: En till sjukhus efter bilbrand i Nässjö"
     }
   ],
   "captures": [
@@ -122496,6 +122500,12 @@
       "headlineId": "e57b13ac1e232009248ef41592929f2c0fa6ed1e375dba4eb07daa618b1574e6",
       "articleUrl": "https://www.sverigesradio.se/artikel/svt-slutar-direktsanda-guldbaggegalan-2027-blir-sista",
       "capturedAt": "2026-12-11T16:12:28.149Z"
+    },
+    {
+      "filename": "1797007051275_0.webp",
+      "headlineId": "7893ebd4df7ddd2c0d1fed250c29351a8e4e65c78277486ffe9dab13e81c6b28",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bilbrand-norr-om-anneberg-tva-personer-brannskadade",
+      "capturedAt": "2026-12-11T16:37:31.275Z"
     }
   ]
 }
