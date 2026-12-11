@@ -48880,6 +48880,10 @@
     {
       "id": "ec2e2aa82e6e6e815b5de293a6d57c564961350789893be6405d8ecbc632a8ad",
       "text": "Just nu: Lägenhetsbrand i Tuve"
+    },
+    {
+      "id": "1793573a263525ed36f8077db9fd1d65b938743cde4cce6a702719aab4da23d6",
+      "text": "Just nu: Stor polisinsats – en allvarligt skadad"
     }
   ],
   "captures": [
@@ -122196,6 +122200,12 @@
       "headlineId": "ec2e2aa82e6e6e815b5de293a6d57c564961350789893be6405d8ecbc632a8ad",
       "articleUrl": "https://www.sverigesradio.se/artikel/lagenhetsbrand-i-tuve-fastighet-utrymd",
       "capturedAt": "2026-12-10T23:17:32.354Z"
+    },
+    {
+      "filename": "1796947350981_0.webp",
+      "headlineId": "1793573a263525ed36f8077db9fd1d65b938743cde4cce6a702719aab4da23d6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-allvarligt-skadad-i-misstankt-grovt-brott-i-uddevalla",
+      "capturedAt": "2026-12-11T00:02:30.981Z"
     }
   ]
 }
