@@ -48984,6 +48984,10 @@
     {
       "id": "7bbe46fc62ac6903653d8dfafb6f845df2aa9a21f69352d5d10dea3510d8cbfb",
       "text": "Just nu: Sture Bergwall död"
+    },
+    {
+      "id": "0dad893add25ee1e928a44e58c47deff2985f5fdb5410ce9197c6363b16ebbda",
+      "text": "Just nu: Mellberg tar över U21-landslaget"
     }
   ],
   "captures": [
@@ -122456,6 +122460,12 @@
       "headlineId": "9e820a3270b77d08d696b7fc1b0b70adbc4785226e4ff7d848fe46c17f8b8e4c",
       "articleUrl": "https://www.sverigesradio.se/artikel/volvo-cars-kallar-till-krismote",
       "capturedAt": "2026-12-11T14:57:28.833Z"
+    },
+    {
+      "filename": "1797003451994_0.webp",
+      "headlineId": "0dad893add25ee1e928a44e58c47deff2985f5fdb5410ce9197c6363b16ebbda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olof-mellberg-tar-over-u21-landslaget",
+      "capturedAt": "2026-12-11T15:37:31.994Z"
     }
   ]
 }
