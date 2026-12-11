@@ -48988,6 +48988,10 @@
     {
       "id": "0dad893add25ee1e928a44e58c47deff2985f5fdb5410ce9197c6363b16ebbda",
       "text": "Just nu: Mellberg tar över U21-landslaget"
+    },
+    {
+      "id": "1499a7ac85ab0d88ccd66deed22d368f1c03c8141fb39c4c3a830fb1fff51c57",
+      "text": "Just nu: Två skadade i bilbrand i Nässjö"
     }
   ],
   "captures": [
@@ -122466,6 +122470,12 @@
       "headlineId": "0dad893add25ee1e928a44e58c47deff2985f5fdb5410ce9197c6363b16ebbda",
       "articleUrl": "https://www.sverigesradio.se/artikel/olof-mellberg-tar-over-u21-landslaget",
       "capturedAt": "2026-12-11T15:37:31.994Z"
+    },
+    {
+      "filename": "1797004051574_0.webp",
+      "headlineId": "1499a7ac85ab0d88ccd66deed22d368f1c03c8141fb39c4c3a830fb1fff51c57",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bilbrand-norr-om-anneberg-tva-personer-brannskadade",
+      "capturedAt": "2026-12-11T15:47:31.574Z"
     }
   ]
 }
