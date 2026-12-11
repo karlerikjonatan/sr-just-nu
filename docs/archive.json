@@ -48924,6 +48924,14 @@
     {
       "id": "0613c503403feeffd30590b415e773eb5be1ef77e479749ff6b03bcfb8058032",
       "text": "Just nu: Brand i norsk multiarena"
+    },
+    {
+      "id": "45a2829a10632b718659bea0b15b0ca91227c929952bd226dc974e71c7275143",
+      "text": "Just nu: Flera kommunväxlar ligger nere"
+    },
+    {
+      "id": "1363f1efead887462f52fc40500ce00ea70deca5745d8bcb67b34274f2095883",
+      "text": "Just nu: Ringde 453 gånger på två dygn"
     }
   ],
   "captures": [
@@ -122306,6 +122314,18 @@
       "headlineId": "0613c503403feeffd30590b415e773eb5be1ef77e479749ff6b03bcfb8058032",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-multiarena-i-trondheim-inte-under-kontroll-an",
       "capturedAt": "2026-12-11T07:27:30.025Z"
+    },
+    {
+      "filename": "1796977656589_0.webp",
+      "headlineId": "1363f1efead887462f52fc40500ce00ea70deca5745d8bcb67b34274f2095883",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-ringde-kvinna-453-ganger-pa-tva-dygn",
+      "capturedAt": "2026-12-11T08:27:36.589Z"
+    },
+    {
+      "filename": "1796977656589_1.webp",
+      "headlineId": "45a2829a10632b718659bea0b15b0ca91227c929952bd226dc974e71c7275143",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kommunvaxlar-nere-i-dorotea-vilhelmina-storuman-lycksele-och-asele",
+      "capturedAt": "2026-12-11T08:27:36.589Z"
     }
   ]
 }
