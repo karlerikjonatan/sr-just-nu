@@ -48932,6 +48932,10 @@
     {
       "id": "1363f1efead887462f52fc40500ce00ea70deca5745d8bcb67b34274f2095883",
       "text": "Just nu: Ringde 453 gånger på två dygn"
+    },
+    {
+      "id": "2b1d062196974833cc16cf0f0cd41ea5b5697a367443b50fcd8c228ecb1f516e",
+      "text": "Just nu: Allvarlig trafikolycka norr om Eksjö"
     }
   ],
   "captures": [
@@ -122326,6 +122330,12 @@
       "headlineId": "45a2829a10632b718659bea0b15b0ca91227c929952bd226dc974e71c7275143",
       "articleUrl": "https://www.sverigesradio.se/artikel/kommunvaxlar-nere-i-dorotea-vilhelmina-storuman-lycksele-och-asele",
       "capturedAt": "2026-12-11T08:27:36.589Z"
+    },
+    {
+      "filename": "1796979751531_0.webp",
+      "headlineId": "2b1d062196974833cc16cf0f0cd41ea5b5697a367443b50fcd8c228ecb1f516e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/allvarlig-trafikolycka-norr-om-eksjo-minibuss-har-kort-in-i-trad",
+      "capturedAt": "2026-12-11T09:02:31.531Z"
     }
   ]
 }
