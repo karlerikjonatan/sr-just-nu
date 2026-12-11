@@ -48900,6 +48900,14 @@
     {
       "id": "91ff4f44c8f8dffb4b3bbc8a50a1e3e6229adb8d86a8c46189dab7a8869cb699",
       "text": "Just nu: Misstänkt mordförsök i Uddevalla – man anhållen"
+    },
+    {
+      "id": "5fa5ef2d616ff0bea3e919d8f8305a342b76cd7b28a9a5ad97758d703d7e9fcd",
+      "text": "Just nu: Misstänkt för mordförsök i Uddevalla"
+    },
+    {
+      "id": "8a74b795618e4d1543b504368fc8fea8b3bfbe8b24859e23cbdfb1a1de2f3d7b",
+      "text": "Just nu: Lastbilskrock på E4 utanför Umeå"
     }
   ],
   "captures": [
@@ -122246,6 +122254,18 @@
       "headlineId": "91ff4f44c8f8dffb4b3bbc8a50a1e3e6229adb8d86a8c46189dab7a8869cb699",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-allvarligt-skadad-i-misstankt-grovt-brott-i-uddevalla",
       "capturedAt": "2026-12-11T04:32:31.956Z"
+    },
+    {
+      "filename": "1796964451294_0.webp",
+      "headlineId": "8a74b795618e4d1543b504368fc8fea8b3bfbe8b24859e23cbdfb1a1de2f3d7b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilskrock-pa-e4-helt-avstangt-vid-taftebole",
+      "capturedAt": "2026-12-11T04:47:31.294Z"
+    },
+    {
+      "filename": "1796964451294_1.webp",
+      "headlineId": "5fa5ef2d616ff0bea3e919d8f8305a342b76cd7b28a9a5ad97758d703d7e9fcd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-allvarligt-skadad-i-misstankt-grovt-brott-i-uddevalla",
+      "capturedAt": "2026-12-11T04:47:31.294Z"
     }
   ]
 }
