@@ -48940,6 +48940,14 @@
     {
       "id": "c8c9bd07ef460bfe3cbe9b2badde696da48f69995e420db34beddb74330765b1",
       "text": "Just nu: Flera trafikolyckor i Skåne"
+    },
+    {
+      "id": "8606a9b62f61c8d900dd6389368da58d94069a31db9d3741876bddfe2c905cea",
+      "text": "Just nu: Kronprinsessan drabbad i passläcka"
+    },
+    {
+      "id": "8d3f3433584f0a14fa006c18ddde38fefde428f939ee3514f0e6efdf2f805d3e",
+      "text": "Just nu: Langare döms för 14-årings död"
     }
   ],
   "captures": [
@@ -122346,6 +122354,18 @@
       "headlineId": "c8c9bd07ef460bfe3cbe9b2badde696da48f69995e420db34beddb74330765b1",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-trafikolyckor-pa-hala-skanska-vagar-under-morgonen",
       "capturedAt": "2026-12-11T09:37:28.785Z"
+    },
+    {
+      "filename": "1796983954686_0.webp",
+      "headlineId": "8d3f3433584f0a14fa006c18ddde38fefde428f939ee3514f0e6efdf2f805d3e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vandningen-i-hovratten-langaren-doms-for-mollys-dod",
+      "capturedAt": "2026-12-11T10:12:34.686Z"
+    },
+    {
+      "filename": "1796983954686_1.webp",
+      "headlineId": "8606a9b62f61c8d900dd6389368da58d94069a31db9d3741876bddfe2c905cea",
+      "articleUrl": "https://www.sverigesradio.se/artikel/passlacka-kronprinsessan-victoria-kan-ha-drabbats",
+      "capturedAt": "2026-12-11T10:12:34.686Z"
     }
   ]
 }
