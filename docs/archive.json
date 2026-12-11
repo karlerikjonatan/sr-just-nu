@@ -48920,6 +48920,10 @@
     {
       "id": "b83e6409a47cb43c89197e6735b377cae607dc358911b2119b650945d57336b2",
       "text": "Just nu: Spårvagn har spårat ur i Stockholm"
+    },
+    {
+      "id": "0613c503403feeffd30590b415e773eb5be1ef77e479749ff6b03bcfb8058032",
+      "text": "Just nu: Brand i norsk multiarena"
     }
   ],
   "captures": [
@@ -122296,6 +122300,12 @@
       "headlineId": "b83e6409a47cb43c89197e6735b377cae607dc358911b2119b650945d57336b2",
       "articleUrl": "https://www.sverigesradio.se/artikel/ursparning-stoppar-hela-linje-7",
       "capturedAt": "2026-12-11T06:22:31.856Z"
+    },
+    {
+      "filename": "1796974050025_0.webp",
+      "headlineId": "0613c503403feeffd30590b415e773eb5be1ef77e479749ff6b03bcfb8058032",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-multiarena-i-trondheim-inte-under-kontroll-an",
+      "capturedAt": "2026-12-11T07:27:30.025Z"
     }
   ]
 }
