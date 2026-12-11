@@ -48888,6 +48888,10 @@
     {
       "id": "86a5890a66df219b3e42e6400c16c1259eded84bd45105d9504a017871516a5f",
       "text": "Just nu: Misstänkt mordförsök i Uddevalla – man gripen"
+    },
+    {
+      "id": "d72fe15816c9ae8c070400d1873271c0748f9fa7d191f7dcec254d110dc139f1",
+      "text": "Just nu: E4 avstängt efter lastbilskrock"
     }
   ],
   "captures": [
@@ -122216,6 +122220,12 @@
       "headlineId": "86a5890a66df219b3e42e6400c16c1259eded84bd45105d9504a017871516a5f",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-allvarligt-skadad-i-misstankt-grovt-brott-i-uddevalla",
       "capturedAt": "2026-12-11T01:17:34.359Z"
+    },
+    {
+      "filename": "1796960247506_0.webp",
+      "headlineId": "d72fe15816c9ae8c070400d1873271c0748f9fa7d191f7dcec254d110dc139f1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilskrock-pa-e4-helt-avstangt-vid-taftebole",
+      "capturedAt": "2026-12-11T03:37:27.506Z"
     }
   ]
 }
