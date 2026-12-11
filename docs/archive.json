@@ -48964,6 +48964,10 @@
     {
       "id": "571f71e9d9212c209be30ab06ea1c32554f95a7d2931ab44d206bc8a2e53fd3b",
       "text": "Just nu: Krock med lastbil – köer på E20"
+    },
+    {
+      "id": "121b44deb8cb62cd891a40c434a8a7ccb33bcdd7fea63093f84802241aa0df55",
+      "text": "Just nu: Volvo Cars kallar till krismöte"
     }
   ],
   "captures": [
@@ -122406,6 +122410,12 @@
       "headlineId": "571f71e9d9212c209be30ab06ea1c32554f95a7d2931ab44d206bc8a2e53fd3b",
       "articleUrl": "https://www.sverigesradio.se/artikel/koer-pa-e20-i-orebro-efter-krock-med-lastbil",
       "capturedAt": "2026-12-11T12:07:32.920Z"
+    },
+    {
+      "filename": "1796993555843_0.webp",
+      "headlineId": "121b44deb8cb62cd891a40c434a8a7ccb33bcdd7fea63093f84802241aa0df55",
+      "articleUrl": "https://www.sverigesradio.se/artikel/volvo-cars-kallar-till-krismote",
+      "capturedAt": "2026-12-11T12:52:35.843Z"
     }
   ]
 }
