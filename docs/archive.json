@@ -49028,6 +49028,10 @@
     {
       "id": "1566d3790c89c6b5f09503c9ec7d7ac6d2a7f7294473e98820568fe7098b0ffe",
       "text": "Just nu: Hackerattack mot Ryanair – 500 000 drabbade"
+    },
+    {
+      "id": "cf8dbbaa20d9d08783d9bb0b8de4163939930273d579809c5a08dd1f19e6b5a4",
+      "text": "Just nu: Skjutning vid moské i USA"
     }
   ],
   "captures": [
@@ -122566,6 +122570,12 @@
       "headlineId": "1566d3790c89c6b5f09503c9ec7d7ac6d2a7f7294473e98820568fe7098b0ffe",
       "articleUrl": "https://www.sverigesradio.se/artikel/ryanair-drabbat-av-hackerattack-halv-miljon-drabbade",
       "capturedAt": "2026-12-11T19:52:37.589Z"
+    },
+    {
+      "filename": "1797019949752_0.webp",
+      "headlineId": "cf8dbbaa20d9d08783d9bb0b8de4163939930273d579809c5a08dd1f19e6b5a4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-vid-moske-i-usa",
+      "capturedAt": "2026-12-11T20:12:29.752Z"
     }
   ]
 }
