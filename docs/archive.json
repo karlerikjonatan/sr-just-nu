@@ -48968,6 +48968,10 @@
     {
       "id": "121b44deb8cb62cd891a40c434a8a7ccb33bcdd7fea63093f84802241aa0df55",
       "text": "Just nu: Volvo Cars kallar till krismöte"
+    },
+    {
+      "id": "c9ab7c1f56f9969d253fa89115c53ae83d3269df533856b0f4bba4ee045bee02",
+      "text": "Just nu: Svensk succé i världscupen"
     }
   ],
   "captures": [
@@ -122416,6 +122420,12 @@
       "headlineId": "121b44deb8cb62cd891a40c434a8a7ccb33bcdd7fea63093f84802241aa0df55",
       "articleUrl": "https://www.sverigesradio.se/artikel/volvo-cars-kallar-till-krismote",
       "capturedAt": "2026-12-11T12:52:35.843Z"
+    },
+    {
+      "filename": "1796998969115_0.webp",
+      "headlineId": "c9ab7c1f56f9969d253fa89115c53ae83d3269df533856b0f4bba4ee045bee02",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sebastian-samuelsson-vinner-i-varldscupen-i-skidskytte",
+      "capturedAt": "2026-12-11T14:22:49.115Z"
     }
   ]
 }
