@@ -48976,6 +48976,14 @@
     {
       "id": "7bc5da4c53057becf14db3362cde19c920ce021de4b96fed7bf17239f995eb1c",
       "text": "Just nu: Sture Bergwall är död"
+    },
+    {
+      "id": "9e820a3270b77d08d696b7fc1b0b70adbc4785226e4ff7d848fe46c17f8b8e4c",
+      "text": "Just nu: Volvo Cars kallar till ödesmöte"
+    },
+    {
+      "id": "7bbe46fc62ac6903653d8dfafb6f845df2aa9a21f69352d5d10dea3510d8cbfb",
+      "text": "Just nu: Sture Bergwall död"
     }
   ],
   "captures": [
@@ -122436,6 +122444,18 @@
       "headlineId": "7bc5da4c53057becf14db3362cde19c920ce021de4b96fed7bf17239f995eb1c",
       "articleUrl": "https://www.sverigesradio.se/artikel/sture-bergwall-dod",
       "capturedAt": "2026-12-11T14:47:27.033Z"
+    },
+    {
+      "filename": "1797001048833_0.webp",
+      "headlineId": "7bbe46fc62ac6903653d8dfafb6f845df2aa9a21f69352d5d10dea3510d8cbfb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sture-bergwall-dod",
+      "capturedAt": "2026-12-11T14:57:28.833Z"
+    },
+    {
+      "filename": "1797001048833_1.webp",
+      "headlineId": "9e820a3270b77d08d696b7fc1b0b70adbc4785226e4ff7d848fe46c17f8b8e4c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/volvo-cars-kallar-till-krismote",
+      "capturedAt": "2026-12-11T14:57:28.833Z"
     }
   ]
 }
