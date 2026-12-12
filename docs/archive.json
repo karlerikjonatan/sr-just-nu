@@ -49048,6 +49048,10 @@
     {
       "id": "41dbf8e022b547f354cd250dfa86bb3c018463c14da295b675513ee3099b7b65",
       "text": "Just nu: Misstänkt mord – en gripen efter brand"
+    },
+    {
+      "id": "1a55e1b02cbb5d03adb6cc91707b62ec16db1eb8adf319297183320167fc46cf",
+      "text": "Just nu: Wizz Air utsatt för hackerattack"
     }
   ],
   "captures": [
@@ -122616,6 +122620,12 @@
       "headlineId": "41dbf8e022b547f354cd250dfa86bb3c018463c14da295b675513ee3099b7b65",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-mordbrand-i-kungsangen-person-gripen",
       "capturedAt": "2026-12-11T22:37:32.741Z"
+    },
+    {
+      "filename": "1797040357564_0.webp",
+      "headlineId": "1a55e1b02cbb5d03adb6cc91707b62ec16db1eb8adf319297183320167fc46cf",
+      "articleUrl": "https://www.sverigesradio.se/artikel/flygbolaget-wizz-air-utsatt-for-hackerattack",
+      "capturedAt": "2026-12-12T01:52:37.564Z"
     }
   ]
 }
