@@ -49144,6 +49144,10 @@
     {
       "id": "5fc879828ddc9089cccd5cc4b52f3e8a98a8da9e1807ca4e874570573633637a",
       "text": "Just nu: Vändningen – blir trea efter kaos"
+    },
+    {
+      "id": "b04c80bf3ae5b71e3bc27e5ef5e2b9836d59ba1c5a444ac93aaafbbe6b8dcc2c",
+      "text": "Just nu: En gripen efter dödsolycka i Svedala"
     }
   ],
   "captures": [
@@ -122856,6 +122860,12 @@
       "headlineId": "5fc879828ddc9089cccd5cc4b52f3e8a98a8da9e1807ca4e874570573633637a",
       "articleUrl": "https://www.sverigesradio.se/artikel/samuelsson-missade-pallen-efter-spurtdrama",
       "capturedAt": "2026-12-12T15:47:37.041Z"
+    },
+    {
+      "filename": "1797092246010_0.webp",
+      "headlineId": "b04c80bf3ae5b71e3bc27e5ef5e2b9836d59ba1c5a444ac93aaafbbe6b8dcc2c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-skapbil-oklart-skadelage",
+      "capturedAt": "2026-12-12T16:17:26.010Z"
     }
   ]
 }
