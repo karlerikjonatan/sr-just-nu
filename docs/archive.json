@@ -49176,6 +49176,10 @@
     {
       "id": "a4666e34f6422b7bb24549573c308cae0619d7aaf0065d438a9df09f33230a9c",
       "text": "Just nu: Puttades ner på spår – en gripen"
+    },
+    {
+      "id": "3082084a0781348ab24f61bdfe86b92e4fc65f750ff5309d5fa608c8c814c312",
+      "text": "Just nu: Kastade dartpil på personalen"
     }
   ],
   "captures": [
@@ -122936,6 +122940,12 @@
       "headlineId": "a4666e34f6422b7bb24549573c308cae0619d7aaf0065d438a9df09f33230a9c",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-gripen-knuffade-ner-person-pa-tagspar-pa-t-centralen",
       "capturedAt": "2026-12-12T21:17:27.389Z"
+    },
+    {
+      "filename": "1797115957262_0.webp",
+      "headlineId": "3082084a0781348ab24f61bdfe86b92e4fc65f750ff5309d5fa608c8c814c312",
+      "articleUrl": "https://www.sverigesradio.se/artikel/full-man-kastade-dartpil-pa-krogpersonal-jagades-av-polis",
+      "capturedAt": "2026-12-12T22:52:37.262Z"
     }
   ]
 }
