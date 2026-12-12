@@ -49092,6 +49092,10 @@
     {
       "id": "d49d231f82b143a9cb700ce44e37c25679b683886de10c133cbc88f82ec441c4",
       "text": "Just nu: Runt 700 skadade i Serbien"
+    },
+    {
+      "id": "72532b5302de298bf1d101ae8eb1ada85a5b81f166a3b507848e9ca3c09d9033",
+      "text": "Just nu: Minst en död i explosion i Serbien"
     }
   ],
   "captures": [
@@ -122726,6 +122730,12 @@
       "headlineId": "d49d231f82b143a9cb700ce44e37c25679b683886de10c133cbc88f82ec441c4",
       "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
       "capturedAt": "2026-12-12T08:12:37.080Z"
+    },
+    {
+      "filename": "1797063766299_0.webp",
+      "headlineId": "72532b5302de298bf1d101ae8eb1ada85a5b81f166a3b507848e9ca3c09d9033",
+      "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
+      "capturedAt": "2026-12-12T08:22:46.299Z"
     }
   ]
 }
