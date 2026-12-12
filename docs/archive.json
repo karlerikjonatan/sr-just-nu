@@ -49156,6 +49156,10 @@
     {
       "id": "2696ae6b2e27f0ac022462dd1346c80ac0f1e5cac5c2c96a35e418983976f4e8",
       "text": "Just nu: Serbien utlyser tre dagars landssorg"
+    },
+    {
+      "id": "359bdce644bb69a79106bdb3e2afe91b6cc1a7ff4016f354ec230c7584ed1d5c",
+      "text": "Just nu: Krock i Karlskoga – en till sjukhus"
     }
   ],
   "captures": [
@@ -122886,6 +122890,12 @@
       "headlineId": "2696ae6b2e27f0ac022462dd1346c80ac0f1e5cac5c2c96a35e418983976f4e8",
       "articleUrl": "https://www.sverigesradio.se/artikel/serbien-utlyser-tre-dagars-landssorg",
       "capturedAt": "2026-12-12T17:07:33.725Z"
+    },
+    {
+      "filename": "1797097359571_0.webp",
+      "headlineId": "359bdce644bb69a79106bdb3e2afe91b6cc1a7ff4016f354ec230c7584ed1d5c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/karlskoga-bil-och-lastbil-i-krock-pa-e18-en-skadad",
+      "capturedAt": "2026-12-12T17:42:39.571Z"
     }
   ]
 }
