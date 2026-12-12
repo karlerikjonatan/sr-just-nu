@@ -49100,6 +49100,10 @@
     {
       "id": "61fadb2614bf74fe47c9f190394ed8824867e790ec8bf746e405f576fa4e1734",
       "text": "Just nu: Hundratals skadade i kraftig explosion"
+    },
+    {
+      "id": "f52f557a26cf928a36afe2b524ad415256f8cbcd487e9e0b7f9d17f482ffa55a",
+      "text": "Just nu: Hundratals skadade i stor explosion"
     }
   ],
   "captures": [
@@ -122746,6 +122750,12 @@
       "headlineId": "61fadb2614bf74fe47c9f190394ed8824867e790ec8bf746e405f576fa4e1734",
       "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
       "capturedAt": "2026-12-12T08:52:28.581Z"
+    },
+    {
+      "filename": "1797065860145_0.webp",
+      "headlineId": "f52f557a26cf928a36afe2b524ad415256f8cbcd487e9e0b7f9d17f482ffa55a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
+      "capturedAt": "2026-12-12T08:57:40.145Z"
     }
   ]
 }
