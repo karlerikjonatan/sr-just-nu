@@ -49056,6 +49056,10 @@
     {
       "id": "d0ae837255b997e1186af050cf4495d7f95bb46a90d4f864ebd95398e5fcb127",
       "text": "Just nu: Person saknas efter kraftig villabrand"
+    },
+    {
+      "id": "9220ae9038247eebd72700bba70c41a00ce8bf8e3bab0d8781a279f0d42f04e8",
+      "text": "Just nu: En saknas efter kraftig villabrand"
     }
   ],
   "captures": [
@@ -122636,6 +122640,12 @@
       "headlineId": "d0ae837255b997e1186af050cf4495d7f95bb46a90d4f864ebd95398e5fcb127",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisen-person-saknas-efter-villabrand-i-marks-kommun",
       "capturedAt": "2026-12-12T03:17:45.210Z"
+    },
+    {
+      "filename": "1797048446412_0.webp",
+      "headlineId": "9220ae9038247eebd72700bba70c41a00ce8bf8e3bab0d8781a279f0d42f04e8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisen-person-saknas-efter-villabrand-i-marks-kommun",
+      "capturedAt": "2026-12-12T04:07:26.412Z"
     }
   ]
 }
