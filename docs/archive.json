@@ -49084,6 +49084,10 @@
     {
       "id": "9c7f7f545740f631583280b8f4ebecf9db39d986920f2dabcc3d3deb901a8d99",
       "text": "Just nu: Därför är el så dyrt"
+    },
+    {
+      "id": "6704097e87f1295522637e2aa0dd5b3d47e5563c70732ec8d256283dbb722430",
+      "text": "Just nu: Minst 300 skadade i Serbien"
     }
   ],
   "captures": [
@@ -122706,6 +122710,12 @@
       "headlineId": "9c7f7f545740f631583280b8f4ebecf9db39d986920f2dabcc3d3deb901a8d99",
       "articleUrl": null,
       "capturedAt": "2026-12-12T07:32:26.173Z"
+    },
+    {
+      "filename": "1797061052755_0.webp",
+      "headlineId": "6704097e87f1295522637e2aa0dd5b3d47e5563c70732ec8d256283dbb722430",
+      "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
+      "capturedAt": "2026-12-12T07:37:32.755Z"
     }
   ]
 }
