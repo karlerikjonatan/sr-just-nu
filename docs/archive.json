@@ -49164,6 +49164,10 @@
     {
       "id": "de424ce0317696ac30422e4390cb87504c6160867460d38463213009239faa53",
       "text": "Just nu: En skadad efter larm om smällar i Gävle"
+    },
+    {
+      "id": "883fcde2c10de1480474cdf66c152df0468aa73095f6394aa28c6a6ac7b55c30",
+      "text": "Just nu: Sverige till VM-final i innebandy"
     }
   ],
   "captures": [
@@ -122906,6 +122910,12 @@
       "headlineId": "de424ce0317696ac30422e4390cb87504c6160867460d38463213009239faa53",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-hoga-smallar-i-gavle",
       "capturedAt": "2026-12-12T19:02:29.805Z"
+    },
+    {
+      "filename": "1797104850915_0.webp",
+      "headlineId": "883fcde2c10de1480474cdf66c152df0468aa73095f6394aa28c6a6ac7b55c30",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-till-vm-final-korde-over-schweiz",
+      "capturedAt": "2026-12-12T19:47:30.915Z"
     }
   ]
 }
