@@ -49168,6 +49168,10 @@
     {
       "id": "883fcde2c10de1480474cdf66c152df0468aa73095f6394aa28c6a6ac7b55c30",
       "text": "Just nu: Sverige till VM-final i innebandy"
+    },
+    {
+      "id": "ed2a8ec6bc42b26b7f23dbed2315b57723d257fb180e2797a7abc51d0c753648",
+      "text": "Just nu: Pojke skadad i misstänkt skjutning"
     }
   ],
   "captures": [
@@ -122916,6 +122920,12 @@
       "headlineId": "883fcde2c10de1480474cdf66c152df0468aa73095f6394aa28c6a6ac7b55c30",
       "articleUrl": "https://www.sverigesradio.se/artikel/sverige-till-vm-final-korde-over-schweiz",
       "capturedAt": "2026-12-12T19:47:30.915Z"
+    },
+    {
+      "filename": "1797105760143_0.webp",
+      "headlineId": "ed2a8ec6bc42b26b7f23dbed2315b57723d257fb180e2797a7abc51d0c753648",
+      "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-hoga-smallar-i-gavle",
+      "capturedAt": "2026-12-12T20:02:40.143Z"
     }
   ]
 }
