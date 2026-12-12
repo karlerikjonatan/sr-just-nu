@@ -49064,6 +49064,10 @@
     {
       "id": "f0cfae26f6e4df6d4b4c06b1ad38669b720e43b4957a599de3f59493d36c60cd",
       "text": "Just nu: Joshua vann stormatchen mot Fury"
+    },
+    {
+      "id": "38a6467017897f8e39902cc90286e5fb9032542245f31f114e1ce57c0deada5d",
+      "text": "Just nu: Äldre kvinna död efter brand"
     }
   ],
   "captures": [
@@ -122656,6 +122660,12 @@
       "headlineId": "f0cfae26f6e4df6d4b4c06b1ad38669b720e43b4957a599de3f59493d36c60cd",
       "articleUrl": "https://www.sverigesradio.se/artikel/anthony-joshua-vann-supertungviktsmatch-mot-tyson-fury",
       "capturedAt": "2026-12-12T04:22:43.009Z"
+    },
+    {
+      "filename": "1797057818159_0.webp",
+      "headlineId": "38a6467017897f8e39902cc90286e5fb9032542245f31f114e1ce57c0deada5d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/aldre-kvinna-dod-efter-kraftig-villabrand-i-tocksfors",
+      "capturedAt": "2026-12-12T06:43:38.159Z"
     }
   ]
 }
