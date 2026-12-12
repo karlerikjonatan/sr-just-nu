@@ -49140,6 +49140,10 @@
     {
       "id": "f5f639071ab9e2ba8f850c7e3e450929b699ded3497a518ac13e236015c97891",
       "text": "Just nu: Vändningen – blir trea efter protester"
+    },
+    {
+      "id": "5fc879828ddc9089cccd5cc4b52f3e8a98a8da9e1807ca4e874570573633637a",
+      "text": "Just nu: Vändningen – blir trea efter kaos"
     }
   ],
   "captures": [
@@ -122846,6 +122850,12 @@
       "headlineId": "f5f639071ab9e2ba8f850c7e3e450929b699ded3497a518ac13e236015c97891",
       "articleUrl": "https://www.sverigesradio.se/artikel/samuelsson-missade-pallen-efter-spurtdrama",
       "capturedAt": "2026-12-12T15:37:24.967Z"
+    },
+    {
+      "filename": "1797090457041_0.webp",
+      "headlineId": "5fc879828ddc9089cccd5cc4b52f3e8a98a8da9e1807ca4e874570573633637a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/samuelsson-missade-pallen-efter-spurtdrama",
+      "capturedAt": "2026-12-12T15:47:37.041Z"
     }
   ]
 }
