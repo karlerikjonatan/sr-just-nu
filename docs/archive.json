@@ -49132,6 +49132,10 @@
     {
       "id": "8df931f85e4174723b1d7edd893f65fc3bce6d8c4d99bb607e0d12eca04bc854",
       "text": "Just nu: Kvinna död i smitningsolycka – en gripen"
+    },
+    {
+      "id": "1df745b7fade44dd63059c2c909e33fb8eb5ee0a6cc3ebfb5096b19d7540a3f7",
+      "text": "Just nu: Tre bilar i krock i Haninge"
     }
   ],
   "captures": [
@@ -122826,6 +122830,12 @@
       "headlineId": "8df931f85e4174723b1d7edd893f65fc3bce6d8c4d99bb607e0d12eca04bc854",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-skapbil-oklart-skadelage",
       "capturedAt": "2026-12-12T14:27:29.897Z"
+    },
+    {
+      "filename": "1797088348704_0.webp",
+      "headlineId": "1df745b7fade44dd63059c2c909e33fb8eb5ee0a6cc3ebfb5096b19d7540a3f7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tre-bilar-i-krock-i-haninge-polisen-uppmanar-till-forsiktighet",
+      "capturedAt": "2026-12-12T15:12:28.704Z"
     }
   ]
 }
