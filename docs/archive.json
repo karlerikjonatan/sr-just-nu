@@ -49060,6 +49060,10 @@
     {
       "id": "9220ae9038247eebd72700bba70c41a00ce8bf8e3bab0d8781a279f0d42f04e8",
       "text": "Just nu: En saknas efter kraftig villabrand"
+    },
+    {
+      "id": "f0cfae26f6e4df6d4b4c06b1ad38669b720e43b4957a599de3f59493d36c60cd",
+      "text": "Just nu: Joshua vann stormatchen mot Fury"
     }
   ],
   "captures": [
@@ -122646,6 +122650,12 @@
       "headlineId": "9220ae9038247eebd72700bba70c41a00ce8bf8e3bab0d8781a279f0d42f04e8",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisen-person-saknas-efter-villabrand-i-marks-kommun",
       "capturedAt": "2026-12-12T04:07:26.412Z"
+    },
+    {
+      "filename": "1797049363009_0.webp",
+      "headlineId": "f0cfae26f6e4df6d4b4c06b1ad38669b720e43b4957a599de3f59493d36c60cd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/anthony-joshua-vann-supertungviktsmatch-mot-tyson-fury",
+      "capturedAt": "2026-12-12T04:22:43.009Z"
     }
   ]
 }
