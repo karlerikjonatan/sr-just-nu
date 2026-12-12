@@ -49076,6 +49076,10 @@
     {
       "id": "7f677cfbcfcb538bc053bda78eafb02b2cef0afb64f88f4458aaf9ffac9f91a9",
       "text": "Just nu: Flera explosioner i Serbien"
+    },
+    {
+      "id": "4efe6f2c3f5ce4f7af2f3a2e23243a35f30ddcb53f32bcc0535c30d4470f9dde",
+      "text": "Just nu: Minst 300 skadade i Belgrad"
     }
   ],
   "captures": [
@@ -122686,6 +122690,12 @@
       "headlineId": "7f677cfbcfcb538bc053bda78eafb02b2cef0afb64f88f4458aaf9ffac9f91a9",
       "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
       "capturedAt": "2026-12-12T06:57:31.934Z"
+    },
+    {
+      "filename": "1797058949651_0.webp",
+      "headlineId": "4efe6f2c3f5ce4f7af2f3a2e23243a35f30ddcb53f32bcc0535c30d4470f9dde",
+      "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
+      "capturedAt": "2026-12-12T07:02:29.651Z"
     }
   ]
 }
