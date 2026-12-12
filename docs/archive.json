@@ -49112,6 +49112,10 @@
     {
       "id": "21359856e0f8fca45a39d5028098d2e97dcd7a0d3e6e654f63b10b8829a71c55",
       "text": "Just nu: Minst sju döda i omfattande explosion"
+    },
+    {
+      "id": "7a7f97302b3d62e7f924cc16e3aaf9bf807970397515a93cf7244e58e153a7e3",
+      "text": "Just nu: Kvinna påkörd i Svedala"
     }
   ],
   "captures": [
@@ -122776,6 +122780,12 @@
       "headlineId": "21359856e0f8fca45a39d5028098d2e97dcd7a0d3e6e654f63b10b8829a71c55",
       "articleUrl": null,
       "capturedAt": "2026-12-12T12:42:31.370Z"
+    },
+    {
+      "filename": "1797081448692_0.webp",
+      "headlineId": "7a7f97302b3d62e7f924cc16e3aaf9bf807970397515a93cf7244e58e153a7e3",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-skapbil-oklart-skadelage",
+      "capturedAt": "2026-12-12T13:17:28.692Z"
     }
   ]
 }
