@@ -49172,6 +49172,10 @@
     {
       "id": "ed2a8ec6bc42b26b7f23dbed2315b57723d257fb180e2797a7abc51d0c753648",
       "text": "Just nu: Pojke skadad i misstänkt skjutning"
+    },
+    {
+      "id": "a4666e34f6422b7bb24549573c308cae0619d7aaf0065d438a9df09f33230a9c",
+      "text": "Just nu: Puttades ner på spår – en gripen"
     }
   ],
   "captures": [
@@ -122926,6 +122930,12 @@
       "headlineId": "ed2a8ec6bc42b26b7f23dbed2315b57723d257fb180e2797a7abc51d0c753648",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-hoga-smallar-i-gavle",
       "capturedAt": "2026-12-12T20:02:40.143Z"
+    },
+    {
+      "filename": "1797110247389_0.webp",
+      "headlineId": "a4666e34f6422b7bb24549573c308cae0619d7aaf0065d438a9df09f33230a9c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-gripen-knuffade-ner-person-pa-tagspar-pa-t-centralen",
+      "capturedAt": "2026-12-12T21:17:27.389Z"
     }
   ]
 }
