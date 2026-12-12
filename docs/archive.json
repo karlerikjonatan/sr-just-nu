@@ -49148,6 +49148,10 @@
     {
       "id": "b04c80bf3ae5b71e3bc27e5ef5e2b9836d59ba1c5a444ac93aaafbbe6b8dcc2c",
       "text": "Just nu: En gripen efter dödsolycka i Svedala"
+    },
+    {
+      "id": "7594f6fd8af55ea586dac41e7ca838ac5d8240342fc7a53c1c298fa05cc3035c",
+      "text": "Just nu: Gravenfors tog första segern"
     }
   ],
   "captures": [
@@ -122866,6 +122870,12 @@
       "headlineId": "b04c80bf3ae5b71e3bc27e5ef5e2b9836d59ba1c5a444ac93aaafbbe6b8dcc2c",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-skapbil-oklart-skadelage",
       "capturedAt": "2026-12-12T16:17:26.010Z"
+    },
+    {
+      "filename": "1797094648899_0.webp",
+      "headlineId": "7594f6fd8af55ea586dac41e7ca838ac5d8240342fc7a53c1c298fa05cc3035c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/filip-gravenfors-segrare-i-varldscuppremiaren",
+      "capturedAt": "2026-12-12T16:57:28.899Z"
     }
   ]
 }
