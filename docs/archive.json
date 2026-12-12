@@ -49120,6 +49120,10 @@
     {
       "id": "ccbc982446cfeb9931a3ff3fd9e33396ed0d97c8a9b8faebd7bd54c907ad4a81",
       "text": "Just nu: Kvinna död – skåpbil smet från olyckan"
+    },
+    {
+      "id": "7893f4c3d78505cfb1a3eddd6f6d061bacd2841df91459a904d370334f31c5fa",
+      "text": "Just nu: Krock utanför Umeå – E4 avstängd"
     }
   ],
   "captures": [
@@ -122796,6 +122800,12 @@
       "headlineId": "ccbc982446cfeb9931a3ff3fd9e33396ed0d97c8a9b8faebd7bd54c907ad4a81",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-skapbil-oklart-skadelage",
       "capturedAt": "2026-12-12T13:32:33.913Z"
+    },
+    {
+      "filename": "1797084446480_0.webp",
+      "headlineId": "7893f4c3d78505cfb1a3eddd6f6d061bacd2841df91459a904d370334f31c5fa",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-utanfor-umea-tvabilskrock",
+      "capturedAt": "2026-12-12T14:07:26.480Z"
     }
   ]
 }
