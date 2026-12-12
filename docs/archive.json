@@ -49072,6 +49072,10 @@
     {
       "id": "aa41cfd0a64f2113f3aaac91e602e2d2ed80aee68df5fcb73d2f5e47a0983dd4",
       "text": "Just nu: Ring så spelar vi"
+    },
+    {
+      "id": "7f677cfbcfcb538bc053bda78eafb02b2cef0afb64f88f4458aaf9ffac9f91a9",
+      "text": "Just nu: Flera explosioner i Serbien"
     }
   ],
   "captures": [
@@ -122676,6 +122680,12 @@
       "headlineId": "aa41cfd0a64f2113f3aaac91e602e2d2ed80aee68df5fcb73d2f5e47a0983dd4",
       "articleUrl": null,
       "capturedAt": "2026-12-12T06:52:36.420Z"
+    },
+    {
+      "filename": "1797058651934_0.webp",
+      "headlineId": "7f677cfbcfcb538bc053bda78eafb02b2cef0afb64f88f4458aaf9ffac9f91a9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/manga-skadade-i-explosion-i-serbien",
+      "capturedAt": "2026-12-12T06:57:31.934Z"
     }
   ]
 }
