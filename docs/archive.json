@@ -49124,6 +49124,10 @@
     {
       "id": "7893f4c3d78505cfb1a3eddd6f6d061bacd2841df91459a904d370334f31c5fa",
       "text": "Just nu: Krock utanför Umeå – E4 avstängd"
+    },
+    {
+      "id": "71045c023ceff9b7198082bc715b6fc3ecca5582e1c77fdd46e4bc83d7f09b95",
+      "text": "Just nu: Belgiens premiärminister avgår"
     }
   ],
   "captures": [
@@ -122806,6 +122810,12 @@
       "headlineId": "7893f4c3d78505cfb1a3eddd6f6d061bacd2841df91459a904d370334f31c5fa",
       "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-utanfor-umea-tvabilskrock",
       "capturedAt": "2026-12-12T14:07:26.480Z"
+    },
+    {
+      "filename": "1797084751029_0.webp",
+      "headlineId": "71045c023ceff9b7198082bc715b6fc3ecca5582e1c77fdd46e4bc83d7f09b95",
+      "articleUrl": "https://www.sverigesradio.se/artikel/belgiens-premiarminister-avgar-efter-regeringskris",
+      "capturedAt": "2026-12-12T14:12:31.029Z"
     }
   ]
 }
