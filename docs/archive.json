@@ -49152,6 +49152,10 @@
     {
       "id": "7594f6fd8af55ea586dac41e7ca838ac5d8240342fc7a53c1c298fa05cc3035c",
       "text": "Just nu: Gravenfors tog första segern"
+    },
+    {
+      "id": "2696ae6b2e27f0ac022462dd1346c80ac0f1e5cac5c2c96a35e418983976f4e8",
+      "text": "Just nu: Serbien utlyser tre dagars landssorg"
     }
   ],
   "captures": [
@@ -122876,6 +122880,12 @@
       "headlineId": "7594f6fd8af55ea586dac41e7ca838ac5d8240342fc7a53c1c298fa05cc3035c",
       "articleUrl": "https://www.sverigesradio.se/artikel/filip-gravenfors-segrare-i-varldscuppremiaren",
       "capturedAt": "2026-12-12T16:57:28.899Z"
+    },
+    {
+      "filename": "1797095253725_0.webp",
+      "headlineId": "2696ae6b2e27f0ac022462dd1346c80ac0f1e5cac5c2c96a35e418983976f4e8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/serbien-utlyser-tre-dagars-landssorg",
+      "capturedAt": "2026-12-12T17:07:33.725Z"
     }
   ]
 }
