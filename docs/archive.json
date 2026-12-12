@@ -49136,6 +49136,10 @@
     {
       "id": "1df745b7fade44dd63059c2c909e33fb8eb5ee0a6cc3ebfb5096b19d7540a3f7",
       "text": "Just nu: Tre bilar i krock i Haninge"
+    },
+    {
+      "id": "f5f639071ab9e2ba8f850c7e3e450929b699ded3497a518ac13e236015c97891",
+      "text": "Just nu: Vändningen – blir trea efter protester"
     }
   ],
   "captures": [
@@ -122836,6 +122840,12 @@
       "headlineId": "1df745b7fade44dd63059c2c909e33fb8eb5ee0a6cc3ebfb5096b19d7540a3f7",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-bilar-i-krock-i-haninge-polisen-uppmanar-till-forsiktighet",
       "capturedAt": "2026-12-12T15:12:28.704Z"
+    },
+    {
+      "filename": "1797089844967_0.webp",
+      "headlineId": "f5f639071ab9e2ba8f850c7e3e450929b699ded3497a518ac13e236015c97891",
+      "articleUrl": "https://www.sverigesradio.se/artikel/samuelsson-missade-pallen-efter-spurtdrama",
+      "capturedAt": "2026-12-12T15:37:24.967Z"
     }
   ]
 }
