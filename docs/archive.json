@@ -49068,6 +49068,10 @@
     {
       "id": "38a6467017897f8e39902cc90286e5fb9032542245f31f114e1ce57c0deada5d",
       "text": "Just nu: Äldre kvinna död efter brand"
+    },
+    {
+      "id": "aa41cfd0a64f2113f3aaac91e602e2d2ed80aee68df5fcb73d2f5e47a0983dd4",
+      "text": "Just nu: Ring så spelar vi"
     }
   ],
   "captures": [
@@ -122666,6 +122670,12 @@
       "headlineId": "38a6467017897f8e39902cc90286e5fb9032542245f31f114e1ce57c0deada5d",
       "articleUrl": "https://www.sverigesradio.se/artikel/aldre-kvinna-dod-efter-kraftig-villabrand-i-tocksfors",
       "capturedAt": "2026-12-12T06:43:38.159Z"
+    },
+    {
+      "filename": "1797058356420_0.webp",
+      "headlineId": "aa41cfd0a64f2113f3aaac91e602e2d2ed80aee68df5fcb73d2f5e47a0983dd4",
+      "articleUrl": null,
+      "capturedAt": "2026-12-12T06:52:36.420Z"
     }
   ]
 }
