@@ -49116,6 +49116,10 @@
     {
       "id": "7a7f97302b3d62e7f924cc16e3aaf9bf807970397515a93cf7244e58e153a7e3",
       "text": "Just nu: Kvinna påkörd i Svedala"
+    },
+    {
+      "id": "ccbc982446cfeb9931a3ff3fd9e33396ed0d97c8a9b8faebd7bd54c907ad4a81",
+      "text": "Just nu: Kvinna död – skåpbil smet från olyckan"
     }
   ],
   "captures": [
@@ -122786,6 +122790,12 @@
       "headlineId": "7a7f97302b3d62e7f924cc16e3aaf9bf807970397515a93cf7244e58e153a7e3",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-skapbil-oklart-skadelage",
       "capturedAt": "2026-12-12T13:17:28.692Z"
+    },
+    {
+      "filename": "1797082353913_0.webp",
+      "headlineId": "ccbc982446cfeb9931a3ff3fd9e33396ed0d97c8a9b8faebd7bd54c907ad4a81",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-skapbil-oklart-skadelage",
+      "capturedAt": "2026-12-12T13:32:33.913Z"
     }
   ]
 }
