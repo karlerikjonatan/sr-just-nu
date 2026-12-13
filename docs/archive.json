@@ -49220,6 +49220,14 @@
     {
       "id": "ac3d1919fca5695ba9539365115203b09d60d17e196301c19a6cbe381591aedc",
       "text": "Just nu: Nya sjukdomsfall på SSAB"
+    },
+    {
+      "id": "7012d0b9bac425e8656d08c593d71ad57ecdf8c290a3d90ccd3449ba120780af",
+      "text": "Just nu: Lös hund i reflexväst på E4"
+    },
+    {
+      "id": "fd11dd804c894eed40dc36e0a7645a77ce9f39175005a9bd28887363731c24a0",
+      "text": "Just nu: Öberg med mäktig upphämtning"
     }
   ],
   "captures": [
@@ -123046,6 +123054,18 @@
       "headlineId": "ac3d1919fca5695ba9539365115203b09d60d17e196301c19a6cbe381591aedc",
       "articleUrl": "https://www.sverigesradio.se/artikel/nya-sjukdomsfall-pa-ssab-trots-stangd-arbetsplats",
       "capturedAt": "2026-12-13T12:32:33.245Z"
+    },
+    {
+      "filename": "1797166954142_0.webp",
+      "headlineId": "fd11dd804c894eed40dc36e0a7645a77ce9f39175005a9bd28887363731c24a0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/elvira-oberg-med-maktig-upphamtning-efter-skyttemiss",
+      "capturedAt": "2026-12-13T13:02:34.142Z"
+    },
+    {
+      "filename": "1797166954142_1.webp",
+      "headlineId": "7012d0b9bac425e8656d08c593d71ad57ecdf8c290a3d90ccd3449ba120780af",
+      "articleUrl": "https://www.sverigesradio.se/artikel/los-hund-i-reflexvast-springer-pa-e4",
+      "capturedAt": "2026-12-13T13:02:34.142Z"
     }
   ]
 }
