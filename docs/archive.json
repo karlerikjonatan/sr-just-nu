@@ -49256,6 +49256,10 @@
     {
       "id": "5d630be94e95fe7d7856adcf0d1c1f5cd96f88ee6435548f2ba119637bb8c5fb",
       "text": "Just nu: Lägenhetsbrand – man svårt skadad"
+    },
+    {
+      "id": "b280356b540e6aa5bfb83d14306f7636cc42a2ced709602d475e5aed90091c6e",
+      "text": "Just nu: Regeringen tar bort indexeringen på elskatt"
     }
   ],
   "captures": [
@@ -123136,6 +123140,12 @@
       "headlineId": "5d630be94e95fe7d7856adcf0d1c1f5cd96f88ee6435548f2ba119637bb8c5fb",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-till-sjukhus-efter-brand-pa-karlsdal-i-vasteras",
       "capturedAt": "2026-12-13T18:27:30.463Z"
+    },
+    {
+      "filename": "1797193663313_0.webp",
+      "headlineId": "b280356b540e6aa5bfb83d14306f7636cc42a2ced709602d475e5aed90091c6e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
+      "capturedAt": "2026-12-13T20:27:43.313Z"
     }
   ]
 }
