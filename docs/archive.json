@@ -49208,6 +49208,10 @@
     {
       "id": "0a1491ae06fb83d1fcc6813915e4ea4f043f08378ab4ed7b112d952162c15209",
       "text": "Just nu: Tågstopp mellan Göteborg och Borås"
+    },
+    {
+      "id": "36c8f5c4c5cf635bcd9e6ebc0fc634eb8ce414cfde5c0b64d4ff7a4fac869fda",
+      "text": "Just nu: Två döda i bussolycka i Tyskland"
     }
   ],
   "captures": [
@@ -123016,6 +123020,12 @@
       "headlineId": "0a1491ae06fb83d1fcc6813915e4ea4f043f08378ab4ed7b112d952162c15209",
       "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-mellan-goteborg-och-boras--3",
       "capturedAt": "2026-12-13T10:42:31.578Z"
+    },
+    {
+      "filename": "1797160047521_0.webp",
+      "headlineId": "36c8f5c4c5cf635bcd9e6ebc0fc634eb8ce414cfde5c0b64d4ff7a4fac869fda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-doda-i-bussolycka-i-tyskland",
+      "capturedAt": "2026-12-13T11:07:27.521Z"
     }
   ]
 }
