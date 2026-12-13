@@ -49212,6 +49212,10 @@
     {
       "id": "36c8f5c4c5cf635bcd9e6ebc0fc634eb8ce414cfde5c0b64d4ff7a4fac869fda",
       "text": "Just nu: Två döda i bussolycka i Tyskland"
+    },
+    {
+      "id": "75153a7fe5a8b9a5f5db6be4ed06472368ea4273f654970bb9a4058e97ebd5b1",
+      "text": "Just nu: Hör de senaste nyheterna i Lunchekot"
     }
   ],
   "captures": [
@@ -123026,6 +123030,12 @@
       "headlineId": "36c8f5c4c5cf635bcd9e6ebc0fc634eb8ce414cfde5c0b64d4ff7a4fac869fda",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-doda-i-bussolycka-i-tyskland",
       "capturedAt": "2026-12-13T11:07:27.521Z"
+    },
+    {
+      "filename": "1797161545887_0.webp",
+      "headlineId": "75153a7fe5a8b9a5f5db6be4ed06472368ea4273f654970bb9a4058e97ebd5b1",
+      "articleUrl": null,
+      "capturedAt": "2026-12-13T11:32:25.887Z"
     }
   ]
 }
