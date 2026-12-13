@@ -49248,6 +49248,10 @@
     {
       "id": "8263a9b0f9cf2cbd37f3869283dc3c130ad2ca196d84b9b5a78225507e90c486",
       "text": "Just nu: Sverige föll i VM-finalen"
+    },
+    {
+      "id": "a28781880d75ea045256566bc84c4c8b36ad1d6b78a087469731e3e875ad8cee",
+      "text": "Just nu: Kvinna svårt skadad i bilolycka"
     }
   ],
   "captures": [
@@ -123116,6 +123120,12 @@
       "headlineId": "8263a9b0f9cf2cbd37f3869283dc3c130ad2ca196d84b9b5a78225507e90c486",
       "articleUrl": "https://www.sverigesradio.se/artikel/sverige-foll-i-vm-finalen-historiskt-guld-till-tjeckien",
       "capturedAt": "2026-12-13T17:07:28.698Z"
+    },
+    {
+      "filename": "1797185248161_0.webp",
+      "headlineId": "a28781880d75ea045256566bc84c4c8b36ad1d6b78a087469731e3e875ad8cee",
+      "articleUrl": "https://www.sverigesradio.se/artikel/aldre-kvinna-svart-skadad-efter-bilolycka-utanfor-sala",
+      "capturedAt": "2026-12-13T18:07:28.161Z"
     }
   ]
 }
