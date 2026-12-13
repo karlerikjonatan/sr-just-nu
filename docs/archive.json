@@ -49192,6 +49192,10 @@
     {
       "id": "82bbbacbd6448de77fe4ad4de702e6ed5877a0708f6b2ce69ccede3d58a96564",
       "text": "Just nu: Pojke död efter trafikolycka i Motala"
+    },
+    {
+      "id": "78e11900acd2767502438fbe6ff2d4a546ba7f390e197c2d935122ff324f8e7b",
+      "text": "Just nu: Truls föll i semifinalen"
     }
   ],
   "captures": [
@@ -122976,6 +122980,12 @@
       "headlineId": "82bbbacbd6448de77fe4ad4de702e6ed5877a0708f6b2ce69ccede3d58a96564",
       "articleUrl": "https://www.sverigesradio.se/artikel/pojke-har-avlidit-efter-singelolycka-utanfor-motala",
       "capturedAt": "2026-12-13T07:37:27.869Z"
+    },
+    {
+      "filename": "1797148349701_0.webp",
+      "headlineId": "78e11900acd2767502438fbe6ff2d4a546ba7f390e197c2d935122ff324f8e7b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/truls-foll-i-semifinalen-i-varlstourfinalen",
+      "capturedAt": "2026-12-13T07:52:29.701Z"
     }
   ]
 }
