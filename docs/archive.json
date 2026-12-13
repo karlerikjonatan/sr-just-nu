@@ -49260,6 +49260,10 @@
     {
       "id": "b280356b540e6aa5bfb83d14306f7636cc42a2ced709602d475e5aed90091c6e",
       "text": "Just nu: Regeringen tar bort indexeringen på elskatt"
+    },
+    {
+      "id": "b24792ea9b027580e025451c608b6d28f276872d107252b05b906fc361017b74",
+      "text": "Just nu: Regeringens besked om elskatten"
     }
   ],
   "captures": [
@@ -123146,6 +123150,12 @@
       "headlineId": "b280356b540e6aa5bfb83d14306f7636cc42a2ced709602d475e5aed90091c6e",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
       "capturedAt": "2026-12-13T20:27:43.313Z"
+    },
+    {
+      "filename": "1797193949810_0.webp",
+      "headlineId": "b24792ea9b027580e025451c608b6d28f276872d107252b05b906fc361017b74",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
+      "capturedAt": "2026-12-13T20:32:29.810Z"
     }
   ]
 }
