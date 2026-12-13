@@ -49244,6 +49244,10 @@
     {
       "id": "7d21dc30f0e8c37f201bcfd1ad7c495c1147c4020a7b0b1ca46057a059419f0f",
       "text": "Just nu: Vonn opererad för hudcancer"
+    },
+    {
+      "id": "8263a9b0f9cf2cbd37f3869283dc3c130ad2ca196d84b9b5a78225507e90c486",
+      "text": "Just nu: Sverige föll i VM-finalen"
     }
   ],
   "captures": [
@@ -123106,6 +123110,12 @@
       "headlineId": "7d21dc30f0e8c37f201bcfd1ad7c495c1147c4020a7b0b1ca46057a059419f0f",
       "articleUrl": "https://www.sverigesradio.se/artikel/lindesy-vonn-opererad-for-hudcancer-laker-fint",
       "capturedAt": "2026-12-13T16:22:27.005Z"
+    },
+    {
+      "filename": "1797181648698_0.webp",
+      "headlineId": "8263a9b0f9cf2cbd37f3869283dc3c130ad2ca196d84b9b5a78225507e90c486",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-foll-i-vm-finalen-historiskt-guld-till-tjeckien",
+      "capturedAt": "2026-12-13T17:07:28.698Z"
     }
   ]
 }
