@@ -49264,6 +49264,14 @@
     {
       "id": "b24792ea9b027580e025451c608b6d28f276872d107252b05b906fc361017b74",
       "text": "Just nu: Regeringens besked om elskatten"
+    },
+    {
+      "id": "c7b6e532313398981f967eb53c5930d0db53946f88efa0d742ecbd92c5ea29fb",
+      "text": "Just nu: Svensk förlust i måstematchen i EM"
+    },
+    {
+      "id": "6227fd40070f49a433eb1ea81e9de46be4abf83abbf195c849d843572427921d",
+      "text": "Just nu: ”Spelar fruktansvärt dåligt”"
     }
   ],
   "captures": [
@@ -123156,6 +123164,18 @@
       "headlineId": "b24792ea9b027580e025451c608b6d28f276872d107252b05b906fc361017b74",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
       "capturedAt": "2026-12-13T20:32:29.810Z"
+    },
+    {
+      "filename": "1797196063646_0.webp",
+      "headlineId": "6227fd40070f49a433eb1ea81e9de46be4abf83abbf195c849d843572427921d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-mastematchen-i-handbolls-em",
+      "capturedAt": "2026-12-13T21:07:43.646Z"
+    },
+    {
+      "filename": "1797196063646_1.webp",
+      "headlineId": "c7b6e532313398981f967eb53c5930d0db53946f88efa0d742ecbd92c5ea29fb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-mastematchen-i-handbolls-em",
+      "capturedAt": "2026-12-13T21:07:43.646Z"
     }
   ]
 }
