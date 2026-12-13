@@ -49184,6 +49184,10 @@
     {
       "id": "b4518c60e0d211b067d89358a56266823ab25107e6908c2827f131c2b4dd5184",
       "text": "Just nu: Putin deltar digitalt på G20"
+    },
+    {
+      "id": "bf4e0e9c7b307c2d87c92bfd9644a2cc9e964584f4bfaa4a943b5531cb4d4f87",
+      "text": "Just nu: Morgonpasset med  Magge  och Branne"
     }
   ],
   "captures": [
@@ -122956,6 +122960,12 @@
       "headlineId": "b4518c60e0d211b067d89358a56266823ab25107e6908c2827f131c2b4dd5184",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-putin-kommer-att-delta-pa-g20-digitalt",
       "capturedAt": "2026-12-13T04:42:32.352Z"
+    },
+    {
+      "filename": "1797145362553_0.webp",
+      "headlineId": "bf4e0e9c7b307c2d87c92bfd9644a2cc9e964584f4bfaa4a943b5531cb4d4f87",
+      "articleUrl": null,
+      "capturedAt": "2026-12-13T07:02:42.553Z"
     }
   ]
 }
