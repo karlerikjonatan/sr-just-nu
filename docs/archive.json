@@ -49180,6 +49180,10 @@
     {
       "id": "3082084a0781348ab24f61bdfe86b92e4fc65f750ff5309d5fa608c8c814c312",
       "text": "Just nu: Kastade dartpil på personalen"
+    },
+    {
+      "id": "b4518c60e0d211b067d89358a56266823ab25107e6908c2827f131c2b4dd5184",
+      "text": "Just nu: Putin deltar digitalt på G20"
     }
   ],
   "captures": [
@@ -122946,6 +122950,12 @@
       "headlineId": "3082084a0781348ab24f61bdfe86b92e4fc65f750ff5309d5fa608c8c814c312",
       "articleUrl": "https://www.sverigesradio.se/artikel/full-man-kastade-dartpil-pa-krogpersonal-jagades-av-polis",
       "capturedAt": "2026-12-12T22:52:37.262Z"
+    },
+    {
+      "filename": "1797136952352_0.webp",
+      "headlineId": "b4518c60e0d211b067d89358a56266823ab25107e6908c2827f131c2b4dd5184",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-putin-kommer-att-delta-pa-g20-digitalt",
+      "capturedAt": "2026-12-13T04:42:32.352Z"
     }
   ]
 }
