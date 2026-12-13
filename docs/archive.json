@@ -49204,6 +49204,10 @@
     {
       "id": "06dff23809d2940d0366798d9abe138fad8780932f1443e30e9b6836d5ff2fd3",
       "text": "Just nu: Spårfel Strömstad–Göteborg"
+    },
+    {
+      "id": "0a1491ae06fb83d1fcc6813915e4ea4f043f08378ab4ed7b112d952162c15209",
+      "text": "Just nu: Tågstopp mellan Göteborg och Borås"
     }
   ],
   "captures": [
@@ -123006,6 +123010,12 @@
       "headlineId": "06dff23809d2940d0366798d9abe138fad8780932f1443e30e9b6836d5ff2fd3",
       "articleUrl": "https://www.sverigesradio.se/artikel/sparfel-stoppar-tagen--4",
       "capturedAt": "2026-12-13T09:47:24.695Z"
+    },
+    {
+      "filename": "1797158551578_0.webp",
+      "headlineId": "0a1491ae06fb83d1fcc6813915e4ea4f043f08378ab4ed7b112d952162c15209",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-mellan-goteborg-och-boras--3",
+      "capturedAt": "2026-12-13T10:42:31.578Z"
     }
   ]
 }
