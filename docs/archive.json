@@ -49252,6 +49252,10 @@
     {
       "id": "a28781880d75ea045256566bc84c4c8b36ad1d6b78a087469731e3e875ad8cee",
       "text": "Just nu: Kvinna svårt skadad i bilolycka"
+    },
+    {
+      "id": "5d630be94e95fe7d7856adcf0d1c1f5cd96f88ee6435548f2ba119637bb8c5fb",
+      "text": "Just nu: Lägenhetsbrand – man svårt skadad"
     }
   ],
   "captures": [
@@ -123126,6 +123130,12 @@
       "headlineId": "a28781880d75ea045256566bc84c4c8b36ad1d6b78a087469731e3e875ad8cee",
       "articleUrl": "https://www.sverigesradio.se/artikel/aldre-kvinna-svart-skadad-efter-bilolycka-utanfor-sala",
       "capturedAt": "2026-12-13T18:07:28.161Z"
+    },
+    {
+      "filename": "1797186450463_0.webp",
+      "headlineId": "5d630be94e95fe7d7856adcf0d1c1f5cd96f88ee6435548f2ba119637bb8c5fb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/person-till-sjukhus-efter-brand-pa-karlsdal-i-vasteras",
+      "capturedAt": "2026-12-13T18:27:30.463Z"
     }
   ]
 }
