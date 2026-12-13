@@ -49228,6 +49228,10 @@
     {
       "id": "fd11dd804c894eed40dc36e0a7645a77ce9f39175005a9bd28887363731c24a0",
       "text": "Just nu: Öberg med mäktig upphämtning"
+    },
+    {
+      "id": "854977a5fa4c735b05acdff037c28c59e8221affc7794a63e33fceceecec8917",
+      "text": "Just nu: Svenskarna sköt bort sig"
     }
   ],
   "captures": [
@@ -123066,6 +123070,12 @@
       "headlineId": "7012d0b9bac425e8656d08c593d71ad57ecdf8c290a3d90ccd3449ba120780af",
       "articleUrl": "https://www.sverigesradio.se/artikel/los-hund-i-reflexvast-springer-pa-e4",
       "capturedAt": "2026-12-13T13:02:34.142Z"
+    },
+    {
+      "filename": "1797173854467_0.webp",
+      "headlineId": "854977a5fa4c735b05acdff037c28c59e8221affc7794a63e33fceceecec8917",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sebastian-samuelsson-nia-i-le-grand-bornand-efter-tva-bom",
+      "capturedAt": "2026-12-13T14:57:34.467Z"
     }
   ]
 }
