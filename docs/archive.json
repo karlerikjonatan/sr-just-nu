@@ -49216,6 +49216,10 @@
     {
       "id": "75153a7fe5a8b9a5f5db6be4ed06472368ea4273f654970bb9a4058e97ebd5b1",
       "text": "Just nu: Hör de senaste nyheterna i Lunchekot"
+    },
+    {
+      "id": "ac3d1919fca5695ba9539365115203b09d60d17e196301c19a6cbe381591aedc",
+      "text": "Just nu: Nya sjukdomsfall på SSAB"
     }
   ],
   "captures": [
@@ -123036,6 +123040,12 @@
       "headlineId": "75153a7fe5a8b9a5f5db6be4ed06472368ea4273f654970bb9a4058e97ebd5b1",
       "articleUrl": null,
       "capturedAt": "2026-12-13T11:32:25.887Z"
+    },
+    {
+      "filename": "1797165153245_0.webp",
+      "headlineId": "ac3d1919fca5695ba9539365115203b09d60d17e196301c19a6cbe381591aedc",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nya-sjukdomsfall-pa-ssab-trots-stangd-arbetsplats",
+      "capturedAt": "2026-12-13T12:32:33.245Z"
     }
   ]
 }
