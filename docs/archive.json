@@ -49236,6 +49236,10 @@
     {
       "id": "3b297aa08f5ca2e6deea9cb6e2bd39e12841628f5f26695635589af0fb68bd7c",
       "text": "Just nu: Olsson fyrmålsskytt för Liverpool"
+    },
+    {
+      "id": "66b4bdb4573dab55f18882e3e4847741534e79cc1736c0ef7352a8c3400c6211",
+      "text": "Just nu: Svenska stjärnans show för Liverpool"
     }
   ],
   "captures": [
@@ -123086,6 +123090,12 @@
       "headlineId": "3b297aa08f5ca2e6deea9cb6e2bd39e12841628f5f26695635589af0fb68bd7c",
       "articleUrl": "https://www.sverigesradio.se/artikel/beata-olssons-show-fyra-mal-pa-16-minuter",
       "capturedAt": "2026-12-13T15:42:28.452Z"
+    },
+    {
+      "filename": "1797176843148_0.webp",
+      "headlineId": "66b4bdb4573dab55f18882e3e4847741534e79cc1736c0ef7352a8c3400c6211",
+      "articleUrl": "https://www.sverigesradio.se/artikel/beata-olssons-show-fyra-mal-pa-16-minuter",
+      "capturedAt": "2026-12-13T15:47:23.148Z"
     }
   ]
 }
