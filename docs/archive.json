@@ -49364,6 +49364,10 @@
     {
       "id": "33e096a2085fd85d7e2d9a826d17a06dbf5a1f95e07e9b788b25b17cc60767fe",
       "text": "Just nu: Fel vid återstarten av Ringhals 4"
+    },
+    {
+      "id": "54682b17dd2e2950d61387cbd86c9fc098288c72b8e528a5b91ccf71eced65c4",
+      "text": "Just nu: Cyklist död – blev påkörd av lastbil"
     }
   ],
   "captures": [
@@ -123406,6 +123410,12 @@
       "headlineId": "33e096a2085fd85d7e2d9a826d17a06dbf5a1f95e07e9b788b25b17cc60767fe",
       "articleUrl": "https://www.sverigesradio.se/artikel/fel-vid-aterstarten-av-ringhals-4-gar-pa-halv-effekt",
       "capturedAt": "2026-12-14T12:47:25.216Z"
+    },
+    {
+      "filename": "1797253666112_0.webp",
+      "headlineId": "54682b17dd2e2950d61387cbd86c9fc098288c72b8e528a5b91ccf71eced65c4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/allvarlig-olycka-i-vaxjo-cyklist-pakord-av-lastbil",
+      "capturedAt": "2026-12-14T13:07:46.112Z"
     }
   ]
 }
