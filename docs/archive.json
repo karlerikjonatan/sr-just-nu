@@ -49404,6 +49404,10 @@
     {
       "id": "684b53df9ac393edfd9c959513f070eae2a2476316397db44bbead560744d0fb",
       "text": "Just nu: Mellostjärnan drabbad av hjärnblödning"
+    },
+    {
+      "id": "2b9a2d835377dddd22d5619d30a3ba9bbba9bd0bdd28a6dcea5f773c5ee79700",
+      "text": "Just nu: Mellostjärna drabbad av hjärnblödning"
     }
   ],
   "captures": [
@@ -123506,6 +123510,12 @@
       "headlineId": "684b53df9ac393edfd9c959513f070eae2a2476316397db44bbead560744d0fb",
       "articleUrl": "https://www.sverigesradio.se/artikel/ali-jammali-i-medina-drabbad-av-hjarnblodning",
       "capturedAt": "2026-12-14T15:52:39.351Z"
+    },
+    {
+      "filename": "1797263847206_0.webp",
+      "headlineId": "2b9a2d835377dddd22d5619d30a3ba9bbba9bd0bdd28a6dcea5f773c5ee79700",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ali-jammali-i-medina-drabbad-av-hjarnblodning",
+      "capturedAt": "2026-12-14T15:57:27.206Z"
     }
   ]
 }
