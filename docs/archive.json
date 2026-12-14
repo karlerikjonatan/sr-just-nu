@@ -49284,6 +49284,10 @@
     {
       "id": "789b33b26e11001bf060203a753596a61119c63a37578964fa57f9ee6aa03cc5",
       "text": "Just nu: Minst 37 döda i jordbävning i Kina"
+    },
+    {
+      "id": "92a0e99d37c499d887fea396e47454fc45a8df131c83527ce0bf5e02401aa058",
+      "text": "Just nu: Minst 39 döda i jordbävning i Kina"
     }
   ],
   "captures": [
@@ -123206,6 +123210,12 @@
       "headlineId": "789b33b26e11001bf060203a753596a61119c63a37578964fa57f9ee6aa03cc5",
       "articleUrl": "https://www.sverigesradio.se/artikel/minst-37-doda-i-jordbavning-i-nordvastra-kina",
       "capturedAt": "2026-12-14T02:42:41.675Z"
+    },
+    {
+      "filename": "1797221852190_0.webp",
+      "headlineId": "92a0e99d37c499d887fea396e47454fc45a8df131c83527ce0bf5e02401aa058",
+      "articleUrl": "https://www.sverigesradio.se/artikel/minst-37-doda-i-jordbavning-i-nordvastra-kina",
+      "capturedAt": "2026-12-14T04:17:32.190Z"
     }
   ]
 }
