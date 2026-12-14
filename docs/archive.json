@@ -49340,6 +49340,10 @@
     {
       "id": "96c65b0ea0853a396510450f6dfdc3e7fc4876460e567e4396fd43d128fa5747",
       "text": "Just nu: Misstänkt mord i Ängelholm"
+    },
+    {
+      "id": "5e63326ec78d31cacfc7a05d0e5ea0eeb9e88a993a43a0be42c6378aaccff8f2",
+      "text": "Just nu: Mardrömsbesked för OS-stjärnan"
     }
   ],
   "captures": [
@@ -123346,6 +123350,12 @@
       "headlineId": "96c65b0ea0853a396510450f6dfdc3e7fc4876460e567e4396fd43d128fa5747",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-dod-i-angelholm-man-gripen-for-misstankt-mord",
       "capturedAt": "2026-12-14T10:27:31.522Z"
+    },
+    {
+      "filename": "1797247051722_0.webp",
+      "headlineId": "5e63326ec78d31cacfc7a05d0e5ea0eeb9e88a993a43a0be42c6378aaccff8f2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sara-hector-skadad-sasongen-i-fara",
+      "capturedAt": "2026-12-14T11:17:31.722Z"
     }
   ]
 }
