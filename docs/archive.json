@@ -49384,6 +49384,10 @@
     {
       "id": "e1a2a11863d9143ec691da2fb08240897a5ddc3e0482a247d3d693d31b49aa89",
       "text": "Just nu: Ryssland stoppas från ishockey-VM"
+    },
+    {
+      "id": "94bf5916a4eca43bdaa84bac9c35e8ad69ad716bdb5c240da6a258fc70bd830e",
+      "text": "Just nu: Romina Pourmokhtari om obekväma frågorna"
     }
   ],
   "captures": [
@@ -123456,6 +123460,12 @@
       "headlineId": "e1a2a11863d9143ec691da2fb08240897a5ddc3e0482a247d3d693d31b49aa89",
       "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-ryssland-utesluts-fran-hockey-vm",
       "capturedAt": "2026-12-14T14:32:35.167Z"
+    },
+    {
+      "filename": "1797260847954_0.webp",
+      "headlineId": "94bf5916a4eca43bdaa84bac9c35e8ad69ad716bdb5c240da6a258fc70bd830e",
+      "articleUrl": null,
+      "capturedAt": "2026-12-14T15:07:27.954Z"
     }
   ]
 }
