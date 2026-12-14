@@ -49300,6 +49300,10 @@
     {
       "id": "09aa38e32e088dce130ae488f7fb1230e2dca4f0dc90e838307142145f944a22",
       "text": "Just nu: Villa övertänd i Hultsfred"
+    },
+    {
+      "id": "dd1711d7fc18baa12007fc5d4bb9eb36749098774c3950fd172290bad237dcc9",
+      "text": "Just nu: Färjetrafik på Holmöleden ställs in"
     }
   ],
   "captures": [
@@ -123246,6 +123250,12 @@
       "headlineId": "09aa38e32e088dce130ae488f7fb1230e2dca4f0dc90e838307142145f944a22",
       "articleUrl": "https://www.sverigesradio.se/artikel/villa-overtand-i-hultsfred-misstankt-mordbrand",
       "capturedAt": "2026-12-14T05:42:29.500Z"
+    },
+    {
+      "filename": "1797227858612_0.webp",
+      "headlineId": "dd1711d7fc18baa12007fc5d4bb9eb36749098774c3950fd172290bad237dcc9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/grov-sjo-stoppar-farjetrafik-pa-holmoleden",
+      "capturedAt": "2026-12-14T05:57:38.612Z"
     }
   ]
 }
