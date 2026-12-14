@@ -49368,6 +49368,10 @@
     {
       "id": "54682b17dd2e2950d61387cbd86c9fc098288c72b8e528a5b91ccf71eced65c4",
       "text": "Just nu: Cyklist död – blev påkörd av lastbil"
+    },
+    {
+      "id": "13461772b6b4200282d77781334626f9813e255e6a95121d9ee70ec00bdd1dc8",
+      "text": "Just nu: E16 blockerad efter lastbilsolycka"
     }
   ],
   "captures": [
@@ -123416,6 +123420,12 @@
       "headlineId": "54682b17dd2e2950d61387cbd86c9fc098288c72b8e528a5b91ccf71eced65c4",
       "articleUrl": "https://www.sverigesradio.se/artikel/allvarlig-olycka-i-vaxjo-cyklist-pakord-av-lastbil",
       "capturedAt": "2026-12-14T13:07:46.112Z"
+    },
+    {
+      "filename": "1797256656360_0.webp",
+      "headlineId": "13461772b6b4200282d77781334626f9813e255e6a95121d9ee70ec00bdd1dc8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e16-blockerad-efter-lastbilsolycka",
+      "capturedAt": "2026-12-14T13:57:36.360Z"
     }
   ]
 }
