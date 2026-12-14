@@ -49360,6 +49360,10 @@
     {
       "id": "537dbebcbc53c4688a5d126f22f257f05ad0d3d9ff1db9ed2368f2b9bf5ea43c",
       "text": "Just nu: Skånsk kommun sänker skatten mest"
+    },
+    {
+      "id": "33e096a2085fd85d7e2d9a826d17a06dbf5a1f95e07e9b788b25b17cc60767fe",
+      "text": "Just nu: Fel vid återstarten av Ringhals 4"
     }
   ],
   "captures": [
@@ -123396,6 +123400,12 @@
       "headlineId": "537dbebcbc53c4688a5d126f22f257f05ad0d3d9ff1db9ed2368f2b9bf5ea43c",
       "articleUrl": "https://www.sverigesradio.se/artikel/hoor-sanker-skatten-mest-av-alla-kommuner-i-sverige",
       "capturedAt": "2026-12-14T12:42:29.457Z"
+    },
+    {
+      "filename": "1797252445216_0.webp",
+      "headlineId": "33e096a2085fd85d7e2d9a826d17a06dbf5a1f95e07e9b788b25b17cc60767fe",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fel-vid-aterstarten-av-ringhals-4-gar-pa-halv-effekt",
+      "capturedAt": "2026-12-14T12:47:25.216Z"
     }
   ]
 }
