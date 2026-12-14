@@ -49296,6 +49296,10 @@
     {
       "id": "c7c2044e07d618861674e7ee4ba64a9d15cfdc32305fb6b432df192c569ac370",
       "text": "Just nu: Man död efter olycka i Skellefteå"
+    },
+    {
+      "id": "09aa38e32e088dce130ae488f7fb1230e2dca4f0dc90e838307142145f944a22",
+      "text": "Just nu: Villa övertänd i Hultsfred"
     }
   ],
   "captures": [
@@ -123236,6 +123240,12 @@
       "headlineId": "c7c2044e07d618861674e7ee4ba64a9d15cfdc32305fb6b432df192c569ac370",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-korde-in-i-trad-man-avled",
       "capturedAt": "2026-12-14T04:52:30.626Z"
+    },
+    {
+      "filename": "1797226949500_0.webp",
+      "headlineId": "09aa38e32e088dce130ae488f7fb1230e2dca4f0dc90e838307142145f944a22",
+      "articleUrl": "https://www.sverigesradio.se/artikel/villa-overtand-i-hultsfred-misstankt-mordbrand",
+      "capturedAt": "2026-12-14T05:42:29.500Z"
     }
   ]
 }
