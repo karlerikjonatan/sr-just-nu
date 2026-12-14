@@ -49320,6 +49320,10 @@
     {
       "id": "d27d3d19d1c308475fe45f567ed1b127d7569fdf971a465b81b1572b6421cbf9",
       "text": "Just nu: E4 avstängd i timmar"
+    },
+    {
+      "id": "7af55838bd4889caa3d417ef23989d5d794c0489ca3a2a92ba85c2bbb7c82891",
+      "text": "Just nu: E4 avstängd i timmar efter olycka"
     }
   ],
   "captures": [
@@ -123296,6 +123300,12 @@
       "headlineId": "d27d3d19d1c308475fe45f567ed1b127d7569fdf971a465b81b1572b6421cbf9",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-avstangt-utanfor-hudiksvall",
       "capturedAt": "2026-12-14T08:12:47.703Z"
+    },
+    {
+      "filename": "1797236247599_0.webp",
+      "headlineId": "7af55838bd4889caa3d417ef23989d5d794c0489ca3a2a92ba85c2bbb7c82891",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-avstangt-utanfor-hudiksvall",
+      "capturedAt": "2026-12-14T08:17:27.599Z"
     }
   ]
 }
