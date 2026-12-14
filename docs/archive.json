@@ -49432,6 +49432,10 @@
     {
       "id": "9d4c8a7d39d0d25323269fa0907b69c1ecef8e67d6e6e06eaab61cbf145d3741",
       "text": "Just nu: Spårvagnsstopp i Stockholm"
+    },
+    {
+      "id": "752ba8f24d9fafd3865f8bb56ec1d6bb5f657e3977fcda795512e90e4b61c546",
+      "text": "Just nu: E16 i Gävle avstängd hela natten"
     }
   ],
   "captures": [
@@ -123576,6 +123580,12 @@
       "headlineId": "9d4c8a7d39d0d25323269fa0907b69c1ecef8e67d6e6e06eaab61cbf145d3741",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-hela-sparvag-city-kontaktledning-har-rivits-ner",
       "capturedAt": "2026-12-14T21:27:28.237Z"
+    },
+    {
+      "filename": "1797284850316_0.webp",
+      "headlineId": "752ba8f24d9fafd3865f8bb56ec1d6bb5f657e3977fcda795512e90e4b61c546",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-stanger-av-e16-gavle",
+      "capturedAt": "2026-12-14T21:47:30.316Z"
     }
   ]
 }
