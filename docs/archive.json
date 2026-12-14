@@ -49292,6 +49292,10 @@
     {
       "id": "2bc2aa2f091efaa74a9cb62201adb869c0f7d6ddf313e4cfc3254d04b1b8cde5",
       "text": "Just nu: Carlssons show i NHL i natt"
+    },
+    {
+      "id": "c7c2044e07d618861674e7ee4ba64a9d15cfdc32305fb6b432df192c569ac370",
+      "text": "Just nu: Man död efter olycka i Skellefteå"
     }
   ],
   "captures": [
@@ -123226,6 +123230,12 @@
       "headlineId": "2bc2aa2f091efaa74a9cb62201adb869c0f7d6ddf313e4cfc3254d04b1b8cde5",
       "articleUrl": "https://www.sverigesradio.se/artikel/carlssons-show-i-nhl-avgjorde-mot-toronto",
       "capturedAt": "2026-12-14T04:32:41.328Z"
+    },
+    {
+      "filename": "1797223950626_0.webp",
+      "headlineId": "c7c2044e07d618861674e7ee4ba64a9d15cfdc32305fb6b432df192c569ac370",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-korde-in-i-trad-man-avled",
+      "capturedAt": "2026-12-14T04:52:30.626Z"
     }
   ]
 }
