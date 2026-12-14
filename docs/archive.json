@@ -49276,6 +49276,10 @@
     {
       "id": "ea535ec38262ea6aa8dfe6bd3674fe994615b70e1dbf7ca814f43b43fa360a71",
       "text": "Just nu: Chans att se Gemeniderna i natt"
+    },
+    {
+      "id": "7585d70d538d5e8c336aa9e4718ff5cfcbb0196df3373edef97498a8334f6fe1",
+      "text": "Just nu: Chans att se Gemeniderna"
     }
   ],
   "captures": [
@@ -123186,6 +123190,12 @@
       "headlineId": "ea535ec38262ea6aa8dfe6bd3674fe994615b70e1dbf7ca814f43b43fa360a71",
       "articleUrl": "https://www.sverigesradio.se/artikel/chans-att-se-gemeniderna-i-natt",
       "capturedAt": "2026-12-14T00:07:27.087Z"
+    },
+    {
+      "filename": "1797209847578_0.webp",
+      "headlineId": "7585d70d538d5e8c336aa9e4718ff5cfcbb0196df3373edef97498a8334f6fe1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/chans-att-se-gemeniderna-i-natt",
+      "capturedAt": "2026-12-14T00:57:27.578Z"
     }
   ]
 }
