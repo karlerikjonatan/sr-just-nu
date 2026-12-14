@@ -49348,6 +49348,10 @@
     {
       "id": "53007d231fdf642ad04b978491cdbaf14563bf4e0671c28c62edff353c42ccac",
       "text": "Just nu: E6 avstängd södergående"
+    },
+    {
+      "id": "2fe427aab6885bb4dc7762d7aa3f3092c4a1b5da5774a534fa1ce408571b5278",
+      "text": "Just nu: Talmannens fru är död"
     }
   ],
   "captures": [
@@ -123366,6 +123370,12 @@
       "headlineId": "53007d231fdf642ad04b978491cdbaf14563bf4e0671c28c62edff353c42ccac",
       "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-i-hojd-med-rydeback",
       "capturedAt": "2026-12-14T11:37:33.047Z"
+    },
+    {
+      "filename": "1797249442713_0.webp",
+      "headlineId": "2fe427aab6885bb4dc7762d7aa3f3092c4a1b5da5774a534fa1ce408571b5278",
+      "articleUrl": "https://www.sverigesradio.se/artikel/talmannens-fru-helena-norlen-ar-dod",
+      "capturedAt": "2026-12-14T11:57:22.713Z"
     }
   ]
 }
