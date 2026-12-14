@@ -49408,6 +49408,10 @@
     {
       "id": "2b9a2d835377dddd22d5619d30a3ba9bbba9bd0bdd28a6dcea5f773c5ee79700",
       "text": "Just nu: Mellostjärna drabbad av hjärnblödning"
+    },
+    {
+      "id": "7e6b18328283b926935b953dc02ef06cb657f0ce88eaecb38ddb4e5837797fa4",
+      "text": "Just nu: Polisen: Branden i Fristad en olycka"
     }
   ],
   "captures": [
@@ -123516,6 +123520,12 @@
       "headlineId": "2b9a2d835377dddd22d5619d30a3ba9bbba9bd0bdd28a6dcea5f773c5ee79700",
       "articleUrl": "https://www.sverigesradio.se/artikel/ali-jammali-i-medina-drabbad-av-hjarnblodning",
       "capturedAt": "2026-12-14T15:57:27.206Z"
+    },
+    {
+      "filename": "1797268048223_0.webp",
+      "headlineId": "7e6b18328283b926935b953dc02ef06cb657f0ce88eaecb38ddb4e5837797fa4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisen-slar-fast-garagebranden-i-fristad-var-en-olycka",
+      "capturedAt": "2026-12-14T17:07:28.223Z"
     }
   ]
 }
