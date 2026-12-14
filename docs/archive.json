@@ -49376,6 +49376,10 @@
     {
       "id": "a8d4d8a8bd9b86106eabde12911fed9f451903cd17cd8be7f98d6f2a0b81aedc",
       "text": "Just nu: Polis döms för tio fall av sexköp"
+    },
+    {
+      "id": "2e601cee48512e59cae75fa15a2feefcc435bedb8da888f38f40dc88435cd2fd",
+      "text": "Just nu: S-toppen lämnar sitt uppdrag"
     }
   ],
   "captures": [
@@ -123436,6 +123440,12 @@
       "headlineId": "a8d4d8a8bd9b86106eabde12911fed9f451903cd17cd8be7f98d6f2a0b81aedc",
       "articleUrl": "https://www.sverigesradio.se/artikel/polis-doms-i-hovratten-for-tio-sexkop-i-stockholm",
       "capturedAt": "2026-12-14T14:17:26.321Z"
+    },
+    {
+      "filename": "1797258148960_0.webp",
+      "headlineId": "2e601cee48512e59cae75fa15a2feefcc435bedb8da888f38f40dc88435cd2fd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
+      "capturedAt": "2026-12-14T14:22:28.960Z"
     }
   ]
 }
