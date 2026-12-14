@@ -49352,6 +49352,10 @@
     {
       "id": "2fe427aab6885bb4dc7762d7aa3f3092c4a1b5da5774a534fa1ce408571b5278",
       "text": "Just nu: Talmannens fru är död"
+    },
+    {
+      "id": "c4524e1dfbbe7d3bda70e43feb714eee16c68dd93dd6cc6c7a3398050795aadf",
+      "text": "Just nu: Skånsk kommer sänker skatten mest"
     }
   ],
   "captures": [
@@ -123376,6 +123380,12 @@
       "headlineId": "2fe427aab6885bb4dc7762d7aa3f3092c4a1b5da5774a534fa1ce408571b5278",
       "articleUrl": "https://www.sverigesradio.se/artikel/talmannens-fru-helena-norlen-ar-dod",
       "capturedAt": "2026-12-14T11:57:22.713Z"
+    },
+    {
+      "filename": "1797251857028_0.webp",
+      "headlineId": "c4524e1dfbbe7d3bda70e43feb714eee16c68dd93dd6cc6c7a3398050795aadf",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hoor-sanker-skatten-mest-av-alla-kommuner-i-sverige",
+      "capturedAt": "2026-12-14T12:37:37.028Z"
     }
   ]
 }
