@@ -49304,6 +49304,10 @@
     {
       "id": "dd1711d7fc18baa12007fc5d4bb9eb36749098774c3950fd172290bad237dcc9",
       "text": "Just nu: Färjetrafik på Holmöleden ställs in"
+    },
+    {
+      "id": "43a8872f55a9245e4b1734e3f6fb63f38f71c158ec475e297b3a65a323f766b8",
+      "text": "Just nu: Instagram och Facebook strular"
     }
   ],
   "captures": [
@@ -123256,6 +123260,12 @@
       "headlineId": "dd1711d7fc18baa12007fc5d4bb9eb36749098774c3950fd172290bad237dcc9",
       "articleUrl": "https://www.sverigesradio.se/artikel/grov-sjo-stoppar-farjetrafik-pa-holmoleden",
       "capturedAt": "2026-12-14T05:57:38.612Z"
+    },
+    {
+      "filename": "1797229048752_0.webp",
+      "headlineId": "43a8872f55a9245e4b1734e3f6fb63f38f71c158ec475e297b3a65a323f766b8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/problem-hos-meta-instagram-och-facebook-strular",
+      "capturedAt": "2026-12-14T06:17:28.752Z"
     }
   ]
 }
