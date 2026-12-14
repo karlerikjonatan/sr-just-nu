@@ -49396,6 +49396,10 @@
     {
       "id": "a14a136b4a2055034f560a027da15c795b3ef1a533f54c0d0157890aa625a8ee",
       "text": "Just nu: S-toppen lämnar"
+    },
+    {
+      "id": "48b8bd78bfe80c2f0d677adcdc9d527ad115ab2ef580fe846b4fc66dd71588f9",
+      "text": "Just nu: S-topp lämnar"
     }
   ],
   "captures": [
@@ -123486,6 +123490,12 @@
       "headlineId": "d0a8edb8fd46058f2fd37b74b40e360a2631268396480bd4e9109e2e7e39f6cf",
       "articleUrl": "https://www.sverigesradio.se/artikel/hyvleri-star-i-brand-utanfor-gavle",
       "capturedAt": "2026-12-14T15:22:30.368Z"
+    },
+    {
+      "filename": "1797262355872_0.webp",
+      "headlineId": "48b8bd78bfe80c2f0d677adcdc9d527ad115ab2ef580fe846b4fc66dd71588f9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
+      "capturedAt": "2026-12-14T15:32:35.872Z"
     }
   ]
 }
