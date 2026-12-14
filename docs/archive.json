@@ -49416,6 +49416,10 @@
     {
       "id": "ea5738bc867b480f0c6ea7fed6b56bc91536777a98e4cd554c1de1aefdacef3c",
       "text": "Just nu: Putins förnekar invasion på G20"
+    },
+    {
+      "id": "58f496302e0278ded62d30f2251999e803b8f37fca55ba1562c184d500bbd0b8",
+      "text": "Just nu: Putin förnekar invasion på G20"
     }
   ],
   "captures": [
@@ -123536,6 +123540,12 @@
       "headlineId": "ea5738bc867b480f0c6ea7fed6b56bc91536777a98e4cd554c1de1aefdacef3c",
       "articleUrl": "https://www.sverigesradio.se/artikel/putins-ord-pa-toppmotet-ingen-invasion",
       "capturedAt": "2026-12-14T17:22:29.781Z"
+    },
+    {
+      "filename": "1797270149353_0.webp",
+      "headlineId": "58f496302e0278ded62d30f2251999e803b8f37fca55ba1562c184d500bbd0b8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/putins-ord-pa-toppmotet-ingen-invasion",
+      "capturedAt": "2026-12-14T17:42:29.353Z"
     }
   ]
 }
