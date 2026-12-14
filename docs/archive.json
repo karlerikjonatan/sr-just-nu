@@ -49420,6 +49420,10 @@
     {
       "id": "58f496302e0278ded62d30f2251999e803b8f37fca55ba1562c184d500bbd0b8",
       "text": "Just nu: Putin förnekar invasion på G20"
+    },
+    {
+      "id": "c92e3a63beb8b6c213ba3b475236d55c97147051a5698dbb4ee0fb487fbf1d04",
+      "text": "Just nu: 25 tjänster försvinner hos UR"
     }
   ],
   "captures": [
@@ -123546,6 +123550,12 @@
       "headlineId": "58f496302e0278ded62d30f2251999e803b8f37fca55ba1562c184d500bbd0b8",
       "articleUrl": "https://www.sverigesradio.se/artikel/putins-ord-pa-toppmotet-ingen-invasion",
       "capturedAt": "2026-12-14T17:42:29.353Z"
+    },
+    {
+      "filename": "1797274059119_0.webp",
+      "headlineId": "c92e3a63beb8b6c213ba3b475236d55c97147051a5698dbb4ee0fb487fbf1d04",
+      "articleUrl": "https://www.sverigesradio.se/artikel/utbildningsradion-ur-minskar-med-25-tillsvidaretjanster",
+      "capturedAt": "2026-12-14T18:47:39.119Z"
     }
   ]
 }
