@@ -49328,6 +49328,10 @@
     {
       "id": "2fe427eb15c1ba3a83e380cdde52c4698279e3f5ef522fcd1fdfe5ce961df379",
       "text": "Just nu: Karin Falck är död"
+    },
+    {
+      "id": "5a1954e6947d6be9bbcf3b604b143cf1123424352f5537b5dd87901160f5ab23",
+      "text": "Just nu: Mardrömsbesked för svenska landslaget"
     }
   ],
   "captures": [
@@ -123316,6 +123320,12 @@
       "headlineId": "2fe427eb15c1ba3a83e380cdde52c4698279e3f5ef522fcd1fdfe5ce961df379",
       "articleUrl": "https://www.sverigesradio.se/artikel/karin-falck-ar-dod-ledde-eurovision-song-contest",
       "capturedAt": "2026-12-14T08:42:46.849Z"
+    },
+    {
+      "filename": "1797243447182_0.webp",
+      "headlineId": "5a1954e6947d6be9bbcf3b604b143cf1123424352f5537b5dd87901160f5ab23",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sara-hector-skadad-sasongen-i-fara",
+      "capturedAt": "2026-12-14T10:17:27.182Z"
     }
   ]
 }
