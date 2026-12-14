@@ -49316,6 +49316,10 @@
     {
       "id": "e8f2954291a89f71b3fdaf5f8a1bdcadb59fc3bd13d659a3a9759a81d7015396",
       "text": "Just nu: Flera trafikolyckor – lastbil välte på E4"
+    },
+    {
+      "id": "d27d3d19d1c308475fe45f567ed1b127d7569fdf971a465b81b1572b6421cbf9",
+      "text": "Just nu: E4 avstängd i timmar"
     }
   ],
   "captures": [
@@ -123286,6 +123290,12 @@
       "headlineId": "e8f2954291a89f71b3fdaf5f8a1bdcadb59fc3bd13d659a3a9759a81d7015396",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-olyckor-i-morgontrafiken-lastbil-valte-pa-e4",
       "capturedAt": "2026-12-14T07:52:32.023Z"
+    },
+    {
+      "filename": "1797235967703_0.webp",
+      "headlineId": "d27d3d19d1c308475fe45f567ed1b127d7569fdf971a465b81b1572b6421cbf9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-avstangt-utanfor-hudiksvall",
+      "capturedAt": "2026-12-14T08:12:47.703Z"
     }
   ]
 }
