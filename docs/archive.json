@@ -49424,6 +49424,10 @@
     {
       "id": "c92e3a63beb8b6c213ba3b475236d55c97147051a5698dbb4ee0fb487fbf1d04",
       "text": "Just nu: 25 tjänster försvinner hos UR"
+    },
+    {
+      "id": "8ea646c15fa35c374d28d21b75cf4c82c4422a169013354950a1e24c9ddcba5a",
+      "text": "Just nu: Stopp på hela Spårväg City"
     }
   ],
   "captures": [
@@ -123556,6 +123560,12 @@
       "headlineId": "c92e3a63beb8b6c213ba3b475236d55c97147051a5698dbb4ee0fb487fbf1d04",
       "articleUrl": "https://www.sverigesradio.se/artikel/utbildningsradion-ur-minskar-med-25-tillsvidaretjanster",
       "capturedAt": "2026-12-14T18:47:39.119Z"
+    },
+    {
+      "filename": "1797283053132_0.webp",
+      "headlineId": "8ea646c15fa35c374d28d21b75cf4c82c4422a169013354950a1e24c9ddcba5a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-hela-sparvag-city-kontaktledning-har-rivits-ner",
+      "capturedAt": "2026-12-14T21:17:33.132Z"
     }
   ]
 }
