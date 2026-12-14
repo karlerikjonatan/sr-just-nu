@@ -49324,6 +49324,10 @@
     {
       "id": "7af55838bd4889caa3d417ef23989d5d794c0489ca3a2a92ba85c2bbb7c82891",
       "text": "Just nu: E4 avstängd i timmar efter olycka"
+    },
+    {
+      "id": "2fe427eb15c1ba3a83e380cdde52c4698279e3f5ef522fcd1fdfe5ce961df379",
+      "text": "Just nu: Karin Falck är död"
     }
   ],
   "captures": [
@@ -123306,6 +123310,12 @@
       "headlineId": "7af55838bd4889caa3d417ef23989d5d794c0489ca3a2a92ba85c2bbb7c82891",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-avstangt-utanfor-hudiksvall",
       "capturedAt": "2026-12-14T08:17:27.599Z"
+    },
+    {
+      "filename": "1797237766849_0.webp",
+      "headlineId": "2fe427eb15c1ba3a83e380cdde52c4698279e3f5ef522fcd1fdfe5ce961df379",
+      "articleUrl": "https://www.sverigesradio.se/artikel/karin-falck-ar-dod-ledde-eurovision-song-contest",
+      "capturedAt": "2026-12-14T08:42:46.849Z"
     }
   ]
 }
