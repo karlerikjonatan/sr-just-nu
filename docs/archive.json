@@ -49312,6 +49312,10 @@
     {
       "id": "256b769f9b56079816e3fa74bedd5b66d9928366d19c47eafc8fd05e57b21def",
       "text": "Just nu: Man ska ha hotat kvinna med yxa"
+    },
+    {
+      "id": "e8f2954291a89f71b3fdaf5f8a1bdcadb59fc3bd13d659a3a9759a81d7015396",
+      "text": "Just nu: Flera trafikolyckor – lastbil välte på E4"
     }
   ],
   "captures": [
@@ -123276,6 +123280,12 @@
       "headlineId": "256b769f9b56079816e3fa74bedd5b66d9928366d19c47eafc8fd05e57b21def",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-man-hotade-kvinna-med-yxa-pa-ekero",
       "capturedAt": "2026-12-14T07:22:29.747Z"
+    },
+    {
+      "filename": "1797234752023_0.webp",
+      "headlineId": "e8f2954291a89f71b3fdaf5f8a1bdcadb59fc3bd13d659a3a9759a81d7015396",
+      "articleUrl": "https://www.sverigesradio.se/artikel/flera-olyckor-i-morgontrafiken-lastbil-valte-pa-e4",
+      "capturedAt": "2026-12-14T07:52:32.023Z"
     }
   ]
 }
