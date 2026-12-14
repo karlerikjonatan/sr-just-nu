@@ -49272,6 +49272,10 @@
     {
       "id": "6227fd40070f49a433eb1ea81e9de46be4abf83abbf195c849d843572427921d",
       "text": "Just nu: ”Spelar fruktansvärt dåligt”"
+    },
+    {
+      "id": "ea535ec38262ea6aa8dfe6bd3674fe994615b70e1dbf7ca814f43b43fa360a71",
+      "text": "Just nu: Chans att se Gemeniderna i natt"
     }
   ],
   "captures": [
@@ -123176,6 +123180,12 @@
       "headlineId": "c7b6e532313398981f967eb53c5930d0db53946f88efa0d742ecbd92c5ea29fb",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-mastematchen-i-handbolls-em",
       "capturedAt": "2026-12-13T21:07:43.646Z"
+    },
+    {
+      "filename": "1797206847087_0.webp",
+      "headlineId": "ea535ec38262ea6aa8dfe6bd3674fe994615b70e1dbf7ca814f43b43fa360a71",
+      "articleUrl": "https://www.sverigesradio.se/artikel/chans-att-se-gemeniderna-i-natt",
+      "capturedAt": "2026-12-14T00:07:27.087Z"
     }
   ]
 }
