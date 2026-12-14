@@ -49372,6 +49372,10 @@
     {
       "id": "13461772b6b4200282d77781334626f9813e255e6a95121d9ee70ec00bdd1dc8",
       "text": "Just nu: E16 blockerad efter lastbilsolycka"
+    },
+    {
+      "id": "a8d4d8a8bd9b86106eabde12911fed9f451903cd17cd8be7f98d6f2a0b81aedc",
+      "text": "Just nu: Polis döms för tio fall av sexköp"
     }
   ],
   "captures": [
@@ -123426,6 +123430,12 @@
       "headlineId": "13461772b6b4200282d77781334626f9813e255e6a95121d9ee70ec00bdd1dc8",
       "articleUrl": "https://www.sverigesradio.se/artikel/e16-blockerad-efter-lastbilsolycka",
       "capturedAt": "2026-12-14T13:57:36.360Z"
+    },
+    {
+      "filename": "1797257846321_0.webp",
+      "headlineId": "a8d4d8a8bd9b86106eabde12911fed9f451903cd17cd8be7f98d6f2a0b81aedc",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polis-doms-i-hovratten-for-tio-sexkop-i-stockholm",
+      "capturedAt": "2026-12-14T14:17:26.321Z"
     }
   ]
 }
