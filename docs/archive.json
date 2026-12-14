@@ -49344,6 +49344,10 @@
     {
       "id": "5e63326ec78d31cacfc7a05d0e5ea0eeb9e88a993a43a0be42c6378aaccff8f2",
       "text": "Just nu: Mardrömsbesked för OS-stjärnan"
+    },
+    {
+      "id": "53007d231fdf642ad04b978491cdbaf14563bf4e0671c28c62edff353c42ccac",
+      "text": "Just nu: E6 avstängd södergående"
     }
   ],
   "captures": [
@@ -123356,6 +123360,12 @@
       "headlineId": "5e63326ec78d31cacfc7a05d0e5ea0eeb9e88a993a43a0be42c6378aaccff8f2",
       "articleUrl": "https://www.sverigesradio.se/artikel/sara-hector-skadad-sasongen-i-fara",
       "capturedAt": "2026-12-14T11:17:31.722Z"
+    },
+    {
+      "filename": "1797248253047_0.webp",
+      "headlineId": "53007d231fdf642ad04b978491cdbaf14563bf4e0671c28c62edff353c42ccac",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e6-avstangd-i-hojd-med-rydeback",
+      "capturedAt": "2026-12-14T11:37:33.047Z"
     }
   ]
 }
