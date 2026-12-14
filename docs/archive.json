@@ -49388,6 +49388,14 @@
     {
       "id": "94bf5916a4eca43bdaa84bac9c35e8ad69ad716bdb5c240da6a258fc70bd830e",
       "text": "Just nu: Romina Pourmokhtari om obekväma frågorna"
+    },
+    {
+      "id": "d0a8edb8fd46058f2fd37b74b40e360a2631268396480bd4e9109e2e7e39f6cf",
+      "text": "Just nu: Hyvleri står i brand utanför Gävle"
+    },
+    {
+      "id": "a14a136b4a2055034f560a027da15c795b3ef1a533f54c0d0157890aa625a8ee",
+      "text": "Just nu: S-toppen lämnar"
     }
   ],
   "captures": [
@@ -123466,6 +123474,18 @@
       "headlineId": "94bf5916a4eca43bdaa84bac9c35e8ad69ad716bdb5c240da6a258fc70bd830e",
       "articleUrl": null,
       "capturedAt": "2026-12-14T15:07:27.954Z"
+    },
+    {
+      "filename": "1797261750368_0.webp",
+      "headlineId": "a14a136b4a2055034f560a027da15c795b3ef1a533f54c0d0157890aa625a8ee",
+      "articleUrl": "https://www.sverigesradio.se/artikel/peter-hultqvist-lamnar-forsvarsuppdraget-i-s-efter-15-ar",
+      "capturedAt": "2026-12-14T15:22:30.368Z"
+    },
+    {
+      "filename": "1797261750368_1.webp",
+      "headlineId": "d0a8edb8fd46058f2fd37b74b40e360a2631268396480bd4e9109e2e7e39f6cf",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hyvleri-star-i-brand-utanfor-gavle",
+      "capturedAt": "2026-12-14T15:22:30.368Z"
     }
   ]
 }
