@@ -49508,6 +49508,10 @@
     {
       "id": "a0fce70379e3c849a969d131c7fbfc01add3956b029e500cfc94e0b00aae2e93",
       "text": "Just nu: Död person hittad i naturreservat"
+    },
+    {
+      "id": "60ea9fbd505096a0c4071deb4381fcf082cabcc557c1078bf01c2a7fed010f41",
+      "text": "Just nu: Blodgivare stoppas efter hiv-larm"
     }
   ],
   "captures": [
@@ -123766,6 +123770,12 @@
       "headlineId": "a0fce70379e3c849a969d131c7fbfc01add3956b029e500cfc94e0b00aae2e93",
       "articleUrl": "https://www.sverigesradio.se/artikel/kropp-pa-nasby-falt-kan-ha-legat-dar-i-manader",
       "capturedAt": "2026-12-15T14:27:32.250Z"
+    },
+    {
+      "filename": "1797345163053_0.webp",
+      "headlineId": "60ea9fbd505096a0c4071deb4381fcf082cabcc557c1078bf01c2a7fed010f41",
+      "articleUrl": "https://www.sverigesradio.se/artikel/blodgivare-stoppas-efter-hiv-risk-hos-tandlakaren",
+      "capturedAt": "2026-12-15T14:32:43.053Z"
     }
   ]
 }
