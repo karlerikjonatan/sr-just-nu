@@ -49444,6 +49444,10 @@
     {
       "id": "ef12c09ef2931df0e8eb9f71f6f8b4ec0e596d0795c7671c4ce73fb0a86e0c88",
       "text": "Just nu: Vintervärdarna i P1 – hela listan"
+    },
+    {
+      "id": "d7efef209f57cf075fdef02ac19f670b8a9c5f75988fee2df6040d7950afee0a",
+      "text": "Just nu: Varannan väljare har lämnat C"
     }
   ],
   "captures": [
@@ -123606,6 +123610,12 @@
       "headlineId": "ef12c09ef2931df0e8eb9f71f6f8b4ec0e596d0795c7671c4ce73fb0a86e0c88",
       "articleUrl": "https://www.sverigesradio.se/artikel/vinterpratare-2026-hela-listan",
       "capturedAt": "2026-12-15T05:57:28.887Z"
+    },
+    {
+      "filename": "1797316950428_0.webp",
+      "headlineId": "d7efef209f57cf075fdef02ac19f670b8a9c5f75988fee2df6040d7950afee0a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/c-rasar-i-ny-matning-varannan-valjare-har-lamnat",
+      "capturedAt": "2026-12-15T06:42:30.428Z"
     }
   ]
 }
