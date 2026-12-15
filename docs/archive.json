@@ -49540,6 +49540,10 @@
     {
       "id": "29f611ffeb28c43dd2c5ace932ecf64929d967d0b40a98d019a9873facaa4026",
       "text": "Just nu: Man död efter frontalkrock på E45"
+    },
+    {
+      "id": "bc6227f91c577454735e48d5b6709e0ec98040eee6f8067d211c86bb809348b6",
+      "text": "Just nu: Sverige nära jätteskräll mot Frankrike"
     }
   ],
   "captures": [
@@ -123846,6 +123850,12 @@
       "headlineId": "29f611ffeb28c43dd2c5ace932ecf64929d967d0b40a98d019a9873facaa4026",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-dod-efter-frontalkrock-pa-e45",
       "capturedAt": "2026-12-15T17:52:43.710Z"
+    },
+    {
+      "filename": "1797360447583_0.webp",
+      "headlineId": "bc6227f91c577454735e48d5b6709e0ec98040eee6f8067d211c86bb809348b6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-nara-jatteskrall-mot-frankrike",
+      "capturedAt": "2026-12-15T18:47:27.583Z"
     }
   ]
 }
