@@ -49520,6 +49520,10 @@
     {
       "id": "9b1f583fa8a1c71413f26e7da69893b46ee37a5c99a32db3166857bb17106c67",
       "text": "Just nu: Person hittad död efter villabrand"
+    },
+    {
+      "id": "d103704d89a855f35dff241350665394e6038a20b6ee237fdd38203c95329538",
+      "text": "Just nu: S möblerar om i toppen"
     }
   ],
   "captures": [
@@ -123796,6 +123800,12 @@
       "headlineId": "9b1f583fa8a1c71413f26e7da69893b46ee37a5c99a32db3166857bb17106c67",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-person-hittad-dod-efter-villabrand-i-tostared",
       "capturedAt": "2026-12-15T15:12:50.029Z"
+    },
+    {
+      "filename": "1797349361407_0.webp",
+      "headlineId": "d103704d89a855f35dff241350665394e6038a20b6ee237fdd38203c95329538",
+      "articleUrl": null,
+      "capturedAt": "2026-12-15T15:42:41.407Z"
     }
   ]
 }
