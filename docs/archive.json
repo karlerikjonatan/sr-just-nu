@@ -49440,6 +49440,10 @@
     {
       "id": "e0e9cda7ae212d786fb17abbcee1d158106aa30d0ec7dbddb9dd81208d45d6f5",
       "text": "Just nu: Kvinna försvunnen utanför Norrköping"
+    },
+    {
+      "id": "ef12c09ef2931df0e8eb9f71f6f8b4ec0e596d0795c7671c4ce73fb0a86e0c88",
+      "text": "Just nu: Vintervärdarna i P1 – hela listan"
     }
   ],
   "captures": [
@@ -123596,6 +123600,12 @@
       "headlineId": "e0e9cda7ae212d786fb17abbcee1d158106aa30d0ec7dbddb9dd81208d45d6f5",
       "articleUrl": "https://www.sverigesradio.se/artikel/storre-polisinsats-i-skarblacka",
       "capturedAt": "2026-12-15T05:12:27.763Z"
+    },
+    {
+      "filename": "1797314248887_0.webp",
+      "headlineId": "ef12c09ef2931df0e8eb9f71f6f8b4ec0e596d0795c7671c4ce73fb0a86e0c88",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vinterpratare-2026-hela-listan",
+      "capturedAt": "2026-12-15T05:57:28.887Z"
     }
   ]
 }
