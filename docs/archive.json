@@ -49528,6 +49528,10 @@
     {
       "id": "746325d57d0f729bac0d4852aeb3cbb1866a8a18af70119bc924938fd36de206",
       "text": "Just nu: S möblerar om – här är nya toppnamnen"
+    },
+    {
+      "id": "87f0b14f8942b0c4ce42190647fad707ecf8e267b983897f8369a082358d9240",
+      "text": "Just nu: S möblerar om – här är nya rollerna"
     }
   ],
   "captures": [
@@ -123816,6 +123820,12 @@
       "headlineId": "746325d57d0f729bac0d4852aeb3cbb1866a8a18af70119bc924938fd36de206",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
       "capturedAt": "2026-12-15T16:07:29.240Z"
+    },
+    {
+      "filename": "1797351756004_0.webp",
+      "headlineId": "87f0b14f8942b0c4ce42190647fad707ecf8e267b983897f8369a082358d9240",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
+      "capturedAt": "2026-12-15T16:22:36.004Z"
     }
   ]
 }
