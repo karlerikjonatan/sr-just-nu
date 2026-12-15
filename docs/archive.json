@@ -49484,6 +49484,10 @@
     {
       "id": "0b169d736d6b1fc7b16fa1192e62bc97d1a6268fcba1449ac0c9337d5241d5e9",
       "text": "Just nu: Buss och bil i frontalkrock på E45"
+    },
+    {
+      "id": "db4c943074a42b1b9b60375eec85232c6e79d1378ae361b0deaaa6efebd6fcee",
+      "text": "Just nu: Kommun avråder från promenader"
     }
   ],
   "captures": [
@@ -123706,6 +123710,12 @@
       "headlineId": "0b169d736d6b1fc7b16fa1192e62bc97d1a6268fcba1449ac0c9337d5241d5e9",
       "articleUrl": "https://www.sverigesradio.se/artikel/buss-i-frontalkrock-pa-e45-ambulanser-pa-plats",
       "capturedAt": "2026-12-15T12:27:32.992Z"
+    },
+    {
+      "filename": "1797340045661_0.webp",
+      "headlineId": "db4c943074a42b1b9b60375eec85232c6e79d1378ae361b0deaaa6efebd6fcee",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kommun-avrader-fran-promenader",
+      "capturedAt": "2026-12-15T13:07:25.661Z"
     }
   ]
 }
