@@ -49448,6 +49448,10 @@
     {
       "id": "d7efef209f57cf075fdef02ac19f670b8a9c5f75988fee2df6040d7950afee0a",
       "text": "Just nu: Varannan väljare har lämnat C"
+    },
+    {
+      "id": "168b91c5b6d9d842a37be2deb3c487b5649fdc182df8d0e61db9c88ce11ff2ec",
+      "text": "Just nu: Stödet för C rasar i ny mätning"
     }
   ],
   "captures": [
@@ -123616,6 +123620,12 @@
       "headlineId": "d7efef209f57cf075fdef02ac19f670b8a9c5f75988fee2df6040d7950afee0a",
       "articleUrl": "https://www.sverigesradio.se/artikel/c-rasar-i-ny-matning-varannan-valjare-har-lamnat",
       "capturedAt": "2026-12-15T06:42:30.428Z"
+    },
+    {
+      "filename": "1797317551418_0.webp",
+      "headlineId": "168b91c5b6d9d842a37be2deb3c487b5649fdc182df8d0e61db9c88ce11ff2ec",
+      "articleUrl": "https://www.sverigesradio.se/artikel/c-rasar-i-ny-matning-varannan-valjare-har-lamnat",
+      "capturedAt": "2026-12-15T06:52:31.418Z"
     }
   ]
 }
