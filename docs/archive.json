@@ -49548,6 +49548,10 @@
     {
       "id": "38fb928cc7232687f3d41de90caf1a39bcfd5df43f70216f17deca920814f023",
       "text": "Just nu: Tonårspojke skuren i magen"
+    },
+    {
+      "id": "6d781db7baf1c0c7d14e4a7af5f0920d27f3d8e4f84abdad37a59020e8de4b93",
+      "text": "Just nu: Brand i restaurang i Göteborg"
     }
   ],
   "captures": [
@@ -123866,6 +123870,12 @@
       "headlineId": "38fb928cc7232687f3d41de90caf1a39bcfd5df43f70216f17deca920814f023",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-mordforsok-tonaring-skuren-i-magen",
       "capturedAt": "2026-12-15T19:12:30.860Z"
+    },
+    {
+      "filename": "1797363158249_0.webp",
+      "headlineId": "6d781db7baf1c0c7d14e4a7af5f0920d27f3d8e4f84abdad37a59020e8de4b93",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-restaurang-i-goteborg",
+      "capturedAt": "2026-12-15T19:32:38.249Z"
     }
   ]
 }
