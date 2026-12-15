@@ -49504,6 +49504,10 @@
     {
       "id": "a3f69da4d7d220cf8a00ff86988022c63986be614fc65aff4acf630a2ed9ad28",
       "text": "Just nu: Död person hittad i Kristianstad"
+    },
+    {
+      "id": "a0fce70379e3c849a969d131c7fbfc01add3956b029e500cfc94e0b00aae2e93",
+      "text": "Just nu: Död person hittad i naturreservat"
     }
   ],
   "captures": [
@@ -123756,6 +123760,12 @@
       "headlineId": "a3f69da4d7d220cf8a00ff86988022c63986be614fc65aff4acf630a2ed9ad28",
       "articleUrl": "https://www.sverigesradio.se/artikel/kropp-pa-nasby-falt-kan-ha-legat-dar-i-manader",
       "capturedAt": "2026-12-15T14:12:32.795Z"
+    },
+    {
+      "filename": "1797344852250_0.webp",
+      "headlineId": "a0fce70379e3c849a969d131c7fbfc01add3956b029e500cfc94e0b00aae2e93",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kropp-pa-nasby-falt-kan-ha-legat-dar-i-manader",
+      "capturedAt": "2026-12-15T14:27:32.250Z"
     }
   ]
 }
