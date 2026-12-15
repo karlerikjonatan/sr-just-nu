@@ -49460,6 +49460,10 @@
     {
       "id": "9edb1cc8456da71cb9a07b465380dd864440e4389343735d86f54f2e29b56734",
       "text": "Just nu: De nomineras till Guldbaggen 2027"
+    },
+    {
+      "id": "c3f7ec244a4c332d1d4d7c289e69f000afc8b633dca09be23a169876b47819cf",
+      "text": "Just nu: Person påkörd av buss i Helsingborg"
     }
   ],
   "captures": [
@@ -123646,6 +123650,12 @@
       "headlineId": "9edb1cc8456da71cb9a07b465380dd864440e4389343735d86f54f2e29b56734",
       "articleUrl": "https://www.sverigesradio.se/artikel/hela-listan-de-nomineras-till-guldbaggen-2027",
       "capturedAt": "2026-12-15T09:27:31.002Z"
+    },
+    {
+      "filename": "1797328643549_0.webp",
+      "headlineId": "c3f7ec244a4c332d1d4d7c289e69f000afc8b633dca09be23a169876b47819cf",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-person-till-sjukhus-blev-pakord-av-buss",
+      "capturedAt": "2026-12-15T09:57:23.549Z"
     }
   ]
 }
