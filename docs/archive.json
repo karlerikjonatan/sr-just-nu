@@ -49516,6 +49516,10 @@
     {
       "id": "d2c571e495890e223646c1039c0332dc293a737bf8d5dfefee7ba61b9b0de0f1",
       "text": "Just nu: En livshotande skadad efter krock"
+    },
+    {
+      "id": "9b1f583fa8a1c71413f26e7da69893b46ee37a5c99a32db3166857bb17106c67",
+      "text": "Just nu: Person hittad död efter villabrand"
     }
   ],
   "captures": [
@@ -123786,6 +123790,12 @@
       "headlineId": "d2c571e495890e223646c1039c0332dc293a737bf8d5dfefee7ba61b9b0de0f1",
       "articleUrl": "https://www.sverigesradio.se/artikel/buss-i-frontalkrock-pa-e45-ambulanser-pa-plats",
       "capturedAt": "2026-12-15T14:57:28.123Z"
+    },
+    {
+      "filename": "1797347570029_0.webp",
+      "headlineId": "9b1f583fa8a1c71413f26e7da69893b46ee37a5c99a32db3166857bb17106c67",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-person-hittad-dod-efter-villabrand-i-tostared",
+      "capturedAt": "2026-12-15T15:12:50.029Z"
     }
   ]
 }
