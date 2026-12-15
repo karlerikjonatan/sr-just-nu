@@ -49564,6 +49564,10 @@
     {
       "id": "c318827d7fcbcdd1d26d5a2de43655283e4f78a9569e8dddb9b51b6057e6a9cf",
       "text": "Just nu: En man död efter spårvagnsolycka"
+    },
+    {
+      "id": "d6152d596594b39f5fd04ad106fdb49b2345f1dda1d06dbb3e1c4af304f25920",
+      "text": "Just nu: Man död efter spårvagnsolycka"
     }
   ],
   "captures": [
@@ -123906,6 +123910,12 @@
       "headlineId": "c318827d7fcbcdd1d26d5a2de43655283e4f78a9569e8dddb9b51b6057e6a9cf",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-tvarbanan-mycket-illa-skadad",
       "capturedAt": "2026-12-15T22:22:33.059Z"
+    },
+    {
+      "filename": "1797373653385_0.webp",
+      "headlineId": "d6152d596594b39f5fd04ad106fdb49b2345f1dda1d06dbb3e1c4af304f25920",
+      "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-tvarbanan-mycket-illa-skadad",
+      "capturedAt": "2026-12-15T22:27:33.385Z"
     }
   ]
 }
