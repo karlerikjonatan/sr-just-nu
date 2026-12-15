@@ -49488,6 +49488,10 @@
     {
       "id": "db4c943074a42b1b9b60375eec85232c6e79d1378ae361b0deaaa6efebd6fcee",
       "text": "Just nu: Kommun avråder från promenader"
+    },
+    {
+      "id": "d80d79fdcf8e7abe767988971b2b03ac104f70d53169b32c6c1952b475771eff",
+      "text": "Just nu: Stor ökning av covid-fall i Stockholm"
     }
   ],
   "captures": [
@@ -123716,6 +123720,12 @@
       "headlineId": "db4c943074a42b1b9b60375eec85232c6e79d1378ae361b0deaaa6efebd6fcee",
       "articleUrl": "https://www.sverigesradio.se/artikel/kommun-avrader-fran-promenader",
       "capturedAt": "2026-12-15T13:07:25.661Z"
+    },
+    {
+      "filename": "1797342149715_0.webp",
+      "headlineId": "d80d79fdcf8e7abe767988971b2b03ac104f70d53169b32c6c1952b475771eff",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stor-okning-av-covid-fall-norrtalje-sjukhus-i-stabslage",
+      "capturedAt": "2026-12-15T13:42:29.715Z"
     }
   ]
 }
