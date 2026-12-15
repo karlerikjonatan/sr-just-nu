@@ -49476,6 +49476,10 @@
     {
       "id": "41f1562d1370c06fa876123b1579123b38ab2dde8443045984a3d7fb6bac04a2",
       "text": "Just nu: Fagerstadådet utreds som terrorbrott"
+    },
+    {
+      "id": "c5d82d43cb0a505594976aee9a22092bb9642c90f9d353edf96c487a2648515f",
+      "text": "Just nu: Köer på E4 utanför Luleå"
     }
   ],
   "captures": [
@@ -123686,6 +123690,12 @@
       "headlineId": "41f1562d1370c06fa876123b1579123b38ab2dde8443045984a3d7fb6bac04a2",
       "articleUrl": "https://www.sverigesradio.se/artikel/fagerstadadet-utreds-som-misstankt-terrorrbrott",
       "capturedAt": "2026-12-15T11:52:30.455Z"
+    },
+    {
+      "filename": "1797336445828_0.webp",
+      "headlineId": "c5d82d43cb0a505594976aee9a22092bb9642c90f9d353edf96c487a2648515f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/koer-pa-e4-lastbilsbargning-pagar",
+      "capturedAt": "2026-12-15T12:07:25.828Z"
     }
   ]
 }
