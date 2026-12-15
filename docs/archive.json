@@ -49536,6 +49536,10 @@
     {
       "id": "dbfc6e813473ebcc68aa8cb4df45b784a29dd20d0ec7266b3ab5edf01a020000",
       "text": "Just nu: Ridsport kan strykas från OS"
+    },
+    {
+      "id": "29f611ffeb28c43dd2c5ace932ecf64929d967d0b40a98d019a9873facaa4026",
+      "text": "Just nu: Man död efter frontalkrock på E45"
     }
   ],
   "captures": [
@@ -123836,6 +123840,12 @@
       "headlineId": "dbfc6e813473ebcc68aa8cb4df45b784a29dd20d0ec7266b3ab5edf01a020000",
       "articleUrl": "https://www.sverigesradio.se/artikel/golf-och-ridsport-kan-kastas-ut-fran-os",
       "capturedAt": "2026-12-15T17:32:40.100Z"
+    },
+    {
+      "filename": "1797357163710_0.webp",
+      "headlineId": "29f611ffeb28c43dd2c5ace932ecf64929d967d0b40a98d019a9873facaa4026",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-dod-efter-frontalkrock-pa-e45",
+      "capturedAt": "2026-12-15T17:52:43.710Z"
     }
   ]
 }
