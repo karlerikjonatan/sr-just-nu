@@ -49544,6 +49544,10 @@
     {
       "id": "bc6227f91c577454735e48d5b6709e0ec98040eee6f8067d211c86bb809348b6",
       "text": "Just nu: Sverige nära jätteskräll mot Frankrike"
+    },
+    {
+      "id": "38fb928cc7232687f3d41de90caf1a39bcfd5df43f70216f17deca920814f023",
+      "text": "Just nu: Tonårspojke skuren i magen"
     }
   ],
   "captures": [
@@ -123856,6 +123860,12 @@
       "headlineId": "bc6227f91c577454735e48d5b6709e0ec98040eee6f8067d211c86bb809348b6",
       "articleUrl": "https://www.sverigesradio.se/artikel/sverige-nara-jatteskrall-mot-frankrike",
       "capturedAt": "2026-12-15T18:47:27.583Z"
+    },
+    {
+      "filename": "1797361950860_0.webp",
+      "headlineId": "38fb928cc7232687f3d41de90caf1a39bcfd5df43f70216f17deca920814f023",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-mordforsok-tonaring-skuren-i-magen",
+      "capturedAt": "2026-12-15T19:12:30.860Z"
     }
   ]
 }
