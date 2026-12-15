@@ -49512,6 +49512,10 @@
     {
       "id": "60ea9fbd505096a0c4071deb4381fcf082cabcc557c1078bf01c2a7fed010f41",
       "text": "Just nu: Blodgivare stoppas efter hiv-larm"
+    },
+    {
+      "id": "d2c571e495890e223646c1039c0332dc293a737bf8d5dfefee7ba61b9b0de0f1",
+      "text": "Just nu: En livshotande skadad efter krock"
     }
   ],
   "captures": [
@@ -123776,6 +123780,12 @@
       "headlineId": "60ea9fbd505096a0c4071deb4381fcf082cabcc557c1078bf01c2a7fed010f41",
       "articleUrl": "https://www.sverigesradio.se/artikel/blodgivare-stoppas-efter-hiv-risk-hos-tandlakaren",
       "capturedAt": "2026-12-15T14:32:43.053Z"
+    },
+    {
+      "filename": "1797346648123_0.webp",
+      "headlineId": "d2c571e495890e223646c1039c0332dc293a737bf8d5dfefee7ba61b9b0de0f1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/buss-i-frontalkrock-pa-e45-ambulanser-pa-plats",
+      "capturedAt": "2026-12-15T14:57:28.123Z"
     }
   ]
 }
