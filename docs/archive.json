@@ -49480,6 +49480,10 @@
     {
       "id": "c5d82d43cb0a505594976aee9a22092bb9642c90f9d353edf96c487a2648515f",
       "text": "Just nu: Köer på E4 utanför Luleå"
+    },
+    {
+      "id": "0b169d736d6b1fc7b16fa1192e62bc97d1a6268fcba1449ac0c9337d5241d5e9",
+      "text": "Just nu: Buss och bil i frontalkrock på E45"
     }
   ],
   "captures": [
@@ -123696,6 +123700,12 @@
       "headlineId": "c5d82d43cb0a505594976aee9a22092bb9642c90f9d353edf96c487a2648515f",
       "articleUrl": "https://www.sverigesradio.se/artikel/koer-pa-e4-lastbilsbargning-pagar",
       "capturedAt": "2026-12-15T12:07:25.828Z"
+    },
+    {
+      "filename": "1797337652992_0.webp",
+      "headlineId": "0b169d736d6b1fc7b16fa1192e62bc97d1a6268fcba1449ac0c9337d5241d5e9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/buss-i-frontalkrock-pa-e45-ambulanser-pa-plats",
+      "capturedAt": "2026-12-15T12:27:32.992Z"
     }
   ]
 }
