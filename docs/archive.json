@@ -49456,6 +49456,10 @@
     {
       "id": "940db0bbaf854743d2c4ce5f3c17e915f3822e3e22ff6463aa885e7157344a1a",
       "text": "Just nu: Julgransflygning ställs in"
+    },
+    {
+      "id": "9edb1cc8456da71cb9a07b465380dd864440e4389343735d86f54f2e29b56734",
+      "text": "Just nu: De nomineras till Guldbaggen 2027"
     }
   ],
   "captures": [
@@ -123636,6 +123640,12 @@
       "headlineId": "940db0bbaf854743d2c4ce5f3c17e915f3822e3e22ff6463aa885e7157344a1a",
       "articleUrl": "https://www.sverigesradio.se/artikel/julgransflygningen-over-stockholm-stalls-in-daligt-vader",
       "capturedAt": "2026-12-15T08:42:39.329Z"
+    },
+    {
+      "filename": "1797326851002_0.webp",
+      "headlineId": "9edb1cc8456da71cb9a07b465380dd864440e4389343735d86f54f2e29b56734",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hela-listan-de-nomineras-till-guldbaggen-2027",
+      "capturedAt": "2026-12-15T09:27:31.002Z"
     }
   ]
 }
