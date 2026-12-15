@@ -49552,6 +49552,10 @@
     {
       "id": "6d781db7baf1c0c7d14e4a7af5f0920d27f3d8e4f84abdad37a59020e8de4b93",
       "text": "Just nu: Brand i restaurang i Göteborg"
+    },
+    {
+      "id": "3315094243286490e97403915102c8d83607b911e9b7e26e6daff5a332aa6eed",
+      "text": "Just nu: En allvarligt skadad i spårvagnsolycka"
     }
   ],
   "captures": [
@@ -123876,6 +123880,12 @@
       "headlineId": "6d781db7baf1c0c7d14e4a7af5f0920d27f3d8e4f84abdad37a59020e8de4b93",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-restaurang-i-goteborg",
       "capturedAt": "2026-12-15T19:32:38.249Z"
+    },
+    {
+      "filename": "1797367056571_0.webp",
+      "headlineId": "3315094243286490e97403915102c8d83607b911e9b7e26e6daff5a332aa6eed",
+      "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-tvarbanan-mycket-illa-skadad",
+      "capturedAt": "2026-12-15T20:37:36.571Z"
     }
   ]
 }
