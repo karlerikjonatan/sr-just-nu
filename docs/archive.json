@@ -49468,6 +49468,10 @@
     {
       "id": "fd5be91a42d2d0aa9a7f9ad299bfa8b2a65ecb71e10f80a8e8899bea08309d9a",
       "text": "Just nu: Döms efter dödskrasch på Östermalm"
+    },
+    {
+      "id": "4ad9b5b3bf6cf332fc0066841ad40c48013e3c50f44f728da9aa5c027be47836",
+      "text": "Just nu: Fagerstadådet utreds som terrorrbrott"
     }
   ],
   "captures": [
@@ -123666,6 +123670,12 @@
       "headlineId": "fd5be91a42d2d0aa9a7f9ad299bfa8b2a65ecb71e10f80a8e8899bea08309d9a",
       "articleUrl": "https://www.sverigesradio.se/artikel/dodskorning-pa-ostermalm-doms-till-rattspsykiatrisk-vard",
       "capturedAt": "2026-12-15T10:17:36.525Z"
+    },
+    {
+      "filename": "1797335249313_0.webp",
+      "headlineId": "4ad9b5b3bf6cf332fc0066841ad40c48013e3c50f44f728da9aa5c027be47836",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fagerstadadet-utreds-som-misstankt-terrorrbrott",
+      "capturedAt": "2026-12-15T11:47:29.313Z"
     }
   ]
 }
