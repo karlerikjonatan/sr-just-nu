@@ -49496,6 +49496,10 @@
     {
       "id": "2e800f2ce91bd136f09705d34d6cf2757cd43ae9eb61331dca1b331ee5056faa",
       "text": "Just nu: Stor ökning av covidfall"
+    },
+    {
+      "id": "d4d5b80457af0fce897d8bf5ad3a439c0c7214e1d0819a6e9db23249ec032b40",
+      "text": "Just nu: Död kropp hittad i Kristianstad"
     }
   ],
   "captures": [
@@ -123736,6 +123740,12 @@
       "headlineId": "2e800f2ce91bd136f09705d34d6cf2757cd43ae9eb61331dca1b331ee5056faa",
       "articleUrl": "https://www.sverigesradio.se/artikel/stor-okning-av-covid-fall-norrtalje-sjukhus-i-stabslage",
       "capturedAt": "2026-12-15T13:47:35.650Z"
+    },
+    {
+      "filename": "1797343647714_0.webp",
+      "headlineId": "d4d5b80457af0fce897d8bf5ad3a439c0c7214e1d0819a6e9db23249ec032b40",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kropp-pa-nasby-falt-kan-ha-legat-dar-i-manader",
+      "capturedAt": "2026-12-15T14:07:27.714Z"
     }
   ]
 }
