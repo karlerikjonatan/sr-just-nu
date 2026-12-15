@@ -49464,6 +49464,10 @@
     {
       "id": "c3f7ec244a4c332d1d4d7c289e69f000afc8b633dca09be23a169876b47819cf",
       "text": "Just nu: Person påkörd av buss i Helsingborg"
+    },
+    {
+      "id": "fd5be91a42d2d0aa9a7f9ad299bfa8b2a65ecb71e10f80a8e8899bea08309d9a",
+      "text": "Just nu: Döms efter dödskrasch på Östermalm"
     }
   ],
   "captures": [
@@ -123656,6 +123660,12 @@
       "headlineId": "c3f7ec244a4c332d1d4d7c289e69f000afc8b633dca09be23a169876b47819cf",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-person-till-sjukhus-blev-pakord-av-buss",
       "capturedAt": "2026-12-15T09:57:23.549Z"
+    },
+    {
+      "filename": "1797329856525_0.webp",
+      "headlineId": "fd5be91a42d2d0aa9a7f9ad299bfa8b2a65ecb71e10f80a8e8899bea08309d9a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dodskorning-pa-ostermalm-doms-till-rattspsykiatrisk-vard",
+      "capturedAt": "2026-12-15T10:17:36.525Z"
     }
   ]
 }
