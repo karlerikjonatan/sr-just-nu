@@ -49672,6 +49672,10 @@
     {
       "id": "08f9f98d1483535354ab36940465202ba1008e7fbe51ec8b552ef4d6a168f93e",
       "text": "Just nu: Mamma dödade bebis – döms till vård"
+    },
+    {
+      "id": "9505ffdb434253e35dd3e551db5f8185f1bf671cb26ba5a7785749f518df756e",
+      "text": "Just nu: Gula varningar för svarta ishalkan"
     }
   ],
   "captures": [
@@ -124176,6 +124180,12 @@
       "headlineId": "08f9f98d1483535354ab36940465202ba1008e7fbe51ec8b552ef4d6a168f93e",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinnan-som-dodade-sin-bebis-i-mora-kommun-doms",
       "capturedAt": "2026-12-16T13:17:36.705Z"
+    },
+    {
+      "filename": "1797427954328_0.webp",
+      "headlineId": "9505ffdb434253e35dd3e551db5f8185f1bf671cb26ba5a7785749f518df756e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/smhi-uppmanar-tank-till-innan-du-ger-dig-ut",
+      "capturedAt": "2026-12-16T13:32:34.328Z"
     }
   ]
 }
