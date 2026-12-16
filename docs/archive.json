@@ -49708,6 +49708,10 @@
     {
       "id": "adc82bc6f6a24354b0eb3fd7662f9a4290d77b78a3ed57abaf47375ff22ef77c",
       "text": "Just nu: Halmstad säger upp moskéns avtal"
+    },
+    {
+      "id": "45b4ffad3520007cd707fd9e17c83bcbdd5bcd22974c4aff8b7368a9e34a0690",
+      "text": "Just nu: Han är Sveriges bäste fotbollsspelare"
     }
   ],
   "captures": [
@@ -124266,6 +124270,12 @@
       "headlineId": "adc82bc6f6a24354b0eb3fd7662f9a4290d77b78a3ed57abaf47375ff22ef77c",
       "articleUrl": "https://www.sverigesradio.se/artikel/halmstads-kommun-sager-upp-moskens-hyresavtal-efter-jamn-omrostning",
       "capturedAt": "2026-12-16T18:37:30.379Z"
+    },
+    {
+      "filename": "1797448961734_0.webp",
+      "headlineId": "45b4ffad3520007cd707fd9e17c83bcbdd5bcd22974c4aff8b7368a9e34a0690",
+      "articleUrl": "https://www.sverigesradio.se/artikel/viktor-gyokeres-tilldelas-guldbollen-2026",
+      "capturedAt": "2026-12-16T19:22:41.734Z"
     }
   ]
 }
