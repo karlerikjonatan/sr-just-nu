@@ -49572,6 +49572,10 @@
     {
       "id": "5dc43b8b7eccfe2e1a3da31d98504800587cd4f9d71b3bc55be5371ba78a91f3",
       "text": "Just nu: Dödstalen stiger efter attack mot Kyjiv"
+    },
+    {
+      "id": "c00e4a0ebeb72d3f5df88adf8e4a97e73fceb98911874a8fcb67fcc256135f20",
+      "text": "Just nu: Flera döda i attack i Pakistan"
     }
   ],
   "captures": [
@@ -123926,6 +123930,12 @@
       "headlineId": "5dc43b8b7eccfe2e1a3da31d98504800587cd4f9d71b3bc55be5371ba78a91f3",
       "articleUrl": "https://www.sverigesradio.se/artikel/minst-fyra-doda-efter-rysk-robotattack-mot-kyjiv",
       "capturedAt": "2026-12-16T00:57:22.616Z"
+    },
+    {
+      "filename": "1797384149403_0.webp",
+      "headlineId": "c00e4a0ebeb72d3f5df88adf8e4a97e73fceb98911874a8fcb67fcc256135f20",
+      "articleUrl": "https://www.sverigesradio.se/artikel/flera-civila-och-soldat-dodade-i-pakistan",
+      "capturedAt": "2026-12-16T01:22:29.403Z"
     }
   ]
 }
