@@ -49600,6 +49600,10 @@
     {
       "id": "24c9e889b08ca99c9b6abe544b0a82eb4a73e34b1e60df75cdc9effee60d7812",
       "text": "Just nu: Varning för halka – flera olyckor"
+    },
+    {
+      "id": "13c89fc065e3d39a3d92e3a72054ea6eb1364163a28bc5670faef4c4ec6ede28",
+      "text": "Just nu: Riksbankens besked om räntan"
     }
   ],
   "captures": [
@@ -123996,6 +124000,12 @@
       "headlineId": "24c9e889b08ca99c9b6abe544b0a82eb4a73e34b1e60df75cdc9effee60d7812",
       "articleUrl": "https://www.sverigesradio.se/artikel/olyckor-i-morgonrusning-halka-pa-flera-hall",
       "capturedAt": "2026-12-16T06:27:31.350Z"
+    },
+    {
+      "filename": "1797409972357_0.webp",
+      "headlineId": "13c89fc065e3d39a3d92e3a72054ea6eb1364163a28bc5670faef4c4ec6ede28",
+      "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-rantan-lamnas-oforandrad",
+      "capturedAt": "2026-12-16T08:32:52.357Z"
     }
   ]
 }
