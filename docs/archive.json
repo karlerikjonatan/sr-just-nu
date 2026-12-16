@@ -49648,6 +49648,10 @@
     {
       "id": "f5a42ad05330f2f9685abe2b4e89b5367adb56755208ad3800de50a78937fc33",
       "text": "Just nu: Lärare tejpade elevers munnar – döms"
+    },
+    {
+      "id": "ce261fc3d08b446d5dc4f32e8a977c3b506f865afc7ab3ad41b25453902e64f9",
+      "text": "Just nu: Uppmärksammad pizza-automat förstörd"
     }
   ],
   "captures": [
@@ -124116,6 +124120,12 @@
       "headlineId": "f5a42ad05330f2f9685abe2b4e89b5367adb56755208ad3800de50a78937fc33",
       "articleUrl": "https://www.sverigesradio.se/artikel/larare-doms-tejpade-elevers-munnar",
       "capturedAt": "2026-12-16T10:42:37.249Z"
+    },
+    {
+      "filename": "1797418058116_0.webp",
+      "headlineId": "ce261fc3d08b446d5dc4f32e8a977c3b506f865afc7ab3ad41b25453902e64f9",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pizzaautomat-vid-hogskolan-i-halmstad-forstord",
+      "capturedAt": "2026-12-16T10:47:38.116Z"
     }
   ]
 }
