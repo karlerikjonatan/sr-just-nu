@@ -49688,6 +49688,10 @@
     {
       "id": "1162898b0973c775bc49b9afc4f0f48c7b08885b74bb81a828ee3daf160f6cbd",
       "text": "Just nu: FN-soldater dödade i israelisk attack"
+    },
+    {
+      "id": "7087381e98685c099f3dd56b3f8c8b97e89a392586bd58203699cd683df5e53c",
+      "text": "Just nu: Ny misstänkt gasläcka i Stockholm"
     }
   ],
   "captures": [
@@ -124216,6 +124220,12 @@
       "headlineId": "7c96988cd4542dd430bf4b78c2570977cd6733b17759c53080014f1a4871aa56",
       "articleUrl": "https://www.sverigesradio.se/artikel/ungt-par-fran-ornskoldsvik-haktat-pa-cypern",
       "capturedAt": "2026-12-16T15:42:33.214Z"
+    },
+    {
+      "filename": "1797436358975_0.webp",
+      "headlineId": "7087381e98685c099f3dd56b3f8c8b97e89a392586bd58203699cd683df5e53c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ny-misstankt-gaslacka-i-centrala-stockholm",
+      "capturedAt": "2026-12-16T15:52:38.975Z"
     }
   ]
 }
