@@ -49596,6 +49596,10 @@
     {
       "id": "b380a01455a2c920b7773db1b1794e23dda165bd2d163c3f3f92250c3d78f832",
       "text": "Just nu: Nya Nvidia-uppgifter om fler kvinnor"
+    },
+    {
+      "id": "24c9e889b08ca99c9b6abe544b0a82eb4a73e34b1e60df75cdc9effee60d7812",
+      "text": "Just nu: Varning för halka – flera olyckor"
     }
   ],
   "captures": [
@@ -123986,6 +123990,12 @@
       "headlineId": "b380a01455a2c920b7773db1b1794e23dda165bd2d163c3f3f92250c3d78f832",
       "articleUrl": "https://www.sverigesradio.se/artikel/new-york-times-huang-hade-affarer-med-fler-kvinnor",
       "capturedAt": "2026-12-16T06:02:39.939Z"
+    },
+    {
+      "filename": "1797402451350_0.webp",
+      "headlineId": "24c9e889b08ca99c9b6abe544b0a82eb4a73e34b1e60df75cdc9effee60d7812",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olyckor-i-morgonrusning-halka-pa-flera-hall",
+      "capturedAt": "2026-12-16T06:27:31.350Z"
     }
   ]
 }
