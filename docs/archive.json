@@ -49696,6 +49696,10 @@
     {
       "id": "170a4c4ede5af8e3c91d4194d4f959d071a7580645e6203d66e25118a228b13e",
       "text": "Just nu: Tågstopp mellan Svedala och Skurup"
+    },
+    {
+      "id": "f94442351c7805823f751881893a1b621ab76f6cbce074bc98eeb4570075eda0",
+      "text": "Just nu: Kvinna påkörd av bil"
     }
   ],
   "captures": [
@@ -124236,6 +124240,12 @@
       "headlineId": "170a4c4ede5af8e3c91d4194d4f959d071a7580645e6203d66e25118a228b13e",
       "articleUrl": "https://www.sverigesradio.se/artikel/elfel-stoppar-tagen-mellan-svedala-och-skurup",
       "capturedAt": "2026-12-16T17:07:32.410Z"
+    },
+    {
+      "filename": "1797441163573_0.webp",
+      "headlineId": "f94442351c7805823f751881893a1b621ab76f6cbce074bc98eeb4570075eda0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-bil",
+      "capturedAt": "2026-12-16T17:12:43.573Z"
     }
   ]
 }
