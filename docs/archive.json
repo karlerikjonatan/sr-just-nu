@@ -49664,6 +49664,10 @@
     {
       "id": "30d04862c00bdf80cfb7102359473e4aa1e052e0e80d7437ed266511f9c499d4",
       "text": "Just nu: Pizza-automat förstörd"
+    },
+    {
+      "id": "bf5ac90030c30c8d8e078ffed867c1144f53eb31a752f214f8c18453cbff2ff0",
+      "text": "Just nu: TV4 fälls för smygfoto  på Mette-Marit"
     }
   ],
   "captures": [
@@ -124156,6 +124160,12 @@
       "headlineId": "8dbb23f3ad0b96ec1894862f87766fce011731381daf67d8abd3e11ee2e01913",
       "articleUrl": "https://www.sverigesradio.se/artikel/smhi-uppmanar-tank-till-innan-du-ger-dig-ut",
       "capturedAt": "2026-12-16T11:02:38.697Z"
+    },
+    {
+      "filename": "1797425846426_0.webp",
+      "headlineId": "bf5ac90030c30c8d8e078ffed867c1144f53eb31a752f214f8c18453cbff2ff0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/medieombudsmannen-faller-tv4-for-bild-pa-mette-marit",
+      "capturedAt": "2026-12-16T12:57:26.426Z"
     }
   ]
 }
