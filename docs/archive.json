@@ -49584,6 +49584,10 @@
     {
       "id": "de32e34ff5eecd1e099b8b8056cda2a2586b98c825d5e31d9c2e7b7b6bfc0941",
       "text": "Just nu: Varnar bilister för plötslig ishalka"
+    },
+    {
+      "id": "19fbb4408348f2ef7f9c4aeea648975ae953e6db970fcd52e9e64beb613b1bc1",
+      "text": "Just nu: Kvinna död efter brand i Örebro"
     }
   ],
   "captures": [
@@ -123956,6 +123960,12 @@
       "headlineId": "de32e34ff5eecd1e099b8b8056cda2a2586b98c825d5e31d9c2e7b7b6bfc0941",
       "articleUrl": "https://www.sverigesradio.se/artikel/smhi-varnar-pa-nytt-for-plotslig-ishalka",
       "capturedAt": "2026-12-16T03:12:34.109Z"
+    },
+    {
+      "filename": "1797395849678_0.webp",
+      "headlineId": "19fbb4408348f2ef7f9c4aeea648975ae953e6db970fcd52e9e64beb613b1bc1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hittad-dod-i-lagenhetsbrand-i-varberga",
+      "capturedAt": "2026-12-16T04:37:29.678Z"
     }
   ]
 }
