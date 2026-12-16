@@ -49656,6 +49656,14 @@
     {
       "id": "7bf52dfe7310580f066b477d3d02098d731928339675692628f9db8b26b84d85",
       "text": "Just nu: Bohlin pressar EU om elstöd"
+    },
+    {
+      "id": "8dbb23f3ad0b96ec1894862f87766fce011731381daf67d8abd3e11ee2e01913",
+      "text": "Just nu: Blixthalka"
+    },
+    {
+      "id": "30d04862c00bdf80cfb7102359473e4aa1e052e0e80d7437ed266511f9c499d4",
+      "text": "Just nu: Pizza-automat förstörd"
     }
   ],
   "captures": [
@@ -124136,6 +124144,18 @@
       "headlineId": "7bf52dfe7310580f066b477d3d02098d731928339675692628f9db8b26b84d85",
       "articleUrl": "https://www.sverigesradio.se/artikel/elpriserna-stiger-i-sverige-senaste-nytt-om-laget",
       "capturedAt": "2026-12-16T10:52:33.484Z"
+    },
+    {
+      "filename": "1797418958697_0.webp",
+      "headlineId": "30d04862c00bdf80cfb7102359473e4aa1e052e0e80d7437ed266511f9c499d4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pizzaautomat-vid-hogskolan-i-halmstad-forstord",
+      "capturedAt": "2026-12-16T11:02:38.697Z"
+    },
+    {
+      "filename": "1797418958697_1.webp",
+      "headlineId": "8dbb23f3ad0b96ec1894862f87766fce011731381daf67d8abd3e11ee2e01913",
+      "articleUrl": "https://www.sverigesradio.se/artikel/smhi-uppmanar-tank-till-innan-du-ger-dig-ut",
+      "capturedAt": "2026-12-16T11:02:38.697Z"
     }
   ]
 }
