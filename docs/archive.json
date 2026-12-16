@@ -49704,6 +49704,10 @@
     {
       "id": "f88354cc956f980de55b2b00103eee265250e829edfed85de7d191142fd71417",
       "text": "Just nu: Ännu ett sjukhus i stabsläge"
+    },
+    {
+      "id": "adc82bc6f6a24354b0eb3fd7662f9a4290d77b78a3ed57abaf47375ff22ef77c",
+      "text": "Just nu: Halmstad säger upp moskéns avtal"
     }
   ],
   "captures": [
@@ -124256,6 +124260,12 @@
       "headlineId": "f88354cc956f980de55b2b00103eee265250e829edfed85de7d191142fd71417",
       "articleUrl": "https://www.sverigesradio.se/artikel/stabslage-och-besoksrestriktioner-pa-kungalvs-sjukhus",
       "capturedAt": "2026-12-16T17:22:34.709Z"
+    },
+    {
+      "filename": "1797446250379_0.webp",
+      "headlineId": "adc82bc6f6a24354b0eb3fd7662f9a4290d77b78a3ed57abaf47375ff22ef77c",
+      "articleUrl": "https://www.sverigesradio.se/artikel/halmstads-kommun-sager-upp-moskens-hyresavtal-efter-jamn-omrostning",
+      "capturedAt": "2026-12-16T18:37:30.379Z"
     }
   ]
 }
