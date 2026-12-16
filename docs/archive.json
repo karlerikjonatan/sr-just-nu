@@ -49712,6 +49712,14 @@
     {
       "id": "45b4ffad3520007cd707fd9e17c83bcbdd5bcd22974c4aff8b7368a9e34a0690",
       "text": "Just nu: Han är Sveriges bäste fotbollsspelare"
+    },
+    {
+      "id": "ecea0131b8b307093f06400db2ea2734120fe14c26d0f667a39291e244ad8dd4",
+      "text": "Just nu: Polisen utreder anlagd brand i Malmö"
+    },
+    {
+      "id": "4b913c29aab9cf8b2b3167c315492ecb3e227b8d5cc05f6f245010f10fc8cb43",
+      "text": "Just nu: Flera misstänkta efter brand"
     }
   ],
   "captures": [
@@ -124276,6 +124284,18 @@
       "headlineId": "45b4ffad3520007cd707fd9e17c83bcbdd5bcd22974c4aff8b7368a9e34a0690",
       "articleUrl": "https://www.sverigesradio.se/artikel/viktor-gyokeres-tilldelas-guldbollen-2026",
       "capturedAt": "2026-12-16T19:22:41.734Z"
+    },
+    {
+      "filename": "1797456747732_0.webp",
+      "headlineId": "4b913c29aab9cf8b2b3167c315492ecb3e227b8d5cc05f6f245010f10fc8cb43",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-anlagd-brand-hos-hus-i-malmo",
+      "capturedAt": "2026-12-16T21:32:27.732Z"
+    },
+    {
+      "filename": "1797456747732_1.webp",
+      "headlineId": "ecea0131b8b307093f06400db2ea2734120fe14c26d0f667a39291e244ad8dd4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-anlagd-brand-hos-hus-i-malmo",
+      "capturedAt": "2026-12-16T21:32:27.732Z"
     }
   ]
 }
