@@ -49668,6 +49668,10 @@
     {
       "id": "bf5ac90030c30c8d8e078ffed867c1144f53eb31a752f214f8c18453cbff2ff0",
       "text": "Just nu: TV4 fälls för smygfoto  på Mette-Marit"
+    },
+    {
+      "id": "08f9f98d1483535354ab36940465202ba1008e7fbe51ec8b552ef4d6a168f93e",
+      "text": "Just nu: Mamma dödade bebis – döms till vård"
     }
   ],
   "captures": [
@@ -124166,6 +124170,12 @@
       "headlineId": "bf5ac90030c30c8d8e078ffed867c1144f53eb31a752f214f8c18453cbff2ff0",
       "articleUrl": "https://www.sverigesradio.se/artikel/medieombudsmannen-faller-tv4-for-bild-pa-mette-marit",
       "capturedAt": "2026-12-16T12:57:26.426Z"
+    },
+    {
+      "filename": "1797427056705_0.webp",
+      "headlineId": "08f9f98d1483535354ab36940465202ba1008e7fbe51ec8b552ef4d6a168f93e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinnan-som-dodade-sin-bebis-i-mora-kommun-doms",
+      "capturedAt": "2026-12-16T13:17:36.705Z"
     }
   ]
 }
