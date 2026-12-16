@@ -49612,6 +49612,10 @@
     {
       "id": "a15b4b32b103f635b67d61cec413afdcc8ac067a59399caa14daa811ae0a5d66",
       "text": "Just nu: Riksbankens nya bud om 2027"
+    },
+    {
+      "id": "b7d3d4f3ffb3038c69bdbd5392d32511160b762eedf90022ea42674340e0c724",
+      "text": "Just nu: Misstänkt gasläcka i centrala Stockholm"
     }
   ],
   "captures": [
@@ -124026,6 +124030,12 @@
       "headlineId": "a15b4b32b103f635b67d61cec413afdcc8ac067a59399caa14daa811ae0a5d66",
       "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-rantan-lamnas-oforandrad",
       "capturedAt": "2026-12-16T08:47:28.851Z"
+    },
+    {
+      "filename": "1797412051160_0.webp",
+      "headlineId": "b7d3d4f3ffb3038c69bdbd5392d32511160b762eedf90022ea42674340e0c724",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka",
+      "capturedAt": "2026-12-16T09:07:31.160Z"
     }
   ]
 }
