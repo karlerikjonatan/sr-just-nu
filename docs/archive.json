@@ -49700,6 +49700,10 @@
     {
       "id": "f94442351c7805823f751881893a1b621ab76f6cbce074bc98eeb4570075eda0",
       "text": "Just nu: Kvinna påkörd av bil"
+    },
+    {
+      "id": "f88354cc956f980de55b2b00103eee265250e829edfed85de7d191142fd71417",
+      "text": "Just nu: Ännu ett sjukhus i stabsläge"
     }
   ],
   "captures": [
@@ -124246,6 +124250,12 @@
       "headlineId": "f94442351c7805823f751881893a1b621ab76f6cbce074bc98eeb4570075eda0",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-bil",
       "capturedAt": "2026-12-16T17:12:43.573Z"
+    },
+    {
+      "filename": "1797441754709_0.webp",
+      "headlineId": "f88354cc956f980de55b2b00103eee265250e829edfed85de7d191142fd71417",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stabslage-och-besoksrestriktioner-pa-kungalvs-sjukhus",
+      "capturedAt": "2026-12-16T17:22:34.709Z"
     }
   ]
 }
