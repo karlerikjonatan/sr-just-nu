@@ -49652,6 +49652,10 @@
     {
       "id": "ce261fc3d08b446d5dc4f32e8a977c3b506f865afc7ab3ad41b25453902e64f9",
       "text": "Just nu: Uppmärksammad pizza-automat förstörd"
+    },
+    {
+      "id": "7bf52dfe7310580f066b477d3d02098d731928339675692628f9db8b26b84d85",
+      "text": "Just nu: Bohlin pressar EU om elstöd"
     }
   ],
   "captures": [
@@ -124126,6 +124130,12 @@
       "headlineId": "ce261fc3d08b446d5dc4f32e8a977c3b506f865afc7ab3ad41b25453902e64f9",
       "articleUrl": "https://www.sverigesradio.se/artikel/pizzaautomat-vid-hogskolan-i-halmstad-forstord",
       "capturedAt": "2026-12-16T10:47:38.116Z"
+    },
+    {
+      "filename": "1797418353484_0.webp",
+      "headlineId": "7bf52dfe7310580f066b477d3d02098d731928339675692628f9db8b26b84d85",
+      "articleUrl": "https://www.sverigesradio.se/artikel/elpriserna-stiger-i-sverige-senaste-nytt-om-laget",
+      "capturedAt": "2026-12-16T10:52:33.484Z"
     }
   ]
 }
