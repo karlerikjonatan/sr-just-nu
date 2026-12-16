@@ -49604,6 +49604,10 @@
     {
       "id": "13c89fc065e3d39a3d92e3a72054ea6eb1364163a28bc5670faef4c4ec6ede28",
       "text": "Just nu: Riksbankens besked om räntan"
+    },
+    {
+      "id": "eb27e2c31311ecff111073b0df7a32b3dda2028ab70c554263d3cd96a2d7bb9a",
+      "text": "Just nu: Svensk succé i NHL"
     }
   ],
   "captures": [
@@ -124006,6 +124010,12 @@
       "headlineId": "13c89fc065e3d39a3d92e3a72054ea6eb1364163a28bc5670faef4c4ec6ede28",
       "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-rantan-lamnas-oforandrad",
       "capturedAt": "2026-12-16T08:32:52.357Z"
+    },
+    {
+      "filename": "1797410251422_0.webp",
+      "headlineId": "eb27e2c31311ecff111073b0df7a32b3dda2028ab70c554263d3cd96a2d7bb9a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/detroit-red-wings-vann-svenskar-bakom-alla-tre-mal",
+      "capturedAt": "2026-12-16T08:37:31.422Z"
     }
   ]
 }
