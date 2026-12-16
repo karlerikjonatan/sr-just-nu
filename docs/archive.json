@@ -49576,6 +49576,10 @@
     {
       "id": "c00e4a0ebeb72d3f5df88adf8e4a97e73fceb98911874a8fcb67fcc256135f20",
       "text": "Just nu: Flera döda i attack i Pakistan"
+    },
+    {
+      "id": "2c7eca5a368526781960ade3f3e89a35ac99011eb02c936345f539503773422d",
+      "text": "Just nu: Flera döda i ny attack i Pakistan"
     }
   ],
   "captures": [
@@ -123936,6 +123940,12 @@
       "headlineId": "c00e4a0ebeb72d3f5df88adf8e4a97e73fceb98911874a8fcb67fcc256135f20",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-civila-och-soldat-dodade-i-pakistan",
       "capturedAt": "2026-12-16T01:22:29.403Z"
+    },
+    {
+      "filename": "1797384447322_0.webp",
+      "headlineId": "2c7eca5a368526781960ade3f3e89a35ac99011eb02c936345f539503773422d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/flera-civila-och-soldat-dodade-i-pakistan",
+      "capturedAt": "2026-12-16T01:27:27.322Z"
     }
   ]
 }
