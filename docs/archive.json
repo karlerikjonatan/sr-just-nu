@@ -49680,6 +49680,14 @@
     {
       "id": "266ec329884c8e2b193224032300357c844f27cdc4730957766829d55850b258",
       "text": "Just nu: Ulf Kristersson öppnar för sänkt elskatt"
+    },
+    {
+      "id": "7c96988cd4542dd430bf4b78c2570977cd6733b17759c53080014f1a4871aa56",
+      "text": "Just nu: Ungt par häktat på cypern"
+    },
+    {
+      "id": "1162898b0973c775bc49b9afc4f0f48c7b08885b74bb81a828ee3daf160f6cbd",
+      "text": "Just nu: FN-soldater dödade i israelisk attack"
     }
   ],
   "captures": [
@@ -124196,6 +124204,18 @@
       "headlineId": "266ec329884c8e2b193224032300357c844f27cdc4730957766829d55850b258",
       "articleUrl": "https://www.sverigesradio.se/artikel/elpriserna-stiger-i-sverige-senaste-nytt-om-laget",
       "capturedAt": "2026-12-16T15:02:32.241Z"
+    },
+    {
+      "filename": "1797435753214_0.webp",
+      "headlineId": "1162898b0973c775bc49b9afc4f0f48c7b08885b74bb81a828ee3daf160f6cbd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fn-soldater-dodade-av-israeliskt-artilleri-i-syrien",
+      "capturedAt": "2026-12-16T15:42:33.214Z"
+    },
+    {
+      "filename": "1797435753214_1.webp",
+      "headlineId": "7c96988cd4542dd430bf4b78c2570977cd6733b17759c53080014f1a4871aa56",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ungt-par-fran-ornskoldsvik-haktat-pa-cypern",
+      "capturedAt": "2026-12-16T15:42:33.214Z"
     }
   ]
 }
