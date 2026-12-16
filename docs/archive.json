@@ -49620,6 +49620,18 @@
     {
       "id": "26a46289961845c73bbfa53852ddc1ab6f17175fcfdb35af0da9f4c7cfa40480",
       "text": "Just nu: Gaslarm mitt i Stockholm"
+    },
+    {
+      "id": "f3f12d1912cf8884a3c6d086ba7e5eb539ca9bf0854310787928259e303b91b0",
+      "text": "Just nu: Tåg evakueras i Stockholm"
+    },
+    {
+      "id": "21ae3dc29ab76f611d81c439fdb7d94342a35d72faeb11a63e30bb3f4c89899a",
+      "text": "Just nu: Buss fastnade och blev påkörd i halkan"
+    },
+    {
+      "id": "32e17c72bdabfe0fea2fa7a076a814ed9fa8781b3d4494c955f9fb5c5f3e7340",
+      "text": "Just nu: Gaslarm i centrala Stockholm – hus utryms"
     }
   ],
   "captures": [
@@ -124046,6 +124058,24 @@
       "headlineId": "26a46289961845c73bbfa53852ddc1ab6f17175fcfdb35af0da9f4c7cfa40480",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka",
       "capturedAt": "2026-12-16T09:22:30.599Z"
+    },
+    {
+      "filename": "1797413251027_0.webp",
+      "headlineId": "32e17c72bdabfe0fea2fa7a076a814ed9fa8781b3d4494c955f9fb5c5f3e7340",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka",
+      "capturedAt": "2026-12-16T09:27:31.027Z"
+    },
+    {
+      "filename": "1797413251027_1.webp",
+      "headlineId": "21ae3dc29ab76f611d81c439fdb7d94342a35d72faeb11a63e30bb3f4c89899a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/anettes-buss-fastnade-och-blev-pakord-lastbil-gled-in-i-oss",
+      "capturedAt": "2026-12-16T09:27:31.027Z"
+    },
+    {
+      "filename": "1797413251027_2.webp",
+      "headlineId": "f3f12d1912cf8884a3c6d086ba7e5eb539ca9bf0854310787928259e303b91b0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pendeltag-evakueras-stopp-mellan-alvsjo-och-vasterhaninge",
+      "capturedAt": "2026-12-16T09:27:31.027Z"
     }
   ]
 }
