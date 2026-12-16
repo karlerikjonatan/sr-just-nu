@@ -49608,6 +49608,10 @@
     {
       "id": "eb27e2c31311ecff111073b0df7a32b3dda2028ab70c554263d3cd96a2d7bb9a",
       "text": "Just nu: Svensk succé i NHL"
+    },
+    {
+      "id": "a15b4b32b103f635b67d61cec413afdcc8ac067a59399caa14daa811ae0a5d66",
+      "text": "Just nu: Riksbankens nya bud om 2027"
     }
   ],
   "captures": [
@@ -124016,6 +124020,12 @@
       "headlineId": "eb27e2c31311ecff111073b0df7a32b3dda2028ab70c554263d3cd96a2d7bb9a",
       "articleUrl": "https://www.sverigesradio.se/artikel/detroit-red-wings-vann-svenskar-bakom-alla-tre-mal",
       "capturedAt": "2026-12-16T08:37:31.422Z"
+    },
+    {
+      "filename": "1797410848851_0.webp",
+      "headlineId": "a15b4b32b103f635b67d61cec413afdcc8ac067a59399caa14daa811ae0a5d66",
+      "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-rantan-lamnas-oforandrad",
+      "capturedAt": "2026-12-16T08:47:28.851Z"
     }
   ]
 }
