@@ -49636,6 +49636,10 @@
     {
       "id": "3ed77c05e4149722a89577b3df2bf87b6635f01445ff7251395b289fc8dfc9d6",
       "text": "Just nu: Smitta ökar – sjukhus i epedemiläge"
+    },
+    {
+      "id": "412ae8b934e26a9122306ab2ab07f196e248a2919c8331ac71bc3fc74e8d7499",
+      "text": "Just nu: Lärare döms – tejpade elevers munnar"
     }
   ],
   "captures": [
@@ -124086,6 +124090,12 @@
       "headlineId": "3ed77c05e4149722a89577b3df2bf87b6635f01445ff7251395b289fc8dfc9d6",
       "articleUrl": "https://www.sverigesradio.se/artikel/stor-okning-av-smitta-akademiska-sjukhuset-i-epedemilage",
       "capturedAt": "2026-12-16T10:17:30.075Z"
+    },
+    {
+      "filename": "1797416552425_0.webp",
+      "headlineId": "412ae8b934e26a9122306ab2ab07f196e248a2919c8331ac71bc3fc74e8d7499",
+      "articleUrl": "https://www.sverigesradio.se/artikel/larare-doms-tejpade-elevers-munnar",
+      "capturedAt": "2026-12-16T10:22:32.425Z"
     }
   ]
 }
