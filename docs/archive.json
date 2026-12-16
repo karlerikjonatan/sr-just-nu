@@ -49592,6 +49592,10 @@
     {
       "id": "ab88a35c413e97a5f2feb26fdfb47299d4eefd69f755d4fd871ed39f84e9acd2",
       "text": "Just nu: Nytt Nvidia-erkännande, enligt uppgift"
+    },
+    {
+      "id": "b380a01455a2c920b7773db1b1794e23dda165bd2d163c3f3f92250c3d78f832",
+      "text": "Just nu: Nya Nvidia-uppgifter om fler kvinnor"
     }
   ],
   "captures": [
@@ -123976,6 +123980,12 @@
       "headlineId": "ab88a35c413e97a5f2feb26fdfb47299d4eefd69f755d4fd871ed39f84e9acd2",
       "articleUrl": "https://www.sverigesradio.se/artikel/new-york-times-huang-hade-affarer-med-fler-kvinnor",
       "capturedAt": "2026-12-16T05:57:24.632Z"
+    },
+    {
+      "filename": "1797400959939_0.webp",
+      "headlineId": "b380a01455a2c920b7773db1b1794e23dda165bd2d163c3f3f92250c3d78f832",
+      "articleUrl": "https://www.sverigesradio.se/artikel/new-york-times-huang-hade-affarer-med-fler-kvinnor",
+      "capturedAt": "2026-12-16T06:02:39.939Z"
     }
   ]
 }
