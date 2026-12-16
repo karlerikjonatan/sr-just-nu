@@ -49588,6 +49588,10 @@
     {
       "id": "19fbb4408348f2ef7f9c4aeea648975ae953e6db970fcd52e9e64beb613b1bc1",
       "text": "Just nu: Kvinna död efter brand i Örebro"
+    },
+    {
+      "id": "ab88a35c413e97a5f2feb26fdfb47299d4eefd69f755d4fd871ed39f84e9acd2",
+      "text": "Just nu: Nytt Nvidia-erkännande, enligt uppgift"
     }
   ],
   "captures": [
@@ -123966,6 +123970,12 @@
       "headlineId": "19fbb4408348f2ef7f9c4aeea648975ae953e6db970fcd52e9e64beb613b1bc1",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hittad-dod-i-lagenhetsbrand-i-varberga",
       "capturedAt": "2026-12-16T04:37:29.678Z"
+    },
+    {
+      "filename": "1797400644632_0.webp",
+      "headlineId": "ab88a35c413e97a5f2feb26fdfb47299d4eefd69f755d4fd871ed39f84e9acd2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/new-york-times-huang-hade-affarer-med-fler-kvinnor",
+      "capturedAt": "2026-12-16T05:57:24.632Z"
     }
   ]
 }
