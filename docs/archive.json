@@ -49616,6 +49616,10 @@
     {
       "id": "b7d3d4f3ffb3038c69bdbd5392d32511160b762eedf90022ea42674340e0c724",
       "text": "Just nu: Misstänkt gasläcka i centrala Stockholm"
+    },
+    {
+      "id": "26a46289961845c73bbfa53852ddc1ab6f17175fcfdb35af0da9f4c7cfa40480",
+      "text": "Just nu: Gaslarm mitt i Stockholm"
     }
   ],
   "captures": [
@@ -124036,6 +124040,12 @@
       "headlineId": "b7d3d4f3ffb3038c69bdbd5392d32511160b762eedf90022ea42674340e0c724",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka",
       "capturedAt": "2026-12-16T09:07:31.160Z"
+    },
+    {
+      "filename": "1797412950599_0.webp",
+      "headlineId": "26a46289961845c73bbfa53852ddc1ab6f17175fcfdb35af0da9f4c7cfa40480",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka",
+      "capturedAt": "2026-12-16T09:22:30.599Z"
     }
   ]
 }
