@@ -49764,6 +49764,10 @@
     {
       "id": "1e7f2f2c9b4993b868a06bebe09b5a7ea9a89115b5a5280e6c9ae0bf15ab0260",
       "text": "Just nu: Allvarlig lastbilsolycka – en skadad"
+    },
+    {
+      "id": "7aef692f770bd4bb9835ae1a7be135e38913d978b699c09ed0a7698186a614ed",
+      "text": "Just nu: Det stinker i Örebro län"
     }
   ],
   "captures": [
@@ -124406,6 +124410,12 @@
       "headlineId": "1e7f2f2c9b4993b868a06bebe09b5a7ea9a89115b5a5280e6c9ae0bf15ab0260",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-och-lastbil-i-krock-pa-e45-en-skadad",
       "capturedAt": "2026-12-17T09:22:33.473Z"
+    },
+    {
+      "filename": "1797502051018_0.webp",
+      "headlineId": "7aef692f770bd4bb9835ae1a7be135e38913d978b699c09ed0a7698186a614ed",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-det-stinker-i-orebro-lan",
+      "capturedAt": "2026-12-17T10:07:31.018Z"
     }
   ]
 }
