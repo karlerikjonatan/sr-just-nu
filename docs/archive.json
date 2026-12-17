@@ -49828,6 +49828,10 @@
     {
       "id": "956537d0563a75b9008ed07cf150b2856e799fbe99aee9c20e554615272ada6b",
       "text": "Just nu: Oljeutsläpp – kustkommuner varnas"
+    },
+    {
+      "id": "032ceb527c14401c85568304229b3ca0ca933ce6f23fae74fdc05bdd41c75328",
+      "text": "Just nu: En död efter olycka utanför Mellerud"
     }
   ],
   "captures": [
@@ -124566,6 +124570,12 @@
       "headlineId": "956537d0563a75b9008ed07cf150b2856e799fbe99aee9c20e554615272ada6b",
       "articleUrl": "https://www.sverigesradio.se/artikel/dieselolja-har-lackt-ut-utanfor-vinga-i-goteborg",
       "capturedAt": "2026-12-17T16:02:29.982Z"
+    },
+    {
+      "filename": "1797526952068_0.webp",
+      "headlineId": "032ceb527c14401c85568304229b3ca0ca933ce6f23fae74fdc05bdd41c75328",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-och-lastbil-i-krock-pa-e45-en-skadad",
+      "capturedAt": "2026-12-17T17:02:32.068Z"
     }
   ]
 }
