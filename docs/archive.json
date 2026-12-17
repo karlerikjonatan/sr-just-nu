@@ -49744,6 +49744,10 @@
     {
       "id": "792786afdb779ae71a8991c05e426e37934eb3217999690c4c3d362eab85aadd",
       "text": "Just nu: Par bundet och misshandlat under rån"
+    },
+    {
+      "id": "8f24f7953e7db6fb4161753499cd3c606ba7d2783ae3c13a376bf95458731ab2",
+      "text": "Just nu: Lastbil har tappat lera på E45"
     }
   ],
   "captures": [
@@ -124356,6 +124360,12 @@
       "headlineId": "792786afdb779ae71a8991c05e426e37934eb3217999690c4c3d362eab85aadd",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
       "capturedAt": "2026-12-17T06:52:29.315Z"
+    },
+    {
+      "filename": "1797493650754_0.webp",
+      "headlineId": "8f24f7953e7db6fb4161753499cd3c606ba7d2783ae3c13a376bf95458731ab2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-tappade-lera-pa-e45-i-goteborg-kraftiga-koer",
+      "capturedAt": "2026-12-17T07:47:30.754Z"
     }
   ]
 }
