@@ -49848,6 +49848,10 @@
     {
       "id": "3e14204ab455f83915c4e44cb84db5a8878a1e6db071705efca457def79428d0",
       "text": "Just nu: Hon är Sveriges bästa fotbollspelare"
+    },
+    {
+      "id": "ad42fd5a20319de2531c4ac2440c56ef34aa01c335c0575362006fd5e83e6cf5",
+      "text": "Just nu: Även senaten stoppar vetot"
     }
   ],
   "captures": [
@@ -124616,6 +124620,12 @@
       "headlineId": "3e14204ab455f83915c4e44cb84db5a8878a1e6db071705efca457def79428d0",
       "articleUrl": "https://www.sverigesradio.se/artikel/schroder-vinner-diamantbollen-skriver-historia",
       "capturedAt": "2026-12-17T19:02:32.082Z"
+    },
+    {
+      "filename": "1797534446835_0.webp",
+      "headlineId": "ad42fd5a20319de2531c4ac2440c56ef34aa01c335c0575362006fd5e83e6cf5",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt",
+      "capturedAt": "2026-12-17T19:07:26.835Z"
     }
   ]
 }
