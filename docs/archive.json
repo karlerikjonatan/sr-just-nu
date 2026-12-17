@@ -49788,6 +49788,10 @@
     {
       "id": "cb0a744ba863f446cd24d29ca15de720a709a2912330872dc742beeb8b20cef4",
       "text": "Just nu: Misstänkta Sigtunaeleverna släpps"
+    },
+    {
+      "id": "e4dae40ec13a8bb2c63db8af83729b46e4e1a3f4cddbd4941f8f2fe897f6e95d",
+      "text": "Just nu: Vilma Andersson ska undersökas igen"
     }
   ],
   "captures": [
@@ -124466,6 +124470,12 @@
       "headlineId": "cb0a744ba863f446cd24d29ca15de720a709a2912330872dc742beeb8b20cef4",
       "articleUrl": "https://www.sverigesradio.se/artikel/sigtuna-rattegang-om-misstankta-sexualbrott-pa-internat",
       "capturedAt": "2026-12-17T11:42:33.898Z"
+    },
+    {
+      "filename": "1797515851308_0.webp",
+      "headlineId": "e4dae40ec13a8bb2c63db8af83729b46e4e1a3f4cddbd4941f8f2fe897f6e95d",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vilma-andersson-ska-undersokas-igen",
+      "capturedAt": "2026-12-17T13:57:31.308Z"
     }
   ]
 }
