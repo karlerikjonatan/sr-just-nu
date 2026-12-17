@@ -49840,6 +49840,10 @@
     {
       "id": "9334823a3126c9cbbf369a16698d8de70148c718d9ed36eca7ffb4ac85930f32",
       "text": "Just nu: Senaten stoppar Trumps veto"
+    },
+    {
+      "id": "04ff7b57c35a47f510e679a0a8378660c6da529adf3a2c9cafdcff556b5e66f0",
+      "text": "Just nu: Även senaten har röstat nej"
     }
   ],
   "captures": [
@@ -124596,6 +124600,12 @@
       "headlineId": "9334823a3126c9cbbf369a16698d8de70148c718d9ed36eca7ffb4ac85930f32",
       "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt",
       "capturedAt": "2026-12-17T18:52:31.770Z"
+    },
+    {
+      "filename": "1797533862882_0.webp",
+      "headlineId": "04ff7b57c35a47f510e679a0a8378660c6da529adf3a2c9cafdcff556b5e66f0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt",
+      "capturedAt": "2026-12-17T18:57:42.882Z"
     }
   ]
 }
