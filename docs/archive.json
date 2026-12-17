@@ -49776,6 +49776,10 @@
     {
       "id": "3b02dce622fa4a1990aa7bf1e1452a839cde413acecb451ef44a0ce2c2bfafcd",
       "text": "Just nu: Därför stinker det i Örebro län"
+    },
+    {
+      "id": "742e3a532410fcc95dc6e7bc5aa682ccfc8ed2b294d18edcd4ac66133cdcf578",
+      "text": "Just nu: Tillståndet stabilt för rånade paret"
     }
   ],
   "captures": [
@@ -124436,6 +124440,12 @@
       "headlineId": "3b02dce622fa4a1990aa7bf1e1452a839cde413acecb451ef44a0ce2c2bfafcd",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-det-stinker-i-orebro-lan",
       "capturedAt": "2026-12-17T10:27:34.633Z"
+    },
+    {
+      "filename": "1797505645909_0.webp",
+      "headlineId": "742e3a532410fcc95dc6e7bc5aa682ccfc8ed2b294d18edcd4ac66133cdcf578",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
+      "capturedAt": "2026-12-17T11:07:25.909Z"
     }
   ]
 }
