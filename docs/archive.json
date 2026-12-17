@@ -49780,6 +49780,10 @@
     {
       "id": "742e3a532410fcc95dc6e7bc5aa682ccfc8ed2b294d18edcd4ac66133cdcf578",
       "text": "Just nu: Tillståndet stabilt för rånade paret"
+    },
+    {
+      "id": "71c05d2bd3a624fce3cd682e509d92d805b4d542786a11a9affc2f95f618ff13",
+      "text": "Just nu: Yrkar på fängelse i Sigtunafallet"
     }
   ],
   "captures": [
@@ -124446,6 +124450,12 @@
       "headlineId": "742e3a532410fcc95dc6e7bc5aa682ccfc8ed2b294d18edcd4ac66133cdcf578",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
       "capturedAt": "2026-12-17T11:07:25.909Z"
+    },
+    {
+      "filename": "1797505959318_0.webp",
+      "headlineId": "71c05d2bd3a624fce3cd682e509d92d805b4d542786a11a9affc2f95f618ff13",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sigtuna-rattegang-om-misstankta-sexualbrott-pa-internat",
+      "capturedAt": "2026-12-17T11:12:39.318Z"
     }
   ]
 }
