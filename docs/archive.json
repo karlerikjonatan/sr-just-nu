@@ -49728,6 +49728,10 @@
     {
       "id": "e62506fb69b09d3499bbf22c0db6d2eb389c3c267cf7ae597d0022e405ea806e",
       "text": "Just nu: Fem döda – åt smittad flodhäst"
+    },
+    {
+      "id": "e80b012591cf908df7c74be8c3a3de5eef3181da7e91d617142394cb68ca4b0e",
+      "text": "Just nu: Trump har lagt veto om Epsteinfilerna"
     }
   ],
   "captures": [
@@ -124316,6 +124320,12 @@
       "headlineId": "f82d0bf99c6c0d4cf8460e643f5bbd76639ba7f047791e8136d371413b4da7d8",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-lagger-veto-mot-lagforslag-om-epsteinfilerna",
       "capturedAt": "2026-12-17T05:17:39.082Z"
+    },
+    {
+      "filename": "1797484948750_0.webp",
+      "headlineId": "e80b012591cf908df7c74be8c3a3de5eef3181da7e91d617142394cb68ca4b0e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-lagger-veto-mot-lagforslag-om-epsteinfilerna",
+      "capturedAt": "2026-12-17T05:22:28.750Z"
     }
   ]
 }
