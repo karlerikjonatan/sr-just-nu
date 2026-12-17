@@ -49844,6 +49844,10 @@
     {
       "id": "04ff7b57c35a47f510e679a0a8378660c6da529adf3a2c9cafdcff556b5e66f0",
       "text": "Just nu: Även senaten har röstat nej"
+    },
+    {
+      "id": "3e14204ab455f83915c4e44cb84db5a8878a1e6db071705efca457def79428d0",
+      "text": "Just nu: Hon är Sveriges bästa fotbollspelare"
     }
   ],
   "captures": [
@@ -124606,6 +124610,12 @@
       "headlineId": "04ff7b57c35a47f510e679a0a8378660c6da529adf3a2c9cafdcff556b5e66f0",
       "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt",
       "capturedAt": "2026-12-17T18:57:42.882Z"
+    },
+    {
+      "filename": "1797534152082_0.webp",
+      "headlineId": "3e14204ab455f83915c4e44cb84db5a8878a1e6db071705efca457def79428d0",
+      "articleUrl": "https://www.sverigesradio.se/artikel/schroder-vinner-diamantbollen-skriver-historia",
+      "capturedAt": "2026-12-17T19:02:32.082Z"
     }
   ]
 }
