@@ -49732,6 +49732,10 @@
     {
       "id": "e80b012591cf908df7c74be8c3a3de5eef3181da7e91d617142394cb68ca4b0e",
       "text": "Just nu: Trump har lagt veto om Epsteinfilerna"
+    },
+    {
+      "id": "5d47976d4c96ed88024215f88edeed8590fd0fda28e087396144c64024b62702",
+      "text": "Just nu: Par rånade i sitt hem – biljakt pågår"
     }
   ],
   "captures": [
@@ -124326,6 +124330,12 @@
       "headlineId": "e80b012591cf908df7c74be8c3a3de5eef3181da7e91d617142394cb68ca4b0e",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-lagger-veto-mot-lagforslag-om-epsteinfilerna",
       "capturedAt": "2026-12-17T05:22:28.750Z"
+    },
+    {
+      "filename": "1797487959969_0.webp",
+      "headlineId": "5d47976d4c96ed88024215f88edeed8590fd0fda28e087396144c64024b62702",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
+      "capturedAt": "2026-12-17T06:12:39.969Z"
     }
   ]
 }
