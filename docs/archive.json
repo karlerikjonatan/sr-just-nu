@@ -49756,6 +49756,10 @@
     {
       "id": "525b90d7c3913c0b863df8861125464d4350ad6de2350e04e3f6c6ab5cd0f6f2",
       "text": "Just nu: Kan röra sig om ett kryptorån"
+    },
+    {
+      "id": "19f1e6d2c93d2a0fbe68dfa6ed6c39a85093a5675afc1ef0fbcd7c2a8c222af6",
+      "text": "Just nu: Misstänkt människorov – sex gripna"
     }
   ],
   "captures": [
@@ -124386,6 +124390,12 @@
       "headlineId": "525b90d7c3913c0b863df8861125464d4350ad6de2350e04e3f6c6ab5cd0f6f2",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
       "capturedAt": "2026-12-17T09:07:31.342Z"
+    },
+    {
+      "filename": "1797498752254_0.webp",
+      "headlineId": "19f1e6d2c93d2a0fbe68dfa6ed6c39a85093a5675afc1ef0fbcd7c2a8c222af6",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-forsok-till-mord-och-manniskorov-sex-personer-frihetsberovade",
+      "capturedAt": "2026-12-17T09:12:32.254Z"
     }
   ]
 }
