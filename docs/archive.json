@@ -49864,6 +49864,10 @@
     {
       "id": "a440f51d10cde05c1294eec441c5b56356b411dffcc6cc70cf24cc82dd3d59dd",
       "text": "Just nu: Timmerbil och minibuss i krock på E4"
+    },
+    {
+      "id": "a7d91513beb11daf49ae33175aa00763670c4f0193c5a5fe2bbc40ab5a032101",
+      "text": "Just nu: NHL-svensk tar paus på obestämd tid"
     }
   ],
   "captures": [
@@ -124656,6 +124660,12 @@
       "headlineId": "a440f51d10cde05c1294eec441c5b56356b411dffcc6cc70cf24cc82dd3d59dd",
       "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-vid-kalix-efter-krock-mellan-timmerbil-och-minibuss",
       "capturedAt": "2026-12-17T23:12:37.408Z"
+    },
+    {
+      "filename": "1797551858918_0.webp",
+      "headlineId": "a7d91513beb11daf49ae33175aa00763670c4f0193c5a5fe2bbc40ab5a032101",
+      "articleUrl": "https://www.sverigesradio.se/artikel/daniel-alfredsson-tar-paus-fran-toronto",
+      "capturedAt": "2026-12-17T23:57:38.918Z"
     }
   ]
 }
