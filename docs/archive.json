@@ -49748,6 +49748,10 @@
     {
       "id": "8f24f7953e7db6fb4161753499cd3c606ba7d2783ae3c13a376bf95458731ab2",
       "text": "Just nu: Lastbil har tappat lera på E45"
+    },
+    {
+      "id": "75f9f4876f17a32c5a11f54efe897f68b660ad050c72837ee328802a68958383",
+      "text": "Just nu: Styckad kropp identifierad efter 23 år"
     }
   ],
   "captures": [
@@ -124366,6 +124370,12 @@
       "headlineId": "8f24f7953e7db6fb4161753499cd3c606ba7d2783ae3c13a376bf95458731ab2",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-tappade-lera-pa-e45-i-goteborg-kraftiga-koer",
       "capturedAt": "2026-12-17T07:47:30.754Z"
+    },
+    {
+      "filename": "1797496651912_0.webp",
+      "headlineId": "75f9f4876f17a32c5a11f54efe897f68b660ad050c72837ee328802a68958383",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-forsvann-i-malmo-1997-nu-har-kvarlevorna-hittats",
+      "capturedAt": "2026-12-17T08:37:31.912Z"
     }
   ]
 }
