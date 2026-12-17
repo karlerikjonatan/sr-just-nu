@@ -49824,6 +49824,10 @@
     {
       "id": "7948df08fdbfb86a32f767067cd48b8456a305242eddfb5c04a118106609a235",
       "text": "Just nu: Oljeutsläpp – kustkommuner varnade"
+    },
+    {
+      "id": "956537d0563a75b9008ed07cf150b2856e799fbe99aee9c20e554615272ada6b",
+      "text": "Just nu: Oljeutsläpp – kustkommuner varnas"
     }
   ],
   "captures": [
@@ -124556,6 +124560,12 @@
       "headlineId": "7948df08fdbfb86a32f767067cd48b8456a305242eddfb5c04a118106609a235",
       "articleUrl": "https://www.sverigesradio.se/artikel/dieselolja-har-lackt-ut-utanfor-vinga-i-goteborg",
       "capturedAt": "2026-12-17T15:57:34.711Z"
+    },
+    {
+      "filename": "1797523349982_0.webp",
+      "headlineId": "956537d0563a75b9008ed07cf150b2856e799fbe99aee9c20e554615272ada6b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dieselolja-har-lackt-ut-utanfor-vinga-i-goteborg",
+      "capturedAt": "2026-12-17T16:02:29.982Z"
     }
   ]
 }
