@@ -49740,6 +49740,10 @@
     {
       "id": "187c128183eac7c0f8361d7663c40c3d73ca3b4a0ef903b74a255f26c4e30e5e",
       "text": "Just nu: Par rånade i sitt hem – allvarligt skadade"
+    },
+    {
+      "id": "792786afdb779ae71a8991c05e426e37934eb3217999690c4c3d362eab85aadd",
+      "text": "Just nu: Par bundet och misshandlat under rån"
     }
   ],
   "captures": [
@@ -124346,6 +124350,12 @@
       "headlineId": "187c128183eac7c0f8361d7663c40c3d73ca3b4a0ef903b74a255f26c4e30e5e",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
       "capturedAt": "2026-12-17T06:17:53.559Z"
+    },
+    {
+      "filename": "1797490349315_0.webp",
+      "headlineId": "792786afdb779ae71a8991c05e426e37934eb3217999690c4c3d362eab85aadd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
+      "capturedAt": "2026-12-17T06:52:29.315Z"
     }
   ]
 }
