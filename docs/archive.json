@@ -49800,6 +49800,10 @@
     {
       "id": "3c972e2d9263ae5912fed0ace4e62c68656ded138fb52d4b75a3a29cbb96c208",
       "text": "Just nu: Döms för truckstöld"
+    },
+    {
+      "id": "6cdddb202b1a980f42bbc2076113f7c06faa53231027c184f794a558819a57f4",
+      "text": "Just nu: Pet Shop Boys kommer till Kalmar"
     }
   ],
   "captures": [
@@ -124496,6 +124500,12 @@
       "headlineId": "2f1f8ea32847bf471549278d7d9ba140836444674121ee09c896b5dd23a3956b",
       "articleUrl": "https://www.sverigesradio.se/artikel/ecb-hojer-styrrantan-for-tredje-gangen-i-ar",
       "capturedAt": "2026-12-17T14:22:40.600Z"
+    },
+    {
+      "filename": "1797518250616_0.webp",
+      "headlineId": "6cdddb202b1a980f42bbc2076113f7c06faa53231027c184f794a558819a57f4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-pet-shop-boys-kommer-till-kalmar",
+      "capturedAt": "2026-12-17T14:37:30.616Z"
     }
   ]
 }
