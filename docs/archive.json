@@ -49812,6 +49812,14 @@
     {
       "id": "de0762b7bf4bcbb77f2097358c60cfdb499d94d9e8e2f9bb3d7c07be36a4e9c3",
       "text": "Just nu: Influensan ökar kraftigt i åtta städer"
+    },
+    {
+      "id": "d598955b5b8b1f71315b99c1fc80587d0cc2f6d46142644208e188faef160ef3",
+      "text": "Just nu: Kraftig ökning av influensa och covid"
+    },
+    {
+      "id": "7605be8876bf3d5b8f6437a24da35c61f3dd1b68ee682b084925c5fcf8f6856a",
+      "text": "Just nu: Kör över Trump om Epstein-utredningen"
     }
   ],
   "captures": [
@@ -124526,6 +124534,18 @@
       "headlineId": "de0762b7bf4bcbb77f2097358c60cfdb499d94d9e8e2f9bb3d7c07be36a4e9c3",
       "articleUrl": "https://www.sverigesradio.se/artikel/influensavirus-okar-kraftigt-i-atta-stader",
       "capturedAt": "2026-12-17T15:42:29.021Z"
+    },
+    {
+      "filename": "1797522452592_0.webp",
+      "headlineId": "7605be8876bf3d5b8f6437a24da35c61f3dd1b68ee682b084925c5fcf8f6856a",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-om-utredningen-om-epstein-overkort",
+      "capturedAt": "2026-12-17T15:47:32.592Z"
+    },
+    {
+      "filename": "1797522452592_1.webp",
+      "headlineId": "d598955b5b8b1f71315b99c1fc80587d0cc2f6d46142644208e188faef160ef3",
+      "articleUrl": "https://www.sverigesradio.se/artikel/influensavirus-okar-kraftigt-i-atta-stader",
+      "capturedAt": "2026-12-17T15:47:32.592Z"
     }
   ]
 }
