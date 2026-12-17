@@ -49752,6 +49752,10 @@
     {
       "id": "75f9f4876f17a32c5a11f54efe897f68b660ad050c72837ee328802a68958383",
       "text": "Just nu: Styckad kropp identifierad efter 23 år"
+    },
+    {
+      "id": "525b90d7c3913c0b863df8861125464d4350ad6de2350e04e3f6c6ab5cd0f6f2",
+      "text": "Just nu: Kan röra sig om ett kryptorån"
     }
   ],
   "captures": [
@@ -124376,6 +124380,12 @@
       "headlineId": "75f9f4876f17a32c5a11f54efe897f68b660ad050c72837ee328802a68958383",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-forsvann-i-malmo-1997-nu-har-kvarlevorna-hittats",
       "capturedAt": "2026-12-17T08:37:31.912Z"
+    },
+    {
+      "filename": "1797498451342_0.webp",
+      "headlineId": "525b90d7c3913c0b863df8861125464d4350ad6de2350e04e3f6c6ab5cd0f6f2",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar",
+      "capturedAt": "2026-12-17T09:07:31.342Z"
     }
   ]
 }
