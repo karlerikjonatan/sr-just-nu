@@ -49808,6 +49808,10 @@
     {
       "id": "d7687563db0281a5551f7116a20167102ab9144f60fea340f9d6c791bd0a7ef1",
       "text": "Just nu: Pet Shop Boys kommer till Sverige"
+    },
+    {
+      "id": "de0762b7bf4bcbb77f2097358c60cfdb499d94d9e8e2f9bb3d7c07be36a4e9c3",
+      "text": "Just nu: Influensan ökar kraftigt i åtta städer"
     }
   ],
   "captures": [
@@ -124516,6 +124520,12 @@
       "headlineId": "d7687563db0281a5551f7116a20167102ab9144f60fea340f9d6c791bd0a7ef1",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-pet-shop-boys-kommer-till-kalmar",
       "capturedAt": "2026-12-17T14:42:32.918Z"
+    },
+    {
+      "filename": "1797522149021_0.webp",
+      "headlineId": "de0762b7bf4bcbb77f2097358c60cfdb499d94d9e8e2f9bb3d7c07be36a4e9c3",
+      "articleUrl": "https://www.sverigesradio.se/artikel/influensavirus-okar-kraftigt-i-atta-stader",
+      "capturedAt": "2026-12-17T15:42:29.021Z"
     }
   ]
 }
