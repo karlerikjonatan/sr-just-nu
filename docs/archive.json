@@ -49832,6 +49832,10 @@
     {
       "id": "032ceb527c14401c85568304229b3ca0ca933ce6f23fae74fdc05bdd41c75328",
       "text": "Just nu: En död efter olycka utanför Mellerud"
+    },
+    {
+      "id": "97cf70c829e069c312194bdc053857d59619655f438850954f9698bb62d527fe",
+      "text": "Just nu: Stopp för färjetrafik på Gullmarsleden"
     }
   ],
   "captures": [
@@ -124576,6 +124580,12 @@
       "headlineId": "032ceb527c14401c85568304229b3ca0ca933ce6f23fae74fdc05bdd41c75328",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-och-lastbil-i-krock-pa-e45-en-skadad",
       "capturedAt": "2026-12-17T17:02:32.068Z"
+    },
+    {
+      "filename": "1797532363068_0.webp",
+      "headlineId": "97cf70c829e069c312194bdc053857d59619655f438850954f9698bb62d527fe",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tekniskt-fel-stoppar-farjetrafiken-pa-gullmarsleden",
+      "capturedAt": "2026-12-17T18:32:43.068Z"
     }
   ]
 }
