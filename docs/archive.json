@@ -49856,6 +49856,10 @@
     {
       "id": "49420df821126e1cb8dfab9bae416ee87c7a4379000266b7a9957759f4ab38e4",
       "text": "Just nu: Vill förbjuda jakt på ekorrar"
+    },
+    {
+      "id": "d8faaf52b3c379897d84d4a7fb23050b7bb91bead8059b6747a9779092d68abb",
+      "text": "Just nu: Stor brand i industrilokal"
     }
   ],
   "captures": [
@@ -124636,6 +124640,12 @@
       "headlineId": "49420df821126e1cb8dfab9bae416ee87c7a4379000266b7a9957759f4ab38e4",
       "articleUrl": "https://www.sverigesradio.se/artikel/norge-vill-forbjuda-jakt-pa-ekorrar",
       "capturedAt": "2026-12-17T19:27:34.161Z"
+    },
+    {
+      "filename": "1797535957543_0.webp",
+      "headlineId": "d8faaf52b3c379897d84d4a7fb23050b7bb91bead8059b6747a9779092d68abb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stor-insats-i-linkoping-maskin-brinner",
+      "capturedAt": "2026-12-17T19:32:37.543Z"
     }
   ]
 }
