@@ -49852,6 +49852,10 @@
     {
       "id": "ad42fd5a20319de2531c4ac2440c56ef34aa01c335c0575362006fd5e83e6cf5",
       "text": "Just nu: Även senaten stoppar vetot"
+    },
+    {
+      "id": "49420df821126e1cb8dfab9bae416ee87c7a4379000266b7a9957759f4ab38e4",
+      "text": "Just nu: Vill förbjuda jakt på ekorrar"
     }
   ],
   "captures": [
@@ -124626,6 +124630,12 @@
       "headlineId": "ad42fd5a20319de2531c4ac2440c56ef34aa01c335c0575362006fd5e83e6cf5",
       "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt",
       "capturedAt": "2026-12-17T19:07:26.835Z"
+    },
+    {
+      "filename": "1797535654161_0.webp",
+      "headlineId": "49420df821126e1cb8dfab9bae416ee87c7a4379000266b7a9957759f4ab38e4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/norge-vill-forbjuda-jakt-pa-ekorrar",
+      "capturedAt": "2026-12-17T19:27:34.161Z"
     }
   ]
 }
