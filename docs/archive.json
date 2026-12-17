@@ -49760,6 +49760,10 @@
     {
       "id": "19f1e6d2c93d2a0fbe68dfa6ed6c39a85093a5675afc1ef0fbcd7c2a8c222af6",
       "text": "Just nu: Misstänkt människorov – sex gripna"
+    },
+    {
+      "id": "1e7f2f2c9b4993b868a06bebe09b5a7ea9a89115b5a5280e6c9ae0bf15ab0260",
+      "text": "Just nu: Allvarlig lastbilsolycka – en skadad"
     }
   ],
   "captures": [
@@ -124396,6 +124400,12 @@
       "headlineId": "19f1e6d2c93d2a0fbe68dfa6ed6c39a85093a5675afc1ef0fbcd7c2a8c222af6",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-forsok-till-mord-och-manniskorov-sex-personer-frihetsberovade",
       "capturedAt": "2026-12-17T09:12:32.254Z"
+    },
+    {
+      "filename": "1797499353473_0.webp",
+      "headlineId": "1e7f2f2c9b4993b868a06bebe09b5a7ea9a89115b5a5280e6c9ae0bf15ab0260",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-och-lastbil-i-krock-pa-e45-en-skadad",
+      "capturedAt": "2026-12-17T09:22:33.473Z"
     }
   ]
 }
