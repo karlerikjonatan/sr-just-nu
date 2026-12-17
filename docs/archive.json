@@ -49768,6 +49768,10 @@
     {
       "id": "7aef692f770bd4bb9835ae1a7be135e38913d978b699c09ed0a7698186a614ed",
       "text": "Just nu: Det stinker i Örebro län"
+    },
+    {
+      "id": "0ffe7970ee8051b1d790b3659b2e799a2c4c64f4626d5d51034fdf36a6751f26",
+      "text": "Just nu: Två pojkar döms för valborgsmord"
     }
   ],
   "captures": [
@@ -124416,6 +124420,12 @@
       "headlineId": "7aef692f770bd4bb9835ae1a7be135e38913d978b699c09ed0a7698186a614ed",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-det-stinker-i-orebro-lan",
       "capturedAt": "2026-12-17T10:07:31.018Z"
+    },
+    {
+      "filename": "1797502366898_0.webp",
+      "headlineId": "0ffe7970ee8051b1d790b3659b2e799a2c4c64f4626d5d51034fdf36a6751f26",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-16-aringar-doms-for-mord-i-norrkoping-och-oslo",
+      "capturedAt": "2026-12-17T10:12:46.898Z"
     }
   ]
 }
