@@ -49820,6 +49820,10 @@
     {
       "id": "7605be8876bf3d5b8f6437a24da35c61f3dd1b68ee682b084925c5fcf8f6856a",
       "text": "Just nu: Kör över Trump om Epstein-utredningen"
+    },
+    {
+      "id": "7948df08fdbfb86a32f767067cd48b8456a305242eddfb5c04a118106609a235",
+      "text": "Just nu: Oljeutsläpp – kustkommuner varnade"
     }
   ],
   "captures": [
@@ -124546,6 +124550,12 @@
       "headlineId": "d598955b5b8b1f71315b99c1fc80587d0cc2f6d46142644208e188faef160ef3",
       "articleUrl": "https://www.sverigesradio.se/artikel/influensavirus-okar-kraftigt-i-atta-stader",
       "capturedAt": "2026-12-17T15:47:32.592Z"
+    },
+    {
+      "filename": "1797523054711_0.webp",
+      "headlineId": "7948df08fdbfb86a32f767067cd48b8456a305242eddfb5c04a118106609a235",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dieselolja-har-lackt-ut-utanfor-vinga-i-goteborg",
+      "capturedAt": "2026-12-17T15:57:34.711Z"
     }
   ]
 }
