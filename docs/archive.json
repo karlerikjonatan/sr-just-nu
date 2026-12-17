@@ -49792,6 +49792,14 @@
     {
       "id": "e4dae40ec13a8bb2c63db8af83729b46e4e1a3f4cddbd4941f8f2fe897f6e95d",
       "text": "Just nu: Vilma Andersson ska undersökas igen"
+    },
+    {
+      "id": "2f1f8ea32847bf471549278d7d9ba140836444674121ee09c896b5dd23a3956b",
+      "text": "Just nu: ECB höjer styrräntan – igen"
+    },
+    {
+      "id": "3c972e2d9263ae5912fed0ace4e62c68656ded138fb52d4b75a3a29cbb96c208",
+      "text": "Just nu: Döms för truckstöld"
     }
   ],
   "captures": [
@@ -124476,6 +124484,18 @@
       "headlineId": "e4dae40ec13a8bb2c63db8af83729b46e4e1a3f4cddbd4941f8f2fe897f6e95d",
       "articleUrl": "https://www.sverigesradio.se/artikel/vilma-andersson-ska-undersokas-igen",
       "capturedAt": "2026-12-17T13:57:31.308Z"
+    },
+    {
+      "filename": "1797517360600_0.webp",
+      "headlineId": "3c972e2d9263ae5912fed0ace4e62c68656ded138fb52d4b75a3a29cbb96c208",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ljungbyman-doms-for-stold-av-truckar-i-goteborg",
+      "capturedAt": "2026-12-17T14:22:40.600Z"
+    },
+    {
+      "filename": "1797517360600_1.webp",
+      "headlineId": "2f1f8ea32847bf471549278d7d9ba140836444674121ee09c896b5dd23a3956b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ecb-hojer-styrrantan-for-tredje-gangen-i-ar",
+      "capturedAt": "2026-12-17T14:22:40.600Z"
     }
   ]
 }
