@@ -49804,6 +49804,10 @@
     {
       "id": "6cdddb202b1a980f42bbc2076113f7c06faa53231027c184f794a558819a57f4",
       "text": "Just nu: Pet Shop Boys kommer till Kalmar"
+    },
+    {
+      "id": "d7687563db0281a5551f7116a20167102ab9144f60fea340f9d6c791bd0a7ef1",
+      "text": "Just nu: Pet Shop Boys kommer till Sverige"
     }
   ],
   "captures": [
@@ -124506,6 +124510,12 @@
       "headlineId": "6cdddb202b1a980f42bbc2076113f7c06faa53231027c184f794a558819a57f4",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-pet-shop-boys-kommer-till-kalmar",
       "capturedAt": "2026-12-17T14:37:30.616Z"
+    },
+    {
+      "filename": "1797518552918_0.webp",
+      "headlineId": "d7687563db0281a5551f7116a20167102ab9144f60fea340f9d6c791bd0a7ef1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-pet-shop-boys-kommer-till-kalmar",
+      "capturedAt": "2026-12-17T14:42:32.918Z"
     }
   ]
 }
