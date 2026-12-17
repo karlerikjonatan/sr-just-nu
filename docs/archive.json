@@ -49860,6 +49860,10 @@
     {
       "id": "d8faaf52b3c379897d84d4a7fb23050b7bb91bead8059b6747a9779092d68abb",
       "text": "Just nu: Stor brand i industrilokal"
+    },
+    {
+      "id": "a440f51d10cde05c1294eec441c5b56356b411dffcc6cc70cf24cc82dd3d59dd",
+      "text": "Just nu: Timmerbil och minibuss i krock på E4"
     }
   ],
   "captures": [
@@ -124646,6 +124650,12 @@
       "headlineId": "d8faaf52b3c379897d84d4a7fb23050b7bb91bead8059b6747a9779092d68abb",
       "articleUrl": "https://www.sverigesradio.se/artikel/stor-insats-i-linkoping-maskin-brinner",
       "capturedAt": "2026-12-17T19:32:37.543Z"
+    },
+    {
+      "filename": "1797549157408_0.webp",
+      "headlineId": "a440f51d10cde05c1294eec441c5b56356b411dffcc6cc70cf24cc82dd3d59dd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-vid-kalix-efter-krock-mellan-timmerbil-och-minibuss",
+      "capturedAt": "2026-12-17T23:12:37.408Z"
     }
   ]
 }
