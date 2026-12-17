@@ -49720,6 +49720,14 @@
     {
       "id": "4b913c29aab9cf8b2b3167c315492ecb3e227b8d5cc05f6f245010f10fc8cb43",
       "text": "Just nu: Flera misstänkta efter brand"
+    },
+    {
+      "id": "f82d0bf99c6c0d4cf8460e643f5bbd76639ba7f047791e8136d371413b4da7d8",
+      "text": "Just nu: Trump lagt sitt veto om Epsteinfilerna"
+    },
+    {
+      "id": "e62506fb69b09d3499bbf22c0db6d2eb389c3c267cf7ae597d0022e405ea806e",
+      "text": "Just nu: Fem döda – åt smittad flodhäst"
     }
   ],
   "captures": [
@@ -124296,6 +124304,18 @@
       "headlineId": "ecea0131b8b307093f06400db2ea2734120fe14c26d0f667a39291e244ad8dd4",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-anlagd-brand-hos-hus-i-malmo",
       "capturedAt": "2026-12-16T21:32:27.732Z"
+    },
+    {
+      "filename": "1797484659082_0.webp",
+      "headlineId": "e62506fb69b09d3499bbf22c0db6d2eb389c3c267cf7ae597d0022e405ea806e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/mjaltbrand-i-kenya-minst-fem-doda-av-flodhastkott",
+      "capturedAt": "2026-12-17T05:17:39.082Z"
+    },
+    {
+      "filename": "1797484659082_1.webp",
+      "headlineId": "f82d0bf99c6c0d4cf8460e643f5bbd76639ba7f047791e8136d371413b4da7d8",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-lagger-veto-mot-lagforslag-om-epsteinfilerna",
+      "capturedAt": "2026-12-17T05:17:39.082Z"
     }
   ]
 }
