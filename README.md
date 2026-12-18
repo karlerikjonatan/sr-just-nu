@@ -13,3 +13,9 @@ Ett arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se
 - Webbplatsen kan installeras på hemskärmen och visar de senaste sparade rubrikerna offline. En notis visar när flödet inte kan uppdateras; äldre poster kan bara visas offline om de redan har laddats under det pågående besöket.
 
 Processen körs i GitHub Actions och startas med ett externt tidstyrt anrop. GitHub Actions sparar sedan nya ändringar i arkivet.
+
+## För agenter
+
+- `AGENTS.md` beskriver kodbas, kontrakt och testkommandon.
+- `docs/llms.txt` beskriver webbplatsens maskinläsbara data.
+- `docs/recent.json` och `docs/archive.json` är maskinläsbara JSON-källor.
