@@ -19,11 +19,25 @@ tidstyrt anrop. GitHub Actions sparar sedan nya ändringar i arkivet.
 
 ## Lägg till på hemskärmen
 
-- **iPhone/iPad:** Öppna sidan i Safari, tryck på Dela och välj Lägg till på hemskärmen.
-- **Android:** Öppna sidan i Chrome, tryck på menyn och välj Installera app eller Lägg till på startskärmen.
+- **iPhone/iPad:** Öppna sidan i Safari, tryck på Dela och välj Lägg till på hemskärmen. Aktivera Öppna som webbapp om alternativet visas. Om valet saknas, rulla ned i delningsmenyn och lägg till det via Redigera åtgärder. Andra webbläsare kan ha motsvarande val i sin delningsmeny.
+- **Android:**
+  - **Chrome:** Öppna menyn och välj Installera app eller Lägg till på startskärmen.
+  - **Firefox:** Öppna menyn och välj Installera.
+  - **Samsung Internet:** Öppna menyn, välj Lägg till sida i och sedan Hemskärm.
+  - **Opera:** Öppna menyn och välj Lägg till och sedan Hemskärm.
+  - **Edge:** Öppna menyn och välj Lägg till på telefonen eller Installera app.
+- **Chrome på dator:** Välj installationsikonen i adressfältet eller Installera sidan som app i menyn. Stöds på Windows, macOS, Linux och ChromeOS.
+- **Edge på dator:** Välj installationsikonen i adressfältet eller Installera den här webbplatsen som en app i menyn. Stöds på Windows, macOS och Linux.
+- **Brave på dator:** Välj installationsikonen eller Installera i menyn. Stöds på Windows, macOS och Linux.
+- **Vivaldi på dator:** Högerklicka på fliken och välj Progressive Web Apps > Installera. Stöds på Windows, macOS och Linux.
+- **Safari på Mac:** Välj Arkiv > Lägg till i Dock (macOS Sonoma 14 eller senare).
+- **Firefox på Windows:** Välj Lägg till flik i aktivitetsfältet (Firefox 143 eller senare, eller 150 eller senare om Firefox installerats via Microsoft Store).
 
-Den installerade sidan öppnas i eget fönster och de senaste rubrikerna finns
-tillgängliga även utan nätverk efter att sidan har laddats en gång.
+Installationsalternativ och menytexter kan variera mellan versioner och språk.
+Om webbläsaren saknar ett installationsval, spara sidan som bokmärke eller skapa
+en genväg från webbläsarens meny. En genväg öppnas i webbläsaren; en app som
+installerats via webbläsaren öppnas i ett eget fönster. De senast hämtade
+rubrikerna finns tillgängliga offline efter att sidan har laddats en gång.
 
 ## Kör lokalt
 
