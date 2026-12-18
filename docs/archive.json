@@ -49948,6 +49948,10 @@
     {
       "id": "fa74b6d1b8b2a9212b0bd4e1ac7a11f2aaaf9f234bd7aea3442a0dfe5e2e0c8f",
       "text": "Just nu: Cyberattack mot Polisen"
+    },
+    {
+      "id": "9264cde04b9107b2c0475260bd743ed090f80fc272564c35a974b80e65e54381",
+      "text": "Just nu: Nebel häktas för terroristbrott"
     }
   ],
   "captures": [
@@ -124866,6 +124870,12 @@
       "headlineId": "fa74b6d1b8b2a9212b0bd4e1ac7a11f2aaaf9f234bd7aea3442a0dfe5e2e0c8f",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisen-uppger-att-de-utsatts-for-cyberattack",
       "capturedAt": "2026-12-18T12:17:32.158Z"
+    },
+    {
+      "filename": "1797599251821_0.webp",
+      "headlineId": "9264cde04b9107b2c0475260bd743ed090f80fc272564c35a974b80e65e54381",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nebel-haktas-misstankt-for-terroristbrott",
+      "capturedAt": "2026-12-18T13:07:31.821Z"
     }
   ]
 }
