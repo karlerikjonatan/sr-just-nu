@@ -53,10 +53,10 @@ function writeJson(data, file) {
 
 function orderHeadlines(headlines) {
   const dated = headlines
-    .filter(item => item.capturedAt && item.articleUrl)
+    .filter(item => item.capturedAt)
     .sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
   const textOnly = headlines
-    .filter(item => !item.capturedAt || !item.articleUrl)
+    .filter(item => !item.capturedAt)
     .reverse();
   return dated.concat(textOnly);
 }
