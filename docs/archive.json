@@ -49932,6 +49932,10 @@
     {
       "id": "1c442cad3bc8946d56a6258d5999e90044f67238aa0b27f7173500924dd51632",
       "text": "Just nu: Sjukhuset i Kiruna i stabsläge"
+    },
+    {
+      "id": "1bddc915328e713c5f66a41d134af421278a2af6d58fb2080ed643f8a564f9d1",
+      "text": "Just nu: Nyheterna i Lunchekot"
     }
   ],
   "captures": [
@@ -124826,6 +124830,12 @@
       "headlineId": "1c442cad3bc8946d56a6258d5999e90044f67238aa0b27f7173500924dd51632",
       "articleUrl": "https://www.sverigesradio.se/artikel/influensan-slar-mot-kiruna-sjukhuset-gar-upp-i-stabslage",
       "capturedAt": "2026-12-18T11:27:36.388Z"
+    },
+    {
+      "filename": "1797593585153_0.webp",
+      "headlineId": "1bddc915328e713c5f66a41d134af421278a2af6d58fb2080ed643f8a564f9d1",
+      "articleUrl": null,
+      "capturedAt": "2026-12-18T11:33:05.153Z"
     }
   ]
 }
