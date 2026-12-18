@@ -1,11 +1,11 @@
-name: Archive headlines
+name: Archive
 
 permissions:
   contents: write
 
 # Serialize runs so overlapping dispatch runs can't race on git push.
 concurrency:
-  group: screenshot
+  group: archive
   cancel-in-progress: false
 
 on:
@@ -47,7 +47,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/
-          if git commit -m "Update Just nu archive"; then
+          if git commit -m "Update archive"; then
             git push origin HEAD:${{ github.ref_name }}
           else
             echo "No changes to commit"
