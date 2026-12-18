@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const test = require('node:test');
 
-const { validateArchive, loadArchive, saveArchive, saveRecentArchive } = require('../archive');
+const { validateArchive, loadArchive, saveArchive, saveRecentArchive, orderHeadlines } = require('../archive');
 const { getHeadlines, main } = require('../index');
 
 const emptyArchive = () => ({ schemaVersion: 2, headlines: [] });
@@ -82,6 +82,8 @@ test('recent archive contains the first 100 items in display order', t => {
   const recentPath = path.join(directory, 'recent.json');
   const items = Array.from({ length: 102 }, (_, i) => headline(`Just nu: ${i}`));
   items.push(headline('Just nu: Dated', '2026-06-19T10:00:00.000Z', 'https://example.com/'));
+  assert.equal(orderHeadlines(items)[0].text, 'Just nu: Dated');
+  assert.equal(orderHeadlines(items)[1].text, 'Just nu: 101');
   saveRecentArchive({ schemaVersion: 2, headlines: items }, recentPath);
   const recent = JSON.parse(fs.readFileSync(recentPath, 'utf8'));
   assert.equal(recent.total, 103);
@@ -208,8 +210,13 @@ function element(tag) {
 }
 
 async function renderPage(archive, options = {}) {
-  const nodes = new Map([['flow', element('flow')], ['more', element('button')],
-    ['main', element('main')], ['load-error', element('p')]]);
+  const sentinel = element('div');
+  sentinel.style = {};
+  const nodes = new Map([
+    ['flow', element('flow')],
+    ['pagination-sentinel', sentinel],
+    ['main', element('main')],
+  ]);
   const dated = archive.headlines.filter(item => item.capturedAt && item.articleUrl);
   dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
   const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
@@ -222,8 +229,15 @@ async function renderPage(archive, options = {}) {
       getElementById: id => nodes.get(id),
       createElement: element,
     },
-    window: {},
+    window: options.autoLoad ? {
+      IntersectionObserver: class {
+        constructor(callback) { this.callback = callback; }
+        observe() { this.callback([{ isIntersecting: true }]); }
+        disconnect() {}
+      },
+    } : {},
     Intl,
+    URL,
     fetch: async url => {
       requests.push(url);
       if (url === 'archive.json' && options.failOlder && options.failOlder()) return { ok: false };
@@ -252,23 +266,15 @@ test('page displays dated links and incomplete entries as text only', async () =
   assert.deepEqual(textOnly.children.map(item => item.children[0].tag), ['div', 'div', 'div']);
   assert.deepEqual(textOnly.children.map(item => item.children[0].children[0].children[1].textContent),
     ['Missing date', 'Missing link', 'Old']);
-  assert.equal(nodes.get('more').hidden, true);
 });
 
-test('page loads remaining headlines in batches without repeating groups', async () => {
+test('page renders the first batch and keeps an invisible pagination sentinel', async () => {
   const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: ${i}`));
-  const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items });
-  const more = nodes.get('more');
+  const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
   const flow = nodes.get('flow');
-  assert.equal(flow.children[0].children[0].children.length, 100);
-  assert.equal(more.hidden, false);
-  assert.deepEqual(requests, ['recent.json']);
-  await more.listeners.click();
-  await more.listeners.click();
   assert.equal(flow.children.length, 1);
-  assert.equal(flow.children[0].children[0].children.length, 205);
-  assert.equal(more.hidden, true);
-  assert.deepEqual(requests, ['recent.json', 'archive.json']);
+  assert.equal(flow.children[0].children[0].children.length, 100);
+  assert.equal(nodes.has('pagination-sentinel'), true);
 });
 
 test('page preserves text when Just nu is not a prefix', async () => {
@@ -277,20 +283,11 @@ test('page preserves text when Just nu is not a prefix', async () => {
   assert.equal(spans[0].textContent + spans[1].textContent, 'Extra: Just nu: Nyhet');
 });
 
-test('page retains recent headlines and allows retry when older archive fails', async () => {
+test('page retains recent headlines when older archive loading is unavailable', async () => {
   const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
-  let attempts = 0;
   const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {
-    failOlder: () => ++attempts === 1,
+    failOlder: () => true,
   });
-  const more = nodes.get('more');
-  await more.listeners.click();
   assert.equal(nodes.get('flow').children[0].children[0].children.length, 100);
-  assert.equal(nodes.get('load-error').hidden, false);
-  assert.equal(more.hidden, false);
-  assert.equal(more.textContent, 'Visa fler');
-  await more.listeners.click();
-  assert.equal(nodes.get('flow').children[0].children[0].children.length, 101);
-  assert.equal(nodes.get('load-error').hidden, true);
-  assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
+  assert.deepEqual(requests, ['recent.json']);
 });

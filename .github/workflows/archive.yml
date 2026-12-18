@@ -3,7 +3,6 @@ name: Archive
 permissions:
   contents: write
 
-# Serialize runs so overlapping dispatch runs can't race on git push.
 concurrency:
   group: archive
   cancel-in-progress: false
@@ -26,9 +25,6 @@ jobs:
           node-version: "24"
           cache: "npm"
 
-      # Cache Puppeteer's Chromium (~/.cache/puppeteer) so npm ci's postinstall
-      # doesn't re-download it every run; re-keyed when the lockfile (and thus the
-      # puppeteer version) changes.
       - name: Cache Puppeteer browser
         uses: actions/cache@v6
         with:
@@ -41,7 +37,6 @@ jobs:
       - name: Collect headlines
         run: node index.js
 
-      # Commit the scraper's output back to the repo (repo-as-database).
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"

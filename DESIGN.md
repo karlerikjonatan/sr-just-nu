@@ -25,7 +25,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 
 - Samtliga rubriker använder sans-serif.
 - Primärt typsnitt: system sans-serif.
-- Just nu-prefixet och rubriken har 17 px/21 px på desktop och 16 px/20 px på mobil.
+- Rubriken har 18 px/22 px på desktop och 16 px/20 px på mobil.
 
 ## Components
 

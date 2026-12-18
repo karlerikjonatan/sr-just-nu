@@ -51,6 +51,16 @@ function writeJson(data, file) {
   }
 }
 
+function orderHeadlines(headlines) {
+  const dated = headlines
+    .filter(item => item.capturedAt && item.articleUrl)
+    .sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
+  const textOnly = headlines
+    .filter(item => !item.capturedAt || !item.articleUrl)
+    .reverse();
+  return dated.concat(textOnly);
+}
+
 function saveArchive(archive, file = ARCHIVE_PATH) {
   validateArchive(archive);
   writeJson(archive, file);
@@ -58,16 +68,13 @@ function saveArchive(archive, file = ARCHIVE_PATH) {
 
 function saveRecentArchive(archive, file) {
   validateArchive(archive);
-  const dated = archive.headlines.filter(item => item.capturedAt && item.articleUrl);
-  dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
-  const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
   const recent = {
     schemaVersion: 2,
     total: archive.headlines.length,
-    headlines: dated.concat(textOnly).slice(0, 100),
+    headlines: orderHeadlines(archive.headlines).slice(0, 100),
   };
   const content = `${JSON.stringify(recent, null, 2)}\n`;
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== content) writeJson(recent, file);
 }
 
-module.exports = { ARCHIVE_PATH, validateArchive, loadArchive, saveArchive, saveRecentArchive };
+module.exports = { ARCHIVE_PATH, validateArchive, loadArchive, saveArchive, saveRecentArchive, orderHeadlines };
