@@ -49868,6 +49868,10 @@
     {
       "id": "a7d91513beb11daf49ae33175aa00763670c4f0193c5a5fe2bbc40ab5a032101",
       "text": "Just nu: NHL-svensk tar paus på obestämd tid"
+    },
+    {
+      "id": "def38d9768c64a177400ebfd78fe64b530cc49c12bc5027217c99f1fc07cafc7",
+      "text": "Just nu: Tre lastbilar i krock – E6 avstängd"
     }
   ],
   "captures": [
@@ -124666,6 +124670,12 @@
       "headlineId": "a7d91513beb11daf49ae33175aa00763670c4f0193c5a5fe2bbc40ab5a032101",
       "articleUrl": "https://www.sverigesradio.se/artikel/daniel-alfredsson-tar-paus-fran-toronto",
       "capturedAt": "2026-12-17T23:57:38.918Z"
+    },
+    {
+      "filename": "1797554885362_0.webp",
+      "headlineId": "def38d9768c64a177400ebfd78fe64b530cc49c12bc5027217c99f1fc07cafc7",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tre-lastbilar-i-krock-pa-e6",
+      "capturedAt": "2026-12-18T00:48:05.362Z"
     }
   ]
 }
