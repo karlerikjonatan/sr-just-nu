@@ -425,6 +425,23 @@ test('headline hover styling applies only to links', () => {
   assert.doesNotMatch(html, /(^|[\s,}])\.flow-link:hover \.headline\s*\{/m);
 });
 
+test('page includes complete search and social metadata', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
+  const canonical = 'https://karlerikjonatan.github.io/sr-just-nu/';
+
+  assert.doesNotMatch(html, /<meta name="author"\b/i);
+  assert.match(html, /<meta name="robots" content="index, follow">/);
+  assert.ok(html.includes(`<link rel="canonical" href="${canonical}">`));
+  assert.match(html, /<meta property="og:type" content="website">/);
+  assert.match(html, /<meta property="og:locale" content="sv_SE">/);
+  assert.match(html, /<meta property="og:title" content="Just nu: Sveriges Radio">/);
+  assert.match(html, /<meta property="og:image"[^>]+icon-512\.png">/);
+  assert.match(html, /<meta name="twitter:card" content="summary">/);
+  assert.match(html, /<meta name="twitter:image"[^>]+icon-512\.png">/);
+  assert.match(html, /"@type": "WebSite"/);
+  assert.match(html, /"inLanguage": "sv"/);
+});
+
 test('page retains recent headlines when older archive loading is unavailable', async () => {
   const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
   const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {
