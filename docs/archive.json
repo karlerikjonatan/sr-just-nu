@@ -49884,6 +49884,10 @@
     {
       "id": "f5e4c8a1e6912dbc9c60aa1407cbf3ef95d2b862cf6219354bb0f33d0c051d1f",
       "text": "Just nu: Äldre kvinna död i brand på boende"
+    },
+    {
+      "id": "386f93be7e3cc9d7c55ec383f5bcaaaaca44e3e4d3297316a24da6105facdd1f",
+      "text": "Just nu: Smittorna ökar"
     }
   ],
   "captures": [
@@ -124706,6 +124710,12 @@
       "headlineId": "f5e4c8a1e6912dbc9c60aa1407cbf3ef95d2b862cf6219354bb0f33d0c051d1f",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-pa-aldreboende-i-molndal-en-person-till-sjukhus",
       "capturedAt": "2026-12-18T06:37:31.760Z"
+    },
+    {
+      "filename": "1797583675206_0.webp",
+      "headlineId": "386f93be7e3cc9d7c55ec383f5bcaaaaca44e3e4d3297316a24da6105facdd1f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/folkhalsomyndigheten-influensa-och-covid-19-fortsatter-att-oka",
+      "capturedAt": "2026-12-18T08:47:55.206Z"
     }
   ]
 }
