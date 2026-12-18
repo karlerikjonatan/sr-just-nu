@@ -49924,6 +49924,10 @@
     {
       "id": "9be6fdf6479cbae141ac51ed59effd225e75f2ae64e6943cbb83246ec78d9a81",
       "text": "Just nu: Häst har ramlat ur transport i Haninge"
+    },
+    {
+      "id": "a321010d0ac1e2d42e8f0b4f804d7758af328a0d91ef5e3ccf7d49e51072570e",
+      "text": "Just nu: Häst på väg – har ramlat ur transport"
     }
   ],
   "captures": [
@@ -124806,6 +124810,12 @@
       "headlineId": "9be6fdf6479cbae141ac51ed59effd225e75f2ae64e6943cbb83246ec78d9a81",
       "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats",
       "capturedAt": "2026-12-18T11:17:58.191Z"
+    },
+    {
+      "filename": "1797592977482_0.webp",
+      "headlineId": "a321010d0ac1e2d42e8f0b4f804d7758af328a0d91ef5e3ccf7d49e51072570e",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats",
+      "capturedAt": "2026-12-18T11:22:57.482Z"
     }
   ]
 }
