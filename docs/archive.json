@@ -49936,6 +49936,10 @@
     {
       "id": "1bddc915328e713c5f66a41d134af421278a2af6d58fb2080ed643f8a564f9d1",
       "text": "Just nu: Nyheterna i Lunchekot"
+    },
+    {
+      "id": "0b28c2474beb33aad918b0e3ed1977b4a3818a68c860d603e1c92cad5ea2d872",
+      "text": "Just nu: Häst avlivad –ramlade ur transport"
     }
   ],
   "captures": [
@@ -124836,6 +124840,12 @@
       "headlineId": "1bddc915328e713c5f66a41d134af421278a2af6d58fb2080ed643f8a564f9d1",
       "articleUrl": null,
       "capturedAt": "2026-12-18T11:33:05.153Z"
+    },
+    {
+      "filename": "1797594163250_0.webp",
+      "headlineId": "0b28c2474beb33aad918b0e3ed1977b4a3818a68c860d603e1c92cad5ea2d872",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats",
+      "capturedAt": "2026-12-18T11:42:43.250Z"
     }
   ]
 }
