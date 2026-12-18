@@ -257,11 +257,14 @@ test('page displays dated links and incomplete entries as text only', async () =
     headline('Just nu: Latest', '2026-06-19T10:00:00.000Z', 'https://example.com/latest'),
   ];
   const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
-  const sections = nodes.get('flow').children;
-  assert.equal(sections.length, 3);
-  assert.equal(sections[0].children[1].children[0].children[0].href, 'https://example.com/latest');
-  assert.equal(sections[1].children[1].children[0].children[0].href, 'https://example.com/earlier');
-  const textOnly = sections[2].children[0];
+  const groups = nodes.get('flow').children;
+  assert.equal(groups.length, 3);
+  assert.equal(groups[0].children[0].tag, 'h2');
+  assert.equal(groups[0].children[1].tag, 'section');
+  assert.equal(groups[0].children[1].attributes['aria-labelledby'], groups[0].children[0].id);
+  assert.equal(groups[0].children[1].children[0].children[0].children[0].href, 'https://example.com/latest');
+  assert.equal(groups[1].children[1].children[0].children[0].children[0].href, 'https://example.com/earlier');
+  const textOnly = groups[2].children[0].children[0];
   assert.equal(textOnly.tag, 'ol');
   assert.deepEqual(textOnly.children.map(item => item.children[0].tag), ['div', 'div', 'div']);
   assert.deepEqual(textOnly.children.map(item => item.children[0].children[0].children[1].textContent),
@@ -273,13 +276,13 @@ test('page renders the first batch and keeps an invisible pagination sentinel', 
   const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
   const flow = nodes.get('flow');
   assert.equal(flow.children.length, 1);
-  assert.equal(flow.children[0].children[0].children.length, 100);
+  assert.equal(flow.children[0].children[0].children[0].children.length, 100);
   assert.equal(nodes.has('pagination-sentinel'), true);
 });
 
 test('page preserves text when Just nu is not a prefix', async () => {
   const { nodes } = await renderPage({ schemaVersion: 2, headlines: [headline('Extra: Just nu: Nyhet')] });
-  const spans = nodes.get('flow').children[0].children[0].children[0].children[0].children[0].children;
+  const spans = nodes.get('flow').children[0].children[0].children[0].children[0].children[0].children[0].children;
   assert.equal(spans[0].textContent + spans[1].textContent, 'Extra: Just nu: Nyhet');
 });
 
@@ -288,7 +291,7 @@ test('page retains recent headlines when older archive loading is unavailable', 
   const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {
     failOlder: () => true,
   });
-  assert.equal(nodes.get('flow').children[0].children[0].children.length, 100);
+  assert.equal(nodes.get('flow').children[0].children[0].children[0].children.length, 100);
   assert.deepEqual(requests, ['recent.json']);
 });
 
