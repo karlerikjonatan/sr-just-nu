@@ -346,7 +346,8 @@
         const end = Math.min(cursor + batchSize, items.length);
         for (; cursor < end; cursor++) {
           const item = items[cursor];
-          const date = item.capturedAt && item.articleUrl ? new Date(item.capturedAt) : null;
+          const date = item.capturedAt ? new Date(item.capturedAt) : null;
+          const hasArticleLink = date && item.articleUrl;
           const dateKey = date ? localDateKey(item.capturedAt) : "";
           if (dateKey !== groupKey) {
             groupKey = dateKey;
@@ -363,7 +364,7 @@
               ? new Intl.DateTimeFormat("sv-SE", {
                 day: "numeric", month: "long", year: "numeric"
               }).format(date)
-              : "Datum eller länk saknas";
+              : "Datum saknas";
             section.setAttribute("aria-labelledby", heading.id);
             list.setAttribute("aria-label", heading.textContent);
             group.append(heading);
@@ -375,9 +376,9 @@
           const parts = splitHeadline(item.text);
           const li = document.createElement("li");
           li.className = "flow-item";
-          const link = document.createElement(date ? "a" : "div");
+          const link = document.createElement(hasArticleLink ? "a" : "div");
           link.className = "flow-link";
-          if (date) {
+          if (hasArticleLink) {
             link.href = item.articleUrl;
             link.target = "_blank";
             link.rel = "noopener noreferrer";
@@ -455,9 +456,9 @@
         if (!archivePromise) {
           archivePromise = fetchArchive("archive.json").then(({ data }) => {
             const seen = new Set(allItems.map(item => item.text));
-            const dated = data.headlines.filter(item => item.capturedAt && item.articleUrl);
+            const dated = data.headlines.filter(item => item.capturedAt);
             dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
-            const textOnly = data.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
+            const textOnly = data.headlines.filter(item => !item.capturedAt).reverse();
             allItems = allItems.concat(dated.concat(textOnly).filter(item => !seen.has(item.text)));
             hasOlder = false;
           }).finally(() => { archivePromise = null; });

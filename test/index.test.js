@@ -224,9 +224,9 @@ async function renderPage(archive, options = {}) {
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false };
-  const dated = archive.headlines.filter(item => item.capturedAt && item.articleUrl);
+  const dated = archive.headlines.filter(item => item.capturedAt);
   dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
-  const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
+  const textOnly = archive.headlines.filter(item => !item.capturedAt).reverse();
   const recent = { schemaVersion: 2, total: archive.headlines.length, headlines: dated.concat(textOnly).slice(0, 100) };
   const requests = [];
   let intersection;
@@ -430,7 +430,7 @@ test('service worker marks only cached recent responses as fallback', async () =
   }
 });
 
-test('page displays dated links and incomplete entries as text only', async () => {
+test('page displays dated entries under dates and entries without dates or links as text only', async () => {
   const items = [
     headline('Just nu: Old'),
     headline('Just nu: Missing link', '2026-06-19T10:00:00.000Z'),
@@ -444,16 +444,18 @@ test('page displays dated links and incomplete entries as text only', async () =
   assert.equal(groups[0].children[0].tag, 'h2');
   assert.equal(groups[0].children[1].tag, 'section');
   assert.equal(groups[0].children[1].attributes['aria-labelledby'], groups[0].children[0].id);
-  assert.equal(groups[0].children[1].children[0].children[0].children[0].href, 'https://example.com/latest');
+  assert.deepEqual(groups[0].children[1].children[0].children.map(item => item.children[0].tag), ['div', 'a']);
+  assert.equal(groups[0].children[1].children[0].children[0].children[0].children[0].children[1].textContent, 'Missing link');
+  assert.equal(groups[0].children[1].children[0].children[1].children[0].href, 'https://example.com/latest');
   assert.equal(groups[1].children[1].children[0].children[0].children[0].href, 'https://example.com/earlier');
-  assert.equal(groups[2].children[0].textContent, 'Datum eller länk saknas');
+  assert.equal(groups[2].children[0].textContent, 'Datum saknas');
   assert.equal(groups[2].children[1].attributes['aria-labelledby'], groups[2].children[0].id);
   const textOnly = groups[2].children[1].children[0];
   assert.equal(textOnly.tag, 'ol');
-  assert.equal(textOnly.attributes['aria-label'], 'Datum eller länk saknas');
-  assert.deepEqual(textOnly.children.map(item => item.children[0].tag), ['div', 'div', 'div']);
+  assert.equal(textOnly.attributes['aria-label'], 'Datum saknas');
+  assert.deepEqual(textOnly.children.map(item => item.children[0].tag), ['div', 'div']);
   assert.deepEqual(textOnly.children.map(item => item.children[0].children[0].children[1].textContent),
-    ['Missing date', 'Missing link', 'Old']);
+    ['Missing date', 'Old']);
 });
 
 test('page renders the first batch and keeps an invisible pagination sentinel', async () => {
