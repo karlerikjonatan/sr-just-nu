@@ -348,19 +348,17 @@
             section.className = "day-section";
             list = document.createElement("ol");
             list.className = "day-list";
-            if (date) {
-              const heading = document.createElement("h2");
-              heading.className = "date-heading";
-              heading.id = `date-heading-${groupIndex++}`;
-              heading.textContent = new Intl.DateTimeFormat("sv-SE", {
+            const heading = document.createElement("h2");
+            heading.className = "date-heading";
+            heading.id = `date-heading-${groupIndex++}`;
+            heading.textContent = date
+              ? new Intl.DateTimeFormat("sv-SE", {
                 day: "numeric", month: "long", year: "numeric"
-              }).format(date);
-              section.setAttribute("aria-labelledby", heading.id);
-              list.setAttribute("aria-label", heading.textContent);
-              group.append(heading);
-            } else {
-              list.setAttribute("aria-label", "Rubriker utan datum eller länk");
-            }
+              }).format(date)
+              : "Datum eller länk saknas";
+            section.setAttribute("aria-labelledby", heading.id);
+            list.setAttribute("aria-label", heading.textContent);
+            group.append(heading);
             section.append(list);
             group.append(section);
             flow.append(group);
