@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12490,
+  "total": 12491,
   "headlines": [
+    {
+      "text": "Just nu: Tåg kört på träd – passagerare fast i timmar",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tag-korde-in-i-trad-passagerare-fast-i-timmar",
+      "capturedAt": "2026-12-18T16:12:38.987Z"
+    },
     {
       "text": "Just nu: Räddningsinsats efter stinkande paket",
       "articleUrl": "https://www.sverigesradio.se/artikel/stinkande-paket-raddningsinsats-hos-postombud",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: En man död efter spårvagnsolycka",
       "capturedAt": "2026-12-15T22:22:33.059Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-tvarbanan-mycket-illa-skadad"
-    },
-    {
-      "text": "Just nu: En svårt skadad i spårvagnsolycka",
-      "capturedAt": "2026-12-15T20:42:37.264Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-tvarbanan-mycket-illa-skadad"
     }
   ]
