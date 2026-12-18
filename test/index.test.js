@@ -296,6 +296,7 @@ test('page provides installable home-screen metadata and correctly sized icons',
   const root = path.join(__dirname, '..', 'docs');
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'site.webmanifest'), 'utf8'));
+  const favicon = fs.readFileSync(path.join(root, 'favicon.svg'), 'utf8');
 
   assert.match(html, /name="apple-mobile-web-app-capable" content="yes"/);
   assert.match(html, /name="apple-mobile-web-app-title" content="Just nu:"/);
@@ -305,6 +306,9 @@ test('page provides installable home-screen metadata and correctly sized icons',
   assert.equal(manifest.display, 'standalone');
   assert.equal(manifest.start_url, './');
   assert.equal(manifest.scope, './');
+  assert.match(favicon, /<rect width="512" height="512" fill="#e32444"\/>/);
+  assert.match(favicon, /fill="#fff"/);
+  assert.match(favicon, /d="M18 11v2h4v-2/);
 
   const icons = [
     { path: 'apple-touch-icon.png', size: 180 },
