@@ -70,13 +70,31 @@
       gap: 16px;
     }
 
-    .connection-status {
+    .connection-status,
+    .install-help {
       margin: 0 0 16px;
       padding: 16px 24px;
       background: var(--panel);
       color: var(--ink);
       font-size: 14px;
       line-height: 20px;
+    }
+
+    .install-button {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--ink);
+      font: inherit;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    .install-button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 5px;
     }
 
     .date-group {
@@ -183,7 +201,8 @@
         padding: 14px var(--day-inset);
       }
 
-      .connection-status {
+      .connection-status,
+      .install-help {
         padding: 14px 16px;
       }
 
@@ -201,6 +220,10 @@
 <body>
   <main id="main">
     <p class="connection-status" id="connection-status" role="status" hidden></p>
+    <div class="install-help" id="install-help" hidden>
+      <button class="install-button" id="install-button" type="button" hidden>Installera appen</button>
+      <span id="install-ios" hidden>Installera appen: tryck på Dela och välj Lägg till på hemskärmen.</span>
+    </div>
     <div class="flow" id="flow" aria-label="Just nu"></div>
     <div class="pagination-sentinel" id="pagination-sentinel" aria-hidden="true"></div>
   </main>
@@ -210,6 +233,48 @@
       const flow = document.getElementById("flow");
       const sentinel = document.getElementById("pagination-sentinel");
       const status = document.getElementById("connection-status");
+      const installHelp = document.getElementById("install-help");
+      const installButton = document.getElementById("install-button");
+      const installIos = document.getElementById("install-ios");
+      const displayMode = window.matchMedia && window.matchMedia("(display-mode: standalone)");
+      const isIos = /iPad|iPhone|iPod/.test(window.navigator.userAgent) ||
+        (window.navigator.platform === "MacIntel" && window.navigator.maxTouchPoints > 1);
+      let installPrompt;
+      let installed = false;
+
+      function updateInstallHelp() {
+        const standalone = installed || window.navigator.standalone === true ||
+          (displayMode && displayMode.matches);
+        installButton.hidden = standalone || !installPrompt;
+        installIos.hidden = standalone || !!installPrompt || !isIos;
+        installHelp.hidden = installButton.hidden && installIos.hidden;
+      }
+
+      window.addEventListener("beforeinstallprompt", event => {
+        event.preventDefault();
+        installPrompt = event;
+        updateInstallHelp();
+      });
+      window.addEventListener("appinstalled", () => {
+        installed = true;
+        installPrompt = null;
+        updateInstallHelp();
+      });
+      if (displayMode && displayMode.addEventListener) {
+        displayMode.addEventListener("change", updateInstallHelp);
+      }
+      installButton.addEventListener("click", async () => {
+        if (!installPrompt) return;
+        const prompt = installPrompt;
+        installPrompt = null;
+        updateInstallHelp();
+        try {
+          await prompt.prompt();
+        } catch (error) {
+          console.error("Could not show install prompt:", error);
+        }
+      });
+      updateInstallHelp();
       const batchSize = 100;
       let items = [];
       let cursor = 0;

@@ -12,6 +12,7 @@ Ett arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se
 - Samma rubrik sparas bara en gång.
 - Webbplatsen i `docs/index.html` visar rubrikerna som ett enkelt nyhetsflöde.
 - Webbplatsen kan installeras på hemskärmen och visar de senaste sparade rubrikerna offline. En notis visar när flödet inte kan uppdateras; äldre poster kan bara visas offline om de redan har laddats under det pågående besöket.
+- När webbläsaren erbjuder installation visas en installationsknapp. På iPhone och iPad finns i stället vägledning för att lägga till sidan på hemskärmen via Dela-menyn.
 - Rubrikerna visas från nyast till äldst när tid och länk finns.
 
 Processen körs i GitHub Actions och startas med ett externt

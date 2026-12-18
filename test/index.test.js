@@ -217,9 +217,22 @@ async function renderPage(archive, options = {}) {
     ['pagination-sentinel', sentinel],
     ['main', element('main')],
     ['connection-status', element('p')],
+    ['install-help', element('div')],
+    ['install-button', element('button')],
+    ['install-ios', element('span')],
   ]);
   const listeners = {};
-  const navigator = { onLine: options.online !== false };
+  const navigator = {
+    onLine: options.online !== false,
+    userAgent: options.userAgent || '',
+    platform: options.platform || '',
+    maxTouchPoints: options.maxTouchPoints || 0,
+    standalone: options.standalone,
+  };
+  const displayMode = {
+    matches: !!options.displayStandalone,
+    addEventListener(name, callback) { this[name] = callback; },
+  };
   const dated = archive.headlines.filter(item => item.capturedAt && item.articleUrl);
   dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
   const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
@@ -234,6 +247,7 @@ async function renderPage(archive, options = {}) {
     },
     window: {
       navigator,
+      matchMedia: () => displayMode,
       addEventListener(name, callback) { listeners[name] = callback; },
       ...(options.autoLoad ? { IntersectionObserver: class {
         constructor(callback) { this.callback = callback; }
@@ -254,8 +268,67 @@ async function renderPage(archive, options = {}) {
     },
   });
   await new Promise(resolve => setImmediate(resolve));
-  return { nodes, requests, listeners, navigator };
+  return { nodes, requests, listeners, navigator, displayMode };
 }
+
+test('install prompt is offered only when available and consumed once', async () => {
+  const { nodes, listeners } = await renderPage(emptyArchive());
+  const help = nodes.get('install-help');
+  const button = nodes.get('install-button');
+  assert.equal(help.hidden, true);
+  let prevented = false;
+  let calls = 0;
+  listeners.beforeinstallprompt({
+    preventDefault() { prevented = true; },
+    async prompt() { calls++; },
+  });
+  assert.equal(prevented, true);
+  assert.equal(help.hidden, false);
+  assert.equal(button.hidden, false);
+  assert.equal(nodes.get('install-ios').hidden, true);
+  await button.listeners.click();
+  await button.listeners.click();
+  assert.equal(calls, 1);
+  assert.equal(help.hidden, true);
+});
+
+test('iPhone and iPad get manual guidance unless already installed', async () => {
+  for (const options of [
+    { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0)' },
+    { userAgent: 'Mozilla/5.0 (iPad; CPU OS 17_0)' },
+    { platform: 'MacIntel', maxTouchPoints: 5 },
+  ]) {
+    const { nodes, listeners, displayMode } = await renderPage(emptyArchive(), options);
+    assert.equal(nodes.get('install-help').hidden, false);
+    assert.equal(nodes.get('install-ios').hidden, false);
+    assert.equal(nodes.get('install-button').hidden, true);
+    displayMode.matches = true;
+    displayMode.change();
+    assert.equal(nodes.get('install-help').hidden, true);
+    displayMode.matches = false;
+    displayMode.change();
+    assert.equal(nodes.get('install-help').hidden, false);
+    listeners.appinstalled();
+    assert.equal(nodes.get('install-help').hidden, true);
+    listeners.beforeinstallprompt({ preventDefault() {}, prompt() {} });
+    assert.equal(nodes.get('install-help').hidden, true);
+  }
+  for (const options of [
+    { userAgent: 'iPhone', standalone: true },
+    { userAgent: 'iPad', displayStandalone: true },
+    { platform: 'MacIntel', maxTouchPoints: 0 },
+  ]) {
+    const { nodes } = await renderPage(emptyArchive(), options);
+    assert.equal(nodes.get('install-help').hidden, true);
+  }
+});
+
+test('an available browser prompt takes precedence over iOS guidance', async () => {
+  const { nodes, listeners } = await renderPage(emptyArchive(), { userAgent: 'iPhone' });
+  listeners.beforeinstallprompt({ preventDefault() {}, async prompt() {} });
+  assert.equal(nodes.get('install-button').hidden, false);
+  assert.equal(nodes.get('install-ios').hidden, true);
+});
 
 test('page reports cached recent data even when the browser says it is online', async () => {
   const { nodes, listeners, navigator } = await renderPage(emptyArchive(), { cached: true });
