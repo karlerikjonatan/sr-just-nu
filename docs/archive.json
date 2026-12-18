@@ -49904,6 +49904,10 @@
     {
       "id": "a949276a2896bfba786d3c25bfe2e980c67a73a5d90d5b76bc67f235bf0a9fab",
       "text": "Just nu: Rykten om Yasin-spelning tillbakavisas"
+    },
+    {
+      "id": "8d4a3e9201dcf0ca26498b766d2c43032ba60a0e73a18c38a0b1b5bd4d161ff1",
+      "text": "Just nu: Stort kräkkaos på skola"
     }
   ],
   "captures": [
@@ -124756,6 +124760,12 @@
       "headlineId": "a949276a2896bfba786d3c25bfe2e980c67a73a5d90d5b76bc67f235bf0a9fab",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-om-yasinspelning-tillbakavisas",
       "capturedAt": "2026-12-18T09:37:39.827Z"
+    },
+    {
+      "filename": "1797587849687_0.webp",
+      "headlineId": "8d4a3e9201dcf0ca26498b766d2c43032ba60a0e73a18c38a0b1b5bd4d161ff1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/magsjuka-pa-barstadsskolan-202-elever-hemma-pa-hammaro",
+      "capturedAt": "2026-12-18T09:57:29.687Z"
     }
   ]
 }
