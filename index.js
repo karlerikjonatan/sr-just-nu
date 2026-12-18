@@ -1,4 +1,5 @@
-const { ARCHIVE_PATH, loadArchive, saveArchive } = require('./archive');
+const path = require('node:path');
+const { ARCHIVE_PATH, loadArchive, saveArchive, saveRecentArchive } = require('./archive');
 
 const URL = 'https://www.sverigesradio.se';
 const HEADING_SELECTOR = 'h1, h2, h3, h4, h5, h6';
@@ -52,15 +53,18 @@ async function main({
     await page.goto(URL, { waitUntil: 'networkidle2' });
     const headlines = await findHeadlines(page, seenTexts);
     if (headlines.length === 0) {
+      saveRecentArchive(archive, path.join(path.dirname(archivePath), 'recent.json'));
       console.log('No new matching headlines found');
       return;
     }
 
     const capturedAt = new Date().toISOString();
-    saveArchive({
+    const updatedArchive = {
       schemaVersion: 2,
       headlines: [...archive.headlines, ...headlines.map(headline => ({ ...headline, capturedAt }))],
-    }, archivePath);
+    };
+    saveArchive(updatedArchive, archivePath);
+    saveRecentArchive(updatedArchive, path.join(path.dirname(archivePath), 'recent.json'));
     console.log(`Saved ${headlines.length} new headline(s)`);
   } catch (err) {
     console.error('Error:', err);

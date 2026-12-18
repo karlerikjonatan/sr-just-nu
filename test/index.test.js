@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const test = require('node:test');
 
-const { validateArchive, loadArchive, saveArchive } = require('../archive');
+const { validateArchive, loadArchive, saveArchive, saveRecentArchive } = require('../archive');
 const { getHeadlines, main } = require('../index');
 
 const emptyArchive = () => ({ schemaVersion: 2, headlines: [] });
@@ -77,6 +77,20 @@ test('failed archive replacement preserves previous data and removes the tempora
   assert.deepEqual(fs.readdirSync(directory), ['archive.json']);
 });
 
+test('recent archive contains the first 100 items in display order', t => {
+  const { directory } = fixture(t);
+  const recentPath = path.join(directory, 'recent.json');
+  const items = Array.from({ length: 102 }, (_, i) => headline(`Just nu: ${i}`));
+  items.push(headline('Just nu: Dated', '2026-06-19T10:00:00.000Z', 'https://example.com/'));
+  saveRecentArchive({ schemaVersion: 2, headlines: items }, recentPath);
+  const recent = JSON.parse(fs.readFileSync(recentPath, 'utf8'));
+  assert.equal(recent.total, 103);
+  assert.equal(recent.headlines.length, 100);
+  assert.equal(recent.headlines[0].text, 'Just nu: Dated');
+  assert.equal(recent.headlines[1].text, 'Just nu: 101');
+  assert.equal(recent.headlines.at(-1).text, 'Just nu: 3');
+});
+
 test('scraper deduplicates exact text and preserves homepage order', async () => {
   const info = [
     { text: 'Just nu: New', href: 'https://example.com/new' },
@@ -140,6 +154,7 @@ test('main writes new text and metadata once, then skips writes when unchanged',
   };
   await main(options);
   const archive = loadArchive(archivePath);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(path.dirname(archivePath), 'recent.json'))).total, 3);
   assert.deepEqual(archive.headlines.map(item => item.text), ['Just nu: Old', 'Just nu: New', 'Just nu: Other']);
   assert.equal(archive.headlines[1].articleUrl, 'https://example.com/new');
   assert.ok(archive.headlines[1].capturedAt);
@@ -173,6 +188,15 @@ test('main rejects invalid storage before opening the browser', async t => {
   assert.equal(process.exitCode, 1);
 });
 
+test('main repairs a missing recent archive even when there are no new headlines', async t => {
+  quietMain(t);
+  const { directory, archivePath } = fixture(t, { schemaVersion: 2, headlines: [headline('Just nu: Old')] });
+  await main({ archivePath, launchBrowser: async () => browser(), findHeadlines: async () => [] });
+  const recent = JSON.parse(fs.readFileSync(path.join(directory, 'recent.json'), 'utf8'));
+  assert.equal(recent.total, 1);
+  assert.equal(recent.headlines[0].text, 'Just nu: Old');
+});
+
 function element(tag) {
   return {
     tag, children: [], attributes: {}, listeners: {}, hidden: false,
@@ -182,8 +206,14 @@ function element(tag) {
   };
 }
 
-async function renderPage(archive) {
-  const nodes = new Map([['flow', element('flow')], ['more', element('button')], ['main', element('main')]]);
+async function renderPage(archive, options = {}) {
+  const nodes = new Map([['flow', element('flow')], ['more', element('button')],
+    ['main', element('main')], ['load-error', element('p')]]);
+  const dated = archive.headlines.filter(item => item.capturedAt && item.articleUrl);
+  dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
+  const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
+  const recent = { schemaVersion: 2, total: archive.headlines.length, headlines: dated.concat(textOnly).slice(0, 100) };
+  const requests = [];
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
   const script = html.match(/<script>([\s\S]*?)<\/script>/i)[1];
   vm.runInNewContext(script, {
@@ -194,12 +224,13 @@ async function renderPage(archive) {
     window: {},
     Intl,
     fetch: async url => {
-      assert.equal(url, 'archive.json');
-      return { ok: true, json: async () => archive };
+      requests.push(url);
+      if (url === 'archive.json' && options.failOlder && options.failOlder()) return { ok: false };
+      return { ok: true, json: async () => url === 'recent.json' ? recent : archive };
     },
   });
   await new Promise(resolve => setImmediate(resolve));
-  return nodes;
+  return { nodes, requests };
 }
 
 test('page displays dated links and incomplete entries as text only', async () => {
@@ -210,7 +241,7 @@ test('page displays dated links and incomplete entries as text only', async () =
     headline('Just nu: Earlier', '2026-06-18T10:00:00.000Z', 'https://example.com/earlier'),
     headline('Just nu: Latest', '2026-06-19T10:00:00.000Z', 'https://example.com/latest'),
   ];
-  const nodes = await renderPage({ schemaVersion: 2, headlines: items });
+  const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
   const sections = nodes.get('flow').children;
   assert.equal(sections.length, 3);
   assert.equal(sections[0].children[1].children[0].children[0].href, 'https://example.com/latest');
@@ -225,20 +256,39 @@ test('page displays dated links and incomplete entries as text only', async () =
 
 test('page loads remaining headlines in batches without repeating groups', async () => {
   const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: ${i}`));
-  const nodes = await renderPage({ schemaVersion: 2, headlines: items });
+  const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items });
   const more = nodes.get('more');
   const flow = nodes.get('flow');
   assert.equal(flow.children[0].children[0].children.length, 100);
   assert.equal(more.hidden, false);
-  more.listeners.click();
-  more.listeners.click();
+  assert.deepEqual(requests, ['recent.json']);
+  await more.listeners.click();
+  await more.listeners.click();
   assert.equal(flow.children.length, 1);
   assert.equal(flow.children[0].children[0].children.length, 205);
   assert.equal(more.hidden, true);
+  assert.deepEqual(requests, ['recent.json', 'archive.json']);
 });
 
 test('page preserves text when Just nu is not a prefix', async () => {
-  const nodes = await renderPage({ schemaVersion: 2, headlines: [headline('Extra: Just nu: Nyhet')] });
+  const { nodes } = await renderPage({ schemaVersion: 2, headlines: [headline('Extra: Just nu: Nyhet')] });
   const spans = nodes.get('flow').children[0].children[0].children[0].children[0].children[0].children;
   assert.equal(spans[0].textContent + spans[1].textContent, 'Extra: Just nu: Nyhet');
+});
+
+test('page retains recent headlines and allows retry when older archive fails', async () => {
+  const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
+  let attempts = 0;
+  const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {
+    failOlder: () => ++attempts === 1,
+  });
+  const more = nodes.get('more');
+  await more.listeners.click();
+  assert.equal(nodes.get('flow').children[0].children[0].children.length, 100);
+  assert.equal(nodes.get('load-error').hidden, false);
+  assert.equal(more.hidden, false);
+  await more.listeners.click();
+  assert.equal(nodes.get('flow').children[0].children[0].children.length, 101);
+  assert.equal(nodes.get('load-error').hidden, true);
+  assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
 });

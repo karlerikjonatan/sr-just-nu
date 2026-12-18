@@ -206,15 +206,19 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
   <main id="main">
     <div class="flow" id="flow" aria-label="Just nu"></div>
     <button class="more" id="more" type="button" hidden>Visa fler</button>
+    <p class="error" id="load-error" role="status" hidden>Kunde inte ladda äldre rubriker. Försök igen med Visa fler.</p>
   </main>
 
   <script>
     (function () {
       const flow = document.getElementById("flow");
       const more = document.getElementById("more");
+      const loadError = document.getElementById("load-error");
       const batchSize = 100;
       let items = [];
       let cursor = 0;
+      let hasOlder = false;
+      let loading = false;
       let groupKey;
       let list;
       let observer;
@@ -284,29 +288,64 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
           li.append(link, divider);
           list.append(li);
         }
-        more.hidden = cursor >= items.length;
+        more.hidden = cursor >= items.length && !hasOlder;
         if (more.hidden && observer) observer.disconnect();
       }
 
-      more.addEventListener("click", renderBatch);
-
-      fetch("archive.json", { cache: "no-cache" })
-        .then(response => {
+      function fetchArchive(url) {
+        return fetch(url, { cache: "no-cache" }).then(response => {
           if (!response.ok) throw new Error("Kunde inte läsa arkivet");
           return response.json();
-        })
-        .then(data => {
+        }).then(data => {
           if (!data || data.schemaVersion !== 2 || !Array.isArray(data.headlines)) {
             throw new Error("Arkivets format stöds inte");
           }
-          const dated = data.headlines.filter(item => item.capturedAt && item.articleUrl);
-          dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
-          const textOnly = data.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
-          items = dated.concat(textOnly);
+          return data;
+        });
+      }
+
+      async function showMore() {
+        if (loading) return;
+        if (cursor >= items.length && hasOlder) {
+          loading = true;
+          more.disabled = true;
+          more.textContent = "Laddar…";
+          loadError.hidden = true;
+          try {
+            const data = await fetchArchive("archive.json");
+            const seen = new Set(items.map(item => item.text));
+            const dated = data.headlines.filter(item => item.capturedAt && item.articleUrl);
+            dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
+            const textOnly = data.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
+            items = items.concat(dated.concat(textOnly).filter(item => !seen.has(item.text)));
+            hasOlder = false;
+          } catch {
+            loadError.hidden = false;
+            if (observer) observer.disconnect();
+            return;
+          } finally {
+            loading = false;
+            more.disabled = false;
+            more.textContent = "Visa fler";
+          }
+        }
+        renderBatch();
+        if (observer && !more.hidden) observer.observe(more);
+      }
+
+      more.addEventListener("click", showMore);
+
+      fetchArchive("recent.json")
+        .then(data => {
+          if (!Number.isInteger(data.total) || data.total < data.headlines.length) {
+            throw new Error("Arkivets format stöds inte");
+          }
+          items = data.headlines;
+          hasOlder = data.total > items.length;
           renderBatch();
           if (!more.hidden && "IntersectionObserver" in window) {
             observer = new IntersectionObserver(entries => {
-              if (entries[0].isIntersecting) renderBatch();
+              if (entries[0].isIntersecting) showMore();
             });
             observer.observe(more);
           }
