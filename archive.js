@@ -41,15 +41,33 @@ function loadArchive(file = ARCHIVE_PATH) {
   return validateArchive(JSON.parse(fs.readFileSync(file, 'utf8')));
 }
 
-function saveArchive(archive, file = ARCHIVE_PATH) {
-  validateArchive(archive);
+function writeJson(data, file) {
   const temporaryFile = path.join(path.dirname(file), `.archive-${crypto.randomUUID()}.tmp`);
   try {
-    fs.writeFileSync(temporaryFile, `${JSON.stringify(archive, null, 2)}\n`, { flag: 'wx' });
+    fs.writeFileSync(temporaryFile, `${JSON.stringify(data, null, 2)}\n`, { flag: 'wx' });
     fs.renameSync(temporaryFile, file);
   } finally {
     if (fs.existsSync(temporaryFile)) fs.unlinkSync(temporaryFile);
   }
 }
 
-module.exports = { ARCHIVE_PATH, validateArchive, loadArchive, saveArchive };
+function saveArchive(archive, file = ARCHIVE_PATH) {
+  validateArchive(archive);
+  writeJson(archive, file);
+}
+
+function saveRecentArchive(archive, file) {
+  validateArchive(archive);
+  const dated = archive.headlines.filter(item => item.capturedAt && item.articleUrl);
+  dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
+  const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
+  const recent = {
+    schemaVersion: 2,
+    total: archive.headlines.length,
+    headlines: dated.concat(textOnly).slice(0, 100),
+  };
+  const content = `${JSON.stringify(recent, null, 2)}\n`;
+  if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== content) writeJson(recent, file);
+}
+
+module.exports = { ARCHIVE_PATH, validateArchive, loadArchive, saveArchive, saveRecentArchive };

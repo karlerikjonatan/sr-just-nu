@@ -8,6 +8,7 @@ Ett automatiskt arkiv för Just nu-notiser på [Sveriges Radio](https://www.sver
 
 - En automatiserad process kontrollerar Sveriges Radios webbplats.
 - Nya rubriker sparas i `docs/archive.json`.
+- `docs/recent.json` uppdateras samtidigt och innehåller de första 100 rubrikerna i flödet. Äldre poster hämtas först när de behövs.
 - Samma rubrik sparas bara en gång.
 - Webbplatsen i `docs/index.html` visar rubrikerna som ett enkelt nyhetsflöde.
 - Rubrikerna visas från nyast till äldst när tid och länk finns.
