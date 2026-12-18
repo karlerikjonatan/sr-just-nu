@@ -49892,6 +49892,10 @@
     {
       "id": "df599b3fc3f6e4cb6c68ba406950485e4d86f11c34011a7b83ab9be1166bddaf",
       "text": "Just nu: Leksaksbutiken gör comeback"
+    },
+    {
+      "id": "446815eda855d50e4cfcd42eea63cc651f631a223b42b47eb0e786cc8740da92",
+      "text": "Just nu: Uppgifter om Yasin tillbakavisas"
     }
   ],
   "captures": [
@@ -124726,6 +124730,12 @@
       "headlineId": "df599b3fc3f6e4cb6c68ba406950485e4d86f11c34011a7b83ab9be1166bddaf",
       "articleUrl": "https://www.sverigesradio.se/artikel/br-leksaker-kommer-tillbaka-till-sverige-efter-atta-ar",
       "capturedAt": "2026-12-18T09:07:32.969Z"
+    },
+    {
+      "filename": "1797585759903_0.webp",
+      "headlineId": "446815eda855d50e4cfcd42eea63cc651f631a223b42b47eb0e786cc8740da92",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-om-yasinspelning-tillbakavisas",
+      "capturedAt": "2026-12-18T09:22:39.903Z"
     }
   ]
 }
