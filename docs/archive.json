@@ -49940,6 +49940,10 @@
     {
       "id": "0b28c2474beb33aad918b0e3ed1977b4a3818a68c860d603e1c92cad5ea2d872",
       "text": "Just nu: Häst avlivad –ramlade ur transport"
+    },
+    {
+      "id": "dd282b7c893a7c2f0a943227d9be02c202d9c1ac0424219b9b14c005199517c1",
+      "text": "Just nu: Häst avlivad – ramlade ur transport"
     }
   ],
   "captures": [
@@ -124846,6 +124850,12 @@
       "headlineId": "0b28c2474beb33aad918b0e3ed1977b4a3818a68c860d603e1c92cad5ea2d872",
       "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats",
       "capturedAt": "2026-12-18T11:42:43.250Z"
+    },
+    {
+      "filename": "1797594451516_0.webp",
+      "headlineId": "dd282b7c893a7c2f0a943227d9be02c202d9c1ac0424219b9b14c005199517c1",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats",
+      "capturedAt": "2026-12-18T11:47:31.516Z"
     }
   ]
 }
