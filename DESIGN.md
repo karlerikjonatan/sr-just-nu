@@ -25,7 +25,7 @@ Sveriges Radio-flödet för Just nu:, återskapat som ett vitt block på grå si
 
 - Vit block på grå bakgrund.
 - Tunn avskiljare mellan varje Just nu-rad.
-- Hela raden är klickbar och länkar till källartikeln.
+- Rader med datum och källänk är klickbara; övriga rubriker visas som text.
 - Ingen masthead, sök, hero eller sektionstitel.
 
 ## Layout
