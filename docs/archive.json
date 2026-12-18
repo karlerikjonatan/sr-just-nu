@@ -49916,6 +49916,10 @@
     {
       "id": "b000eabcb798345a98e8796636201107a1a0b04e9b972ce25bdb7edc2e834071",
       "text": "Just nu: Svensk medaljsuccé i Världscupen"
+    },
+    {
+      "id": "1ea7c90d777b781b4e33e045a3cf125c9e8fe5cf48e0371f465c4427d0172061",
+      "text": "Just nu: Succé –svensk pallplats i världscupen"
     }
   ],
   "captures": [
@@ -124786,6 +124790,12 @@
       "headlineId": "b000eabcb798345a98e8796636201107a1a0b04e9b972ce25bdb7edc2e834071",
       "articleUrl": "https://www.sverigesradio.se/artikel/mobargs-succe-efter-skadan-karriarens-forsta-pallplats",
       "capturedAt": "2026-12-18T10:52:52.153Z"
+    },
+    {
+      "filename": "1797592083738_0.webp",
+      "headlineId": "1ea7c90d777b781b4e33e045a3cf125c9e8fe5cf48e0371f465c4427d0172061",
+      "articleUrl": "https://www.sverigesradio.se/artikel/mobargs-succe-efter-skadan-karriarens-forsta-pallplats",
+      "capturedAt": "2026-12-18T11:08:03.738Z"
     }
   ]
 }
