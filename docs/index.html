@@ -70,6 +70,15 @@
       gap: 16px;
     }
 
+    .connection-status {
+      margin: 0 0 16px;
+      padding: 16px 24px;
+      background: var(--panel);
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 20px;
+    }
+
     .date-group {
       --day-inset: 24px;
       margin: 0;
@@ -174,6 +183,10 @@
         padding: 14px var(--day-inset);
       }
 
+      .connection-status {
+        padding: 14px 16px;
+      }
+
       .headline-heading {
         font-size: 16px;
         line-height: 20px;
@@ -187,6 +200,7 @@
 </head>
 <body>
   <main id="main">
+    <p class="connection-status" id="connection-status" role="status" hidden></p>
     <div class="flow" id="flow" aria-label="Just nu"></div>
     <div class="pagination-sentinel" id="pagination-sentinel" aria-hidden="true"></div>
   </main>
@@ -195,6 +209,7 @@
     (function () {
       const flow = document.getElementById("flow");
       const sentinel = document.getElementById("pagination-sentinel");
+      const status = document.getElementById("connection-status");
       const batchSize = 100;
       let items = [];
       let cursor = 0;
@@ -204,6 +219,19 @@
       let groupIndex = 0;
       let list;
       let observer;
+      let recentLoaded = false;
+      let recentFromCache = false;
+
+      function updateConnectionStatus() {
+        const offline = window.navigator && window.navigator.onLine === false;
+        status.hidden = !recentLoaded || (!offline && !recentFromCache);
+        status.textContent = status.hidden ? "" : offline
+          ? "Ingen internetanslutning. Visar senast hämtade rubriker."
+          : "Kunde inte uppdatera flödet. Visar senast hämtade rubriker.";
+      }
+
+      window.addEventListener("online", updateConnectionStatus);
+      window.addEventListener("offline", updateConnectionStatus);
 
       function splitHeadline(text) {
         const match = text.match(/^Just nu:\s*/i);
@@ -286,8 +314,9 @@
       function fetchArchive(url) {
         return fetch(url, { cache: "no-cache" }).then(response => {
           if (!response.ok) throw new Error("Kunde inte läsa arkivet");
-          return response.json();
-        }).then(data => {
+          const fromCache = response.headers.get("X-SR-Just-Nu-Cache") === "fallback";
+          return response.json().then(data => ({ data, fromCache }));
+        }).then(({ data, fromCache }) => {
           if (!data || data.schemaVersion !== 2 || !Array.isArray(data.headlines)) {
             throw new Error("Arkivets format stöds inte");
           }
@@ -312,7 +341,7 @@
               }
             }
           }
-          return data;
+          return { data, fromCache };
         });
       }
 
@@ -321,7 +350,7 @@
         if (cursor >= items.length && hasOlder) {
           loading = true;
           try {
-            const data = await fetchArchive("archive.json");
+            const { data } = await fetchArchive("archive.json");
             const seen = new Set(items.map(item => item.text));
             const dated = data.headlines.filter(item => item.capturedAt && item.articleUrl);
             dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
@@ -339,12 +368,15 @@
       }
 
       fetchArchive("recent.json")
-        .then(data => {
+        .then(({ data, fromCache }) => {
           if (!Number.isInteger(data.total) || data.total < data.headlines.length) {
             throw new Error("Arkivets format stöds inte");
           }
           items = data.headlines;
           hasOlder = data.total > items.length;
+          recentLoaded = true;
+          recentFromCache = fromCache;
+          updateConnectionStatus();
           renderBatch();
           if ((cursor < items.length || hasOlder) && "IntersectionObserver" in window) {
             observer = new IntersectionObserver(entries => {
