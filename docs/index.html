@@ -1,7 +1,7 @@
 <!doctype html>
 <!--
 THESIS: Endast Sveriges Radios textflöde för Just nu:-rubriker, utan masthead, sök eller övrig nyhetsyta.
-OWN-WORLD: Grå sidbakgrund, vit rubrikpanel, svart brödtext och SR-rött på Just nu:-prefixet.
+OWN-WORLD: Sveriges Radios ljusa och mörka ytor, med SR-rött på Just nu:-prefixet.
 STORY: Besökaren läser det senaste Just nu:-flödet i kronologisk ordning och kan öppna källnotisen.
 FIRST VIEWPORT: En ljus vit block på grå bakgrund, med två eller fler kompakta rubriker separerade av tunna linjer.
 FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
@@ -20,7 +20,22 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
       --panel: #ffffff;
       --ink: #050505;
       --live: #e32444;
-      --divider: #d8dadd;
+      --muted: #494b50;
+      --divider: #e2e5e9;
+      --focus: #3c4c69;
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #050505;
+        --panel: #17191c;
+        --ink: #f7f7f8;
+        --live: #f53152;
+        --muted: #acb1b9;
+        --divider: #303236;
+        --focus: #adbcd8;
+      }
     }
 
     * { box-sizing: border-box; }
@@ -39,15 +54,10 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
     }
 
     main {
-      width: 800px;
-      max-width: 100%;
-      margin: 0 auto;
-      padding: 16px 32px 32px;
+      padding: 16px 16px 32px;
     }
 
     .flow {
-      width: 736px;
-      max-width: 100%;
       margin: 0;
       display: grid;
       gap: 16px;
@@ -61,7 +71,7 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
 
     .date-heading {
       margin: 0 0 8px;
-      color: #62625f;
+      color: var(--muted);
       font-size: 13px;
       font-weight: 600;
       line-height: 16px;
@@ -89,8 +99,9 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       font-size: 18px;
-      font-weight: 600;
+      font-weight: 700;
       line-height: 22px;
+      letter-spacing: -0.02em;
     }
 
     .live {
@@ -99,8 +110,7 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
     }
 
     .headline {
-      color: #050505;
-      font-weight: 600;
+      color: var(--ink);
       line-height: inherit;
     }
 
@@ -111,7 +121,7 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
     }
 
     .flow-link:focus-visible {
-      outline: 3px solid #006fbb;
+      outline: 3px solid var(--focus);
       outline-offset: 5px;
     }
 
@@ -129,7 +139,7 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
       display: block;
       margin: 16px auto;
       padding: 10px 20px;
-      border: 1px solid #62625f;
+      border: 1px solid var(--muted);
       background: var(--panel);
       color: var(--ink);
       font: inherit;
@@ -137,7 +147,7 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
     }
 
     .more:focus-visible {
-      outline: 3px solid #006fbb;
+      outline: 3px solid var(--focus);
       outline-offset: 3px;
     }
 
@@ -146,8 +156,6 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
     }
 
     .error {
-      width: 736px;
-      max-width: 100%;
       margin: 0;
       background: var(--panel);
       padding: 16px 24px;
@@ -155,24 +163,11 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
 
     @media (max-width: 800px) {
       main {
-        width: 100%;
         padding: 16px;
-      }
-
-      .flow {
-        width: 100%;
-      }
-
-      .error {
-        width: 100%;
       }
     }
 
     @media (max-width: 420px) {
-      main {
-        padding: 8px;
-      }
-
       .date-group {
         padding: 14px 16px;
       }

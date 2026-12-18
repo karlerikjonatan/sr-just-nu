@@ -4,16 +4,22 @@
 
 ## Visual World
 
-Sveriges Radio-flödet för Just nu:, återskapat som ett vitt block på grå sidbakgrund. Rött bär Just nu-prefixet; svart text och tunna grå avskiljare skapar listans struktur.
+Sveriges Radio-flödet för Just nu:, med paneler på en kontrasterande sidbakgrund. Rött bär Just nu-prefixet; text och tunna avskiljare skapar listans struktur. Ljust eller mörkt läge följer systeminställningen.
 
 ## Color
 
-- Rött Just nu-prefix: `#e32444`
-- Svart text: `#050505`
-- Vit panel: `#ffffff`
-- Grå sidbakgrund: `#f1f2f4`
-- Linje: `#d8dadd`
-- Fokusblå: `#006fbb`
+Färgerna följer Sveriges Radios semantiska färgtoken:
+
+| Roll | Ljust | Mörkt |
+|---|---|---|
+| Just nu-prefix | `#e32444` | `#f53152` |
+| Text | `#050505` | `#f7f7f8` |
+| Sekundär text | `#494b50` | `#acb1b9` |
+| Panel | `#ffffff` | `#17191c` |
+| Sidbakgrund | `#f1f2f4` | `#050505` |
+| Linje | `#e2e5e9` | `#303236` |
+| Knappkant | `#494b50` | `#acb1b9` |
+| Fokus | `#3c4c69` | `#adbcd8` |
 
 ## Typography
 
@@ -23,16 +29,15 @@ Sveriges Radio-flödet för Just nu:, återskapat som ett vitt block på grå si
 
 ## Components
 
-- Vit block på grå bakgrund.
+- Panel på kontrasterande bakgrund.
 - Tunn avskiljare mellan varje Just nu-rad.
 - Rader med datum och källänk är klickbara; övriga rubriker visas som text.
 - Ingen masthead, sök, hero eller sektionstitel.
 
 ## Layout
 
-- Huvudkolumn är 800 px bred på desktop.
-- Vit flödesblock är 736 px bred med 24 px sidmarginal.
-- Mobil använder 8–16 px yttre marginal och samma vita panel.
+- Flödespanelerna fyller tillgänglig bredd utan maxbredd, med 16 px yttre padding upptill och på sidorna.
+- Panelernas text har 24 px sidpadding, eller 16 px på smala skärmar.
 
 ## States
 
