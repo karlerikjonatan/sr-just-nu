@@ -49872,6 +49872,10 @@
     {
       "id": "def38d9768c64a177400ebfd78fe64b530cc49c12bc5027217c99f1fc07cafc7",
       "text": "Just nu: Tre lastbilar i krock – E6 avstängd"
+    },
+    {
+      "id": "95c9fef4f0ebd164f84400d185904e25fc37d062a8d27380a32ade1336d6e9cc",
+      "text": "Just nu: Timberlake berättar om övergrepp"
     }
   ],
   "captures": [
@@ -124676,6 +124680,12 @@
       "headlineId": "def38d9768c64a177400ebfd78fe64b530cc49c12bc5027217c99f1fc07cafc7",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-lastbilar-i-krock-pa-e6",
       "capturedAt": "2026-12-18T00:48:05.362Z"
+    },
+    {
+      "filename": "1797571364973_0.webp",
+      "headlineId": "95c9fef4f0ebd164f84400d185904e25fc37d062a8d27380a32ade1336d6e9cc",
+      "articleUrl": "https://www.sverigesradio.se/artikel/timberlake-utsattes-for-overgrepp-som-barn",
+      "capturedAt": "2026-12-18T05:22:44.973Z"
     }
   ]
 }
