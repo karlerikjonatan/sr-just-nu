@@ -216,7 +216,10 @@ async function renderPage(archive, options = {}) {
     ['flow', element('flow')],
     ['pagination-sentinel', sentinel],
     ['main', element('main')],
+    ['connection-status', element('p')],
   ]);
+  const listeners = {};
+  const navigator = { onLine: options.online !== false };
   const dated = archive.headlines.filter(item => item.capturedAt && item.articleUrl);
   dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
   const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
@@ -229,24 +232,94 @@ async function renderPage(archive, options = {}) {
       getElementById: id => nodes.get(id),
       createElement: element,
     },
-    window: options.autoLoad ? {
-      IntersectionObserver: class {
+    window: {
+      navigator,
+      addEventListener(name, callback) { listeners[name] = callback; },
+      ...(options.autoLoad ? { IntersectionObserver: class {
         constructor(callback) { this.callback = callback; }
         observe() { this.callback([{ isIntersecting: true }]); }
         disconnect() {}
-      },
-    } : {},
+      } } : {}),
+    },
     Intl,
     URL,
     fetch: async url => {
       requests.push(url);
       if (url === 'archive.json' && options.failOlder && options.failOlder()) return { ok: false };
-      return { ok: true, json: async () => url === 'recent.json' ? recent : archive };
+      return {
+        ok: true,
+        headers: new Headers(url === 'recent.json' && options.cached ? { 'X-SR-Just-Nu-Cache': 'fallback' } : {}),
+        json: async () => url === 'recent.json' ? recent : archive,
+      };
     },
   });
   await new Promise(resolve => setImmediate(resolve));
-  return { nodes, requests };
+  return { nodes, requests, listeners, navigator };
 }
+
+test('page reports cached recent data even when the browser says it is online', async () => {
+  const { nodes, listeners, navigator } = await renderPage(emptyArchive(), { cached: true });
+  const status = nodes.get('connection-status');
+  assert.equal(status.hidden, false);
+  assert.match(status.textContent, /Kunde inte uppdatera flödet/);
+  navigator.onLine = false;
+  listeners.offline();
+  assert.match(status.textContent, /Ingen internetanslutning/);
+  navigator.onLine = true;
+  listeners.online();
+  assert.match(status.textContent, /Kunde inte uppdatera flödet/);
+});
+
+test('page reflects connection changes without calling network data cached', async () => {
+  const { nodes, listeners, navigator } = await renderPage(emptyArchive());
+  const status = nodes.get('connection-status');
+  assert.equal(status.hidden, true);
+  navigator.onLine = false;
+  listeners.offline();
+  assert.match(status.textContent, /Ingen internetanslutning/);
+  navigator.onLine = true;
+  listeners.online();
+  assert.equal(status.hidden, true);
+});
+
+test('service worker marks only cached recent responses as fallback', async () => {
+  const handlers = {};
+  const cached = () => new Response('cached', { headers: { 'Content-Type': 'application/json' } });
+  let network = async () => new Response('network');
+  let stored;
+  const cache = { put: async (_request, response) => { stored = await response.text(); } };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'docs', 'service-worker.js'), 'utf8'), {
+    self: {
+      registration: { scope: 'https://example.com/app/' },
+      addEventListener(name, handler) { handlers[name] = handler; },
+    },
+    URL, Headers, Response,
+    fetch: (...args) => network(...args),
+    caches: { open: async () => cache, match: async () => cached() },
+  });
+  async function requestRecent() {
+    let result;
+    handlers.fetch({
+      request: { method: 'GET', url: 'https://example.com/app/recent.json' },
+      respondWith(promise) { result = promise; },
+    });
+    return result;
+  }
+  const live = await requestRecent();
+  assert.equal(await live.text(), 'network');
+  assert.equal(live.headers.get('X-SR-Just-Nu-Cache'), null);
+  assert.equal(stored, 'network');
+  for (const fail of [
+    async () => { throw new Error('offline'); },
+    async () => new Response('unavailable', { status: 503 }),
+  ]) {
+    network = fail;
+    const response = await requestRecent();
+    assert.equal(await response.text(), 'cached');
+    assert.equal(response.headers.get('X-SR-Just-Nu-Cache'), 'fallback');
+    assert.equal(response.headers.get('Content-Type'), 'application/json');
+  }
+});
 
 test('page displays dated links and incomplete entries as text only', async () => {
   const items = [

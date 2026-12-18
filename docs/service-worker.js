@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "sr-just-nu-";
-const CACHE_NAME = `${CACHE_PREFIX}v1`;
+const CACHE_NAME = `${CACHE_PREFIX}v2`;
 const SHELL_FILES = [
   "./",
   "./index.html",
@@ -10,6 +10,16 @@ const SHELL_FILES = [
   "./icon-512.png",
   "./recent.json",
 ];
+
+function markCached(response) {
+  const headers = new Headers(response.headers);
+  headers.set("X-SR-Just-Nu-Cache", "fallback");
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
 
 self.addEventListener("install", event => {
   event.waitUntil(
@@ -47,10 +57,11 @@ self.addEventListener("fetch", event => {
           await cache.put(request, response.clone());
           return response;
         }
-        return await caches.match(request) || response;
+        const cached = await caches.match(request);
+        return cached ? markCached(cached) : response;
       } catch (error) {
         const cached = await caches.match(request);
-        if (cached) return cached;
+        if (cached) return markCached(cached);
         throw error;
       }
     })());
