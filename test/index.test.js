@@ -220,9 +220,7 @@ async function renderPage(archive, options = {}) {
     ['main', element('main')],
     ['connection-status', element('p')],
     ['archive-search', element('input')],
-    ['filter-clear', element('button')],
     ['filter-status', element('p')],
-    ['archive-retry', element('button')],
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false };
@@ -290,7 +288,8 @@ test('search loads the archive on demand and includes case-insensitive undated m
   await search.listeners.input();
   assert.deepEqual(renderedHeadlines(nodes), []);
   assert.equal(nodes.get('filter-status').textContent, '0 rubriker hittades.');
-  await nodes.get('filter-clear').listeners.click();
+  search.value = '';
+  await search.listeners.input();
   assert.equal(renderedHeadlines(nodes).length, 100);
   assert.equal(nodes.get('filter-status').hidden, true);
 });
@@ -307,19 +306,19 @@ test('search retains date headings without offering date filters', async () => {
   assert.match(nodes.get('flow').children[0].children[0].textContent, /juni 2026/);
 });
 
-test('filtered results are rendered incrementally and archive errors can be retried', async () => {
+test('search retries after reconnection and renders results incrementally', async () => {
   const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: Träff ${i}`));
   let fail = true;
-  const { nodes, requests, intersect } = await renderPage({ schemaVersion: 2, headlines: items }, {
-    failOlder: () => fail,
+  const { nodes, requests, intersect, listeners, navigator } = await renderPage({ schemaVersion: 2, headlines: items }, {
+    failOlder: () => fail, online: false,
   });
   const search = nodes.get('archive-search');
   search.value = 'träff';
   await search.listeners.input();
-  assert.equal(nodes.get('archive-retry').hidden, false);
   assert.match(nodes.get('filter-status').textContent, /Kunde inte ladda arkivet/);
   fail = false;
-  await nodes.get('archive-retry').listeners.click();
+  navigator.onLine = true;
+  listeners.online();
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(renderedHeadlines(nodes).length, 100);
   assert.equal(nodes.get('filter-status').textContent, '205 rubriker hittades.');
@@ -330,7 +329,25 @@ test('filtered results are rendered incrementally and archive errors can be retr
   assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
 });
 
-test('clearing filters while the archive loads restores the complete feed', async () => {
+test('older headlines retry after reconnection', async () => {
+  const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
+  let fail = true;
+  const { nodes, requests, intersect, listeners, navigator } = await renderPage(
+    { schemaVersion: 2, headlines: items }, { failOlder: () => fail, online: false }
+  );
+  intersect();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.match(nodes.get('filter-status').textContent, /Kunde inte ladda äldre rubriker/);
+  fail = false;
+  navigator.onLine = true;
+  listeners.online();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(renderedHeadlines(nodes).length, 101);
+  assert.equal(nodes.get('filter-status').hidden, true);
+  assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
+});
+
+test('clearing the search while the archive loads restores the complete feed', async () => {
   const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: ${i}`));
   let release;
   const waitForArchive = new Promise(resolve => { release = resolve; });
@@ -338,7 +355,8 @@ test('clearing filters while the archive loads restores the complete feed', asyn
   const search = nodes.get('archive-search');
   search.value = '204';
   const filtering = search.listeners.input();
-  nodes.get('filter-clear').listeners.click();
+  search.value = '';
+  search.listeners.input();
   release();
   await filtering;
   await new Promise(resolve => setImmediate(resolve));

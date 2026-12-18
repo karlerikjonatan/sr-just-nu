@@ -112,23 +112,9 @@
       font: inherit;
     }
 
-    .filter-field input:focus-visible,
-    .filter-action:focus-visible {
+    .filter-field input:focus-visible {
       outline: 3px solid var(--focus);
       outline-offset: 3px;
-    }
-
-    .filter-action {
-      min-height: 40px;
-      padding: 8px 0;
-      border: 0;
-      background: none;
-      color: var(--ink);
-      font: inherit;
-      font-weight: 600;
-      text-decoration: underline;
-      text-underline-offset: 2px;
-      cursor: pointer;
     }
 
     .filter-status {
@@ -265,9 +251,7 @@
         <label for="archive-search">Sök rubrik</label>
         <input id="archive-search" type="search" autocomplete="off" disabled>
       </div>
-      <button class="filter-action" id="filter-clear" type="button" hidden>Rensa sökning</button>
       <p class="filter-status" id="filter-status" role="status" hidden></p>
-      <button class="filter-action" id="archive-retry" type="button" hidden>Försök igen</button>
     </div>
     <div class="flow" id="flow" aria-label="Just nu"></div>
     <div class="pagination-sentinel" id="pagination-sentinel" aria-hidden="true"></div>
@@ -279,9 +263,7 @@
       const sentinel = document.getElementById("pagination-sentinel");
       const status = document.getElementById("connection-status");
       const search = document.getElementById("archive-search");
-      const clearFilters = document.getElementById("filter-clear");
       const filterStatus = document.getElementById("filter-status");
-      const retry = document.getElementById("archive-retry");
       const batchSize = 100;
       let items = [];
       let allItems = [];
@@ -289,6 +271,7 @@
       let hasOlder = false;
       let loading = false;
       let archivePromise;
+      let archiveError = false;
       let filterVersion = 0;
       let groupKey;
       let groupIndex = 0;
@@ -305,7 +288,13 @@
           : "Kunde inte uppdatera flödet. Visar senast hämtade rubriker.";
       }
 
-      window.addEventListener("online", updateConnectionStatus);
+      window.addEventListener("online", () => {
+        updateConnectionStatus();
+        if (archiveError) {
+          if (filtersActive()) applyFilters();
+          else showMore();
+        }
+      });
       window.addEventListener("offline", updateConnectionStatus);
 
       function splitHeadline(text) {
@@ -425,10 +414,10 @@
         return !!search.value.trim();
       }
 
-      function setFilterStatus(message, canRetry = false) {
+      function setFilterStatus(message, failed = false) {
         filterStatus.textContent = message;
         filterStatus.hidden = !message;
-        retry.hidden = !canRetry;
+        archiveError = failed;
       }
 
       function loadOlder() {
@@ -451,7 +440,6 @@
         const query = search.value.trim().toLocaleLowerCase("sv-SE");
         const active = !!query;
         let archiveFailed = false;
-        clearFilters.hidden = !active;
         if (observer) observer.disconnect();
         sentinel.style.display = "none";
         setFilterStatus("");
@@ -463,7 +451,7 @@
             console.error("Could not load archive:", error);
             if (version !== filterVersion) return;
             if (active) {
-              setFilterStatus("Kunde inte ladda arkivet. Kontrollera anslutningen och försök igen.", true);
+              setFilterStatus("Kunde inte ladda arkivet. Försöker igen när anslutningen återkommer.", true);
               return;
             }
             archiveFailed = true;
@@ -479,7 +467,7 @@
         flow.replaceChildren();
         sentinel.style.display = "";
         setFilterStatus(archiveFailed
-          ? "Kunde inte ladda äldre rubriker. Kontrollera anslutningen och försök igen."
+          ? "Kunde inte ladda äldre rubriker. Försöker igen när anslutningen återkommer."
           : active ? `${items.length} ${items.length === 1 ? "rubrik hittades" : "rubriker hittades"}.` : "",
         archiveFailed);
         renderBatch();
@@ -487,11 +475,6 @@
       }
 
       search.addEventListener("input", applyFilters);
-      clearFilters.addEventListener("click", () => {
-        search.value = "";
-        applyFilters();
-      });
-      retry.addEventListener("click", () => filtersActive() ? applyFilters() : showMore());
 
       async function showMore() {
         if (loading) return;
@@ -507,7 +490,7 @@
             console.error("Could not load archive:", error);
             if (version !== filterVersion) return;
             if (observer) observer.disconnect();
-            setFilterStatus("Kunde inte ladda äldre rubriker. Kontrollera anslutningen och försök igen.", true);
+            setFilterStatus("Kunde inte ladda äldre rubriker. Försöker igen när anslutningen återkommer.", true);
             return;
           } finally {
             loading = false;
