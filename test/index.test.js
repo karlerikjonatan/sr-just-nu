@@ -220,8 +220,6 @@ async function renderPage(archive, options = {}) {
     ['main', element('main')],
     ['last-updated', element('p')],
     ['connection-status', element('p')],
-    ['archive-search', element('input')],
-    ['filter-status', element('p')],
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false };
@@ -275,59 +273,12 @@ function renderedHeadlines(nodes) {
   });
 }
 
-test('search loads the archive on demand and includes case-insensitive undated matches', async () => {
-  const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
-  items.unshift(headline('Just nu: Äldre NYHET'));
-  const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items });
-  assert.deepEqual(requests, ['recent.json']);
-  const search = nodes.get('archive-search');
-  search.value = 'äldre nyhet';
-  await search.listeners.input();
-  assert.deepEqual(requests, ['recent.json', 'archive.json']);
-  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: Äldre NYHET']);
-  search.value = 'saknas';
-  await search.listeners.input();
-  assert.deepEqual(renderedHeadlines(nodes), []);
-  assert.equal(nodes.get('filter-status').textContent, '0 rubriker hittades.');
-  search.value = '';
-  await search.listeners.input();
-  assert.equal(renderedHeadlines(nodes).length, 100);
-  assert.equal(nodes.get('filter-status').hidden, true);
-});
-
-test('search retains date headings without offering date filters', async () => {
-  const { nodes } = await renderPage({ schemaVersion: 2, headlines: [
-    headline('Just nu: Sökträff', '2026-06-19T10:00:00.000Z', 'https://example.com/'),
+test('page does not expose search controls', async () => {
+  await renderPage({ schemaVersion: 2, headlines: [
+    headline('Just nu: Exempel', '2026-06-19T10:00:00.000Z', 'https://example.com/'),
   ] });
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
-  assert.doesNotMatch(html, /type="date"/);
-  nodes.get('archive-search').value = 'sökträff';
-  await nodes.get('archive-search').listeners.input();
-  assert.equal(nodes.get('flow').children[0].children[0].tag, 'h2');
-  assert.match(nodes.get('flow').children[0].children[0].textContent, /juni 2026/);
-});
-
-test('search retries after reconnection and renders results incrementally', async () => {
-  const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: Träff ${i}`));
-  let fail = true;
-  const { nodes, requests, intersect, listeners, navigator } = await renderPage({ schemaVersion: 2, headlines: items }, {
-    failOlder: () => fail, online: false,
-  });
-  const search = nodes.get('archive-search');
-  search.value = 'träff';
-  await search.listeners.input();
-  assert.match(nodes.get('filter-status').textContent, /Kunde inte ladda arkivet/);
-  fail = false;
-  navigator.onLine = true;
-  listeners.online();
-  await new Promise(resolve => setImmediate(resolve));
-  assert.equal(renderedHeadlines(nodes).length, 100);
-  assert.equal(nodes.get('filter-status').textContent, '205 rubriker hittades.');
-  intersect();
-  assert.equal(renderedHeadlines(nodes).length, 200);
-  intersect();
-  assert.equal(renderedHeadlines(nodes).length, 205);
-  assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
+  assert.doesNotMatch(html, /archive-search|archive-filters|role="search"|type="search"/);
 });
 
 test('older headlines retry after reconnection', async () => {
@@ -338,33 +289,12 @@ test('older headlines retry after reconnection', async () => {
   );
   intersect();
   await new Promise(resolve => setImmediate(resolve));
-  assert.match(nodes.get('filter-status').textContent, /Kunde inte ladda äldre rubriker/);
   fail = false;
   navigator.onLine = true;
   listeners.online();
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(renderedHeadlines(nodes).length, 101);
-  assert.equal(nodes.get('filter-status').hidden, true);
   assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
-});
-
-test('clearing the search while the archive loads restores the complete feed', async () => {
-  const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: ${i}`));
-  let release;
-  const waitForArchive = new Promise(resolve => { release = resolve; });
-  const { nodes, requests, intersect } = await renderPage({ schemaVersion: 2, headlines: items }, { waitForArchive });
-  const search = nodes.get('archive-search');
-  search.value = '204';
-  const filtering = search.listeners.input();
-  search.value = '';
-  search.listeners.input();
-  release();
-  await filtering;
-  await new Promise(resolve => setImmediate(resolve));
-  assert.equal(renderedHeadlines(nodes).length, 100);
-  intersect();
-  assert.equal(renderedHeadlines(nodes).length, 200);
-  assert.deepEqual(requests, ['recent.json', 'archive.json']);
 });
 
 test('page reports cached recent data even when the browser says it is online', async () => {

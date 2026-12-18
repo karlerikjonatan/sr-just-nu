@@ -110,50 +110,6 @@
       line-height: 20px;
     }
 
-    .archive-filters {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: end;
-      gap: 12px 16px;
-      margin: 0 0 16px;
-      padding: 16px 24px;
-      background: var(--panel);
-      font-size: 14px;
-      line-height: 20px;
-    }
-
-    .filter-field {
-      display: grid;
-      gap: 4px;
-      min-width: 0;
-    }
-
-    .filter-search { flex: 1 1 240px; }
-    .filter-field label { font-weight: 600; }
-
-    .filter-field input {
-      width: 100%;
-      min-width: 0;
-      min-height: 40px;
-      padding: 8px;
-      border: 1px solid var(--divider);
-      border-radius: 0;
-      background: var(--panel);
-      color: var(--ink);
-      font: inherit;
-    }
-
-    .filter-field input:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 3px;
-    }
-
-    .filter-status {
-      flex-basis: 100%;
-      margin: 0;
-      color: var(--muted);
-    }
-
     .date-group {
       --day-inset: 24px;
       margin: 0;
@@ -259,8 +215,7 @@
         padding: 14px var(--day-inset);
       }
 
-      .connection-status,
-      .archive-filters {
+      .connection-status {
         padding: 14px 16px;
       }
 
@@ -296,13 +251,6 @@
       <p class="last-updated" id="last-updated" hidden></p>
     </div>
     <p class="connection-status" id="connection-status" role="status" hidden></p>
-    <div class="archive-filters" role="search" aria-label="Sök i arkivet">
-      <div class="filter-field filter-search">
-        <label for="archive-search">Sök rubrik</label>
-        <input id="archive-search" type="search" autocomplete="off" disabled>
-      </div>
-      <p class="filter-status" id="filter-status" role="status" hidden></p>
-    </div>
     <div class="flow" id="flow" aria-label="Just nu"></div>
     <div class="pagination-sentinel" id="pagination-sentinel" aria-hidden="true"></div>
   </main>
@@ -312,8 +260,6 @@
       const flow = document.getElementById("flow");
       const sentinel = document.getElementById("pagination-sentinel");
       const status = document.getElementById("connection-status");
-      const search = document.getElementById("archive-search");
-      const filterStatus = document.getElementById("filter-status");
       const lastUpdated = document.getElementById("last-updated");
       const batchSize = 100;
       let items = [];
@@ -323,7 +269,6 @@
       let loading = false;
       let archivePromise;
       let archiveError = false;
-      let filterVersion = 0;
       let groupKey;
       let groupIndex = 0;
       let list;
@@ -342,8 +287,7 @@
       window.addEventListener("online", () => {
         updateConnectionStatus();
         if (archiveError) {
-          if (filtersActive()) applyFilters();
-          else showMore();
+          showMore();
         }
       });
       window.addEventListener("offline", updateConnectionStatus);
@@ -445,7 +389,7 @@
           li.append(link, divider);
           list.append(li);
         }
-        if (cursor >= items.length && (!hasOlder || filtersActive())) {
+        if (cursor >= items.length && !hasOlder) {
           sentinel.style.display = "none";
           if (observer) observer.disconnect();
         } else if (observer) {
@@ -487,16 +431,6 @@
         });
       }
 
-      function filtersActive() {
-        return !!search.value.trim();
-      }
-
-      function setFilterStatus(message, failed = false) {
-        filterStatus.textContent = message;
-        filterStatus.hidden = !message;
-        archiveError = failed;
-      }
-
       function loadOlder() {
         if (!hasOlder) return Promise.resolve();
         if (!archivePromise) {
@@ -512,62 +446,18 @@
         return archivePromise;
       }
 
-      async function applyFilters() {
-        const version = ++filterVersion;
-        const query = search.value.trim().toLocaleLowerCase("sv-SE");
-        const active = !!query;
-        let archiveFailed = false;
-        if (observer) observer.disconnect();
-        sentinel.style.display = "none";
-        setFilterStatus("");
-        if ((active && hasOlder) || archivePromise) {
-          setFilterStatus("Laddar arkivet …");
-          try {
-            await loadOlder();
-          } catch (error) {
-            console.error("Could not load archive:", error);
-            if (version !== filterVersion) return;
-            if (active) {
-              setFilterStatus("Kunde inte ladda arkivet. Försöker igen när anslutningen återkommer.", true);
-              return;
-            }
-            archiveFailed = true;
-          }
-        }
-        if (version !== filterVersion) return;
-        items = active
-          ? allItems.filter(item => item.text.toLocaleLowerCase("sv-SE").includes(query))
-          : allItems;
-        cursor = 0;
-        groupKey = undefined;
-        list = undefined;
-        flow.replaceChildren();
-        sentinel.style.display = "";
-        setFilterStatus(archiveFailed
-          ? "Kunde inte ladda äldre rubriker. Försöker igen när anslutningen återkommer."
-          : active ? `${items.length} ${items.length === 1 ? "rubrik hittades" : "rubriker hittades"}.` : "",
-        archiveFailed);
-        renderBatch();
-        if (archiveFailed && observer) observer.disconnect();
-      }
-
-      search.addEventListener("input", applyFilters);
-
       async function showMore() {
         if (loading) return;
         if (cursor >= items.length && hasOlder) {
           loading = true;
-          const version = filterVersion;
           try {
             await loadOlder();
-            if (version !== filterVersion || filtersActive()) return;
             items = allItems;
-            setFilterStatus("");
+            archiveError = false;
           } catch (error) {
             console.error("Could not load archive:", error);
-            if (version !== filterVersion) return;
             if (observer) observer.disconnect();
-            setFilterStatus("Kunde inte ladda äldre rubriker. Försöker igen när anslutningen återkommer.", true);
+            archiveError = true;
             return;
           } finally {
             loading = false;
@@ -583,7 +473,6 @@
           }
           items = allItems = data.headlines;
           hasOlder = data.total > items.length;
-          search.disabled = false;
           recentLoaded = true;
           recentFromCache = fromCache;
           updateLastUpdated();
