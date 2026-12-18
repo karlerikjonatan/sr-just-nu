@@ -29,7 +29,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 
 ## Components
 
-- Panel på kontrasterande bakgrund.
+- Datumrubrik ovanför panelen på kontrasterande bakgrund.
 - Tunn avskiljare mellan varje Just nu-rad.
 - Rader med datum och källänk är klickbara; övriga rubriker visas som text.
 - Ingen masthead, sök, hero eller sektionstitel.
