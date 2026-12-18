@@ -49928,6 +49928,10 @@
     {
       "id": "a321010d0ac1e2d42e8f0b4f804d7758af328a0d91ef5e3ccf7d49e51072570e",
       "text": "Just nu: Häst på väg – har ramlat ur transport"
+    },
+    {
+      "id": "1c442cad3bc8946d56a6258d5999e90044f67238aa0b27f7173500924dd51632",
+      "text": "Just nu: Sjukhuset i Kiruna i stabsläge"
     }
   ],
   "captures": [
@@ -124816,6 +124820,12 @@
       "headlineId": "a321010d0ac1e2d42e8f0b4f804d7758af328a0d91ef5e3ccf7d49e51072570e",
       "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats",
       "capturedAt": "2026-12-18T11:22:57.482Z"
+    },
+    {
+      "filename": "1797593256388_0.webp",
+      "headlineId": "1c442cad3bc8946d56a6258d5999e90044f67238aa0b27f7173500924dd51632",
+      "articleUrl": "https://www.sverigesradio.se/artikel/influensan-slar-mot-kiruna-sjukhuset-gar-upp-i-stabslage",
+      "capturedAt": "2026-12-18T11:27:36.388Z"
     }
   ]
 }
