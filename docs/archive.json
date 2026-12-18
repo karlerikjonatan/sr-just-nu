@@ -49944,6 +49944,10 @@
     {
       "id": "dd282b7c893a7c2f0a943227d9be02c202d9c1ac0424219b9b14c005199517c1",
       "text": "Just nu: Häst avlivad – ramlade ur transport"
+    },
+    {
+      "id": "fa74b6d1b8b2a9212b0bd4e1ac7a11f2aaaf9f234bd7aea3442a0dfe5e2e0c8f",
+      "text": "Just nu: Cyberattack mot Polisen"
     }
   ],
   "captures": [
@@ -124856,6 +124860,12 @@
       "headlineId": "dd282b7c893a7c2f0a943227d9be02c202d9c1ac0424219b9b14c005199517c1",
       "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats",
       "capturedAt": "2026-12-18T11:47:31.516Z"
+    },
+    {
+      "filename": "1797596252158_0.webp",
+      "headlineId": "fa74b6d1b8b2a9212b0bd4e1ac7a11f2aaaf9f234bd7aea3442a0dfe5e2e0c8f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisen-uppger-att-de-utsatts-for-cyberattack",
+      "capturedAt": "2026-12-18T12:17:32.158Z"
     }
   ]
 }
