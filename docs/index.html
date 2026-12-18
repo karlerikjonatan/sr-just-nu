@@ -56,6 +56,26 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    .brand {
+      display: inline-block;
+      margin: 0 0 16px 24px;
+      color: var(--ink);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 22px;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      color: var(--live);
+    }
+
+    .brand:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 4px;
+    }
+
     main {
       padding:
         calc(16px + env(safe-area-inset-top, 0px))
@@ -193,6 +213,7 @@
       line-height: inherit;
     }
 
+    .brand:hover .headline,
     a.flow-link:hover .headline {
       text-decoration: underline;
       text-decoration-thickness: 1px;
@@ -236,6 +257,12 @@
         font-size: 16px;
         line-height: 20px;
       }
+
+      .brand {
+        margin-left: 16px;
+        font-size: 16px;
+        line-height: 20px;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -245,6 +272,9 @@
 </head>
 <body>
   <main id="main">
+    <a class="brand" href="https://www.sverigesradio.se/" aria-label="Till Sveriges Radio">
+      <span class="brand-mark">Just nu:</span> <span class="headline">Sveriges Radio</span>
+    </a>
     <p class="connection-status" id="connection-status" role="status" hidden></p>
     <div class="archive-filters" role="search" aria-label="Sök i arkivet">
       <div class="filter-field filter-search">
