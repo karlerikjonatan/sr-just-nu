@@ -1,11 +1,4 @@
 <!doctype html>
-<!--
-THESIS: Endast Sveriges Radios textflöde för Just nu:-rubriker, utan masthead, sök eller övrig nyhetsyta.
-OWN-WORLD: Sveriges Radios ljusa och mörka ytor, med SR-rött på Just nu:-prefixet.
-STORY: Besökaren läser det senaste Just nu:-flödet i kronologisk ordning och kan öppna källnotisen.
-FIRST VIEWPORT: En ljus vit block på grå bakgrund, med två eller fler kompakta rubriker separerade av tunna linjer.
-FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
--->
 <html lang="sv">
 <head>
   <meta charset="utf-8">
@@ -135,30 +128,8 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
       display: none;
     }
 
-    .more {
-      display: block;
-      margin: 16px auto;
-      padding: 10px 20px;
-      border: 1px solid var(--muted);
-      background: var(--panel);
-      color: var(--ink);
-      font: inherit;
-      cursor: pointer;
-    }
-
-    .more:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 3px;
-    }
-
-    .more[hidden] {
-      display: none;
-    }
-
-    .error {
-      margin: 0;
-      background: var(--panel);
-      padding: 16px 24px;
+    .pagination-sentinel {
+      height: 1px;
     }
 
     @media (max-width: 800px) {
@@ -186,15 +157,13 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
 <body>
   <main id="main">
     <div class="flow" id="flow" aria-label="Just nu"></div>
-    <button class="more" id="more" type="button" hidden>Visa fler</button>
-    <p class="error" id="load-error" role="status" hidden>Kunde inte ladda äldre rubriker. Försök igen med Visa fler.</p>
+    <div class="pagination-sentinel" id="pagination-sentinel" aria-hidden="true"></div>
   </main>
 
   <script>
     (function () {
       const flow = document.getElementById("flow");
-      const more = document.getElementById("more");
-      const loadError = document.getElementById("load-error");
+      const sentinel = document.getElementById("pagination-sentinel");
       const batchSize = 100;
       let items = [];
       let cursor = 0;
@@ -269,8 +238,12 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
           li.append(link, divider);
           list.append(li);
         }
-        more.hidden = cursor >= items.length && !hasOlder;
-        if (more.hidden && observer) observer.disconnect();
+        if (cursor >= items.length && !hasOlder) {
+          sentinel.style.display = "none";
+          if (observer) observer.disconnect();
+        } else if (observer) {
+          observer.observe(sentinel);
+        }
       }
 
       function fetchArchive(url) {
@@ -281,6 +254,27 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
           if (!data || data.schemaVersion !== 2 || !Array.isArray(data.headlines)) {
             throw new Error("Arkivets format stöds inte");
           }
+          for (const item of data.headlines) {
+            if (!item || typeof item.text !== "string" || !item.text.trim()) {
+              throw new Error("Arkivets format stöds inte");
+            }
+            if (item.capturedAt !== null) {
+              if (typeof item.capturedAt !== "string") throw new Error("Arkivets format stöds inte");
+              const date = new Date(item.capturedAt);
+              if (Number.isNaN(date.getTime()) || date.toISOString() !== item.capturedAt) {
+                throw new Error("Arkivets format stöds inte");
+              }
+            }
+            if (item.articleUrl !== null) {
+              if (typeof item.articleUrl !== "string") throw new Error("Arkivets format stöds inte");
+              try {
+                const url = new URL(item.articleUrl);
+                if (!["http:", "https:"].includes(url.protocol)) throw new Error();
+              } catch {
+                throw new Error("Arkivets format stöds inte");
+              }
+            }
+          }
           return data;
         });
       }
@@ -289,7 +283,6 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
         if (loading) return;
         if (cursor >= items.length && hasOlder) {
           loading = true;
-          loadError.hidden = true;
           try {
             const data = await fetchArchive("archive.json");
             const seen = new Set(items.map(item => item.text));
@@ -299,7 +292,6 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
             items = items.concat(dated.concat(textOnly).filter(item => !seen.has(item.text)));
             hasOlder = false;
           } catch {
-            loadError.hidden = false;
             if (observer) observer.disconnect();
             return;
           } finally {
@@ -307,10 +299,7 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
           }
         }
         renderBatch();
-        if (observer && !more.hidden) observer.observe(more);
       }
-
-      more.addEventListener("click", showMore);
 
       fetchArchive("recent.json")
         .then(data => {
@@ -320,11 +309,11 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
           items = data.headlines;
           hasOlder = data.total > items.length;
           renderBatch();
-          if (!more.hidden && "IntersectionObserver" in window) {
+          if ((cursor < items.length || hasOlder) && "IntersectionObserver" in window) {
             observer = new IntersectionObserver(entries => {
               if (entries[0].isIntersecting) showMore();
             });
-            observer.observe(more);
+            observer.observe(sentinel);
           }
         })
         .catch(() => {

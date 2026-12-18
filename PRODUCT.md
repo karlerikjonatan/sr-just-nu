@@ -12,11 +12,11 @@ Besökare som snabbt vill följa historiska "Just nu:"-notiser från Sveriges Ra
 
 ## Product Purpose
 
-Ett automatiskt arkiv som samlar just nu-notiser som läsbar text.
+Ett automatiskt arkiv som samlar Just nu-notiser som läsbar text.
 
 ## Positioning
 
-En enkel, kronologisk svensk nyhetsarchive i Sveriges Radios utgångsläge.
+Ett enkelt, kronologiskt svenskt nyhetsarkiv i Sveriges Radios stil.
 
 ## Operating Context
 
@@ -25,7 +25,7 @@ Statisk GitHub Pages-sida. Data hämtas från `docs/archive.json`; varje post ka
 ## Capabilities and Constraints
 
 - Arkiverar unika rubriker.
-- Vårdar rubriksjusteringar som bakdata.
+- Behåller rubriker som bakgrundsbundna data.
 - Ingen server, databas eller ramverk.
 - Ny designfil ska kunna fungera utan bilder.
 
