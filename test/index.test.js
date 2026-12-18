@@ -498,11 +498,12 @@ test('page provides installable home-screen metadata and correctly sized icons',
   const favicon = fs.readFileSync(path.join(root, 'favicon.svg'), 'utf8');
 
   assert.match(html, /name="apple-mobile-web-app-capable" content="yes"/);
-  assert.match(html, /name="apple-mobile-web-app-title" content="Just nu:"/);
+  assert.match(html, /name="apple-mobile-web-app-title" content="Just nu: SR"/);
   assert.match(html, /rel="apple-touch-icon" sizes="180x180" href="\.\/apple-touch-icon\.png"/);
   assert.match(html, /rel="manifest" href="\.\/site\.webmanifest"/);
   assert.match(html, /serviceWorker\.register\("\.\/service-worker\.js"\)/);
   assert.equal(manifest.display, 'standalone');
+  assert.equal(manifest.short_name, 'Just nu: SR');
   assert.equal(manifest.start_url, './');
   assert.equal(manifest.scope, './');
   assert.match(favicon, /<rect width="512" height="512" fill="#e32444"\/>/);
