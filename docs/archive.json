@@ -49896,6 +49896,10 @@
     {
       "id": "446815eda855d50e4cfcd42eea63cc651f631a223b42b47eb0e786cc8740da92",
       "text": "Just nu: Uppgifter om Yasin tillbakavisas"
+    },
+    {
+      "id": "a20a3aab807c0e1ed04f1c454c6e7adab359fe57fbc098fdf8863432880c1077",
+      "text": "Just nu: Påstådd Yasin-spelning tillbakavisas"
     }
   ],
   "captures": [
@@ -124736,6 +124740,12 @@
       "headlineId": "446815eda855d50e4cfcd42eea63cc651f631a223b42b47eb0e786cc8740da92",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-om-yasinspelning-tillbakavisas",
       "capturedAt": "2026-12-18T09:22:39.903Z"
+    },
+    {
+      "filename": "1797586365910_0.webp",
+      "headlineId": "a20a3aab807c0e1ed04f1c454c6e7adab359fe57fbc098fdf8863432880c1077",
+      "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-om-yasinspelning-tillbakavisas",
+      "capturedAt": "2026-12-18T09:32:45.910Z"
     }
   ]
 }
