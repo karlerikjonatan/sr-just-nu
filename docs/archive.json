@@ -49912,6 +49912,10 @@
     {
       "id": "959422274e0f4bd8e8e9118b3de446faff458023013a2ecce4a435b830e85795",
       "text": "Just nu: Då väntas elpriset gå ner"
+    },
+    {
+      "id": "b000eabcb798345a98e8796636201107a1a0b04e9b972ce25bdb7edc2e834071",
+      "text": "Just nu: Svensk medaljsuccé i Världscupen"
     }
   ],
   "captures": [
@@ -124776,6 +124780,12 @@
       "headlineId": "959422274e0f4bd8e8e9118b3de446faff458023013a2ecce4a435b830e85795",
       "articleUrl": "https://www.sverigesradio.se/artikel/elpriset-vantas-ga-ner-efter-nyar",
       "capturedAt": "2026-12-18T10:22:33.167Z"
+    },
+    {
+      "filename": "1797591172153_0.webp",
+      "headlineId": "b000eabcb798345a98e8796636201107a1a0b04e9b972ce25bdb7edc2e834071",
+      "articleUrl": "https://www.sverigesradio.se/artikel/mobargs-succe-efter-skadan-karriarens-forsta-pallplats",
+      "capturedAt": "2026-12-18T10:52:52.153Z"
     }
   ]
 }
