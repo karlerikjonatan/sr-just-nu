@@ -12,8 +12,5 @@ Ett arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se
 - Samma rubrik sparas bara en gång.
 - Webbplatsen i `docs/index.html` visar rubrikerna som ett enkelt nyhetsflöde.
 - Webbplatsen kan installeras på hemskärmen och visar de senaste sparade rubrikerna offline. En notis visar när flödet inte kan uppdateras; äldre poster kan bara visas offline om de redan har laddats under det pågående besöket.
-- Rubrikerna visas från nyast till äldst när tid finns. Datumgrupper innehåller även rubriker utan länk som vanlig text.
-- Sök rubriker i hela arkivet, inklusive rubriker utan datum. Hela arkivet hämtas först när sökning används.
 
-Processen körs i GitHub Actions och startas med ett externt
-tidstyrt anrop. GitHub Actions sparar sedan nya ändringar i arkivet.
+Processen körs i GitHub Actions och startas med ett externt tidstyrt anrop. GitHub Actions sparar sedan nya ändringar i arkivet.
