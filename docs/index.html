@@ -98,7 +98,6 @@
     }
 
     .filter-search { flex: 1 1 240px; }
-    .filter-date { flex: 1 1 150px; }
     .filter-field label { font-weight: 600; }
 
     .filter-field input {
@@ -261,20 +260,12 @@
 <body>
   <main id="main">
     <p class="connection-status" id="connection-status" role="status" hidden></p>
-    <div class="archive-filters" role="search" aria-label="Sök och filtrera arkivet">
+    <div class="archive-filters" role="search" aria-label="Sök i arkivet">
       <div class="filter-field filter-search">
         <label for="archive-search">Sök rubrik</label>
         <input id="archive-search" type="search" autocomplete="off" disabled>
       </div>
-      <div class="filter-field filter-date">
-        <label for="date-from">Från datum</label>
-        <input id="date-from" type="date" disabled>
-      </div>
-      <div class="filter-field filter-date">
-        <label for="date-to">Till datum</label>
-        <input id="date-to" type="date" disabled>
-      </div>
-      <button class="filter-action" id="filter-clear" type="button" hidden>Rensa filter</button>
+      <button class="filter-action" id="filter-clear" type="button" hidden>Rensa sökning</button>
       <p class="filter-status" id="filter-status" role="status" hidden></p>
       <button class="filter-action" id="archive-retry" type="button" hidden>Försök igen</button>
     </div>
@@ -288,8 +279,6 @@
       const sentinel = document.getElementById("pagination-sentinel");
       const status = document.getElementById("connection-status");
       const search = document.getElementById("archive-search");
-      const dateFrom = document.getElementById("date-from");
-      const dateTo = document.getElementById("date-to");
       const clearFilters = document.getElementById("filter-clear");
       const filterStatus = document.getElementById("filter-status");
       const retry = document.getElementById("archive-retry");
@@ -433,7 +422,7 @@
       }
 
       function filtersActive() {
-        return !!(search.value.trim() || dateFrom.value || dateTo.value);
+        return !!search.value.trim();
       }
 
       function setFilterStatus(message, canRetry = false) {
@@ -460,19 +449,12 @@
       async function applyFilters() {
         const version = ++filterVersion;
         const query = search.value.trim().toLocaleLowerCase("sv-SE");
-        const from = dateFrom.value;
-        const to = dateTo.value;
-        const active = !!(query || from || to);
+        const active = !!query;
         let archiveFailed = false;
         clearFilters.hidden = !active;
         if (observer) observer.disconnect();
         sentinel.style.display = "none";
         setFilterStatus("");
-        if (from && to && from > to) {
-          setFilterStatus("Från datum måste vara före eller samma dag som till datum.");
-          flow.replaceChildren();
-          return;
-        }
         if ((active && hasOlder) || archivePromise) {
           setFilterStatus("Laddar arkivet …");
           try {
@@ -488,15 +470,9 @@
           }
         }
         if (version !== filterVersion) return;
-        items = active ? allItems.filter(item => {
-          if (query && !item.text.toLocaleLowerCase("sv-SE").includes(query)) return false;
-          if (from || to) {
-            if (!item.capturedAt) return false;
-            const day = localDateKey(item.capturedAt);
-            if ((from && day < from) || (to && day > to)) return false;
-          }
-          return true;
-        }) : allItems;
+        items = active
+          ? allItems.filter(item => item.text.toLocaleLowerCase("sv-SE").includes(query))
+          : allItems;
         cursor = 0;
         groupKey = undefined;
         list = undefined;
@@ -510,9 +486,9 @@
         if (archiveFailed && observer) observer.disconnect();
       }
 
-      for (const input of [search, dateFrom, dateTo]) input.addEventListener("input", applyFilters);
+      search.addEventListener("input", applyFilters);
       clearFilters.addEventListener("click", () => {
-        search.value = dateFrom.value = dateTo.value = "";
+        search.value = "";
         applyFilters();
       });
       retry.addEventListener("click", () => filtersActive() ? applyFilters() : showMore());
@@ -547,7 +523,7 @@
           }
           items = allItems = data.headlines;
           hasOlder = data.total > items.length;
-          for (const input of [search, dateFrom, dateTo]) input.disabled = false;
+          search.disabled = false;
           recentLoaded = true;
           recentFromCache = fromCache;
           updateConnectionStatus();

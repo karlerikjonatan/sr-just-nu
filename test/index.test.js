@@ -220,8 +220,6 @@ async function renderPage(archive, options = {}) {
     ['main', element('main')],
     ['connection-status', element('p')],
     ['archive-search', element('input')],
-    ['date-from', element('input')],
-    ['date-to', element('input')],
     ['filter-clear', element('button')],
     ['filter-status', element('p')],
     ['archive-retry', element('button')],
@@ -297,27 +295,16 @@ test('search loads the archive on demand and includes case-insensitive undated m
   assert.equal(nodes.get('filter-status').hidden, true);
 });
 
-test('date range is inclusive, uses local calendar dates and excludes missing dates', async () => {
-  const items = [
-    headline('Just nu: Utan datum', null, 'https://example.com/'),
-    headline('Just nu: Utan länk', '2026-06-19T10:00:00.000Z'),
-    headline('Just nu: Före', '2026-06-18T10:00:00.000Z', 'https://example.com/'),
-    headline('Just nu: På dagen', '2026-06-19T10:00:00.000Z', 'https://example.com/'),
-    headline('Just nu: Efter', '2026-06-20T10:00:00.000Z', 'https://example.com/'),
-  ];
-  const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
-  const from = nodes.get('date-from');
-  const to = nodes.get('date-to');
-  from.value = to.value = '2026-06-19';
-  await from.listeners.input();
-  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: På dagen', 'Just nu: Utan länk']);
-  nodes.get('archive-search').value = 'utan';
+test('search retains date headings without offering date filters', async () => {
+  const { nodes } = await renderPage({ schemaVersion: 2, headlines: [
+    headline('Just nu: Sökträff', '2026-06-19T10:00:00.000Z', 'https://example.com/'),
+  ] });
+  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
+  assert.doesNotMatch(html, /type="date"/);
+  nodes.get('archive-search').value = 'sökträff';
   await nodes.get('archive-search').listeners.input();
-  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: Utan länk']);
-  from.value = '2026-06-20';
-  await from.listeners.input();
-  assert.deepEqual(renderedHeadlines(nodes), []);
-  assert.match(nodes.get('filter-status').textContent, /Från datum/);
+  assert.equal(nodes.get('flow').children[0].children[0].tag, 'h2');
+  assert.match(nodes.get('flow').children[0].children[0].textContent, /juni 2026/);
 });
 
 test('filtered results are rendered incrementally and archive errors can be retried', async () => {
@@ -359,19 +346,6 @@ test('clearing filters while the archive loads restores the complete feed', asyn
   intersect();
   assert.equal(renderedHeadlines(nodes).length, 200);
   assert.deepEqual(requests, ['recent.json', 'archive.json']);
-});
-
-test('date filtering compares local days rather than UTC date strings', async () => {
-  const timestamp = '2026-06-19T23:30:00.000Z';
-  const date = new Date(timestamp);
-  const localDay = [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'),
-    String(date.getDate()).padStart(2, '0')].join('-');
-  const { nodes } = await renderPage({ schemaVersion: 2, headlines: [
-    headline('Just nu: Sent', timestamp, 'https://example.com/'),
-  ] });
-  nodes.get('date-from').value = nodes.get('date-to').value = localDay;
-  await nodes.get('date-from').listeners.input();
-  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: Sent']);
 });
 
 test('page reports cached recent data even when the browser says it is online', async () => {
