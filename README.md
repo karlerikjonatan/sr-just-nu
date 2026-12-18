@@ -11,10 +11,19 @@ Ett automatiskt arkiv för Just nu-notiser på [Sveriges Radio](https://www.sver
 - `docs/recent.json` uppdateras samtidigt och innehåller de första 100 rubrikerna i flödet. Äldre poster hämtas först när de behövs.
 - Samma rubrik sparas bara en gång.
 - Webbplatsen i `docs/index.html` visar rubrikerna som ett enkelt nyhetsflöde.
+- Webbplatsen kan installeras på hemskärmen och visar de senaste rubrikerna offline.
 - Rubrikerna visas från nyast till äldst när tid och länk finns.
 
 Processen körs automatiskt i GitHub Actions och startas med ett externt
 tidstyrt anrop. GitHub Actions sparar sedan nya ändringar i arkivet.
+
+## Lägg till på hemskärmen
+
+- **iPhone/iPad:** Öppna sidan i Safari, tryck på Dela och välj Lägg till på hemskärmen.
+- **Android:** Öppna sidan i Chrome, tryck på menyn och välj Installera app eller Lägg till på startskärmen.
+
+Den installerade sidan öppnas i eget fönster och de senaste rubrikerna finns
+tillgängliga även utan nätverk efter att sidan har laddats en gång.
 
 ## Kör lokalt
 

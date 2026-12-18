@@ -291,3 +291,32 @@ test('page retains recent headlines when older archive loading is unavailable', 
   assert.equal(nodes.get('flow').children[0].children[0].children.length, 100);
   assert.deepEqual(requests, ['recent.json']);
 });
+
+test('page provides installable home-screen metadata and correctly sized icons', () => {
+  const root = path.join(__dirname, '..', 'docs');
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'site.webmanifest'), 'utf8'));
+
+  assert.match(html, /name="apple-mobile-web-app-capable" content="yes"/);
+  assert.match(html, /name="apple-mobile-web-app-title" content="Just nu:"/);
+  assert.match(html, /rel="apple-touch-icon" sizes="180x180" href="\.\/apple-touch-icon\.png"/);
+  assert.match(html, /rel="manifest" href="\.\/site\.webmanifest"/);
+  assert.match(html, /serviceWorker\.register\("\.\/service-worker\.js"\)/);
+  assert.equal(manifest.display, 'standalone');
+  assert.equal(manifest.start_url, './');
+  assert.equal(manifest.scope, './');
+
+  const icons = [
+    { path: 'apple-touch-icon.png', size: 180 },
+    ...manifest.icons.map(icon => ({
+      path: icon.src.replace(/^\.\//, ''),
+      size: Number.parseInt(icon.sizes, 10),
+    })),
+  ];
+  for (const icon of icons) {
+    const png = fs.readFileSync(path.join(root, icon.path));
+    assert.equal(png.toString('ascii', 1, 4), 'PNG');
+    assert.equal(png.readUInt32BE(16), icon.size);
+    assert.equal(png.readUInt32BE(20), icon.size);
+  }
+});
