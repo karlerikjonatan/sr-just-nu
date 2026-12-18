@@ -200,6 +200,7 @@ test('main repairs a missing recent archive even when there are no new headlines
 function element(tag) {
   return {
     tag, children: [], attributes: {}, listeners: {}, hidden: false,
+    textContent: tag === 'button' ? 'Visa fler' : '',
     append(...children) { this.children.push(...children); },
     setAttribute(name, value) { this.attributes[name] = value; },
     addEventListener(name, callback) { this.listeners[name] = callback; },
@@ -287,6 +288,7 @@ test('page retains recent headlines and allows retry when older archive fails', 
   assert.equal(nodes.get('flow').children[0].children[0].children.length, 100);
   assert.equal(nodes.get('load-error').hidden, false);
   assert.equal(more.hidden, false);
+  assert.equal(more.textContent, 'Visa fler');
   await more.listeners.click();
   assert.equal(nodes.get('flow').children[0].children[0].children.length, 101);
   assert.equal(nodes.get('load-error').hidden, true);

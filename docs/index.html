@@ -293,8 +293,6 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
         if (loading) return;
         if (cursor >= items.length && hasOlder) {
           loading = true;
-          more.disabled = true;
-          more.textContent = "Laddar…";
           loadError.hidden = true;
           try {
             const data = await fetchArchive("archive.json");
@@ -310,8 +308,6 @@ FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
             return;
           } finally {
             loading = false;
-            more.disabled = false;
-            more.textContent = "Visa fler";
           }
         }
         renderBatch();
