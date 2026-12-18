@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12497,
+  "total": 12499,
   "headlines": [
+    {
+      "text": "Just nu: Norskt bakslag i EM-finalen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tunga-norska-bakslaget-langa-guldsviten-sprackt-efter-skrall",
+      "capturedAt": "2026-12-18T22:12:34.881Z"
+    },
+    {
+      "text": "Just nu: Utredning om misstänkt röstköp läggs ner",
+      "articleUrl": "https://www.sverigesradio.se/artikel/utredning-om-misstankta-rostkop-laggs-ner",
+      "capturedAt": "2026-12-18T22:08:01.136Z"
+    },
     {
       "text": "Just nu: Mangione döms till över 35 års fängelse",
       "articleUrl": "https://www.sverigesradio.se/artikel/luigi-mangione-doms-till-over-35-ars-fangelse",
@@ -491,16 +501,6 @@
       "text": "Just nu: Varning för halka – flera olyckor",
       "capturedAt": "2026-12-16T06:27:31.350Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/olyckor-i-morgonrusning-halka-pa-flera-hall"
-    },
-    {
-      "text": "Just nu: Nya Nvidia-uppgifter om fler kvinnor",
-      "capturedAt": "2026-12-16T06:02:39.939Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/new-york-times-huang-hade-affarer-med-fler-kvinnor"
-    },
-    {
-      "text": "Just nu: Nytt Nvidia-erkännande, enligt uppgift",
-      "capturedAt": "2026-12-16T05:57:24.632Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/new-york-times-huang-hade-affarer-med-fler-kvinnor"
     }
   ]
 }
