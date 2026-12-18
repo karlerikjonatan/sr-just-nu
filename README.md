@@ -14,7 +14,7 @@ Ett arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se
 - Webbplatsen kan installeras på hemskärmen och visar de senaste rubrikerna offline.
 - Rubrikerna visas från nyast till äldst när tid och länk finns.
 
-Processen körs automatiskt i GitHub Actions och startas med ett externt
+Processen körs i GitHub Actions och startas med ett externt
 tidstyrt anrop. GitHub Actions sparar sedan nya ändringar i arkivet.
 
 ## Lägg till på hemskärmen
