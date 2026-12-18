@@ -49880,6 +49880,10 @@
     {
       "id": "0504e49c93f367c4873ece8bed26812b670c002d71808225682fa65401cce87b",
       "text": "Just nu: En död efter brand på äldreboende"
+    },
+    {
+      "id": "f5e4c8a1e6912dbc9c60aa1407cbf3ef95d2b862cf6219354bb0f33d0c051d1f",
+      "text": "Just nu: Äldre kvinna död i brand på boende"
     }
   ],
   "captures": [
@@ -124696,6 +124700,12 @@
       "headlineId": "0504e49c93f367c4873ece8bed26812b670c002d71808225682fa65401cce87b",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-pa-aldreboende-i-molndal-en-person-till-sjukhus",
       "capturedAt": "2026-12-18T06:32:49.804Z"
+    },
+    {
+      "filename": "1797575851760_0.webp",
+      "headlineId": "f5e4c8a1e6912dbc9c60aa1407cbf3ef95d2b862cf6219354bb0f33d0c051d1f",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-pa-aldreboende-i-molndal-en-person-till-sjukhus",
+      "capturedAt": "2026-12-18T06:37:31.760Z"
     }
   ]
 }
