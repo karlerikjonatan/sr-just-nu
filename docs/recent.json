@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12496,
+  "total": 12497,
   "headlines": [
+    {
+      "text": "Just nu: Mangione döms till över 35 års fängelse",
+      "articleUrl": "https://www.sverigesradio.se/artikel/luigi-mangione-doms-till-over-35-ars-fangelse",
+      "capturedAt": "2026-12-18T21:37:29.510Z"
+    },
     {
       "text": "Just nu: Mangione döms till över 35 års fängelse",
       "articleUrl": "https://www.sverigesradio.se/artikel/luigi-mangione-doms-till-over-35-ars-fangelse",
@@ -496,11 +501,6 @@
       "text": "Just nu: Nytt Nvidia-erkännande, enligt uppgift",
       "capturedAt": "2026-12-16T05:57:24.632Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/new-york-times-huang-hade-affarer-med-fler-kvinnor"
-    },
-    {
-      "text": "Just nu: Kvinna död efter brand i Örebro",
-      "capturedAt": "2026-12-16T04:37:29.678Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hittad-dod-i-lagenhetsbrand-i-varberga"
     }
   ]
 }
