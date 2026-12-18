@@ -49876,6 +49876,10 @@
     {
       "id": "95c9fef4f0ebd164f84400d185904e25fc37d062a8d27380a32ade1336d6e9cc",
       "text": "Just nu: Timberlake berättar om övergrepp"
+    },
+    {
+      "id": "0504e49c93f367c4873ece8bed26812b670c002d71808225682fa65401cce87b",
+      "text": "Just nu: En död efter brand på äldreboende"
     }
   ],
   "captures": [
@@ -124686,6 +124690,12 @@
       "headlineId": "95c9fef4f0ebd164f84400d185904e25fc37d062a8d27380a32ade1336d6e9cc",
       "articleUrl": "https://www.sverigesradio.se/artikel/timberlake-utsattes-for-overgrepp-som-barn",
       "capturedAt": "2026-12-18T05:22:44.973Z"
+    },
+    {
+      "filename": "1797575569804_0.webp",
+      "headlineId": "0504e49c93f367c4873ece8bed26812b670c002d71808225682fa65401cce87b",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-pa-aldreboende-i-molndal-en-person-till-sjukhus",
+      "capturedAt": "2026-12-18T06:32:49.804Z"
     }
   ]
 }
