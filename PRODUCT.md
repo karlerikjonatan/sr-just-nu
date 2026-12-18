@@ -8,11 +8,11 @@ web
 
 ## Users
 
-Besökare som snabbt vill följa eller söka historiska "Just nu:"-notiser från Sveriges Radio.
+Besökare som snabbt vill följa historiska "Just nu:"-notiser från Sveriges Radio.
 
 ## Product Purpose
 
-Ett automatiskt arkiv som samlar just nu-notiser som text och gör dem sökbara och läsbara, utan att förlita sig på skärmdumpar.
+Ett automatiskt arkiv som samlar just nu-notiser som läsbar text.
 
 ## Positioning
 
@@ -38,13 +38,10 @@ Statisk GitHub Pages-sida. Data hämtas från `docs/archive.json`; varje post ka
 ## Evidence on Hand
 
 - `docs/archive.json`: kanonisk textbaserad datakälla.
-- `docs/analytics/index.html`: befintlig analysyta.
-- `docs/wrapped/index.html`: befintlig visualiseringsyta i annan design.
-- `/docs/index.html`: befintlig skärmdumpsbaserad galleri.
+- `docs/index.html`: textbaserat flöde.
 
 ## Product Principles
 
 - Text före bild.
 - Senaste uppdatering synlig först.
-- Söktrafik och direktlänkar ska fungera utan JavaScript-kondition.
 - Tillgänglighet och mobilbeteende före dekor.

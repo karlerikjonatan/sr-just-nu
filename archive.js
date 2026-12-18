@@ -3,51 +3,31 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ARCHIVE_PATH = path.join(__dirname, 'docs', 'archive.json');
-const SCREENSHOT_PATTERN = /^(\d+)_(\d+)\.webp$/;
-
-function headlineId(text) {
-  return crypto.createHash('sha256').update(text, 'utf8').digest('hex');
-}
-
-function capturedAt(filename) {
-  const match = filename.match(SCREENSHOT_PATTERN);
-  if (!match || !Number.isSafeInteger(Number(match[1]))) {
-    throw new Error(`Invalid screenshot filename: ${filename}`);
-  }
-  const date = new Date(Number(match[1]));
-  if (Number.isNaN(date.getTime())) throw new Error(`Invalid screenshot timestamp: ${filename}`);
-  return date.toISOString();
-}
 
 function validateArchive(archive) {
   const fail = message => { throw new Error(`Invalid archive: ${message}`); };
-  if (!archive || archive.schemaVersion !== 1 ||
-      !Array.isArray(archive.headlines) || !Array.isArray(archive.captures)) {
-    fail('expected schemaVersion 1 with headlines and captures arrays');
+  if (!archive || archive.schemaVersion !== 2 || !Array.isArray(archive.headlines)) {
+    fail('expected schemaVersion 2 with a headlines array');
   }
-  const ids = new Set();
   const texts = new Set();
   for (const headline of archive.headlines) {
-    if (!headline || typeof headline.text !== 'string' || !headline.text.trim() ||
-        headline.id !== headlineId(headline.text)) {
-      fail('headline must have nonempty exact text and its SHA-256 ID');
+    if (!headline || typeof headline.text !== 'string' || !headline.text.trim()) {
+      fail('headline must have nonempty text');
     }
-    if (ids.has(headline.id) || texts.has(headline.text)) fail('duplicate headline');
-    ids.add(headline.id);
+    if (texts.has(headline.text)) fail('duplicate headline');
     texts.add(headline.text);
-  }
-  const filenames = new Set();
-  for (const capture of archive.captures) {
-    if (!capture || typeof capture.filename !== 'string') fail('capture needs a filename');
-    if (filenames.has(capture.filename)) fail(`duplicate capture ${capture.filename}`);
-    filenames.add(capture.filename);
-    if (capture.capturedAt !== capturedAt(capture.filename)) fail('capture time must match filename');
-    if (capture.headlineId !== null && !ids.has(capture.headlineId)) fail('unknown headline reference');
-    if (capture.articleUrl !== null) {
-      if (typeof capture.articleUrl !== 'string') fail('articleUrl must be a URL or null');
+    if (headline.capturedAt !== null) {
+      if (typeof headline.capturedAt !== 'string') fail('invalid observation time');
+      const date = new Date(headline.capturedAt);
+      if (Number.isNaN(date.getTime()) || date.toISOString() !== headline.capturedAt) {
+        fail('invalid observation time');
+      }
+    }
+    if (headline.articleUrl !== null) {
+      if (typeof headline.articleUrl !== 'string') fail('articleUrl must be a URL or null');
       let url;
       try {
-        url = new URL(capture.articleUrl);
+        url = new URL(headline.articleUrl);
       } catch {
         fail('invalid article URL');
       }
@@ -72,4 +52,4 @@ function saveArchive(archive, file = ARCHIVE_PATH) {
   }
 }
 
-module.exports = { ARCHIVE_PATH, SCREENSHOT_PATTERN, headlineId, capturedAt, validateArchive, loadArchive, saveArchive };
+module.exports = { ARCHIVE_PATH, validateArchive, loadArchive, saveArchive };

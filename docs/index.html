@@ -1,79 +1,321 @@
-<!DOCTYPE html>
+<!doctype html>
+<!--
+THESIS: Endast Sveriges Radios textflöde för Just nu:-rubriker, utan masthead, sök eller övrig nyhetsyta.
+OWN-WORLD: Grå sidbakgrund, vit rubrikpanel, svart brödtext och SR-rött på Just nu:-prefixet.
+STORY: Besökaren läser det senaste Just nu:-flödet i kronologisk ordning och kan öppna källnotisen.
+FIRST VIEWPORT: En ljus vit block på grå bakgrund, med två eller fler kompakta rubriker separerade av tunna linjer.
+FORM: Direkt återskapande av sverigesradio.se #main > div > div > div.
+-->
 <html lang="sv">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B8%3C/text%3E%3C/svg%3E">
-  <title>Just nu:</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Just nu: — Sveriges Radio</title>
   <style>
-    * { margin: 0; padding: 0; }
-    img { display: block; height: auto; max-width: 100%; }
-    body { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.25rem; }
-    a { display: block; }
-    #sentinel { height: 1px; }
+    @font-face {
+      font-family: "SR Lab";
+      src: url("https://static-cdn.sr.se/webben/production/1.570.1/_next/static/media/SRLab_Regular-s.p.1vykcpbji_1-b.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "SR Lab";
+      src: url("https://static-cdn.sr.se/webben/production/1.570.1/_next/static/media/SRLab_SemiBold-s.p.3_o15ec15zhi2.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --page: #f1f2f4;
+      --panel: #ffffff;
+      --ink: #050505;
+      --live: #e32444;
+      --divider: #d8dadd;
+    }
+
+    * { box-sizing: border-box; }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      background: var(--page);
+      color: var(--ink);
+      font-family: "SR Lab", Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      width: 800px;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 16px 32px 32px;
+    }
+
+    .flow {
+      width: 736px;
+      max-width: 100%;
+      margin: 0;
+      display: grid;
+      gap: 16px;
+    }
+
+    .date-group {
+      margin: 0;
+      padding: 16px 24px;
+      background: var(--panel);
+    }
+
+    .date-heading {
+      margin: 0 0 8px;
+      color: #62625f;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 16px;
+    }
+
+    .day-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .flow-item {
+      margin: 0;
+    }
+
+    .flow-link {
+      display: block;
+      width: 100%;
+      color: var(--ink);
+      text-decoration: none;
+      text-align: left;
+    }
+
+    .headline-heading {
+      margin: 0;
+      font-family: "SR Lab", Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 22px;
+    }
+
+    .live {
+      color: var(--live);
+      white-space: nowrap;
+    }
+
+    .headline {
+      color: #050505;
+      font-weight: 600;
+      line-height: inherit;
+    }
+
+    .flow-link:hover .headline {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .flow-link:focus-visible {
+      outline: 3px solid #006fbb;
+      outline-offset: 5px;
+    }
+
+    .divider {
+      height: 1px;
+      margin: 15px 0;
+      background: var(--divider);
+    }
+
+    .flow-item:last-child .divider {
+      display: none;
+    }
+
+    .more {
+      display: block;
+      margin: 16px auto;
+      padding: 10px 20px;
+      border: 1px solid #62625f;
+      background: var(--panel);
+      color: var(--ink);
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .more:focus-visible {
+      outline: 3px solid #006fbb;
+      outline-offset: 3px;
+    }
+
+    .more[hidden] {
+      display: none;
+    }
+
+    .error {
+      width: 736px;
+      max-width: 100%;
+      margin: 0;
+      background: var(--panel);
+      padding: 16px 24px;
+    }
+
+    @media (max-width: 800px) {
+      main {
+        width: 100%;
+        padding: 16px;
+      }
+
+      .flow {
+        width: 100%;
+      }
+
+      .error {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 420px) {
+      main {
+        padding: 8px;
+      }
+
+      .date-group {
+        padding: 14px 16px;
+      }
+
+      .headline-heading {
+        font-size: 16px;
+        line-height: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto; }
+    }
   </style>
 </head>
 <body>
-  <div id="gallery"></div>
-  <div id="sentinel"></div>
+  <main id="main">
+    <div class="flow" id="flow" aria-label="Just nu"></div>
+    <button class="more" id="more" type="button" hidden>Visa fler</button>
+  </main>
+
   <script>
-(function () {
-  var BATCH = 100;
-  var gallery = document.getElementById('gallery');
-  var sentinel = document.getElementById('sentinel');
-  var items = [];
-  var cursor = 0;
+    (function () {
+      const flow = document.getElementById("flow");
+      const more = document.getElementById("more");
+      const batchSize = 100;
+      let items = [];
+      let cursor = 0;
+      let groupKey;
+      let list;
+      let observer;
 
-  function renderBatch() {
-    var end = Math.min(cursor + BATCH, items.length);
-    var frag = document.createDocumentFragment();
-    for (; cursor < end; cursor++) {
-      var item = items[cursor];
-      var img = document.createElement('img');
-      img.setAttribute('src', 'screenshots/' + item.f);
-      img.setAttribute('loading', 'lazy');
-      img.setAttribute('width', '768');
-      img.setAttribute('height', '32');
-      if (item.href) {
-        var a = document.createElement('a');
-        a.setAttribute('href', item.href);
-        a.setAttribute('target', '_blank');
-        a.setAttribute('rel', 'noopener noreferrer');
-        a.appendChild(img);
-        frag.appendChild(a);
-      } else {
-        frag.appendChild(img);
+      function splitHeadline(text) {
+        const match = text.match(/^Just nu:\s*/i);
+        if (!match) return { live: "", headline: text };
+        return {
+          live: match[0].trimEnd() + " ",
+          headline: text.slice(match[0].length)
+        };
       }
-    }
-    gallery.appendChild(frag);
-    if (cursor >= items.length) observer.disconnect();
-  }
 
-  var observer = new IntersectionObserver(function (entries) {
-    if (entries[0].isIntersecting && cursor < items.length) renderBatch();
-  });
+      function renderBatch() {
+        const end = Math.min(cursor + batchSize, items.length);
+        for (; cursor < end; cursor++) {
+          const item = items[cursor];
+          const date = item.capturedAt && item.articleUrl ? new Date(item.capturedAt) : null;
+          const dateKey = date
+            ? [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"),
+              String(date.getDate()).padStart(2, "0")].join("-")
+            : "";
+          if (dateKey !== groupKey) {
+            groupKey = dateKey;
+            const section = document.createElement("section");
+            section.className = "date-group";
+            list = document.createElement("ol");
+            list.className = "day-list";
+            if (date) {
+              const heading = document.createElement("h2");
+              heading.className = "date-heading";
+              heading.textContent = new Intl.DateTimeFormat("sv-SE", {
+                day: "numeric", month: "long", year: "numeric"
+              }).format(date);
+              list.setAttribute("aria-label", heading.textContent);
+              section.append(heading);
+            } else {
+              list.setAttribute("aria-label", "Rubriker utan datum eller länk");
+            }
+            section.append(list);
+            flow.append(section);
+          }
 
-  fetch('archive.json', { cache: 'no-cache' })
-    .then(function (res) {
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      return res.json();
-    })
-    .then(function (data) {
-      if (!data || data.schemaVersion !== 1 || !Array.isArray(data.captures)) {
-        throw new Error('Unsupported archive schema');
+          const parts = splitHeadline(item.text);
+          const li = document.createElement("li");
+          li.className = "flow-item";
+          const link = document.createElement(date ? "a" : "div");
+          link.className = "flow-link";
+          if (date) {
+            link.href = item.articleUrl;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+          }
+          const headlineHeading = document.createElement("h3");
+          headlineHeading.className = "headline-heading";
+          const live = document.createElement("span");
+          live.className = "live";
+          live.textContent = parts.live;
+          const headline = document.createElement("span");
+          headline.className = "headline";
+          headline.textContent = parts.headline;
+          headlineHeading.append(live, headline);
+          const divider = document.createElement("div");
+          divider.className = "divider";
+          divider.setAttribute("aria-hidden", "true");
+          link.append(headlineHeading);
+          li.append(link, divider);
+          list.append(li);
+        }
+        more.hidden = cursor >= items.length;
+        if (more.hidden && observer) observer.disconnect();
       }
-      items = data.captures.slice().sort(function (a, b) {
-        var partsA = a.filename.slice(0, -5).split('_');
-        var partsB = b.filename.slice(0, -5).split('_');
-        return Number(partsB[0]) - Number(partsA[0]) || Number(partsB[1]) - Number(partsA[1]);
-      }).map(function (capture) {
-        return { f: capture.filename, href: capture.articleUrl };
-      });
-      renderBatch();
-      observer.observe(sentinel);
-    })
-    .catch(function (err) { console.error('Could not load archive.json', err); });
-})();
+
+      more.addEventListener("click", renderBatch);
+
+      fetch("archive.json", { cache: "no-cache" })
+        .then(response => {
+          if (!response.ok) throw new Error("Kunde inte läsa arkivet");
+          return response.json();
+        })
+        .then(data => {
+          if (!data || data.schemaVersion !== 2 || !Array.isArray(data.headlines)) {
+            throw new Error("Arkivets format stöds inte");
+          }
+          const dated = data.headlines.filter(item => item.capturedAt && item.articleUrl);
+          dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
+          const textOnly = data.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
+          items = dated.concat(textOnly);
+          renderBatch();
+          if (!more.hidden && "IntersectionObserver" in window) {
+            observer = new IntersectionObserver(entries => {
+              if (entries[0].isIntersecting) renderBatch();
+            });
+            observer.observe(more);
+          }
+        })
+        .catch(() => {
+          const notice = document.createElement("p");
+          notice.className = "error";
+          notice.textContent = "Just nu-flödet kunde inte laddas.";
+          document.getElementById("main").append(notice);
+        });
+    })();
   </script>
 </body>
 </html>
