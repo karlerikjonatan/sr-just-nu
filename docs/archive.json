@@ -49888,6 +49888,10 @@
     {
       "id": "386f93be7e3cc9d7c55ec383f5bcaaaaca44e3e4d3297316a24da6105facdd1f",
       "text": "Just nu: Smittorna ökar"
+    },
+    {
+      "id": "df599b3fc3f6e4cb6c68ba406950485e4d86f11c34011a7b83ab9be1166bddaf",
+      "text": "Just nu: Leksaksbutiken gör comeback"
     }
   ],
   "captures": [
@@ -124716,6 +124720,12 @@
       "headlineId": "386f93be7e3cc9d7c55ec383f5bcaaaaca44e3e4d3297316a24da6105facdd1f",
       "articleUrl": "https://www.sverigesradio.se/artikel/folkhalsomyndigheten-influensa-och-covid-19-fortsatter-att-oka",
       "capturedAt": "2026-12-18T08:47:55.206Z"
+    },
+    {
+      "filename": "1797584852969_0.webp",
+      "headlineId": "df599b3fc3f6e4cb6c68ba406950485e4d86f11c34011a7b83ab9be1166bddaf",
+      "articleUrl": "https://www.sverigesradio.se/artikel/br-leksaker-kommer-tillbaka-till-sverige-efter-atta-ar",
+      "capturedAt": "2026-12-18T09:07:32.969Z"
     }
   ]
 }
