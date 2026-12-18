@@ -86,10 +86,21 @@
     .date-heading {
       margin: 0;
       padding-inline: var(--day-inset);
+      position: sticky;
+      top: 8px;
+      z-index: 1;
       color: var(--muted);
       font-size: 13px;
       font-weight: 600;
       line-height: 16px;
+    }
+
+    .date-heading::before {
+      content: "";
+      position: absolute;
+      inset: -8px 0;
+      z-index: -1;
+      background: var(--page);
     }
 
     .day-list {

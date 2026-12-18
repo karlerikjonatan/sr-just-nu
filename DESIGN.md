@@ -38,6 +38,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 
 - Flödespanelerna fyller tillgänglig bredd utan maxbredd, med 16 px yttre padding upptill och på sidorna.
 - Panelernas text har 24 px sidpadding, eller 16 px på smala skärmar.
+- Datumrubriken fäster längst upp medan dess datumgrupp visas.
 
 ## States
 
