@@ -92,6 +92,41 @@ test('scraper deduplicates exact text and preserves homepage order', async () =>
   ]);
 });
 
+test('scraper resolves relative and HTTP(S) article links and rejects other URLs', async () => {
+  const anchor = href => ({ getAttribute: name => name === 'href' ? href : null });
+  const heading = (text, ownHref, relatedHref) => ({
+    textContent: text,
+    closest(selector) {
+      if (selector === 'a[href]') return ownHref === null ? null : anchor(ownHref);
+      return relatedHref === null ? null : { querySelector: () => anchor(relatedHref) };
+    },
+  });
+  const elements = [
+    heading('Just nu: Relative', '/article', 'https://other.example/ignored'),
+    heading('Just nu: HTTPS', null, 'https://example.com/secure'),
+    heading('Just nu: HTTP', 'http://example.com/story', null),
+    heading('Just nu: Script', 'javascript:alert(1)', null),
+    heading('Just nu: Mail', 'mailto:test@example.com', null),
+    heading('Just nu: Invalid', 'http://[', null),
+    heading('Just nu: Missing', null, null),
+  ];
+  const page = {
+    $$eval: async (selector, callback) => {
+      assert.equal(selector, 'h1, h2, h3, h4, h5, h6');
+      return vm.runInNewContext(`(${callback.toString()})(elements)`, {
+        elements, URL, window: { location: { href: 'https://www.sverigesradio.se/' } },
+      });
+    },
+  };
+  const result = await getHeadlines(page, new Set());
+  assert.deepEqual(result.map(item => item.articleUrl), [
+    'https://www.sverigesradio.se/article',
+    'https://example.com/secure',
+    'http://example.com/story',
+    null, null, null, null,
+  ]);
+});
+
 test('main writes new text and metadata once, then skips writes when unchanged', async t => {
   quietMain(t);
   const { archivePath } = fixture(t, { schemaVersion: 2, headlines: [headline('Just nu: Old')] });
