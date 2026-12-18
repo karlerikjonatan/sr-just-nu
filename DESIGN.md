@@ -36,9 +36,8 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 
 ## Layout
 
-- Huvudkolumn är 800 px bred på desktop.
-- Vit flödesblock är 736 px bred med 24 px sidmarginal.
-- Mobil använder 8–16 px yttre marginal och samma vita panel.
+- Flödespanelerna fyller tillgänglig bredd utan maxbredd, med 16 px yttre padding upptill och på sidorna.
+- Panelernas text har 24 px sidpadding, eller 16 px på smala skärmar.
 
 ## States
 
