@@ -1,7 +1,6 @@
 # sr-just-nu
 
-Ett automatiskt arkiv över rubriker som börjar med **"Just nu:"** på
-[Sveriges Radio](https://www.sverigesradio.se).
+Ett automatiskt arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se).
 
 **Arkivet:** https://karlerikjonatan.github.io/sr-just-nu/
 
