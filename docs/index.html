@@ -79,6 +79,65 @@
       line-height: 20px;
     }
 
+    .archive-filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: 12px 16px;
+      margin: 0 0 16px;
+      padding: 16px 24px;
+      background: var(--panel);
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    .filter-field {
+      display: grid;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .filter-search { flex: 1 1 240px; }
+    .filter-date { flex: 1 1 150px; }
+    .filter-field label { font-weight: 600; }
+
+    .filter-field input {
+      width: 100%;
+      min-width: 0;
+      min-height: 40px;
+      padding: 8px;
+      border: 1px solid var(--muted);
+      border-radius: 0;
+      background: var(--panel);
+      color: var(--ink);
+      font: inherit;
+    }
+
+    .filter-field input:focus-visible,
+    .filter-action:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .filter-action {
+      min-height: 40px;
+      padding: 8px 0;
+      border: 0;
+      background: none;
+      color: var(--ink);
+      font: inherit;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    .filter-status {
+      flex-basis: 100%;
+      margin: 0;
+      color: var(--muted);
+    }
+
     .date-group {
       --day-inset: 24px;
       margin: 0;
@@ -183,7 +242,8 @@
         padding: 14px var(--day-inset);
       }
 
-      .connection-status {
+      .connection-status,
+      .archive-filters {
         padding: 14px 16px;
       }
 
@@ -201,6 +261,23 @@
 <body>
   <main id="main">
     <p class="connection-status" id="connection-status" role="status" hidden></p>
+    <div class="archive-filters" role="search" aria-label="Sök och filtrera arkivet">
+      <div class="filter-field filter-search">
+        <label for="archive-search">Sök rubrik</label>
+        <input id="archive-search" type="search" autocomplete="off" disabled>
+      </div>
+      <div class="filter-field filter-date">
+        <label for="date-from">Från datum</label>
+        <input id="date-from" type="date" disabled>
+      </div>
+      <div class="filter-field filter-date">
+        <label for="date-to">Till datum</label>
+        <input id="date-to" type="date" disabled>
+      </div>
+      <button class="filter-action" id="filter-clear" type="button" hidden>Rensa filter</button>
+      <p class="filter-status" id="filter-status" role="status" hidden></p>
+      <button class="filter-action" id="archive-retry" type="button" hidden>Försök igen</button>
+    </div>
     <div class="flow" id="flow" aria-label="Just nu"></div>
     <div class="pagination-sentinel" id="pagination-sentinel" aria-hidden="true"></div>
   </main>
@@ -210,11 +287,20 @@
       const flow = document.getElementById("flow");
       const sentinel = document.getElementById("pagination-sentinel");
       const status = document.getElementById("connection-status");
+      const search = document.getElementById("archive-search");
+      const dateFrom = document.getElementById("date-from");
+      const dateTo = document.getElementById("date-to");
+      const clearFilters = document.getElementById("filter-clear");
+      const filterStatus = document.getElementById("filter-status");
+      const retry = document.getElementById("archive-retry");
       const batchSize = 100;
       let items = [];
+      let allItems = [];
       let cursor = 0;
       let hasOlder = false;
       let loading = false;
+      let archivePromise;
+      let filterVersion = 0;
       let groupKey;
       let groupIndex = 0;
       let list;
@@ -242,15 +328,18 @@
         };
       }
 
+      function localDateKey(timestamp) {
+        const date = new Date(timestamp);
+        return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"),
+          String(date.getDate()).padStart(2, "0")].join("-");
+      }
+
       function renderBatch() {
         const end = Math.min(cursor + batchSize, items.length);
         for (; cursor < end; cursor++) {
           const item = items[cursor];
           const date = item.capturedAt && item.articleUrl ? new Date(item.capturedAt) : null;
-          const dateKey = date
-            ? [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"),
-              String(date.getDate()).padStart(2, "0")].join("-")
-            : "";
+          const dateKey = date ? localDateKey(item.capturedAt) : "";
           if (dateKey !== groupKey) {
             groupKey = dateKey;
             const group = document.createElement("div");
@@ -303,7 +392,7 @@
           li.append(link, divider);
           list.append(li);
         }
-        if (cursor >= items.length && !hasOlder) {
+        if (cursor >= items.length && (!hasOlder || filtersActive())) {
           sentinel.style.display = "none";
           if (observer) observer.disconnect();
         } else if (observer) {
@@ -345,20 +434,106 @@
         });
       }
 
+      function filtersActive() {
+        return !!(search.value.trim() || dateFrom.value || dateTo.value);
+      }
+
+      function setFilterStatus(message, canRetry = false) {
+        filterStatus.textContent = message;
+        filterStatus.hidden = !message;
+        retry.hidden = !canRetry;
+      }
+
+      function loadOlder() {
+        if (!hasOlder) return Promise.resolve();
+        if (!archivePromise) {
+          archivePromise = fetchArchive("archive.json").then(({ data }) => {
+            const seen = new Set(allItems.map(item => item.text));
+            const dated = data.headlines.filter(item => item.capturedAt && item.articleUrl);
+            dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
+            const textOnly = data.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
+            allItems = allItems.concat(dated.concat(textOnly).filter(item => !seen.has(item.text)));
+            hasOlder = false;
+          }).finally(() => { archivePromise = null; });
+        }
+        return archivePromise;
+      }
+
+      async function applyFilters() {
+        const version = ++filterVersion;
+        const query = search.value.trim().toLocaleLowerCase("sv-SE");
+        const from = dateFrom.value;
+        const to = dateTo.value;
+        const active = !!(query || from || to);
+        let archiveFailed = false;
+        clearFilters.hidden = !active;
+        if (observer) observer.disconnect();
+        sentinel.style.display = "none";
+        setFilterStatus("");
+        if (from && to && from > to) {
+          setFilterStatus("Från datum måste vara före eller samma dag som till datum.");
+          flow.replaceChildren();
+          return;
+        }
+        if ((active && hasOlder) || archivePromise) {
+          setFilterStatus("Laddar arkivet …");
+          try {
+            await loadOlder();
+          } catch (error) {
+            console.error("Could not load archive:", error);
+            if (version !== filterVersion) return;
+            if (active) {
+              setFilterStatus("Kunde inte ladda arkivet. Kontrollera anslutningen och försök igen.", true);
+              return;
+            }
+            archiveFailed = true;
+          }
+        }
+        if (version !== filterVersion) return;
+        items = active ? allItems.filter(item => {
+          if (query && !item.text.toLocaleLowerCase("sv-SE").includes(query)) return false;
+          if (from || to) {
+            if (!item.capturedAt) return false;
+            const day = localDateKey(item.capturedAt);
+            if ((from && day < from) || (to && day > to)) return false;
+          }
+          return true;
+        }) : allItems;
+        cursor = 0;
+        groupKey = undefined;
+        list = undefined;
+        flow.replaceChildren();
+        sentinel.style.display = "";
+        setFilterStatus(archiveFailed
+          ? "Kunde inte ladda äldre rubriker. Kontrollera anslutningen och försök igen."
+          : active ? `${items.length} ${items.length === 1 ? "rubrik hittades" : "rubriker hittades"}.` : "",
+        archiveFailed);
+        renderBatch();
+        if (archiveFailed && observer) observer.disconnect();
+      }
+
+      for (const input of [search, dateFrom, dateTo]) input.addEventListener("input", applyFilters);
+      clearFilters.addEventListener("click", () => {
+        search.value = dateFrom.value = dateTo.value = "";
+        applyFilters();
+      });
+      retry.addEventListener("click", () => filtersActive() ? applyFilters() : showMore());
+
       async function showMore() {
         if (loading) return;
         if (cursor >= items.length && hasOlder) {
           loading = true;
+          const version = filterVersion;
           try {
-            const { data } = await fetchArchive("archive.json");
-            const seen = new Set(items.map(item => item.text));
-            const dated = data.headlines.filter(item => item.capturedAt && item.articleUrl);
-            dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
-            const textOnly = data.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
-            items = items.concat(dated.concat(textOnly).filter(item => !seen.has(item.text)));
-            hasOlder = false;
-          } catch {
+            await loadOlder();
+            if (version !== filterVersion || filtersActive()) return;
+            items = allItems;
+            setFilterStatus("");
+          } catch (error) {
+            console.error("Could not load archive:", error);
+            if (version !== filterVersion) return;
             if (observer) observer.disconnect();
+            setFilterStatus("Kunde inte ladda äldre rubriker. Kontrollera anslutningen och försök igen.", true);
             return;
           } finally {
             loading = false;
@@ -372,8 +547,9 @@
           if (!Number.isInteger(data.total) || data.total < data.headlines.length) {
             throw new Error("Arkivets format stöds inte");
           }
-          items = data.headlines;
+          items = allItems = data.headlines;
           hasOlder = data.total > items.length;
+          for (const input of [search, dateFrom, dateTo]) input.disabled = false;
           recentLoaded = true;
           recentFromCache = fromCache;
           updateConnectionStatus();

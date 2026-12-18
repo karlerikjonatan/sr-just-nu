@@ -202,8 +202,10 @@ test('main repairs a missing recent archive even when there are no new headlines
 function element(tag) {
   return {
     tag, children: [], attributes: {}, listeners: {}, hidden: false,
+    value: '',
     textContent: tag === 'button' ? 'Visa fler' : '',
     append(...children) { this.children.push(...children); },
+    replaceChildren(...children) { this.children = children; },
     setAttribute(name, value) { this.attributes[name] = value; },
     addEventListener(name, callback) { this.listeners[name] = callback; },
   };
@@ -217,6 +219,12 @@ async function renderPage(archive, options = {}) {
     ['pagination-sentinel', sentinel],
     ['main', element('main')],
     ['connection-status', element('p')],
+    ['archive-search', element('input')],
+    ['date-from', element('input')],
+    ['date-to', element('input')],
+    ['filter-clear', element('button')],
+    ['filter-status', element('p')],
+    ['archive-retry', element('button')],
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false };
@@ -225,6 +233,12 @@ async function renderPage(archive, options = {}) {
   const textOnly = archive.headlines.filter(item => !item.capturedAt || !item.articleUrl).reverse();
   const recent = { schemaVersion: 2, total: archive.headlines.length, headlines: dated.concat(textOnly).slice(0, 100) };
   const requests = [];
+  let intersection;
+  const IntersectionObserver = class {
+    constructor(callback) { intersection = callback; }
+    observe() {}
+    disconnect() {}
+  };
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
   const script = html.match(/<script>([\s\S]*?)<\/script>/i)[1];
   vm.runInNewContext(script, {
@@ -235,17 +249,16 @@ async function renderPage(archive, options = {}) {
     window: {
       navigator,
       addEventListener(name, callback) { listeners[name] = callback; },
-      ...(options.autoLoad ? { IntersectionObserver: class {
-        constructor(callback) { this.callback = callback; }
-        observe() { this.callback([{ isIntersecting: true }]); }
-        disconnect() {}
-      } } : {}),
+      IntersectionObserver,
     },
+    IntersectionObserver,
+    console: { error() {} },
     Intl,
     URL,
     fetch: async url => {
       requests.push(url);
       if (url === 'archive.json' && options.failOlder && options.failOlder()) return { ok: false };
+      if (url === 'archive.json' && options.waitForArchive) await options.waitForArchive;
       return {
         ok: true,
         headers: new Headers(url === 'recent.json' && options.cached ? { 'X-SR-Just-Nu-Cache': 'fallback' } : {}),
@@ -254,8 +267,112 @@ async function renderPage(archive, options = {}) {
     },
   });
   await new Promise(resolve => setImmediate(resolve));
-  return { nodes, requests, listeners, navigator };
+  return { nodes, requests, listeners, navigator, intersect: () => intersection([{ isIntersecting: true }]) };
 }
+
+function renderedHeadlines(nodes) {
+  return nodes.get('flow').children.flatMap(group => {
+    const section = group.children.find(child => child.tag === 'section');
+    return section.children[0].children.map(item =>
+      item.children[0].children[0].children.map(span => span.textContent).join(''));
+  });
+}
+
+test('search loads the archive on demand and includes case-insensitive undated matches', async () => {
+  const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
+  items.unshift(headline('Just nu: Äldre NYHET'));
+  const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items });
+  assert.deepEqual(requests, ['recent.json']);
+  const search = nodes.get('archive-search');
+  search.value = 'äldre nyhet';
+  await search.listeners.input();
+  assert.deepEqual(requests, ['recent.json', 'archive.json']);
+  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: Äldre NYHET']);
+  search.value = 'saknas';
+  await search.listeners.input();
+  assert.deepEqual(renderedHeadlines(nodes), []);
+  assert.equal(nodes.get('filter-status').textContent, '0 rubriker hittades.');
+  await nodes.get('filter-clear').listeners.click();
+  assert.equal(renderedHeadlines(nodes).length, 100);
+  assert.equal(nodes.get('filter-status').hidden, true);
+});
+
+test('date range is inclusive, uses local calendar dates and excludes missing dates', async () => {
+  const items = [
+    headline('Just nu: Utan datum', null, 'https://example.com/'),
+    headline('Just nu: Utan länk', '2026-06-19T10:00:00.000Z'),
+    headline('Just nu: Före', '2026-06-18T10:00:00.000Z', 'https://example.com/'),
+    headline('Just nu: På dagen', '2026-06-19T10:00:00.000Z', 'https://example.com/'),
+    headline('Just nu: Efter', '2026-06-20T10:00:00.000Z', 'https://example.com/'),
+  ];
+  const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
+  const from = nodes.get('date-from');
+  const to = nodes.get('date-to');
+  from.value = to.value = '2026-06-19';
+  await from.listeners.input();
+  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: På dagen', 'Just nu: Utan länk']);
+  nodes.get('archive-search').value = 'utan';
+  await nodes.get('archive-search').listeners.input();
+  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: Utan länk']);
+  from.value = '2026-06-20';
+  await from.listeners.input();
+  assert.deepEqual(renderedHeadlines(nodes), []);
+  assert.match(nodes.get('filter-status').textContent, /Från datum/);
+});
+
+test('filtered results are rendered incrementally and archive errors can be retried', async () => {
+  const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: Träff ${i}`));
+  let fail = true;
+  const { nodes, requests, intersect } = await renderPage({ schemaVersion: 2, headlines: items }, {
+    failOlder: () => fail,
+  });
+  const search = nodes.get('archive-search');
+  search.value = 'träff';
+  await search.listeners.input();
+  assert.equal(nodes.get('archive-retry').hidden, false);
+  assert.match(nodes.get('filter-status').textContent, /Kunde inte ladda arkivet/);
+  fail = false;
+  await nodes.get('archive-retry').listeners.click();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(renderedHeadlines(nodes).length, 100);
+  assert.equal(nodes.get('filter-status').textContent, '205 rubriker hittades.');
+  intersect();
+  assert.equal(renderedHeadlines(nodes).length, 200);
+  intersect();
+  assert.equal(renderedHeadlines(nodes).length, 205);
+  assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
+});
+
+test('clearing filters while the archive loads restores the complete feed', async () => {
+  const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: ${i}`));
+  let release;
+  const waitForArchive = new Promise(resolve => { release = resolve; });
+  const { nodes, requests, intersect } = await renderPage({ schemaVersion: 2, headlines: items }, { waitForArchive });
+  const search = nodes.get('archive-search');
+  search.value = '204';
+  const filtering = search.listeners.input();
+  nodes.get('filter-clear').listeners.click();
+  release();
+  await filtering;
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(renderedHeadlines(nodes).length, 100);
+  intersect();
+  assert.equal(renderedHeadlines(nodes).length, 200);
+  assert.deepEqual(requests, ['recent.json', 'archive.json']);
+});
+
+test('date filtering compares local days rather than UTC date strings', async () => {
+  const timestamp = '2026-06-19T23:30:00.000Z';
+  const date = new Date(timestamp);
+  const localDay = [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'),
+    String(date.getDate()).padStart(2, '0')].join('-');
+  const { nodes } = await renderPage({ schemaVersion: 2, headlines: [
+    headline('Just nu: Sent', timestamp, 'https://example.com/'),
+  ] });
+  nodes.get('date-from').value = nodes.get('date-to').value = localDay;
+  await nodes.get('date-from').listeners.input();
+  assert.deepEqual(renderedHeadlines(nodes), ['Just nu: Sent']);
+});
 
 test('page reports cached recent data even when the browser says it is online', async () => {
   const { nodes, listeners, navigator } = await renderPage(emptyArchive(), { cached: true });
