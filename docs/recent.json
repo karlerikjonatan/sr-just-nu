@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12488,
+  "total": 12489,
   "headlines": [
+    {
+      "text": "Just nu: Två misstänkta efter skjutning i Gävle",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tonarstjej-begars-haktad-efter-skjutning-i-satra",
+      "capturedAt": "2026-12-18T14:06:14.348Z"
+    },
     {
       "text": "Just nu: Nebel häktas för terroristbrott",
       "capturedAt": "2026-12-18T13:07:31.821Z",
@@ -496,11 +501,6 @@
       "text": "Just nu: En allvarligt skadad i spårvagnsolycka",
       "capturedAt": "2026-12-15T20:37:36.571Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-tvarbanan-mycket-illa-skadad"
-    },
-    {
-      "text": "Just nu: Brand i restaurang i Göteborg",
-      "capturedAt": "2026-12-15T19:32:38.249Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-restaurang-i-goteborg"
     }
   ]
 }
