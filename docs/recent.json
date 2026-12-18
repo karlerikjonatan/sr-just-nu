@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12494,
+  "total": 12495,
   "headlines": [
+    {
+      "text": "Just nu: Hackerattack mot IBU",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tung-hackerattack-mot-internationella-skidskytteforbundet",
+      "capturedAt": "2026-12-18T18:47:38.161Z"
+    },
     {
       "text": "Just nu: Säljstopp för julgodiset",
       "articleUrl": "https://www.sverigesradio.se/artikel/godisbraket-tar-ny-skepnad-saljstopp-for-haribo",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Flera döda i ny attack i Pakistan",
       "capturedAt": "2026-12-16T01:27:27.322Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/flera-civila-och-soldat-dodade-i-pakistan"
-    },
-    {
-      "text": "Just nu: Flera döda i attack i Pakistan",
-      "capturedAt": "2026-12-16T01:22:29.403Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-civila-och-soldat-dodade-i-pakistan"
     }
   ]
