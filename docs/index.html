@@ -58,13 +58,24 @@
 
     .brand {
       display: inline-block;
-      margin: 0 0 16px 24px;
+      margin: 0 0 4px 24px;
       color: var(--ink);
       font-size: 18px;
       font-weight: 700;
       line-height: 22px;
       letter-spacing: -0.02em;
       text-decoration: none;
+    }
+
+    .top-bar {
+      display: block;
+    }
+
+    .last-updated {
+      margin: 0 24px 16px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 16px;
     }
 
     .brand-mark {
@@ -263,6 +274,12 @@
         font-size: 16px;
         line-height: 20px;
       }
+
+      .last-updated {
+        margin-left: 16px;
+        margin-right: 16px;
+        font-size: 12px;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -272,9 +289,12 @@
 </head>
 <body>
   <main id="main">
-    <a class="brand" href="https://www.sverigesradio.se/" aria-label="Till Sveriges Radio">
-      <span class="brand-mark">Just nu:</span> <span class="headline">Sveriges Radio</span>
-    </a>
+    <div class="top-bar">
+      <a class="brand" href="https://www.sverigesradio.se/" aria-label="Till Sveriges Radio">
+        <span class="brand-mark">Just nu:</span> <span class="headline">Sveriges Radio</span>
+      </a>
+      <p class="last-updated" id="last-updated" hidden></p>
+    </div>
     <p class="connection-status" id="connection-status" role="status" hidden></p>
     <div class="archive-filters" role="search" aria-label="Sök i arkivet">
       <div class="filter-field filter-search">
@@ -294,6 +314,7 @@
       const status = document.getElementById("connection-status");
       const search = document.getElementById("archive-search");
       const filterStatus = document.getElementById("filter-status");
+      const lastUpdated = document.getElementById("last-updated");
       const batchSize = 100;
       let items = [];
       let allItems = [];
@@ -342,7 +363,30 @@
           String(date.getDate()).padStart(2, "0")].join("-");
       }
 
+      function updateLastUpdated() {
+        const latest = allItems
+          .map(item => item.capturedAt ? new Date(item.capturedAt) : null)
+          .filter(date => date && !Number.isNaN(date.getTime()))
+          .sort((a, b) => b - a)[0];
+        if (!latest) {
+          lastUpdated.hidden = true;
+          lastUpdated.textContent = "";
+          return;
+        }
+        const dateLabel = new Intl.DateTimeFormat("sv-SE", {
+          day: "numeric", month: "long", year: "numeric",
+          hour: "2-digit", minute: "2-digit"
+        }).format(latest);
+        lastUpdated.textContent = `Senast uppdaterad ${dateLabel}`;
+        lastUpdated.hidden = false;
+      }
+
       function renderBatch() {
+        const groupCounts = new Map();
+        for (const item of items) {
+          const dateKey = item.capturedAt ? localDateKey(item.capturedAt) : "";
+          groupCounts.set(dateKey, (groupCounts.get(dateKey) || 0) + 1);
+        }
         const end = Math.min(cursor + batchSize, items.length);
         for (; cursor < end; cursor++) {
           const item = items[cursor];
@@ -360,11 +404,13 @@
             const heading = document.createElement("h2");
             heading.className = "date-heading";
             heading.id = `date-heading-${groupIndex++}`;
-            heading.textContent = date
+            const dateLabel = date
               ? new Intl.DateTimeFormat("sv-SE", {
                 day: "numeric", month: "long", year: "numeric"
               }).format(date)
               : "Datum saknas";
+            const count = groupCounts.get(dateKey) || 0;
+            heading.textContent = `${dateLabel} · ${count} ${count === 1 ? "rubrik" : "rubriker"}`;
             section.setAttribute("aria-labelledby", heading.id);
             list.setAttribute("aria-label", heading.textContent);
             group.append(heading);
@@ -540,6 +586,7 @@
           search.disabled = false;
           recentLoaded = true;
           recentFromCache = fromCache;
+          updateLastUpdated();
           updateConnectionStatus();
           renderBatch();
           if ((cursor < items.length || hasOlder) && "IntersectionObserver" in window) {

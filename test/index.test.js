@@ -218,6 +218,7 @@ async function renderPage(archive, options = {}) {
     ['flow', element('flow')],
     ['pagination-sentinel', sentinel],
     ['main', element('main')],
+    ['last-updated', element('p')],
     ['connection-status', element('p')],
     ['archive-search', element('input')],
     ['filter-status', element('p')],
@@ -439,20 +440,24 @@ test('page displays dated entries under dates and entries without dates or links
     headline('Just nu: Latest', '2026-06-19T10:00:00.000Z', 'https://example.com/latest'),
   ];
   const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
+  assert.equal(nodes.get('last-updated').hidden, false);
+  assert.match(nodes.get('last-updated').textContent, /^Senast uppdaterad 19 juni 2026 kl\. \d{2}:\d{2}$/);
   const groups = nodes.get('flow').children;
   assert.equal(groups.length, 3);
   assert.equal(groups[0].children[0].tag, 'h2');
+  assert.equal(groups[0].children[0].textContent, '19 juni 2026 · 2 rubriker');
   assert.equal(groups[0].children[1].tag, 'section');
   assert.equal(groups[0].children[1].attributes['aria-labelledby'], groups[0].children[0].id);
   assert.deepEqual(groups[0].children[1].children[0].children.map(item => item.children[0].tag), ['div', 'a']);
   assert.equal(groups[0].children[1].children[0].children[0].children[0].children[0].children[1].textContent, 'Missing link');
   assert.equal(groups[0].children[1].children[0].children[1].children[0].href, 'https://example.com/latest');
+  assert.equal(groups[1].children[0].textContent, '18 juni 2026 · 1 rubrik');
   assert.equal(groups[1].children[1].children[0].children[0].children[0].href, 'https://example.com/earlier');
-  assert.equal(groups[2].children[0].textContent, 'Datum saknas');
+  assert.equal(groups[2].children[0].textContent, 'Datum saknas · 2 rubriker');
   assert.equal(groups[2].children[1].attributes['aria-labelledby'], groups[2].children[0].id);
   const textOnly = groups[2].children[1].children[0];
   assert.equal(textOnly.tag, 'ol');
-  assert.equal(textOnly.attributes['aria-label'], 'Datum saknas');
+  assert.equal(textOnly.attributes['aria-label'], 'Datum saknas · 2 rubriker');
   assert.deepEqual(textOnly.children.map(item => item.children[0].tag), ['div', 'div']);
   assert.deepEqual(textOnly.children.map(item => item.children[0].children[0].children[1].textContent),
     ['Missing date', 'Old']);
@@ -476,6 +481,12 @@ test('page preserves text when Just nu is not a prefix', async () => {
 test('page keeps date headings sticky above their day sections', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
   assert.match(html, /\.date-heading\s*\{[^}]*position:\s*sticky;[^}]*top:\s*8px;[^}]*z-index:\s*1;/s);
+});
+
+test('last-updated status is displayed on its own line below the brand', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
+  assert.match(html, /\.top-bar\s*\{[^}]*display:\s*block;/s);
+  assert.match(html, /\.last-updated\s*\{[^}]*margin:\s*0 24px 16px;/s);
 });
 
 test('headline hover styling applies only to links', () => {
