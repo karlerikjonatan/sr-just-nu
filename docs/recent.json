@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12499,
+  "total": 12500,
   "headlines": [
+    {
+      "text": "Just nu: Norge missar EM-final",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tunga-norska-bakslaget-langa-guldsviten-sprackt-efter-skrall",
+      "capturedAt": "2026-12-18T22:32:53.832Z"
+    },
     {
       "text": "Just nu: Norskt bakslag i EM-finalen",
       "articleUrl": "https://www.sverigesradio.se/artikel/tunga-norska-bakslaget-langa-guldsviten-sprackt-efter-skrall",
@@ -496,11 +501,6 @@
       "text": "Just nu: Riksbankens besked om räntan",
       "capturedAt": "2026-12-16T08:32:52.357Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-rantan-lamnas-oforandrad"
-    },
-    {
-      "text": "Just nu: Varning för halka – flera olyckor",
-      "capturedAt": "2026-12-16T06:27:31.350Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/olyckor-i-morgonrusning-halka-pa-flera-hall"
     }
   ]
 }
