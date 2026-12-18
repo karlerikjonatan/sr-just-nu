@@ -484,6 +484,12 @@ test('page keeps date headings sticky above their day sections', () => {
   assert.match(html, /\.date-heading\s*\{[^}]*position:\s*sticky;[^}]*top:\s*8px;[^}]*z-index:\s*1;/s);
 });
 
+test('headline hover styling applies only to links', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
+  assert.match(html, /a\.flow-link:hover \.headline\s*\{[^}]*text-decoration:\s*underline/s);
+  assert.doesNotMatch(html, /(^|[\s,}])\.flow-link:hover \.headline\s*\{/m);
+});
+
 test('page retains recent headlines when older archive loading is unavailable', async () => {
   const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
   const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {
