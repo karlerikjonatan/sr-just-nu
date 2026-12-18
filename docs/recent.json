@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12492,
+  "total": 12493,
   "headlines": [
+    {
+      "text": "Just nu: Flera bilar i olycka på E4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-mot-uppsala-olycka-med-flera-bilar",
+      "capturedAt": "2026-12-18T17:07:59.328Z"
+    },
     {
       "text": "Just nu: Flera bilar i olycka – E4 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-mot-uppsala-olycka-med-flera-bilar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Dödstalen stiger efter attack mot Kyjiv",
       "capturedAt": "2026-12-16T00:57:22.616Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/minst-fyra-doda-efter-rysk-robotattack-mot-kyjiv"
-    },
-    {
-      "text": "Just nu: Man död efter spårvagnsolycka",
-      "capturedAt": "2026-12-15T22:27:33.385Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-tvarbanan-mycket-illa-skadad"
     }
   ]
 }
