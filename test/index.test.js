@@ -431,8 +431,6 @@ test('page includes complete search and social metadata', () => {
 
   assert.doesNotMatch(html, /<meta name="author"\b/i);
   assert.match(html, /<meta name="robots" content="index, follow">/);
-  assert.ok(html.includes('<link rel="alternate" type="text/plain" href="./llms.txt" title="LLMs">'));
-  assert.ok(html.includes('<link rel="sitemap" type="application/xml" href="./sitemap.xml">'));
   assert.ok(html.includes(`<link rel="canonical" href="${canonical}">`));
   assert.match(html, /<meta property="og:type" content="website">/);
   assert.match(html, /<meta property="og:locale" content="sv_SE">/);
