@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12501,
+  "total": 12502,
   "headlines": [
+    {
+      "text": "Just nu: Flera döda i översvämningar i Ecuador",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kraftig-oversvamning-i-ecuador-tiotal-doda",
+      "capturedAt": "2026-12-19T06:57:31.156Z"
+    },
     {
       "text": "Just nu: Minst en död efter ryska attacker",
       "articleUrl": "https://www.sverigesradio.se/artikel/minst-en-dod-efter-ryska-attacker-i-zaporizjzja",
@@ -496,11 +501,6 @@
       "text": "Just nu: Riksbankens nya bud om 2027",
       "capturedAt": "2026-12-16T08:47:28.851Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-rantan-lamnas-oforandrad"
-    },
-    {
-      "text": "Just nu: Svensk succé i NHL",
-      "capturedAt": "2026-12-16T08:37:31.422Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/detroit-red-wings-vann-svenskar-bakom-alla-tre-mal"
     }
   ]
 }
