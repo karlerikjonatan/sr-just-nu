@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12504,
+  "total": 12505,
   "headlines": [
+    {
+      "text": "Just nu: Curling-VM flyttas",
+      "articleUrl": "https://www.sverigesradio.se/artikel/curling-vm-flyttas-fran-forenade-arabemiraten-inte-mojligt",
+      "capturedAt": "2026-12-19T09:07:34.258Z"
+    },
     {
       "text": "Just nu: Uppgifter om misstänkt kryptorån",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-ranforsok-i-goteborg-kan-ha-varit-ute-efter-krypto",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Gaslarm i centrala Stockholm – hus utryms",
       "capturedAt": "2026-12-16T09:27:31.027Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka"
-    },
-    {
-      "text": "Just nu: Gaslarm mitt i Stockholm",
-      "capturedAt": "2026-12-16T09:22:30.599Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka"
     }
   ]
