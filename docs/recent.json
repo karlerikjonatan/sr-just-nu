@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12506,
+  "total": 12507,
   "headlines": [
+    {
+      "text": "Just nu: AIK-tränaren lämnar",
+      "articleUrl": "https://www.sverigesradio.se/artikel/aik-tranaren-jose-riveiro-lamnar-klubben",
+      "capturedAt": "2026-12-19T12:17:29.479Z"
+    },
     {
       "text": "Just nu: Tågolycka Halmstad–Falkenberg",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-stoppar-tagtrafiken-utanfor-halmstad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tåg evakueras i Stockholm",
       "capturedAt": "2026-12-16T09:27:31.027Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/pendeltag-evakueras-stopp-mellan-alvsjo-och-vasterhaninge"
-    },
-    {
-      "text": "Just nu: Buss fastnade och blev påkörd i halkan",
-      "capturedAt": "2026-12-16T09:27:31.027Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/anettes-buss-fastnade-och-blev-pakord-lastbil-gled-in-i-oss"
     }
   ]
 }
