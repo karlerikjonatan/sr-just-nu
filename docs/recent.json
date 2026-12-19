@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12508,
+  "total": 12509,
   "headlines": [
+    {
+      "text": "Just nu: Taxi i kollision med mopedbil",
+      "articleUrl": "https://www.sverigesradio.se/artikel/taxi-i-kollision-med-mopedbil-tva-tonaringar-till-sjukhus",
+      "capturedAt": "2026-12-19T14:27:35.377Z"
+    },
     {
       "text": "Just nu: Myhlback tvåa efter stavfel",
       "articleUrl": "https://www.sverigesradio.se/artikel/alvar-myhlback-tvaa-efter-stavfel",
@@ -496,11 +501,6 @@
       "text": "Just nu: Lärare döms – tejpade elevers munnar",
       "capturedAt": "2026-12-16T10:22:32.425Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/larare-doms-tejpade-elevers-munnar"
-    },
-    {
-      "text": "Just nu: Smitta ökar – sjukhus i epedemiläge",
-      "capturedAt": "2026-12-16T10:17:30.075Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stor-okning-av-smitta-akademiska-sjukhuset-i-epedemilage"
     }
   ]
 }
