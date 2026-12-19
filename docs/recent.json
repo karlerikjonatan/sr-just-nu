@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12511,
+  "total": 12512,
   "headlines": [
+    {
+      "text": "Just nu: Brand i Halmstad – två till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-lagenhetshus-i-centrala-halmstad",
+      "capturedAt": "2026-12-19T20:22:28.086Z"
+    },
     {
       "text": "Just nu: Herman Liv stor hjälte för HV71",
       "articleUrl": "https://www.sverigesradio.se/artikel/herman-liv-stor-hjalte-for-hv71-holl-forsta-nollan-i-shl",
@@ -496,11 +501,6 @@
       "text": "Just nu: Uppmärksammad pizza-automat förstörd",
       "capturedAt": "2026-12-16T10:47:38.116Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/pizzaautomat-vid-hogskolan-i-halmstad-forstord"
-    },
-    {
-      "text": "Just nu: Lärare tejpade elevers munnar – döms",
-      "capturedAt": "2026-12-16T10:42:37.249Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/larare-doms-tejpade-elevers-munnar"
     }
   ]
 }
