@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12509,
+  "total": 12510,
   "headlines": [
+    {
+      "text": "Just nu: Arbetsplatsolycka i Malmö",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-arbetsplatsolycka-man-fick-tungt-foremal-over-sig",
+      "capturedAt": "2026-12-19T15:12:35.874Z"
+    },
     {
       "text": "Just nu: Taxi i kollision med mopedbil",
       "articleUrl": "https://www.sverigesradio.se/artikel/taxi-i-kollision-med-mopedbil-tva-tonaringar-till-sjukhus",
@@ -496,11 +501,6 @@
       "text": "Just nu: Smitta ökar – sjukhus i epidemiläge",
       "capturedAt": "2026-12-16T10:27:29.361Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/stor-okning-av-smitta-akademiska-sjukhuset-i-epedemilage"
-    },
-    {
-      "text": "Just nu: Lärare döms – tejpade elevers munnar",
-      "capturedAt": "2026-12-16T10:22:32.425Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/larare-doms-tejpade-elevers-munnar"
     }
   ]
 }
