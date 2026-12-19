@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12505,
+  "total": 12506,
   "headlines": [
+    {
+      "text": "Just nu: Tågolycka Halmstad–Falkenberg",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-stoppar-tagtrafiken-utanfor-halmstad",
+      "capturedAt": "2026-12-19T10:07:28.432Z"
+    },
     {
       "text": "Just nu: Curling-VM flyttas",
       "articleUrl": "https://www.sverigesradio.se/artikel/curling-vm-flyttas-fran-forenade-arabemiraten-inte-mojligt",
@@ -496,11 +501,6 @@
       "text": "Just nu: Buss fastnade och blev påkörd i halkan",
       "capturedAt": "2026-12-16T09:27:31.027Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/anettes-buss-fastnade-och-blev-pakord-lastbil-gled-in-i-oss"
-    },
-    {
-      "text": "Just nu: Gaslarm i centrala Stockholm – hus utryms",
-      "capturedAt": "2026-12-16T09:27:31.027Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka"
     }
   ]
 }
