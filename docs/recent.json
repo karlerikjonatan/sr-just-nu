@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12502,
+  "total": 12503,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkt kryptorån, enligt uppgifter",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-ranforsok-i-goteborg-kan-ha-varit-ute-efter-krypto",
+      "capturedAt": "2026-12-19T08:02:42.918Z"
+    },
     {
       "text": "Just nu: Flera döda i översvämningar i Ecuador",
       "articleUrl": "https://www.sverigesradio.se/artikel/kraftig-oversvamning-i-ecuador-tiotal-doda",
@@ -496,11 +501,6 @@
       "text": "Just nu: Misstänkt gasläcka i centrala Stockholm",
       "capturedAt": "2026-12-16T09:07:31.160Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisinsats-i-centrala-stockholm-misstankt-gaslacka"
-    },
-    {
-      "text": "Just nu: Riksbankens nya bud om 2027",
-      "capturedAt": "2026-12-16T08:47:28.851Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/beskedet-rantan-lamnas-oforandrad"
     }
   ]
 }
