@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12516,
+  "total": 12517,
   "headlines": [
+    {
+      "text": "Just nu: Hockeymålvakten Antti Niemi död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sorg-i-hockeyfinland-43-arige-malvakten-dod",
+      "capturedAt": "2026-12-20T10:22:33.919Z"
+    },
     {
       "text": "Just nu: Brand i lokal i Trollhättan",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-lokal-i-trollhattan",
@@ -496,11 +501,6 @@
       "text": "Just nu: Mamma dödade bebis – döms till vård",
       "capturedAt": "2026-12-16T13:17:36.705Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinnan-som-dodade-sin-bebis-i-mora-kommun-doms"
-    },
-    {
-      "text": "Just nu: TV4 fälls för smygfoto  på Mette-Marit",
-      "capturedAt": "2026-12-16T12:57:26.426Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/medieombudsmannen-faller-tv4-for-bild-pa-mette-marit"
     }
   ]
 }
