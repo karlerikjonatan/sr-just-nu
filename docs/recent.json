@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12528,
+  "total": 12529,
   "headlines": [
+    {
+      "text": "Just nu: Ikea drabbat av dataläcka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ikea-kunders-namn-och-mejladresser-kan-ha-rojts-i-datalacka",
+      "capturedAt": "2026-12-20T18:52:27.480Z"
+    },
     {
       "text": "Just nu: Norge missar EM-medalj",
       "articleUrl": "https://www.sverigesradio.se/artikel/norsk-chockforlust-missar-em-medalj",
@@ -494,11 +499,6 @@
     },
     {
       "text": "Just nu: Polisen utreder anlagd brand i Malmö",
-      "capturedAt": "2026-12-16T21:32:27.732Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-anlagd-brand-hos-hus-i-malmo"
-    },
-    {
-      "text": "Just nu: Flera misstänkta efter brand",
       "capturedAt": "2026-12-16T21:32:27.732Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-anlagd-brand-hos-hus-i-malmo"
     }
