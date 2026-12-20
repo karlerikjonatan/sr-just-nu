@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12521,
+  "total": 12522,
   "headlines": [
+    {
+      "text": "Just nu: Trump lämnade in rapport om valfusk",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-har-lamnat-in-en-rapport-om-valfusk",
+      "capturedAt": "2026-12-20T14:02:35.814Z"
+    },
     {
       "text": "Just nu: Trump lämnat in rapport om valfusk",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-har-lamnat-in-en-rapport-om-valfusk",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ny misstänkt gasläcka i Stockholm",
       "capturedAt": "2026-12-16T15:52:38.975Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/ny-misstankt-gaslacka-i-centrala-stockholm"
-    },
-    {
-      "text": "Just nu: Ungt par häktat på cypern",
-      "capturedAt": "2026-12-16T15:42:33.214Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ungt-par-fran-ornskoldsvik-haktat-pa-cypern"
     }
   ]
 }
