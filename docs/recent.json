@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12519,
+  "total": 12520,
   "headlines": [
+    {
+      "text": "Just nu: Trump anmäler valfusk",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-har-lamnat-in-en-rapport-om-valfusk",
+      "capturedAt": "2026-12-20T12:57:27.882Z"
+    },
     {
       "text": "Just nu: Man död – fastnade under höbal",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-ford-till-sjukhus-fastnade-under-hobal",
@@ -496,11 +501,6 @@
       "text": "Just nu: FN-soldater dödade i israelisk attack",
       "capturedAt": "2026-12-16T15:42:33.214Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/fn-soldater-dodade-av-israeliskt-artilleri-i-syrien"
-    },
-    {
-      "text": "Just nu: Ulf Kristersson öppnar för sänkt elskatt",
-      "capturedAt": "2026-12-16T15:02:32.241Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/elpriserna-stiger-i-sverige-senaste-nytt-om-laget"
     }
   ]
 }
