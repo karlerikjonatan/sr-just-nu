@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12533,
+  "total": 12534,
   "headlines": [
+    {
+      "text": "Just nu: Skott mot villa – gick genom fönster",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skott-mot-villa-i-upplands-bro-gick-genom-fonster",
+      "capturedAt": "2026-12-20T23:42:37.419Z"
+    },
     {
       "text": "Just nu: Yxman sökte skydd hos polisen",
       "articleUrl": "https://www.sverigesradio.se/artikel/yxman-i-trollhattan-fick-sjalv-soka-skydd-hos-polisen",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Par rånade i sitt hem – allvarligt skadade",
       "capturedAt": "2026-12-17T06:17:53.559Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
-    },
-    {
-      "text": "Just nu: Par rånade i sitt hem – biljakt pågår",
-      "capturedAt": "2026-12-17T06:12:39.969Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
     }
   ]
