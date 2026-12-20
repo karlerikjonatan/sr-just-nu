@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12512,
+  "total": 12513,
   "headlines": [
+    {
+      "text": "Just nu: Flera till sjukhus efter vilt slagsmål",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stort-slagsmal-pa-hisingen-flera-till-sjukhus",
+      "capturedAt": "2026-12-20T04:57:52.963Z"
+    },
     {
       "text": "Just nu: Brand i Halmstad – två till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-lagenhetshus-i-centrala-halmstad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Bohlin pressar EU om elstöd",
       "capturedAt": "2026-12-16T10:52:33.484Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/elpriserna-stiger-i-sverige-senaste-nytt-om-laget"
-    },
-    {
-      "text": "Just nu: Uppmärksammad pizza-automat förstörd",
-      "capturedAt": "2026-12-16T10:47:38.116Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/pizzaautomat-vid-hogskolan-i-halmstad-forstord"
     }
   ]
 }
