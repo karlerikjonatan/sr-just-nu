@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12527,
+  "total": 12528,
   "headlines": [
+    {
+      "text": "Just nu: Norge missar EM-medalj",
+      "articleUrl": "https://www.sverigesradio.se/artikel/norsk-chockforlust-missar-em-medalj",
+      "capturedAt": "2026-12-20T17:07:38.817Z"
+    },
     {
       "text": "Just nu: Svenskhoppet utslaget ur dart-VM",
       "articleUrl": "https://www.sverigesradio.se/artikel/sista-svenskhoppet-utslaget-ur-dart-vm",
@@ -496,11 +501,6 @@
       "text": "Just nu: Flera misstänkta efter brand",
       "capturedAt": "2026-12-16T21:32:27.732Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-anlagd-brand-hos-hus-i-malmo"
-    },
-    {
-      "text": "Just nu: Han är Sveriges bäste fotbollsspelare",
-      "capturedAt": "2026-12-16T19:22:41.734Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/viktor-gyokeres-tilldelas-guldbollen-2026"
     }
   ]
 }
