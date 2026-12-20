@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12530,
+  "total": 12531,
   "headlines": [
+    {
+      "text": "Just nu: Tonåring skadad i explosion i Norrtälje",
+      "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
+      "capturedAt": "2026-12-20T20:52:57.539Z"
+    },
     {
       "text": "Just nu: En skadad i explosion i Norrtälje",
       "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
@@ -496,11 +501,6 @@
       "text": "Just nu: Trump lagt sitt veto om Epsteinfilerna",
       "capturedAt": "2026-12-17T05:17:39.082Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-lagger-veto-mot-lagforslag-om-epsteinfilerna"
-    },
-    {
-      "text": "Just nu: Fem döda – åt smittad flodhäst",
-      "capturedAt": "2026-12-17T05:17:39.082Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/mjaltbrand-i-kenya-minst-fem-doda-av-flodhastkott"
     }
   ]
 }
