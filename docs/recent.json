@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12523,
+  "total": 12524,
   "headlines": [
+    {
+      "text": "Just nu: Skottlossning vid protester i Libanon – en död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-skottlossning-vid-protester-i-libanon-en-dod",
+      "capturedAt": "2026-12-20T15:32:32.321Z"
+    },
     {
       "text": "Just nu: Tågstopp mellan Nässjö och Sävsjö",
       "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-mellan-nassjo-och-savsjo-befarad-olycka",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kvinna påkörd av bil",
       "capturedAt": "2026-12-16T17:12:43.573Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-bil"
-    },
-    {
-      "text": "Just nu: Tågstopp mellan Svedala och Skurup",
-      "capturedAt": "2026-12-16T17:07:32.410Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/elfel-stoppar-tagen-mellan-svedala-och-skurup"
     }
   ]
 }
