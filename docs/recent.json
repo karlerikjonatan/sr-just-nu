@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12517,
+  "total": 12518,
   "headlines": [
+    {
+      "text": "Just nu: Man fastnade under höbal",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-ford-till-sjukhus-fastnade-under-hobal",
+      "capturedAt": "2026-12-20T10:52:32.006Z"
+    },
     {
       "text": "Just nu: Hockeymålvakten Antti Niemi död",
       "articleUrl": "https://www.sverigesradio.se/artikel/sorg-i-hockeyfinland-43-arige-malvakten-dod",
@@ -496,11 +501,6 @@
       "text": "Just nu: Gula varningar för svarta ishalkan",
       "capturedAt": "2026-12-16T13:32:34.328Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/smhi-uppmanar-tank-till-innan-du-ger-dig-ut"
-    },
-    {
-      "text": "Just nu: Mamma dödade bebis – döms till vård",
-      "capturedAt": "2026-12-16T13:17:36.705Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinnan-som-dodade-sin-bebis-i-mora-kommun-doms"
     }
   ]
 }
