@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12513,
+  "total": 12514,
   "headlines": [
+    {
+      "text": "Just nu: JD Vance utbuad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/jd-vance-buades-ut-av-konservativa-under-tal",
+      "capturedAt": "2026-12-20T05:27:29.885Z"
+    },
     {
       "text": "Just nu: Flera till sjukhus efter vilt slagsmål",
       "articleUrl": "https://www.sverigesradio.se/artikel/stort-slagsmal-pa-hisingen-flera-till-sjukhus",
@@ -496,11 +501,6 @@
       "text": "Just nu: Pizza-automat förstörd",
       "capturedAt": "2026-12-16T11:02:38.697Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/pizzaautomat-vid-hogskolan-i-halmstad-forstord"
-    },
-    {
-      "text": "Just nu: Bohlin pressar EU om elstöd",
-      "capturedAt": "2026-12-16T10:52:33.484Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/elpriserna-stiger-i-sverige-senaste-nytt-om-laget"
     }
   ]
 }
