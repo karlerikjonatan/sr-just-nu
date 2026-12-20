@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12518,
+  "total": 12519,
   "headlines": [
+    {
+      "text": "Just nu: Man död – fastnade under höbal",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-ford-till-sjukhus-fastnade-under-hobal",
+      "capturedAt": "2026-12-20T12:02:35.850Z"
+    },
     {
       "text": "Just nu: Man fastnade under höbal",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-ford-till-sjukhus-fastnade-under-hobal",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ulf Kristersson öppnar för sänkt elskatt",
       "capturedAt": "2026-12-16T15:02:32.241Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/elpriserna-stiger-i-sverige-senaste-nytt-om-laget"
-    },
-    {
-      "text": "Just nu: Gula varningar för svarta ishalkan",
-      "capturedAt": "2026-12-16T13:32:34.328Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/smhi-uppmanar-tank-till-innan-du-ger-dig-ut"
     }
   ]
 }
