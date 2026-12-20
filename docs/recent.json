@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12531,
+  "total": 12533,
   "headlines": [
+    {
+      "text": "Just nu: Yxman sökte skydd hos polisen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/yxman-i-trollhattan-fick-sjalv-soka-skydd-hos-polisen",
+      "capturedAt": "2026-12-20T20:57:28.840Z"
+    },
+    {
+      "text": "Just nu: Tonåring allvarligt skadad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
+      "capturedAt": "2026-12-20T20:57:28.840Z"
+    },
     {
       "text": "Just nu: Tonåring skadad i explosion i Norrtälje",
       "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
@@ -491,16 +501,6 @@
       "text": "Just nu: Par rånade i sitt hem – biljakt pågår",
       "capturedAt": "2026-12-17T06:12:39.969Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
-    },
-    {
-      "text": "Just nu: Trump har lagt veto om Epsteinfilerna",
-      "capturedAt": "2026-12-17T05:22:28.750Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trump-lagger-veto-mot-lagforslag-om-epsteinfilerna"
-    },
-    {
-      "text": "Just nu: Trump lagt sitt veto om Epsteinfilerna",
-      "capturedAt": "2026-12-17T05:17:39.082Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trump-lagger-veto-mot-lagforslag-om-epsteinfilerna"
     }
   ]
 }
