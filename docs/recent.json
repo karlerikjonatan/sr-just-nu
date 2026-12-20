@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12526,
+  "total": 12527,
   "headlines": [
+    {
+      "text": "Just nu: Svenskhoppet utslaget ur dart-VM",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sista-svenskhoppet-utslaget-ur-dart-vm",
+      "capturedAt": "2026-12-20T16:32:34.692Z"
+    },
     {
       "text": "Just nu: Lastbilsbrand vid Huskvarna – E4 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsbrand-utanfor-huskvarna-vagen-avstangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: Han är Sveriges bäste fotbollsspelare",
       "capturedAt": "2026-12-16T19:22:41.734Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/viktor-gyokeres-tilldelas-guldbollen-2026"
-    },
-    {
-      "text": "Just nu: Halmstad säger upp moskéns avtal",
-      "capturedAt": "2026-12-16T18:37:30.379Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/halmstads-kommun-sager-upp-moskens-hyresavtal-efter-jamn-omrostning"
     }
   ]
 }
