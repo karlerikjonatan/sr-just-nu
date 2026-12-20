@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12524,
+  "total": 12525,
   "headlines": [
+    {
+      "text": "Just nu: Tågstopp på Södra Stambanan",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-mellan-nassjo-och-savsjo-befarad-olycka",
+      "capturedAt": "2026-12-20T15:37:32.981Z"
+    },
     {
       "text": "Just nu: Skottlossning vid protester i Libanon – en död",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-skottlossning-vid-protester-i-libanon-en-dod",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ännu ett sjukhus i stabsläge",
       "capturedAt": "2026-12-16T17:22:34.709Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/stabslage-och-besoksrestriktioner-pa-kungalvs-sjukhus"
-    },
-    {
-      "text": "Just nu: Kvinna påkörd av bil",
-      "capturedAt": "2026-12-16T17:12:43.573Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-pakord-av-bil"
     }
   ]
 }
