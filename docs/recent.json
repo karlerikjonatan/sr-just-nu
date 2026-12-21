@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12548,
+  "total": 12549,
   "headlines": [
+    {
+      "text": "Just nu: Bank-id utsatt för attack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
+      "capturedAt": "2026-12-21T15:07:47.126Z"
+    },
     {
       "text": "Just nu: BankID utsatt för attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
@@ -496,11 +501,6 @@
       "text": "Just nu: ECB höjer styrräntan – igen",
       "capturedAt": "2026-12-17T14:22:40.600Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/ecb-hojer-styrrantan-for-tredje-gangen-i-ar"
-    },
-    {
-      "text": "Just nu: Döms för truckstöld",
-      "capturedAt": "2026-12-17T14:22:40.600Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ljungbyman-doms-for-stold-av-truckar-i-goteborg"
     }
   ]
 }
