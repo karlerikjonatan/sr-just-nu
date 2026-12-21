@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12534,
+  "total": 12535,
   "headlines": [
+    {
+      "text": "Just nu: Skjutning i Colombia – åtta döda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/atta-personer-doda-efter-skjutning-i-colombia",
+      "capturedAt": "2026-12-21T01:57:29.418Z"
+    },
     {
       "text": "Just nu: Skott mot villa – gick genom fönster",
       "articleUrl": "https://www.sverigesradio.se/artikel/skott-mot-villa-i-upplands-bro-gick-genom-fonster",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Par bundet och misshandlat under rån",
       "capturedAt": "2026-12-17T06:52:29.315Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
-    },
-    {
-      "text": "Just nu: Par rånade i sitt hem – allvarligt skadade",
-      "capturedAt": "2026-12-17T06:17:53.559Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
     }
   ]
