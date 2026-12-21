@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12537,
+  "total": 12538,
   "headlines": [
+    {
+      "text": "Just nu: Älgkrock på E45 – en till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-till-sjukhus-efter-viltolycka-pa-e45",
+      "capturedAt": "2026-12-21T08:57:26.886Z"
+    },
     {
       "text": "Just nu: Årliga stjärnfallet är igång",
       "articleUrl": "https://www.sverigesradio.se/artikel/nu-pagar-meteorskuren-ursiderna",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kan röra sig om ett kryptorån",
       "capturedAt": "2026-12-17T09:07:31.342Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
-    },
-    {
-      "text": "Just nu: Styckad kropp identifierad efter 23 år",
-      "capturedAt": "2026-12-17T08:37:31.912Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-forsvann-i-malmo-1997-nu-har-kvarlevorna-hittats"
     }
   ]
 }
