@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12549,
+  "total": 12550,
   "headlines": [
+    {
+      "text": "Just nu: Talmannen tillbaka i tjänst",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
+      "capturedAt": "2026-12-21T15:47:29.987Z"
+    },
     {
       "text": "Just nu: Bank-id utsatt för attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Pet Shop Boys kommer till Kalmar",
       "capturedAt": "2026-12-17T14:37:30.616Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-pet-shop-boys-kommer-till-kalmar"
-    },
-    {
-      "text": "Just nu: ECB höjer styrräntan – igen",
-      "capturedAt": "2026-12-17T14:22:40.600Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ecb-hojer-styrrantan-for-tredje-gangen-i-ar"
     }
   ]
 }
