@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12544,
+  "total": 12545,
   "headlines": [
+    {
+      "text": "Just nu: Två isbjörnar skjutna på Island",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-isbjornar-skjutna-till-dods-pa-island",
+      "capturedAt": "2026-12-21T13:17:29.223Z"
+    },
     {
       "text": "Just nu: Misstänkt grov våldtäkt i Tyresö",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
@@ -496,11 +501,6 @@
       "text": "Just nu: Yrkar på fängelse i Sigtunafallet",
       "capturedAt": "2026-12-17T11:12:39.318Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/sigtuna-rattegang-om-misstankta-sexualbrott-pa-internat"
-    },
-    {
-      "text": "Just nu: Tillståndet stabilt för rånade paret",
-      "capturedAt": "2026-12-17T11:07:25.909Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
     }
   ]
 }
