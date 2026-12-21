@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12540,
+  "total": 12541,
   "headlines": [
+    {
+      "text": "Just nu: Ekot frias i Granskningsnämnden",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ekot-frias-i-granskningsnamnden-efter-ebba-busch-utfragning",
+      "capturedAt": "2026-12-21T11:07:28.675Z"
+    },
     {
       "text": "Just nu: Bilister bötfälls – filmade lastbilsbrand",
       "articleUrl": "https://www.sverigesradio.se/artikel/bilister-som-filmade-lastbilsbranden-fick-boter",
@@ -496,11 +501,6 @@
       "text": "Just nu: Det stinker i Örebro län",
       "capturedAt": "2026-12-17T10:07:31.018Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-det-stinker-i-orebro-lan"
-    },
-    {
-      "text": "Just nu: Allvarlig lastbilsolycka – en skadad",
-      "capturedAt": "2026-12-17T09:22:33.473Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bil-och-lastbil-i-krock-pa-e45-en-skadad"
     }
   ]
 }
