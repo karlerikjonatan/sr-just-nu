@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12556,
+  "total": 12557,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkt mordbrand i Skutskär",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brand-i-flerfamiljshus-i-skutskar",
+      "capturedAt": "2026-12-21T21:27:51.960Z"
+    },
     {
       "text": "Just nu: Polis utreder mordbrand Skutskär",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brand-i-flerfamiljshus-i-skutskar",
@@ -496,11 +501,6 @@
       "text": "Just nu: En död efter olycka utanför Mellerud",
       "capturedAt": "2026-12-17T17:02:32.068Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-och-lastbil-i-krock-pa-e45-en-skadad"
-    },
-    {
-      "text": "Just nu: Oljeutsläpp – kustkommuner varnas",
-      "capturedAt": "2026-12-17T16:02:29.982Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/dieselolja-har-lackt-ut-utanfor-vinga-i-goteborg"
     }
   ]
 }
