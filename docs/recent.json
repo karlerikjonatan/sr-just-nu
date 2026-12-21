@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12547,
+  "total": 12548,
   "headlines": [
+    {
+      "text": "Just nu: BankID utsatt för attack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
+      "capturedAt": "2026-12-21T14:12:29.218Z"
+    },
     {
       "text": "Just nu: Grov våldtäkt utreds",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
@@ -496,11 +501,6 @@
       "text": "Just nu: Döms för truckstöld",
       "capturedAt": "2026-12-17T14:22:40.600Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/ljungbyman-doms-for-stold-av-truckar-i-goteborg"
-    },
-    {
-      "text": "Just nu: Vilma Andersson ska undersökas igen",
-      "capturedAt": "2026-12-17T13:57:31.308Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/vilma-andersson-ska-undersokas-igen"
     }
   ]
 }
