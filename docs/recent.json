@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12553,
+  "total": 12554,
   "headlines": [
+    {
+      "text": "Just nu: Rån i Malmö – tre gripna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tre-personer-gripna-for-ran-i-malmo",
+      "capturedAt": "2026-12-21T19:52:35.539Z"
+    },
     {
       "text": "Just nu: Milisledare dödad i Irak",
       "articleUrl": "https://www.sverigesradio.se/artikel/fyra-dodade-i-irak-uppgifter-om-amerikansk-dronarattack",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kraftig ökning av influensa och covid",
       "capturedAt": "2026-12-17T15:47:32.592Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/influensavirus-okar-kraftigt-i-atta-stader"
-    },
-    {
-      "text": "Just nu: Kör över Trump om Epstein-utredningen",
-      "capturedAt": "2026-12-17T15:47:32.592Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-om-utredningen-om-epstein-overkort"
     }
   ]
 }
