@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12550,
+  "total": 12552,
   "headlines": [
+    {
+      "text": "Just nu: Hizbollah-topp ska ha dödats av USA",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fyra-dodade-i-irak-uppgifter-om-amerikansk-dronarattack",
+      "capturedAt": "2026-12-21T18:47:35.107Z"
+    },
+    {
+      "text": "Just nu: Infantino uppges ha rundat kollegorna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/infantino-uppges-ha-rundat-kollegorna-for-trump",
+      "capturedAt": "2026-12-21T18:47:35.107Z"
+    },
     {
       "text": "Just nu: Talmannen tillbaka i tjänst",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
@@ -491,16 +501,6 @@
       "text": "Just nu: Influensan ökar kraftigt i åtta städer",
       "capturedAt": "2026-12-17T15:42:29.021Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/influensavirus-okar-kraftigt-i-atta-stader"
-    },
-    {
-      "text": "Just nu: Pet Shop Boys kommer till Sverige",
-      "capturedAt": "2026-12-17T14:42:32.918Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-pet-shop-boys-kommer-till-kalmar"
-    },
-    {
-      "text": "Just nu: Pet Shop Boys kommer till Kalmar",
-      "capturedAt": "2026-12-17T14:37:30.616Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-pet-shop-boys-kommer-till-kalmar"
     }
   ]
 }
