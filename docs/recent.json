@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12535,
+  "total": 12536,
   "headlines": [
+    {
+      "text": "Just nu: Frankie Valli är död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sangaren-frankie-valli-fran-the-four-seasons-ar-dod",
+      "capturedAt": "2026-12-21T05:17:29.087Z"
+    },
     {
       "text": "Just nu: Skjutning i Colombia – åtta döda",
       "articleUrl": "https://www.sverigesradio.se/artikel/atta-personer-doda-efter-skjutning-i-colombia",
@@ -496,11 +501,6 @@
       "text": "Just nu: Lastbil har tappat lera på E45",
       "capturedAt": "2026-12-17T07:47:30.754Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-tappade-lera-pa-e45-i-goteborg-kraftiga-koer"
-    },
-    {
-      "text": "Just nu: Par bundet och misshandlat under rån",
-      "capturedAt": "2026-12-17T06:52:29.315Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
     }
   ]
 }
