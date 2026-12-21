@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12546,
+  "total": 12547,
   "headlines": [
+    {
+      "text": "Just nu: Grov våldtäkt utreds",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
+      "capturedAt": "2026-12-21T14:02:27.880Z"
+    },
     {
       "text": "Just nu: BankID ligger nere",
       "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Vilma Andersson ska undersökas igen",
       "capturedAt": "2026-12-17T13:57:31.308Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/vilma-andersson-ska-undersokas-igen"
-    },
-    {
-      "text": "Just nu: Misstänkta Sigtunaeleverna släpps",
-      "capturedAt": "2026-12-17T11:42:33.898Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sigtuna-rattegang-om-misstankta-sexualbrott-pa-internat"
     }
   ]
 }
