@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12545,
+  "total": 12546,
   "headlines": [
+    {
+      "text": "Just nu: BankID ligger nere",
+      "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
+      "capturedAt": "2026-12-21T13:27:34.927Z"
+    },
     {
       "text": "Just nu: Två isbjörnar skjutna på Island",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-isbjornar-skjutna-till-dods-pa-island",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Misstänkta Sigtunaeleverna släpps",
       "capturedAt": "2026-12-17T11:42:33.898Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sigtuna-rattegang-om-misstankta-sexualbrott-pa-internat"
-    },
-    {
-      "text": "Just nu: Yrkar på fängelse i Sigtunafallet",
-      "capturedAt": "2026-12-17T11:12:39.318Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/sigtuna-rattegang-om-misstankta-sexualbrott-pa-internat"
     }
   ]
