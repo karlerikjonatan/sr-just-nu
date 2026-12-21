@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12538,
+  "total": 12539,
   "headlines": [
+    {
+      "text": "Just nu: Pensionerad NHL-stjärna till SHL",
+      "articleUrl": "https://www.sverigesradio.se/artikel/41-ariga-nhl-malvakten-ar-skelleftea-aiks-ovantade-varvning",
+      "capturedAt": "2026-12-21T09:07:32.412Z"
+    },
     {
       "text": "Just nu: Älgkrock på E45 – en till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-till-sjukhus-efter-viltolycka-pa-e45",
@@ -496,11 +501,6 @@
       "text": "Just nu: Misstänkt människorov – sex gripna",
       "capturedAt": "2026-12-17T09:12:32.254Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-forsok-till-mord-och-manniskorov-sex-personer-frihetsberovade"
-    },
-    {
-      "text": "Just nu: Kan röra sig om ett kryptorån",
-      "capturedAt": "2026-12-17T09:07:31.342Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-och-kvinna-ranade-i-sitt-hem-biljakt-pagar"
     }
   ]
 }
