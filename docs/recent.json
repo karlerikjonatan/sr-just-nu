@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12542,
+  "total": 12543,
   "headlines": [
+    {
+      "text": "Just nu: Grov våldtäkt utreds efter kryptorånförsöket",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
+      "capturedAt": "2026-12-21T13:02:37.623Z"
+    },
     {
       "text": "Just nu: En misstänkt efter kryptorånet i Tyresö",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
@@ -496,11 +501,6 @@
       "text": "Just nu: Därför stinker det i Örebro län",
       "capturedAt": "2026-12-17T10:27:34.633Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-det-stinker-i-orebro-lan"
-    },
-    {
-      "text": "Just nu: Två pojkar döms för valborgsmord",
-      "capturedAt": "2026-12-17T10:12:46.898Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tva-16-aringar-doms-for-mord-i-norrkoping-och-oslo"
     }
   ]
 }
