@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12585,
+  "total": 12586,
   "headlines": [
+    {
+      "text": "Just nu: Pojke påkörd – busschaufför åtalas",
+      "articleUrl": "https://www.sverigesradio.se/artikel/busschauffor-atalas-efter-att-ha-kort-pa-pojke-i-nacka",
+      "capturedAt": "2026-12-22T16:02:35.484Z"
+    },
     {
       "text": "Just nu: Flera döms efter Maradonas död",
       "articleUrl": "https://www.sverigesradio.se/artikel/sex-personer-doms-till-fangelse-efter-maradonas-dod",
@@ -496,11 +501,6 @@
       "text": "Just nu: Cyberattack mot Polisen",
       "capturedAt": "2026-12-18T12:17:32.158Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisen-uppger-att-de-utsatts-for-cyberattack"
-    },
-    {
-      "text": "Just nu: Häst avlivad – ramlade ur transport",
-      "capturedAt": "2026-12-18T11:47:31.516Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats"
     }
   ]
 }
