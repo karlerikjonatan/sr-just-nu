@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12590,
+  "total": 12591,
   "headlines": [
+    {
+      "text": "Just nu: Drönare bakom explosionerna i Serbien – enligt uppgifter",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dronare-tros-ha-orsakat-explosioner-pa-fabrik-i-serbien",
+      "capturedAt": "2026-12-22T21:57:29.985Z"
+    },
     {
       "text": "Just nu: Uppgifter: Drönare bakom explosionerna i Serbien",
       "articleUrl": "https://www.sverigesradio.se/artikel/dronare-tros-ha-orsakat-explosioner-pa-fabrik-i-serbien",
@@ -496,11 +501,6 @@
       "text": "Just nu: Flera bilar i olycka – E4 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-mot-uppsala-olycka-med-flera-bilar",
       "capturedAt": "2026-12-18T17:02:39.801Z"
-    },
-    {
-      "text": "Just nu: Tåg kört på träd – passagerare fast i timmar",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tag-korde-in-i-trad-passagerare-fast-i-timmar",
-      "capturedAt": "2026-12-18T16:12:38.987Z"
     }
   ]
 }
