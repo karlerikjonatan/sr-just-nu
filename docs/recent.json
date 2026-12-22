@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12559,
+  "total": 12561,
   "headlines": [
+    {
+      "text": "Just nu: Öresundsbron går mot rekord",
+      "articleUrl": "https://www.sverigesradio.se/artikel/oresundsbron-gar-mot-nytt-rekord-mest-okar-godstrafik",
+      "capturedAt": "2026-12-22T05:17:28.430Z"
+    },
+    {
+      "text": "Just nu: Kvinna överbord på Stenafärja",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-har-fallit-overbord-pa-stenafarja",
+      "capturedAt": "2026-12-22T05:17:28.430Z"
+    },
     {
       "text": "Just nu: Iran hävdar lyckat anfall",
       "articleUrl": "https://www.sverigesradio.se/artikel/iran-traffat-amerikanskt-patriot-system-i-kuwait",
@@ -491,16 +501,6 @@
       "text": "Just nu: Hon är Sveriges bästa fotbollspelare",
       "capturedAt": "2026-12-17T19:02:32.082Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/schroder-vinner-diamantbollen-skriver-historia"
-    },
-    {
-      "text": "Just nu: Även senaten har röstat nej",
-      "capturedAt": "2026-12-17T18:57:42.882Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt"
-    },
-    {
-      "text": "Just nu: Senaten stoppar Trumps veto",
-      "capturedAt": "2026-12-17T18:52:31.770Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt"
     }
   ]
 }
