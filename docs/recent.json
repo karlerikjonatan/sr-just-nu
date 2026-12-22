@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12567,
+  "total": 12568,
   "headlines": [
+    {
+      "text": "Just nu: Hovrättens dom om Brattåsmorden",
+      "articleUrl": null,
+      "capturedAt": "2026-12-22T10:02:37.638Z"
+    },
     {
       "text": "Just nu: Man häktas efter kryptorånet i Tyresö",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-man-haktas-efter-kryptoranet-i-tyreso",
@@ -496,11 +501,6 @@
       "text": "Just nu: Timberlake berättar om övergrepp",
       "capturedAt": "2026-12-18T05:22:44.973Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/timberlake-utsattes-for-overgrepp-som-barn"
-    },
-    {
-      "text": "Just nu: Tre lastbilar i krock – E6 avstängd",
-      "capturedAt": "2026-12-18T00:48:05.362Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tre-lastbilar-i-krock-pa-e6"
     }
   ]
 }
