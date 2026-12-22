@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12583,
+  "total": 12584,
   "headlines": [
+    {
+      "text": "Just nu: Minderårig häktad – rånförsök utreds",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-en-gripen-i-belgien-misstankt-for-ranforsok-i-goteborg",
+      "capturedAt": "2026-12-22T15:18:11.133Z"
+    },
     {
       "text": "Just nu: Talkshow i P1 med Felix och Katherine",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Häst avlivad –ramlade ur transport",
       "capturedAt": "2026-12-18T11:42:43.250Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats"
-    },
-    {
-      "text": "Just nu: Nyheterna i Lunchekot",
-      "capturedAt": "2026-12-18T11:33:05.153Z",
-      "articleUrl": null
     }
   ]
 }
