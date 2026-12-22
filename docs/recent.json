@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12568,
+  "total": 12570,
   "headlines": [
+    {
+      "text": "Just nu: 20-åringar döms efter dödsmisshandel",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dodsmisshandeln-i-karlstad-20-aringar-doms-till-fangelse",
+      "capturedAt": "2026-12-22T10:07:30.393Z"
+    },
+    {
+      "text": "Just nu: Man frias för dubbelmordet i Brattås",
+      "articleUrl": null,
+      "capturedAt": "2026-12-22T10:07:30.393Z"
+    },
     {
       "text": "Just nu: Hovrättens dom om Brattåsmorden",
       "articleUrl": null,
@@ -491,16 +501,6 @@
       "text": "Just nu: Äldre kvinna död i brand på boende",
       "capturedAt": "2026-12-18T06:37:31.760Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-pa-aldreboende-i-molndal-en-person-till-sjukhus"
-    },
-    {
-      "text": "Just nu: En död efter brand på äldreboende",
-      "capturedAt": "2026-12-18T06:32:49.804Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brand-pa-aldreboende-i-molndal-en-person-till-sjukhus"
-    },
-    {
-      "text": "Just nu: Timberlake berättar om övergrepp",
-      "capturedAt": "2026-12-18T05:22:44.973Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/timberlake-utsattes-for-overgrepp-som-barn"
     }
   ]
 }
