@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12557,
+  "total": 12558,
   "headlines": [
+    {
+      "text": "Just nu: Den svenska järvstammen ökar",
+      "articleUrl": "https://www.sverigesradio.se/artikel/den-svenska-jarvstammen-okar",
+      "capturedAt": "2026-12-22T03:07:29.991Z"
+    },
     {
       "text": "Just nu: Misstänkt mordbrand i Skutskär",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brand-i-flerfamiljshus-i-skutskar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Stopp för färjetrafik på Gullmarsleden",
       "capturedAt": "2026-12-17T18:32:43.068Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/tekniskt-fel-stoppar-farjetrafiken-pa-gullmarsleden"
-    },
-    {
-      "text": "Just nu: En död efter olycka utanför Mellerud",
-      "capturedAt": "2026-12-17T17:02:32.068Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bil-och-lastbil-i-krock-pa-e45-en-skadad"
     }
   ]
 }
