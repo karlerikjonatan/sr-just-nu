@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12566,
+  "total": 12567,
   "headlines": [
+    {
+      "text": "Just nu: Man häktas efter kryptorånet i Tyresö",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-man-haktas-efter-kryptoranet-i-tyreso",
+      "capturedAt": "2026-12-22T09:42:36.541Z"
+    },
     {
       "text": "Just nu: Man hittad död i buskage",
       "articleUrl": "https://www.sverigesradio.se/artikel/dod-man-hittad-pa-sodermalm",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tre lastbilar i krock – E6 avstängd",
       "capturedAt": "2026-12-18T00:48:05.362Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-lastbilar-i-krock-pa-e6"
-    },
-    {
-      "text": "Just nu: NHL-svensk tar paus på obestämd tid",
-      "capturedAt": "2026-12-17T23:57:38.918Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/daniel-alfredsson-tar-paus-fran-toronto"
     }
   ]
 }
