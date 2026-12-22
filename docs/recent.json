@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12589,
+  "total": 12590,
   "headlines": [
+    {
+      "text": "Just nu: Uppgifter: Drönare bakom explosionerna i Serbien",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dronare-tros-ha-orsakat-explosioner-pa-fabrik-i-serbien",
+      "capturedAt": "2026-12-22T21:42:39.466Z"
+    },
     {
       "text": "Just nu: Storbråk i Uppsala",
       "articleUrl": "https://www.sverigesradio.se/artikel/brak-mellan-flera-personer-i-centrala-uppsala-polisen-efterlyser-vittnen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tåg kört på träd – passagerare fast i timmar",
       "articleUrl": "https://www.sverigesradio.se/artikel/tag-korde-in-i-trad-passagerare-fast-i-timmar",
       "capturedAt": "2026-12-18T16:12:38.987Z"
-    },
-    {
-      "text": "Just nu: Räddningsinsats efter stinkande paket",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stinkande-paket-raddningsinsats-hos-postombud",
-      "capturedAt": "2026-12-18T14:47:33.686Z"
     }
   ]
 }
