@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12574,
+  "total": 12575,
   "headlines": [
+    {
+      "text": "Just nu: En till misstänkt för kryptorånet i Tyresö",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-gripen-efter-kryptoranet-i-tyreso-greps-pa-buss-till-tyskland",
+      "capturedAt": "2026-12-22T11:07:31.713Z"
+    },
     {
       "text": "Just nu: 45-åringen frias helt för dubbelmordet i Brattås",
       "articleUrl": "https://www.sverigesradio.se/artikel/hovrattens-dom-45-aringen-frias-helt-for-dubbelmordet",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Rykten om Yasin-spelning tillbakavisas",
       "capturedAt": "2026-12-18T09:37:39.827Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-om-yasinspelning-tillbakavisas"
-    },
-    {
-      "text": "Just nu: Påstådd Yasin-spelning tillbakavisas",
-      "capturedAt": "2026-12-18T09:32:45.910Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/uppgifter-om-yasinspelning-tillbakavisas"
     }
   ]
