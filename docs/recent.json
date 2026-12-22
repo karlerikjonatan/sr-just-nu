@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12558,
+  "total": 12559,
   "headlines": [
+    {
+      "text": "Just nu: Iran hävdar lyckat anfall",
+      "articleUrl": "https://www.sverigesradio.se/artikel/iran-traffat-amerikanskt-patriot-system-i-kuwait",
+      "capturedAt": "2026-12-22T04:07:34.186Z"
+    },
     {
       "text": "Just nu: Den svenska järvstammen ökar",
       "articleUrl": "https://www.sverigesradio.se/artikel/den-svenska-jarvstammen-okar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Senaten stoppar Trumps veto",
       "capturedAt": "2026-12-17T18:52:31.770Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt"
-    },
-    {
-      "text": "Just nu: Stopp för färjetrafik på Gullmarsleden",
-      "capturedAt": "2026-12-17T18:32:43.068Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tekniskt-fel-stoppar-farjetrafiken-pa-gullmarsleden"
     }
   ]
 }
