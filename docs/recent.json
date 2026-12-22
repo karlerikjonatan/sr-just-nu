@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12562,
+  "total": 12563,
   "headlines": [
+    {
+      "text": "Just nu: Minibussolycka i Växjö",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-osterleden-i-vaxjo",
+      "capturedAt": "2026-12-22T06:52:35.642Z"
+    },
     {
       "text": "Just nu: Kvinna överbord från Stenafärja",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-har-fallit-overbord-pa-stenafarja",
@@ -496,11 +501,6 @@
       "text": "Just nu: Vill förbjuda jakt på ekorrar",
       "capturedAt": "2026-12-17T19:27:34.161Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/norge-vill-forbjuda-jakt-pa-ekorrar"
-    },
-    {
-      "text": "Just nu: Även senaten stoppar vetot",
-      "capturedAt": "2026-12-17T19:07:26.835Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt"
     }
   ]
 }
