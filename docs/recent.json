@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12561,
+  "total": 12562,
   "headlines": [
+    {
+      "text": "Just nu: Kvinna överbord från Stenafärja",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-har-fallit-overbord-pa-stenafarja",
+      "capturedAt": "2026-12-22T06:37:32.373Z"
+    },
     {
       "text": "Just nu: Öresundsbron går mot rekord",
       "articleUrl": "https://www.sverigesradio.se/artikel/oresundsbron-gar-mot-nytt-rekord-mest-okar-godstrafik",
@@ -496,11 +501,6 @@
       "text": "Just nu: Även senaten stoppar vetot",
       "capturedAt": "2026-12-17T19:07:26.835Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/trumps-veto-ar-havt"
-    },
-    {
-      "text": "Just nu: Hon är Sveriges bästa fotbollspelare",
-      "capturedAt": "2026-12-17T19:02:32.082Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/schroder-vinner-diamantbollen-skriver-historia"
     }
   ]
 }
