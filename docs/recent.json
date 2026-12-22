@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12582,
+  "total": 12583,
   "headlines": [
+    {
+      "text": "Just nu: Talkshow i P1 med Felix och Katherine",
+      "articleUrl": null,
+      "capturedAt": "2026-12-22T14:12:29.993Z"
+    },
     {
       "text": "Just nu: Exotiska djur hittades i bostad",
       "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
@@ -496,11 +501,6 @@
       "text": "Just nu: Nyheterna i Lunchekot",
       "capturedAt": "2026-12-18T11:33:05.153Z",
       "articleUrl": null
-    },
-    {
-      "text": "Just nu: Sjukhuset i Kiruna i stabsläge",
-      "capturedAt": "2026-12-18T11:27:36.388Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/influensan-slar-mot-kiruna-sjukhuset-gar-upp-i-stabslage"
     }
   ]
 }
