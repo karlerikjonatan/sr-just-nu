@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12579,
+  "total": 12580,
   "headlines": [
+    {
+      "text": "Just nu: Stort antal exotiska djur hittade i bostad",
+      "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
+      "capturedAt": "2026-12-22T13:07:30.598Z"
+    },
     {
       "text": "Just nu: Hade exotiska djur hemma trots förbud",
       "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
@@ -496,11 +501,6 @@
       "text": "Just nu: Häst har ramlat ur transport i Haninge",
       "capturedAt": "2026-12-18T11:17:58.191Z",
       "articleUrl": "https://www.sverigesradio.se/artikel/hast-har-ramlat-ur-transport-pa-vag-raddningstjanst-pa-plats"
-    },
-    {
-      "text": "Just nu: Succé –svensk pallplats i världscupen",
-      "capturedAt": "2026-12-18T11:08:03.738Z",
-      "articleUrl": "https://www.sverigesradio.se/artikel/mobargs-succe-efter-skadan-karriarens-forsta-pallplats"
     }
   ]
 }
