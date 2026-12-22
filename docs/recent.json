@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12588,
+  "total": 12589,
   "headlines": [
+    {
+      "text": "Just nu: Storbråk i Uppsala",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brak-mellan-flera-personer-i-centrala-uppsala-polisen-efterlyser-vittnen",
+      "capturedAt": "2026-12-22T19:52:48.057Z"
+    },
     {
       "text": "Just nu: Nibes vd Gerteric Lindquist död",
       "articleUrl": "https://www.sverigesradio.se/artikel/gerteric-lindquist-har-avlidit-blev-75-ar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Räddningsinsats efter stinkande paket",
       "articleUrl": "https://www.sverigesradio.se/artikel/stinkande-paket-raddningsinsats-hos-postombud",
       "capturedAt": "2026-12-18T14:47:33.686Z"
-    },
-    {
-      "text": "Just nu: Två misstänkta efter skjutning i Gävle",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tonarstjej-begars-haktad-efter-skjutning-i-satra",
-      "capturedAt": "2026-12-18T14:06:14.348Z"
     }
   ]
 }
