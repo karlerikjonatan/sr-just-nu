@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12606,
+  "total": 12607,
   "headlines": [
+    {
+      "text": "Just nu: Influensa och covid-19 fortsätter öka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/influensa-och-covid-19-okar-smittoppen-vantas-snart",
+      "capturedAt": "2026-12-23T11:02:40.461Z"
+    },
     {
       "text": "Just nu: Kvinna döms för barnpornografi",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hade-barnpornografi-pa-telefonen-doms",
@@ -496,11 +501,6 @@
       "text": "Just nu: Myhlback tvåa efter stavfel",
       "articleUrl": "https://www.sverigesradio.se/artikel/alvar-myhlback-tvaa-efter-stavfel",
       "capturedAt": "2026-12-19T13:47:27.367Z"
-    },
-    {
-      "text": "Just nu: AIK-tränaren lämnar",
-      "articleUrl": "https://www.sverigesradio.se/artikel/aik-tranaren-jose-riveiro-lamnar-klubben",
-      "capturedAt": "2026-12-19T12:17:29.479Z"
     }
   ]
 }
