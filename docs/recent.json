@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12605,
+  "total": 12606,
   "headlines": [
+    {
+      "text": "Just nu: Kvinna döms för barnpornografi",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hade-barnpornografi-pa-telefonen-doms",
+      "capturedAt": "2026-12-23T10:57:30.099Z"
+    },
     {
       "text": "Just nu: Tågstopp Kristianstad-Karlskrona",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-mellan-kristianstad-och-karlskrona--3",
@@ -496,11 +501,6 @@
       "text": "Just nu: AIK-tränaren lämnar",
       "articleUrl": "https://www.sverigesradio.se/artikel/aik-tranaren-jose-riveiro-lamnar-klubben",
       "capturedAt": "2026-12-19T12:17:29.479Z"
-    },
-    {
-      "text": "Just nu: Tågolycka Halmstad–Falkenberg",
-      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-stoppar-tagtrafiken-utanfor-halmstad",
-      "capturedAt": "2026-12-19T10:07:28.432Z"
     }
   ]
 }
