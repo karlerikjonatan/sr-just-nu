@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12616,
+  "total": 12617,
   "headlines": [
+    {
+      "text": "Just nu: En häktad för förberedelse till sabotage",
+      "articleUrl": "https://www.sverigesradio.se/artikel/person-haktad-misstankt-for-forberedelse-till-sabotage",
+      "capturedAt": "2026-12-23T14:17:37.457Z"
+    },
     {
       "text": "Just nu: Par döms – mördade sin hyresvärd",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-hittades-i-utbrand-bil-par-doms-for-mord",
@@ -496,11 +501,6 @@
       "text": "Just nu: Man fastnade under höbal",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-ford-till-sjukhus-fastnade-under-hobal",
       "capturedAt": "2026-12-20T10:52:32.006Z"
-    },
-    {
-      "text": "Just nu: Hockeymålvakten Antti Niemi död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sorg-i-hockeyfinland-43-arige-malvakten-dod",
-      "capturedAt": "2026-12-20T10:22:33.919Z"
     }
   ]
 }
