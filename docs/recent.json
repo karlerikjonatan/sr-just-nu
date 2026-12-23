@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12614,
+  "total": 12615,
   "headlines": [
+    {
+      "text": "Just nu: Stökigt på E4 – olyckor på flera håll",
+      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
+      "capturedAt": "2026-12-23T12:52:30.923Z"
+    },
     {
       "text": "Just nu: Lastbil brinner",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Brand i lokal i Trollhättan",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-lokal-i-trollhattan",
       "capturedAt": "2026-12-20T10:17:37.320Z"
-    },
-    {
-      "text": "Just nu: Vilt slagsmål – flera till sjukhus",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stort-slagsmal-pa-hisingen-flera-till-sjukhus",
-      "capturedAt": "2026-12-20T05:32:30.439Z"
     }
   ]
 }
