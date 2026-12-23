@@ -32,6 +32,7 @@ Statisk GitHub Pages-sida. Data hämtas från `docs/archive.json`; varje post ka
 ## Brand Commitments
 
 - Sveriges Radio som produktkontext och namn.
+- Tydligt att arkivet är inofficiellt och inte drivs av Sveriges Radio.
 - SR:s vita yta, svarta text, röda nyhetsmarkeringar och robusta sansserif-typsnitt.
 - Rättvis, tät och lättläst nyhetsinformation.
 
