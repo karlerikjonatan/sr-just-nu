@@ -144,11 +144,17 @@
       line-height: 16px;
     }
 
+    .disclaimer a {
+      color: inherit;
+      text-decoration: underline;
+    }
+
     .brand-mark {
       color: var(--live);
     }
 
-    .brand:focus-visible {
+    .brand:focus-visible,
+    .disclaimer a:focus-visible {
       outline: 3px solid var(--focus);
       outline-offset: 4px;
     }
@@ -316,7 +322,7 @@
         <span class="brand-mark">Just nu:</span> <span class="headline">Sveriges Radio</span>
       </a>
       <p class="last-updated" id="last-updated" hidden></p>
-      <p class="disclaimer">Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från sverigesradio.se, och eventuella rättigheter till dem tillhör Sveriges Radio.</p>
+      <p class="disclaimer">Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från <a href="https://www.sverigesradio.se/">sverigesradio.se</a>, och eventuella rättigheter till dem tillhör Sveriges Radio.</p>
     </div>
     <p class="connection-status" id="connection-status" role="status" hidden></p>
     <noscript>

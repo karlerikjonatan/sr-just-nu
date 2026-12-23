@@ -32,7 +32,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 - Datumrubrik ovanför panelen på kontrasterande bakgrund.
 - Tunn avskiljare mellan varje Just nu-rad.
 - Rader med datum och källänk är klickbara; övriga rubriker visas som text.
-- Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll.
+- Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll. Länken till sverigesradio.se är alltid understruken, har samma färg som texten och saknar hover-effekt.
 - Ingen masthead, sök, hero eller sektionstitel.
 
 ## Layout
