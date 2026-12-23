@@ -12,7 +12,7 @@ Besökare som snabbt vill följa historiska "Just nu:"-notiser från Sveriges Ra
 
 ## Product Purpose
 
-Ett automatiskt arkiv som samlar Just nu-notiser som läsbar text.
+Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, sverigesradio.se.
 
 ## Positioning
 
