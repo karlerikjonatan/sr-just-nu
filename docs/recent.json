@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12613,
+  "total": 12614,
   "headlines": [
+    {
+      "text": "Just nu: Lastbil brinner",
+      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
+      "capturedAt": "2026-12-23T12:17:32.220Z"
+    },
     {
       "text": "Just nu: E4 avstängd på flera håll efter olyckor",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Vilt slagsmål – flera till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/stort-slagsmal-pa-hisingen-flera-till-sjukhus",
       "capturedAt": "2026-12-20T05:32:30.439Z"
-    },
-    {
-      "text": "Just nu: JD Vance utbuad",
-      "articleUrl": "https://www.sverigesradio.se/artikel/jd-vance-buades-ut-av-konservativa-under-tal",
-      "capturedAt": "2026-12-20T05:27:29.885Z"
     }
   ]
 }
