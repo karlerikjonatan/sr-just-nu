@@ -27,7 +27,7 @@ Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från
 
 ## Utveckling
 
-Kräver Node.js; GitHub Actions använder version 24.
+Kräver Node.js; GitHub Actions använder version 26.
 
 ```sh
 npm ci
