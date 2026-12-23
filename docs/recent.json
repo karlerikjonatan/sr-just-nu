@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12595,
+  "total": 12596,
   "headlines": [
+    {
+      "text": "Just nu: Svensk förlust i natt",
+      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
+      "capturedAt": "2026-12-23T05:17:48.665Z"
+    },
     {
       "text": "Just nu: Svenska förlusten i natt",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
@@ -496,11 +501,6 @@
       "text": "Just nu: Mangione döms till över 35 års fängelse",
       "articleUrl": "https://www.sverigesradio.se/artikel/luigi-mangione-doms-till-over-35-ars-fangelse",
       "capturedAt": "2026-12-18T21:37:29.510Z"
-    },
-    {
-      "text": "Just nu: Mangione döms till över 35 års fängelse",
-      "articleUrl": "https://www.sverigesradio.se/artikel/luigi-mangione-doms-till-over-35-ars-fangelse",
-      "capturedAt": "2026-12-18T21:27:58.327Z"
     }
   ]
 }
