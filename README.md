@@ -1,15 +1,33 @@
 # sr-just-nu
 
-Ett arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se).
+Ett automatiskt arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se).
 
 **Arkivet:** https://karlerikjonatan.github.io/sr-just-nu/
 
 ## Så fungerar det
 
-- En automatiserad process kontrollerar Sveriges Radios webbplats.
-- Nya rubriker sparas i `docs/archive.json`.
-- `docs/recent.json` uppdateras samtidigt och innehåller de första 100 rubrikerna i flödet. Äldre poster hämtas först när de behövs.
-- Webbplatsen i `docs/index.html` visar rubrikerna som ett enkelt nyhetsflöde.
-- Webbplatsen kan installeras på hemskärmen och visar de senaste sparade rubrikerna offline. En notis visar när flödet inte kan uppdateras; äldre poster kan bara visas offline om de redan har laddats under det pågående besöket.
+1. Ett externt schemalagt anrop startar en process i GitHub Actions flera gånger om dagen.
+2. Processen läser rubrikerna på Sveriges Radios webbplats och sparar nya Just nu-notiser i `docs/`.
+3. GitHub Pages publicerar arkivet som en webbplats, med de senaste rubrikerna först.
 
-Processen körs i GitHub Actions och startas med ett externt tidstyrt anrop. GitHub Actions sparar sedan nya ändringar i arkivet.
+Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrikerna även offline. Äldre rubriker hämtas när de behövs och kräver internetanslutning, om de inte redan har laddats under besöket.
+
+## Data
+
+Rubrikerna finns som JSON och kan hämtas direkt:
+
+- [`recent.json`](https://karlerikjonatan.github.io/sr-just-nu/recent.json): de senaste 100 rubrikerna.
+- [`archive.json`](https://karlerikjonatan.github.io/sr-just-nu/archive.json): hela arkivet.
+
+Tidpunkter och artikellänkar finns från och med den 16 oktober 2026. Tidpunkten anger när rubriken först observerades, inte när den publicerades. Formatet beskrivs i [`llms.txt`](docs/llms.txt).
+
+## Utveckling
+
+Kräver Node.js; GitHub Actions använder version 24.
+
+```sh
+npm ci
+npm test
+```
+
+`node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar filerna i `docs/`. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
