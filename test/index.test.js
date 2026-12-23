@@ -513,7 +513,11 @@ test('states that the archive is unofficial on the site, in the README, and in l
   const read = file => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
   const disclaimer = 'Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från sverigesradio.se, och eventuella rättigheter till dem tillhör Sveriges Radio.';
 
-  assert.ok(read('docs/index.html').includes(`<p class="disclaimer">${disclaimer}</p>`));
+  const linkedDisclaimer = disclaimer.replace('sverigesradio.se', '<a href="https://www.sverigesradio.se/">sverigesradio.se</a>');
+  const html = read('docs/index.html');
+  assert.ok(html.includes(`<p class="disclaimer">${linkedDisclaimer}</p>`));
+  assert.match(html, /\.disclaimer a\s*\{[^}]*text-decoration:\s*underline/s);
+  assert.doesNotMatch(html, /\.disclaimer a:hover/);
   assert.ok(read('README.md').includes(disclaimer));
   assert.ok(read('docs/llms.txt').includes(disclaimer));
 });
