@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12608,
+  "total": 12609,
   "headlines": [
+    {
+      "text": "Just nu: Köer på E4 Söderhamn – masskrock",
+      "articleUrl": "https://www.sverigesradio.se/artikel/koer-pa-e4-soderhamn-flera-bilar-i-olycka",
+      "capturedAt": "2026-12-23T11:37:34.065Z"
+    },
     {
       "text": "Just nu: Finland har skjutit ner drönare över Österbotten",
       "articleUrl": "https://www.sverigesradio.se/artikel/finland-har-skjutit-ner-dronare-over-osterbotten",
@@ -496,11 +501,6 @@
       "text": "Just nu: Arbetsplatsolycka i Malmö",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-arbetsplatsolycka-man-fick-tungt-foremal-over-sig",
       "capturedAt": "2026-12-19T15:12:35.874Z"
-    },
-    {
-      "text": "Just nu: Taxi i kollision med mopedbil",
-      "articleUrl": "https://www.sverigesradio.se/artikel/taxi-i-kollision-med-mopedbil-tva-tonaringar-till-sjukhus",
-      "capturedAt": "2026-12-19T14:27:35.377Z"
     }
   ]
 }
