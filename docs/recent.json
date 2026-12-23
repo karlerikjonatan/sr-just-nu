@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12619,
+  "total": 12620,
   "headlines": [
+    {
+      "text": "Just nu: Elavbrott i Kalmar – sjukhus drabbat",
+      "articleUrl": "https://www.sverigesradio.se/artikel/1-000-utan-strom-och-sjukhuset-pa-reservkraft-mitt-i-julskinkan",
+      "capturedAt": "2026-12-23T16:17:38.539Z"
+    },
     {
       "text": "Just nu: Carl-Oskar Bohlin KU-anmäls",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
@@ -496,11 +501,6 @@
       "text": "Just nu: Trump lämnat in rapport om valfusk",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-har-lamnat-in-en-rapport-om-valfusk",
       "capturedAt": "2026-12-20T13:02:35.864Z"
-    },
-    {
-      "text": "Just nu: Trump anmäler valfusk",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-har-lamnat-in-en-rapport-om-valfusk",
-      "capturedAt": "2026-12-20T12:57:27.882Z"
     }
   ]
 }
