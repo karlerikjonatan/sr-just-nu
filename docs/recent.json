@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12627,
+  "total": 12628,
   "headlines": [
+    {
+      "text": "Just nu: Julaftonsnatt med Vaken",
+      "articleUrl": null,
+      "capturedAt": "2026-12-23T23:07:40.301Z"
+    },
     {
       "text": "Just nu: Fler problem för Bingolotto: ”Ständig kamp”",
       "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ikea drabbat av dataläcka",
       "articleUrl": "https://www.sverigesradio.se/artikel/ikea-kunders-namn-och-mejladresser-kan-ha-rojts-i-datalacka",
       "capturedAt": "2026-12-20T18:52:27.480Z"
-    },
-    {
-      "text": "Just nu: Norge missar EM-medalj",
-      "articleUrl": "https://www.sverigesradio.se/artikel/norsk-chockforlust-missar-em-medalj",
-      "capturedAt": "2026-12-20T17:07:38.817Z"
     }
   ]
 }
