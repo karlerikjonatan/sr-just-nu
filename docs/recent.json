@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12625,
+  "total": 12626,
   "headlines": [
+    {
+      "text": "Just nu: Lägenhetsbrand – kvinna till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-till-sjukhus-efter-lagenhetsbrand-i-biskopsgarden",
+      "capturedAt": "2026-12-23T20:47:29.802Z"
+    },
     {
       "text": "Just nu: Nära 100 magsjuka efter julbord",
       "articleUrl": "https://www.sverigesradio.se/artikel/narmare-100-magsjuka-efter-julbord-i-sodertalje",
@@ -496,11 +501,6 @@
       "text": "Just nu: Svenskhoppet utslaget ur dart-VM",
       "articleUrl": "https://www.sverigesradio.se/artikel/sista-svenskhoppet-utslaget-ur-dart-vm",
       "capturedAt": "2026-12-20T16:32:34.692Z"
-    },
-    {
-      "text": "Just nu: Lastbilsbrand vid Huskvarna – E4 avstängd",
-      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsbrand-utanfor-huskvarna-vagen-avstangd",
-      "capturedAt": "2026-12-20T16:27:33.582Z"
     }
   ]
 }
