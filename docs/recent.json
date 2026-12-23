@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12591,
+  "total": 12592,
   "headlines": [
+    {
+      "text": "Just nu: Trump har inga planer på Iranattack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-inga-omedelbara-planer-pa-ny-iranattack",
+      "capturedAt": "2026-12-23T00:12:37.509Z"
+    },
     {
       "text": "Just nu: Drönare bakom explosionerna i Serbien – enligt uppgifter",
       "articleUrl": "https://www.sverigesradio.se/artikel/dronare-tros-ha-orsakat-explosioner-pa-fabrik-i-serbien",
@@ -496,11 +501,6 @@
       "text": "Just nu: Flera bilar i olycka på E4",
       "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-mot-uppsala-olycka-med-flera-bilar",
       "capturedAt": "2026-12-18T17:07:59.328Z"
-    },
-    {
-      "text": "Just nu: Flera bilar i olycka – E4 avstängd",
-      "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-mot-uppsala-olycka-med-flera-bilar",
-      "capturedAt": "2026-12-18T17:02:39.801Z"
     }
   ]
 }
