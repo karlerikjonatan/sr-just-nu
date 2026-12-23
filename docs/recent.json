@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12600,
+  "total": 12601,
   "headlines": [
+    {
+      "text": "Just nu: Tappat släp skapar köer på E20",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tappat-slap-blockerar-e20-i-sodertalje",
+      "capturedAt": "2026-12-23T07:32:31.185Z"
+    },
     {
       "text": "Just nu: Tappat släp blockerar E20",
       "articleUrl": "https://www.sverigesradio.se/artikel/tappat-slap-blockerar-e20-i-sodertalje",
@@ -496,11 +501,6 @@
       "text": "Just nu: Flera döda i översvämningar i Ecuador",
       "articleUrl": "https://www.sverigesradio.se/artikel/kraftig-oversvamning-i-ecuador-tiotal-doda",
       "capturedAt": "2026-12-19T06:57:31.156Z"
-    },
-    {
-      "text": "Just nu: Minst en död efter ryska attacker",
-      "articleUrl": "https://www.sverigesradio.se/artikel/minst-en-dod-efter-ryska-attacker-i-zaporizjzja",
-      "capturedAt": "2026-12-19T02:12:31.953Z"
     }
   ]
 }
