@@ -508,3 +508,12 @@ test('page provides installable home-screen metadata and correctly sized icons',
     assert.equal(png.readUInt32BE(20), icon.size);
   }
 });
+
+test('states that the archive is unofficial on the site, in the README, and in llms.txt', () => {
+  const read = file => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+  const disclaimer = 'Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från sverigesradio.se, och eventuella rättigheter till dem tillhör Sveriges Radio.';
+
+  assert.ok(read('docs/index.html').includes(`<p class="disclaimer">${disclaimer}</p>`));
+  assert.ok(read('README.md').includes(disclaimer));
+  assert.ok(read('docs/llms.txt').includes(disclaimer));
+});

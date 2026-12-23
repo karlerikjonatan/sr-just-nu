@@ -21,6 +21,10 @@ Rubrikerna finns som JSON och kan hämtas direkt:
 
 Tidpunkter och artikellänkar finns från och med den 16 oktober 2026. Tidpunkten anger när rubriken först observerades, inte när den publicerades. Formatet beskrivs i [`llms.txt`](docs/llms.txt).
 
+## Rättigheter
+
+Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från sverigesradio.se, och eventuella rättigheter till dem tillhör Sveriges Radio.
+
 ## Utveckling
 
 Kräver Node.js; GitHub Actions använder version 24.

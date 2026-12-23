@@ -19,6 +19,7 @@ Båda filerna är JSON-objekt med `schemaVersion` (2) och listan `headlines`. Va
 
 ## Att tänka på
 
+- Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från sverigesradio.se, och eventuella rättigheter till dem tillhör Sveriges Radio.
 - Tidpunkter finns från och med den 16 oktober 2026. Äldre rubriker har `capturedAt: null` och `articleUrl: null`. Ange inget datum för dem.
 - Arkivet uppdateras flera gånger om dagen, men är inte en direktsändning och kan sakna notiser.
 - En rubrik beskriver läget när den publicerades. Kontrollera källartikeln innan uppgiften återges som aktuell.
