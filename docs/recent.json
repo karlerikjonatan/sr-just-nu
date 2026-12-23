@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12602,
+  "total": 12603,
   "headlines": [
+    {
+      "text": "Just nu: 300 000 utan ström i Ukraina",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sju-doda-i-ryska-attacker-infor-planerade-vapenvilan",
+      "capturedAt": "2026-12-23T09:12:30.623Z"
+    },
     {
       "text": "Just nu: Förmiddag i P1 med Louise Epstein",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Uppgifter om misstänkt kryptorån",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-ranforsok-i-goteborg-kan-ha-varit-ute-efter-krypto",
       "capturedAt": "2026-12-19T08:07:38.105Z"
-    },
-    {
-      "text": "Just nu: Misstänkt kryptorån, enligt uppgifter",
-      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-ranforsok-i-goteborg-kan-ha-varit-ute-efter-krypto",
-      "capturedAt": "2026-12-19T08:02:42.918Z"
     }
   ]
 }
