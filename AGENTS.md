@@ -8,7 +8,7 @@ Archive of `Just nu:` headlines from Sveriges Radio. A Node.js scraper runs in G
 - `npm test`: full suite; fast and offline. Run it after every change. There is no linter.
 - `node index.js`: scrapes the live site and rewrites `docs/*.json`. Do not run it unless live scraping is requested.
 
-CI uses Node.js 24 and runs the tests on pull requests, not on direct pushes to `main`.
+CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to `main`.
 
 ## Files
 

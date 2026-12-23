@@ -23,7 +23,7 @@ Tidpunkter och artikellänkar finns från och med den 16 oktober 2026. Tidpunkte
 
 ## Utveckling
 
-Kräver Node.js; GitHub Actions använder version 24.
+Kräver Node.js; GitHub Actions använder version 26.
 
 ```sh
 npm ci
