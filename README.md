@@ -1,6 +1,6 @@
 # sr-just-nu
 
-Ett automatiskt arkiv för Just nu-notiser på [Sveriges Radio](https://www.sverigesradio.se).
+Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, [sverigesradio.se](https://www.sverigesradio.se/).
 
 **Arkivet:** https://karlerikjonatan.github.io/sr-just-nu/
 
