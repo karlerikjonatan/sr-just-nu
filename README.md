@@ -23,7 +23,7 @@ Tidpunkter och artikellänkar finns från och med den 16 oktober 2026. Tidpunkte
 
 ## Rättigheter
 
-Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från sverigesradio.se, och eventuella rättigheter till dem tillhör Sveriges Radio.
+Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från [sverigesradio.se](https://www.sverigesradio.se/), och eventuella rättigheter till dem tillhör Sveriges Radio.
 
 ## Utveckling
 
