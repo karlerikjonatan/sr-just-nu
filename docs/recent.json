@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12599,
+  "total": 12600,
   "headlines": [
+    {
+      "text": "Just nu: Tappat släp blockerar E20",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tappat-slap-blockerar-e20-i-sodertalje",
+      "capturedAt": "2026-12-23T07:07:28.405Z"
+    },
     {
       "text": "Just nu: Hus totalförstört i brand i Malmö",
       "articleUrl": "https://www.sverigesradio.se/artikel/hus-brann-ner-i-toftanas-borjade-i-en-rok",
@@ -496,11 +501,6 @@
       "text": "Just nu: Minst en död efter ryska attacker",
       "articleUrl": "https://www.sverigesradio.se/artikel/minst-en-dod-efter-ryska-attacker-i-zaporizjzja",
       "capturedAt": "2026-12-19T02:12:31.953Z"
-    },
-    {
-      "text": "Just nu: Norge missar EM-final",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tunga-norska-bakslaget-langa-guldsviten-sprackt-efter-skrall",
-      "capturedAt": "2026-12-18T22:32:53.832Z"
     }
   ]
 }
