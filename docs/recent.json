@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12597,
+  "total": 12598,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkta övergrepp i hemtjänsten",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstanken-sexuella-overgrepp-i-hemtjansten-polisen-utreder",
+      "capturedAt": "2026-12-23T06:42:36.492Z"
+    },
     {
       "text": "Just nu: Experternas tips för en fröjdefull jul",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Norskt bakslag i EM-finalen",
       "articleUrl": "https://www.sverigesradio.se/artikel/tunga-norska-bakslaget-langa-guldsviten-sprackt-efter-skrall",
       "capturedAt": "2026-12-18T22:12:34.881Z"
-    },
-    {
-      "text": "Just nu: Utredning om misstänkt röstköp läggs ner",
-      "articleUrl": "https://www.sverigesradio.se/artikel/utredning-om-misstankta-rostkop-laggs-ner",
-      "capturedAt": "2026-12-18T22:08:01.136Z"
     }
   ]
 }
