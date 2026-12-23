@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12622,
+  "total": 12623,
   "headlines": [
+    {
+      "text": "Just nu: Röda korsets byggnad i Kyjiv brinner",
+      "articleUrl": "https://www.sverigesradio.se/artikel/roda-korsets-byggnad-i-kyjiv-i-brand-efter-rysk-attack",
+      "capturedAt": "2026-12-23T18:22:57.517Z"
+    },
     {
       "text": "Just nu: Mardömsbesked inför handbolls-VM",
       "articleUrl": "https://www.sverigesradio.se/artikel/nikola-roganovic-missar-handbolls-vm",
@@ -496,11 +501,6 @@
       "text": "Just nu: Skottlossning vid protester i Libanon – en död",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-skottlossning-vid-protester-i-libanon-en-dod",
       "capturedAt": "2026-12-20T15:32:32.321Z"
-    },
-    {
-      "text": "Just nu: Tågstopp mellan Nässjö och Sävsjö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-mellan-nassjo-och-savsjo-befarad-olycka",
-      "capturedAt": "2026-12-20T15:17:17.222Z"
     }
   ]
 }
