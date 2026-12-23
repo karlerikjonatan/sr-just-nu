@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12610,
+  "total": 12611,
   "headlines": [
+    {
+      "text": "Just nu: Flerbilsolycka på E4 – folk på vägen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
+      "capturedAt": "2026-12-23T11:52:34.469Z"
+    },
     {
       "text": "Just nu: Köer på E4 efter masskrock",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Brand i Halmstad – två till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-lagenhetshus-i-centrala-halmstad",
       "capturedAt": "2026-12-19T20:22:28.086Z"
-    },
-    {
-      "text": "Just nu: Herman Liv stor hjälte för HV71",
-      "articleUrl": "https://www.sverigesradio.se/artikel/herman-liv-stor-hjalte-for-hv71-holl-forsta-nollan-i-shl",
-      "capturedAt": "2026-12-19T18:32:30.359Z"
     }
   ]
 }
