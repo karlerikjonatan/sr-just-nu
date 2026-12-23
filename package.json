@@ -12,5 +12,8 @@
   },
   "dependencies": {
     "puppeteer": "^26.2.0"
+  },
+  "allowScripts": {
+    "puppeteer": true
   }
 }
