@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12603,
+  "total": 12604,
   "headlines": [
+    {
+      "text": "Just nu: Kvarlevor funna efter brand i Finspång",
+      "articleUrl": "https://www.sverigesradio.se/artikel/manskliga-kvarlevor-hittade-efter-brand",
+      "capturedAt": "2026-12-23T09:27:28.879Z"
+    },
     {
       "text": "Just nu: 300 000 utan ström i Ukraina",
       "articleUrl": "https://www.sverigesradio.se/artikel/sju-doda-i-ryska-attacker-infor-planerade-vapenvilan",
@@ -496,11 +501,6 @@
       "text": "Just nu: Curling-VM flyttas",
       "articleUrl": "https://www.sverigesradio.se/artikel/curling-vm-flyttas-fran-forenade-arabemiraten-inte-mojligt",
       "capturedAt": "2026-12-19T09:07:34.258Z"
-    },
-    {
-      "text": "Just nu: Uppgifter om misstänkt kryptorån",
-      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-ranforsok-i-goteborg-kan-ha-varit-ute-efter-krypto",
-      "capturedAt": "2026-12-19T08:07:38.105Z"
     }
   ]
 }
