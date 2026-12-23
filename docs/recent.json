@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12623,
+  "total": 12624,
   "headlines": [
+    {
+      "text": "Just nu: Strul för Bingolotto",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
+      "capturedAt": "2026-12-23T18:57:57.037Z"
+    },
     {
       "text": "Just nu: Röda korsets byggnad i Kyjiv brinner",
       "articleUrl": "https://www.sverigesradio.se/artikel/roda-korsets-byggnad-i-kyjiv-i-brand-efter-rysk-attack",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tågstopp på Södra Stambanan",
       "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-mellan-nassjo-och-savsjo-befarad-olycka",
       "capturedAt": "2026-12-20T15:37:32.981Z"
-    },
-    {
-      "text": "Just nu: Skottlossning vid protester i Libanon – en död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-skottlossning-vid-protester-i-libanon-en-dod",
-      "capturedAt": "2026-12-20T15:32:32.321Z"
     }
   ]
 }
