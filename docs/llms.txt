@@ -1,0 +1,30 @@
+# Just nu: Sveriges Radio
+
+> Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, sverigesradio.se. Alla rubriker finns som öppet läsbar JSON, utan inloggning eller API-nyckel.
+
+Webbsidan läser in rubrikerna med JavaScript. Hämta JSON-filerna direkt i stället för att tolka HTML-sidan. Börja med `recent.json`; hämta `archive.json` (över 1,7 MB) bara när äldre rubriker behövs.
+
+## Data
+
+- [Senaste 100 rubrikerna](https://karlerikjonatan.github.io/sr-just-nu/recent.json): nyast först, samt `total` med antalet rubriker i hela arkivet.
+- [Hela arkivet](https://karlerikjonatan.github.io/sr-just-nu/archive.json): alla rubriker i den ordning de sparades, nya sist. Saknar `total`.
+
+## Format
+
+Båda filerna är JSON-objekt med `schemaVersion` (2) och listan `headlines`. Varje rubrik har:
+
+- `text` (sträng): exakt rubriktext, unik i arkivet.
+- `capturedAt` (sträng eller null): när rubriken först observerades, i UTC enligt ISO 8601. Det är inte publiceringstiden.
+- `articleUrl` (sträng eller null): länk som hittades intill rubriken, oftast till artikeln hos Sveriges Radio.
+
+## Att tänka på
+
+- Tidpunkter finns från och med den 16 oktober 2026. Äldre rubriker har `capturedAt: null` och `articleUrl: null`. Ange inget datum för dem.
+- Arkivet uppdateras flera gånger om dagen, men är inte en direktsändning och kan sakna notiser.
+- En rubrik beskriver läget när den publicerades. Kontrollera källartikeln innan uppgiften återges som aktuell.
+- Ange Sveriges Radio som källa till rubrikerna och länka till `articleUrl` när den finns.
+
+## Optional
+
+- [Webbplatsen](https://karlerikjonatan.github.io/sr-just-nu/): rubrikerna grupperade efter datum.
+- [Källkod](https://github.com/karlerikjonatan/sr-just-nu): insamling, validering och webbplats.

@@ -1,30 +1,57 @@
 # Agent guide
 
-## Project
+Archive of `Just nu:` headlines from Sveriges Radio. A Node.js scraper runs in GitHub Actions and commits JSON to `docs/`, which GitHub Pages serves as a static PWA. No build step, framework, or server.
 
-This repository collects and displays archived `Just nu:` headlines from Sveriges Radio. The collector runs in GitHub Actions; the website is a static PWA in `docs/`.
+## Commands
 
-## Key files
+- `npm ci`: install. Set `PUPPETEER_SKIP_DOWNLOAD=1` to skip the browser download; tests do not need it.
+- `npm test`: full suite; fast and offline. Run it after every change. There is no linter.
+- `node index.js`: scrapes the live site and rewrites `docs/*.json`. Do not run it unless live scraping is requested.
 
-- `index.js`: scraper entry point; fetches headlines from Sveriges Radio.
-- `archive.js`: archive validation, ordering, and atomic JSON writes.
-- `docs/index.html`: static website and client-side archive loading.
-- `docs/recent.json`: newest 100 headlines for initial page loading.
-- `docs/archive.json`: complete headline archive.
+CI uses Node.js 24. No workflow runs the tests, so run them locally.
+
+## Files
+
+- `index.js`: scraper. `main()` accepts injected browser, headline finder, and archive path for tests.
+- `archive.js`: validation, ordering, and atomic JSON writes.
+- `docs/index.html`: the whole website, with inline CSS and JavaScript.
 - `docs/service-worker.js`: offline caching.
-- `test/index.test.js`: Node.js test suite.
+- `docs/archive.json`: complete archive, in insertion order. Source of truth.
+- `docs/recent.json`: derived from the archive for initial page loading.
+- `docs/llms.txt`: data guide for outside AI tools, in Swedish.
+- `docs/sitemap.xml`: lists the homepage for search engines.
+- `test/index.test.js`: all tests.
+- `.github/workflows/archive.yml`: collector, triggered externally through `workflow_dispatch`.
+- `PRODUCT.md`, `DESIGN.md`: product and visual rules, in Swedish. Read before changing the UI; update when a change alters them.
 
-## Local development
+## Working with the data
 
-- Install dependencies with `npm ci`.
-- Run tests with `npm test`.
-- `node index.js` launches Puppeteer and accesses the live Sveriges Radio site; do not run it unless live scraping is needed.
+- `docs/archive.json` is over 1.7 MB. Never read it whole; use `head`, `tail`, or a Node.js one-liner. Exclude `docs/*.json` and `.worktrees/` from searches.
+- Do not edit or reformat the JSON files by hand. For data fixes, use `loadArchive`, `saveArchive`, and `saveRecentArchive` from `archive.js`, and save both files.
+- The collector pushes `Update archive` commits to `main` many times a day. Keep data files out of code commits, and pull with rebase before pushing. To see code history: `git log --invert-grep --grep='Update archive'`.
 
 ## Data invariants
 
 - Archive JSON uses `schemaVersion: 2` and a `headlines` array.
-- Each headline has exact `text`, nullable ISO 8601 `capturedAt`, and nullable absolute HTTP(S) `articleUrl`.
-- Headline text is unique. Dated entries display newest first; undated entries follow in reverse insertion order.
-- Keep `recent.json` consistent with the first 100 items in display order and the full archive total.
+- Each headline has exact `text`, nullable ISO 8601 `capturedAt` (as produced by `toISOString()`), and nullable absolute HTTP(S) `articleUrl`.
+- Headline text is unique; comparison is exact and case-sensitive.
+- Dated entries display newest first; undated entries follow in reverse insertion order.
+- `recent.json` holds the first 100 items in display order plus `total`, the full archive count.
+- A missing or invalid archive must fail, never start over empty.
 
-Preserve archive validation, URL scheme checks, and atomic writes when changing storage behavior. Add or update focused tests for behavior changes.
+Preserve validation, URL scheme checks, and atomic writes when changing storage behavior.
+
+## Changes that span files
+
+- Validation and ordering exist in both `archive.js` and `docs/index.html`; the `renderPage` test helper also copies the ordering. Change them together.
+- When changing a file in `SHELL_FILES`, other than `recent.json`, bump `CACHE_NAME` in `docs/service-worker.js`. Otherwise installed clients keep the old offline copy.
+- The `X-SR-Just-Nu-Cache` header links the service worker to the offline notice in `docs/index.html`.
+- The data format is also described in `docs/llms.txt` and in the JSON-LD `Dataset` in `docs/index.html`. Update both when fields, files, or URLs change.
+- Tests run the first plain `<script>` in `docs/index.html` against a minimal fake DOM, and match some CSS and metadata by regex. New DOM APIs may need stubs in `renderPage`.
+
+## Conventions
+
+- User-facing text and `README.md` are in Swedish; code, tests, and this file are in English.
+- Use relative URLs for site assets; the site is served from `/sr-just-nu/`.
+- Do not add `docs/robots.txt`: crawlers only read it at the domain root, which this repository does not control.
+- Add or update focused tests for behavior changes.

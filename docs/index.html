@@ -7,6 +7,8 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="preload" href="recent.json" as="fetch" crossorigin>
   <meta name="description" content="Ett arkiv för Just nu-notiser på sverigesradio.se.">
+  <link rel="alternate" type="application/json" href="./recent.json" title="Senaste 100 rubrikerna (JSON)">
+  <link rel="alternate" type="text/plain" href="./llms.txt" title="Beskrivning för AI-verktyg">
   <link rel="canonical" href="https://karlerikjonatan.github.io/sr-just-nu/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="sv_SE">
@@ -37,11 +39,45 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Just nu: Sveriges Radio",
-    "url": "https://karlerikjonatan.github.io/sr-just-nu/",
-    "description": "Ett arkiv för Just nu-notiser på sverigesradio.se.",
-    "inLanguage": "sv"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://karlerikjonatan.github.io/sr-just-nu/#website",
+        "name": "Just nu: Sveriges Radio",
+        "url": "https://karlerikjonatan.github.io/sr-just-nu/",
+        "description": "Ett arkiv för Just nu-notiser på sverigesradio.se.",
+        "inLanguage": "sv"
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://karlerikjonatan.github.io/sr-just-nu/#dataset",
+        "name": "Arkiv över Just nu-notiser från Sveriges Radio",
+        "description": "Ett automatiskt uppdaterat arkiv över Just nu-notiser från Sveriges Radios webbplats, med rubriktext samt tidpunkt för observationen och artikellänk när de finns.",
+        "url": "https://karlerikjonatan.github.io/sr-just-nu/",
+        "inLanguage": "sv",
+        "isAccessibleForFree": true,
+        "keywords": [
+          "Just nu",
+          "Sveriges Radio",
+          "nyheter",
+          "rubriker"
+        ],
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "Senaste 100 rubrikerna",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://karlerikjonatan.github.io/sr-just-nu/recent.json"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "Hela arkivet",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://karlerikjonatan.github.io/sr-just-nu/archive.json"
+          }
+        ]
+      }
+    ]
   }
   </script>
   <style>
@@ -280,6 +316,9 @@
       <p class="last-updated" id="last-updated" hidden></p>
     </div>
     <p class="connection-status" id="connection-status" role="status" hidden></p>
+    <noscript>
+      <p class="connection-status">Rubrikerna visas med JavaScript. De finns också som JSON: <a href="./recent.json">de senaste 100</a> och <a href="./archive.json">hela arkivet</a>.</p>
+    </noscript>
     <div class="flow" id="flow" aria-label="Just nu"></div>
     <div class="pagination-sentinel" id="pagination-sentinel" aria-hidden="true"></div>
   </main>

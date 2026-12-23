@@ -442,6 +442,30 @@ test('page includes complete search and social metadata', () => {
   assert.match(html, /"inLanguage": "sv"/);
 });
 
+test('page exposes its data to crawlers and tools that do not run JavaScript', () => {
+  const root = path.join(__dirname, '..', 'docs');
+  const canonical = 'https://karlerikjonatan.github.io/sr-just-nu/';
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const llms = fs.readFileSync(path.join(root, 'llms.txt'), 'utf8');
+  const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+
+  const jsonLd = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const dataset = jsonLd['@graph'].find(item => item['@type'] === 'Dataset');
+  const dataUrls = [`${canonical}recent.json`, `${canonical}archive.json`];
+  assert.deepEqual(dataset.distribution.map(item => item.contentUrl), dataUrls);
+
+  assert.match(html, /<link rel="alternate" type="application\/json" href="\.\/recent\.json"/);
+  assert.match(html, /<link rel="alternate" type="text\/plain" href="\.\/llms\.txt"/);
+  assert.match(html, /<noscript>[\s\S]*recent\.json[\s\S]*archive\.json[\s\S]*<\/noscript>/);
+
+  assert.match(llms, /^# .+\n\n> /);
+  for (const url of dataUrls) assert.ok(llms.includes(`(${url})`));
+  for (const field of ['schemaVersion', 'total', 'headlines', 'text', 'capturedAt', 'articleUrl']) {
+    assert.ok(llms.includes(`\`${field}\``));
+  }
+  assert.ok(sitemap.includes(`<loc>${canonical}</loc>`));
+});
+
 test('page retains recent headlines when older archive loading is unavailable', async () => {
   const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
   const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {
