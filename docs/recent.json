@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12621,
+  "total": 12622,
   "headlines": [
+    {
+      "text": "Just nu: Mardömsbesked inför handbolls-VM",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nikola-roganovic-missar-handbolls-vm",
+      "capturedAt": "2026-12-23T17:17:37.119Z"
+    },
     {
       "text": "Just nu: Bingolotto drabbat av överbelastningsattack",
       "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tågstopp mellan Nässjö och Sävsjö",
       "articleUrl": "https://www.sverigesradio.se/artikel/tagstopp-mellan-nassjo-och-savsjo-befarad-olycka",
       "capturedAt": "2026-12-20T15:17:17.222Z"
-    },
-    {
-      "text": "Just nu: Trump lämnade in rapport om valfusk",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-har-lamnat-in-en-rapport-om-valfusk",
-      "capturedAt": "2026-12-20T14:02:35.814Z"
     }
   ]
 }
