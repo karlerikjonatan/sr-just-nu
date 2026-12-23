@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12617,
+  "total": 12618,
   "headlines": [
+    {
+      "text": "Just nu: Energiministern KU-anmäls",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
+      "capturedAt": "2026-12-23T14:37:30.519Z"
+    },
     {
       "text": "Just nu: En häktad för förberedelse till sabotage",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-haktad-misstankt-for-forberedelse-till-sabotage",
@@ -496,11 +501,6 @@
       "text": "Just nu: Man död – fastnade under höbal",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-ford-till-sjukhus-fastnade-under-hobal",
       "capturedAt": "2026-12-20T12:02:35.850Z"
-    },
-    {
-      "text": "Just nu: Man fastnade under höbal",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-ford-till-sjukhus-fastnade-under-hobal",
-      "capturedAt": "2026-12-20T10:52:32.006Z"
     }
   ]
 }
