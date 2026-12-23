@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12611,
+  "total": 12613,
   "headlines": [
+    {
+      "text": "Just nu: E4 avstängd på flera håll efter olyckor",
+      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
+      "capturedAt": "2026-12-23T11:57:41.652Z"
+    },
+    {
+      "text": "Just nu: Finländska jaktplan sköt  ner misstänkt drönare",
+      "articleUrl": "https://www.sverigesradio.se/artikel/finland-har-skjutit-ner-dronare-over-osterbotten",
+      "capturedAt": "2026-12-23T11:57:41.652Z"
+    },
     {
       "text": "Just nu: Flerbilsolycka på E4 – folk på vägen",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
@@ -491,16 +501,6 @@
       "text": "Just nu: JD Vance utbuad",
       "articleUrl": "https://www.sverigesradio.se/artikel/jd-vance-buades-ut-av-konservativa-under-tal",
       "capturedAt": "2026-12-20T05:27:29.885Z"
-    },
-    {
-      "text": "Just nu: Flera till sjukhus efter vilt slagsmål",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stort-slagsmal-pa-hisingen-flera-till-sjukhus",
-      "capturedAt": "2026-12-20T04:57:52.963Z"
-    },
-    {
-      "text": "Just nu: Brand i Halmstad – två till sjukhus",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-lagenhetshus-i-centrala-halmstad",
-      "capturedAt": "2026-12-19T20:22:28.086Z"
     }
   ]
 }
