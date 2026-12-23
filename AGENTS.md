@@ -8,7 +8,7 @@ Archive of `Just nu:` headlines from Sveriges Radio. A Node.js scraper runs in G
 - `npm test`: full suite; fast and offline. Run it after every change. There is no linter.
 - `node index.js`: scrapes the live site and rewrites `docs/*.json`. Do not run it unless live scraping is requested.
 
-CI uses Node.js 24. No workflow runs the tests, so run them locally.
+CI uses Node.js 24 and runs the tests on pull requests, not on direct pushes to `main`.
 
 ## Files
 
@@ -22,6 +22,7 @@ CI uses Node.js 24. No workflow runs the tests, so run them locally.
 - `docs/sitemap.xml`: lists the homepage for search engines.
 - `test/index.test.js`: all tests.
 - `.github/workflows/archive.yml`: collector, triggered externally through `workflow_dispatch`.
+- `.github/workflows/test.yml`: runs `npm test` on pull requests.
 - `PRODUCT.md`, `DESIGN.md`: product and visual rules, in Swedish. Read before changing the UI; update when a change alters them.
 
 ## Working with the data
