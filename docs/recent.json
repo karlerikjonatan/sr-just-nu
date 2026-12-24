@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12633,
+  "total": 12634,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkt mordförsök – en anhållen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/mordforsok-i-kristianstad-en-anhallen",
+      "capturedAt": "2026-12-24T06:27:26.996Z"
+    },
     {
       "text": "Just nu: Nedskjutna luftfarkosten har hittats",
       "articleUrl": "https://www.sverigesradio.se/artikel/nedskjutna-luftfarkosten-har-hittats-i-finland",
@@ -496,11 +501,6 @@
       "text": "Just nu: Skjutning i Colombia – åtta döda",
       "articleUrl": "https://www.sverigesradio.se/artikel/atta-personer-doda-efter-skjutning-i-colombia",
       "capturedAt": "2026-12-21T01:57:29.418Z"
-    },
-    {
-      "text": "Just nu: Skott mot villa – gick genom fönster",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skott-mot-villa-i-upplands-bro-gick-genom-fonster",
-      "capturedAt": "2026-12-20T23:42:37.419Z"
     }
   ]
 }
