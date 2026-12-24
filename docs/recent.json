@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12641,
+  "total": 12642,
   "headlines": [
+    {
+      "text": "Just nu: Spårvagnsolycka – man svårt skadad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-sparvagn-i-goteborg",
+      "capturedAt": "2026-12-24T19:27:28.015Z"
+    },
     {
       "text": "Just nu: Lastbil blockerar E4 mot Sundsvall",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-vagen-blockerad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Grov våldtäkt utreds efter kryptorånförsöket",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
       "capturedAt": "2026-12-21T13:02:37.623Z"
-    },
-    {
-      "text": "Just nu: En misstänkt efter kryptorånet i Tyresö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
-      "capturedAt": "2026-12-21T12:27:33.928Z"
     }
   ]
 }
