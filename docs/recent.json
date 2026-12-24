@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12632,
+  "total": 12633,
   "headlines": [
+    {
+      "text": "Just nu: Nedskjutna luftfarkosten har hittats",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nedskjutna-luftfarkosten-har-hittats-i-finland",
+      "capturedAt": "2026-12-24T06:12:38.614Z"
+    },
     {
       "text": "Just nu: Räddades ur guldgruva i Bolivia",
       "articleUrl": "https://www.sverigesradio.se/artikel/minst-25-gruvarbetare-raddade-ur-guldgruva-i-bolivia",
@@ -496,11 +501,6 @@
       "text": "Just nu: Skott mot villa – gick genom fönster",
       "articleUrl": "https://www.sverigesradio.se/artikel/skott-mot-villa-i-upplands-bro-gick-genom-fonster",
       "capturedAt": "2026-12-20T23:42:37.419Z"
-    },
-    {
-      "text": "Just nu: Yxman sökte skydd hos polisen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/yxman-i-trollhattan-fick-sjalv-soka-skydd-hos-polisen",
-      "capturedAt": "2026-12-20T20:57:28.840Z"
     }
   ]
 }
