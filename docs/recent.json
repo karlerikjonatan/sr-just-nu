@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12629,
+  "total": 12630,
   "headlines": [
+    {
+      "text": "Just nu: Brand i verkstad i Ljungbyhed",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brinner-i-verkstad-slar-lagor-fran-taket",
+      "capturedAt": "2026-12-24T05:02:30.785Z"
+    },
     {
       "text": "Just nu: Landet stänger ner digitala tjänster",
       "articleUrl": "https://www.sverigesradio.se/artikel/australien-stanger-ner-tjanster-efter-cyberangreppen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tonåring skadad i explosion i Norrtälje",
       "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
       "capturedAt": "2026-12-20T20:52:57.539Z"
-    },
-    {
-      "text": "Just nu: En skadad i explosion i Norrtälje",
-      "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
-      "capturedAt": "2026-12-20T19:42:31.339Z"
     }
   ]
 }
