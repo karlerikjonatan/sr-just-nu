@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12635,
+  "total": 12636,
   "headlines": [
+    {
+      "text": "Just nu: Tränarduon sparkas",
+      "articleUrl": "https://www.sverigesradio.se/artikel/luleas-guldtranares-julklapp-far-sparken-i-tyskland",
+      "capturedAt": "2026-12-24T09:42:34.455Z"
+    },
     {
       "text": "Just nu: Hemtjänst utreds efter misstankar",
       "articleUrl": "https://www.sverigesradio.se/artikel/kungsbacka-ska-utreda-hemtjansten-efter-misstankta-sexovergrepp",
@@ -496,11 +501,6 @@
       "text": "Just nu: Årliga stjärnfallet är igång",
       "articleUrl": "https://www.sverigesradio.se/artikel/nu-pagar-meteorskuren-ursiderna",
       "capturedAt": "2026-12-21T06:32:29.620Z"
-    },
-    {
-      "text": "Just nu: Frankie Valli är död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sangaren-frankie-valli-fran-the-four-seasons-ar-dod",
-      "capturedAt": "2026-12-21T05:17:29.087Z"
     }
   ]
 }
