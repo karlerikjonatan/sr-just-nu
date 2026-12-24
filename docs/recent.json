@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12630,
+  "total": 12631,
   "headlines": [
+    {
+      "text": "Just nu: Australien stänger ner digitala tjänster",
+      "articleUrl": "https://www.sverigesradio.se/artikel/australien-stanger-ner-tjanster-efter-cyberangreppen",
+      "capturedAt": "2026-12-24T05:07:31.489Z"
+    },
     {
       "text": "Just nu: Brand i verkstad i Ljungbyhed",
       "articleUrl": "https://www.sverigesradio.se/artikel/brinner-i-verkstad-slar-lagor-fran-taket",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tonåring allvarligt skadad",
       "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
       "capturedAt": "2026-12-20T20:57:28.840Z"
-    },
-    {
-      "text": "Just nu: Tonåring skadad i explosion i Norrtälje",
-      "articleUrl": "https://www.sverigesradio.se/artikel/explosion-i-norrtalje-ung-person-har-skadats-allvarligt",
-      "capturedAt": "2026-12-20T20:52:57.539Z"
     }
   ]
 }
