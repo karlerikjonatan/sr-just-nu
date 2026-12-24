@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12634,
+  "total": 12635,
   "headlines": [
+    {
+      "text": "Just nu: Hemtjänst utreds efter misstankar",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kungsbacka-ska-utreda-hemtjansten-efter-misstankta-sexovergrepp",
+      "capturedAt": "2026-12-24T07:47:30.628Z"
+    },
     {
       "text": "Just nu: Misstänkt mordförsök – en anhållen",
       "articleUrl": "https://www.sverigesradio.se/artikel/mordforsok-i-kristianstad-en-anhallen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Frankie Valli är död",
       "articleUrl": "https://www.sverigesradio.se/artikel/sangaren-frankie-valli-fran-the-four-seasons-ar-dod",
       "capturedAt": "2026-12-21T05:17:29.087Z"
-    },
-    {
-      "text": "Just nu: Skjutning i Colombia – åtta döda",
-      "articleUrl": "https://www.sverigesradio.se/artikel/atta-personer-doda-efter-skjutning-i-colombia",
-      "capturedAt": "2026-12-21T01:57:29.418Z"
     }
   ]
 }
