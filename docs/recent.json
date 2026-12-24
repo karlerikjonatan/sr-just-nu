@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12642,
+  "total": 12643,
   "headlines": [
+    {
+      "text": "Just nu: Christmas with my Friends",
+      "articleUrl": null,
+      "capturedAt": "2026-12-24T20:02:56.495Z"
+    },
     {
       "text": "Just nu: Spårvagnsolycka – man svårt skadad",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-sparvagn-i-goteborg",
@@ -496,11 +501,6 @@
       "text": "Just nu: Misstänkt grov våldtäkt i Tyresö",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
       "capturedAt": "2026-12-21T13:12:33.163Z"
-    },
-    {
-      "text": "Just nu: Grov våldtäkt utreds efter kryptorånförsöket",
-      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
-      "capturedAt": "2026-12-21T13:02:37.623Z"
     }
   ]
 }
