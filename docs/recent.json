@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12636,
+  "total": 12637,
   "headlines": [
+    {
+      "text": "Just nu: Skyltdocka beslagtagen – brott utreds",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skyltdocka-beslagtagen-i-centrala-stockholm-polisen-utreder-brott",
+      "capturedAt": "2026-12-24T09:47:30.632Z"
+    },
     {
       "text": "Just nu: Tränarduon sparkas",
       "articleUrl": "https://www.sverigesradio.se/artikel/luleas-guldtranares-julklapp-far-sparken-i-tyskland",
@@ -496,11 +501,6 @@
       "text": "Just nu: Älgkrock på E45 – en till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-till-sjukhus-efter-viltolycka-pa-e45",
       "capturedAt": "2026-12-21T08:57:26.886Z"
-    },
-    {
-      "text": "Just nu: Årliga stjärnfallet är igång",
-      "articleUrl": "https://www.sverigesradio.se/artikel/nu-pagar-meteorskuren-ursiderna",
-      "capturedAt": "2026-12-21T06:32:29.620Z"
     }
   ]
 }
