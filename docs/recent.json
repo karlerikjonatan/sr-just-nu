@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12643,
+  "total": 12644,
   "headlines": [
+    {
+      "text": "Just nu: Villabrand i Likenäs",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-villa-i-torsby-kommun",
+      "capturedAt": "2026-12-24T20:47:30.458Z"
+    },
     {
       "text": "Just nu: Christmas with my Friends",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Två isbjörnar skjutna på Island",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-isbjornar-skjutna-till-dods-pa-island",
       "capturedAt": "2026-12-21T13:17:29.223Z"
-    },
-    {
-      "text": "Just nu: Misstänkt grov våldtäkt i Tyresö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
-      "capturedAt": "2026-12-21T13:12:33.163Z"
     }
   ]
 }
