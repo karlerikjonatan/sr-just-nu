@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12652,
+  "total": 12653,
   "headlines": [
+    {
+      "text": "Just nu: Stor läcka – flera stadsdelar utan vatten",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
+      "capturedAt": "2026-12-25T09:47:31.605Z"
+    },
     {
       "text": "Just nu: Sökinsats avslutad – man hittad död",
       "articleUrl": "https://www.sverigesradio.se/artikel/sokinsats-avslutad-efter-aldre-par-man-hittad-dod-i-bil",
@@ -496,11 +501,6 @@
       "text": "Just nu: Rån i Malmö – tre gripna",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-personer-gripna-for-ran-i-malmo",
       "capturedAt": "2026-12-21T19:52:35.539Z"
-    },
-    {
-      "text": "Just nu: Milisledare dödad i Irak",
-      "articleUrl": "https://www.sverigesradio.se/artikel/fyra-dodade-i-irak-uppgifter-om-amerikansk-dronarattack",
-      "capturedAt": "2026-12-21T19:13:02.417Z"
     }
   ]
 }
