@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12648,
+  "total": 12649,
   "headlines": [
+    {
+      "text": "Just nu: En död efter brand i Falköping",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-dod-efter-brand-i-flerfamiljshus-i-falkoping",
+      "capturedAt": "2026-12-25T06:52:40.104Z"
+    },
     {
       "text": "Just nu: Man svårt skadad i Finspång",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-svart-skadad-i-finspang-flera-gripna",
@@ -496,11 +501,6 @@
       "text": "Just nu: Talmannen tillbaka i tjänst",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
       "capturedAt": "2026-12-21T15:47:29.987Z"
-    },
-    {
-      "text": "Just nu: Bank-id utsatt för attack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
-      "capturedAt": "2026-12-21T15:07:47.126Z"
     }
   ]
 }
