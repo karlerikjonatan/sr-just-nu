@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12649,
+  "total": 12650,
   "headlines": [
+    {
+      "text": "Just nu: Ambulanspersonal knivhotad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ambulanspersonal-knivhotad-gomde-sig-i-ambulansen",
+      "capturedAt": "2026-12-25T07:42:28.065Z"
+    },
     {
       "text": "Just nu: En död efter brand i Falköping",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-dod-efter-brand-i-flerfamiljshus-i-falkoping",
@@ -496,11 +501,6 @@
       "text": "Just nu: Infantino uppges ha rundat kollegorna",
       "articleUrl": "https://www.sverigesradio.se/artikel/infantino-uppges-ha-rundat-kollegorna-for-trump",
       "capturedAt": "2026-12-21T18:47:35.107Z"
-    },
-    {
-      "text": "Just nu: Talmannen tillbaka i tjänst",
-      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
-      "capturedAt": "2026-12-21T15:47:29.987Z"
     }
   ]
 }
