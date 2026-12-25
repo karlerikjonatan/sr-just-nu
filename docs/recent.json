@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12645,
+  "total": 12646,
   "headlines": [
+    {
+      "text": "Just nu: Bil kört in i mitträcke – E6 avstängd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-kort-in-i-mittracke-e6-avstangd",
+      "capturedAt": "2026-12-25T02:02:33.694Z"
+    },
     {
       "text": "Just nu: Drunkningslarm – sökinsats pågår",
       "articleUrl": "https://www.sverigesradio.se/artikel/sokinsats-efter-drunkningslarm-i-helsingborg",
@@ -496,11 +501,6 @@
       "text": "Just nu: Grov våldtäkt utreds",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-misstankt-efter-kryptoranforsoket-i-tyreso",
       "capturedAt": "2026-12-21T14:02:27.880Z"
-    },
-    {
-      "text": "Just nu: BankID ligger nere",
-      "articleUrl": "https://www.sverigesradio.se/artikel/problem-med-bankid-felsokning-pagar",
-      "capturedAt": "2026-12-21T13:27:34.927Z"
     }
   ]
 }
