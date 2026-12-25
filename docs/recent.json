@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12663,
+  "total": 12664,
   "headlines": [
+    {
+      "text": "Just nu: Attacker mot Ukraina efter vapenvilan",
+      "articleUrl": "https://www.sverigesradio.se/artikel/attacker-mot-ukraina-borgmastaren-manar-till-skydd",
+      "capturedAt": "2026-12-25T23:07:32.771Z"
+    },
     {
       "text": "Just nu: Ryssland misstänks ha kränkt Finlands luftrum",
       "articleUrl": "https://www.sverigesradio.se/artikel/ryskt-militarflyg-misstanks-ha-krankt-finlands-luftrum",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tappade flaskor på Söderleden",
       "articleUrl": "https://www.sverigesradio.se/artikel/tappade-flaskor-pa-soderleden-i-norrkoping",
       "capturedAt": "2026-12-22T09:17:29.435Z"
-    },
-    {
-      "text": "Just nu: Man knivattackerad  i lägenhet",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-knivattackerad-i-lagenhet-i-spanga-en-gripen",
-      "capturedAt": "2026-12-22T07:22:31.992Z"
     }
   ]
 }
