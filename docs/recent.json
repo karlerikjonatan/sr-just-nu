@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12653,
+  "total": 12654,
   "headlines": [
+    {
+      "text": "Just nu: Ytterligare varning för ishalka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/smhi-varnar-for-ishalka-langs-norrlandskusten",
+      "capturedAt": "2026-12-25T09:57:31.886Z"
+    },
     {
       "text": "Just nu: Stor läcka – flera stadsdelar utan vatten",
       "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
@@ -496,11 +501,6 @@
       "text": "Just nu: Svensk jätteskräll i slalomcupen",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-skrall-karriarsbasta-av-21-aring",
       "capturedAt": "2026-12-21T21:02:32.281Z"
-    },
-    {
-      "text": "Just nu: Rån i Malmö – tre gripna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tre-personer-gripna-for-ran-i-malmo",
-      "capturedAt": "2026-12-21T19:52:35.539Z"
     }
   ]
 }
