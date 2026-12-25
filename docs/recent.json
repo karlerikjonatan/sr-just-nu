@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12660,
+  "total": 12661,
   "headlines": [
+    {
+      "text": "Just nu: Olycka E18 – köer mot Stockholm",
+      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-med-flera-fordon-e18-avstangd",
+      "capturedAt": "2026-12-25T17:57:32.225Z"
+    },
     {
       "text": "Just nu: Olycka E18 – avstängt mot Stockholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-med-flera-fordon-e18-avstangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kvinna överbord från Stenafärja",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-har-fallit-overbord-pa-stenafarja",
       "capturedAt": "2026-12-22T06:37:32.373Z"
-    },
-    {
-      "text": "Just nu: Öresundsbron går mot rekord",
-      "articleUrl": "https://www.sverigesradio.se/artikel/oresundsbron-gar-mot-nytt-rekord-mest-okar-godstrafik",
-      "capturedAt": "2026-12-22T05:17:28.430Z"
     }
   ]
 }
