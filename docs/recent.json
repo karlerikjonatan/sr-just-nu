@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12662,
+  "total": 12663,
   "headlines": [
+    {
+      "text": "Just nu: Ryssland misstänks ha kränkt Finlands luftrum",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ryskt-militarflyg-misstanks-ha-krankt-finlands-luftrum",
+      "capturedAt": "2026-12-25T20:47:36.153Z"
+    },
     {
       "text": "Just nu: Olycka i Eslöv – en till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/trafikolycka-i-eslov-en-person-ford-till-sjukhus",
@@ -496,11 +501,6 @@
       "text": "Just nu: Man knivattackerad  i lägenhet",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-knivattackerad-i-lagenhet-i-spanga-en-gripen",
       "capturedAt": "2026-12-22T07:22:31.992Z"
-    },
-    {
-      "text": "Just nu: Minibussolycka i Växjö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-osterleden-i-vaxjo",
-      "capturedAt": "2026-12-22T06:52:35.642Z"
     }
   ]
 }
