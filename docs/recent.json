@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12658,
+  "total": 12659,
   "headlines": [
+    {
+      "text": "Just nu: Äldre par i Norrtälje har hittats döda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sokinsats-avslutad-efter-aldre-par-man-hittad-dod-i-bil",
+      "capturedAt": "2026-12-25T15:32:36.362Z"
+    },
     {
       "text": "Just nu: Man frisläppt efter kvinnas död",
       "articleUrl": "https://www.sverigesradio.se/artikel/dod-kvinna-i-vasteras-man-slappt-men-utredning-pagar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kvinna överbord på Stenafärja",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-har-fallit-overbord-pa-stenafarja",
       "capturedAt": "2026-12-22T05:17:28.430Z"
-    },
-    {
-      "text": "Just nu: Iran hävdar lyckat anfall",
-      "articleUrl": "https://www.sverigesradio.se/artikel/iran-traffat-amerikanskt-patriot-system-i-kuwait",
-      "capturedAt": "2026-12-22T04:07:34.186Z"
     }
   ]
 }
