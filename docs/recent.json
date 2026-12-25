@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12655,
+  "total": 12657,
   "headlines": [
+    {
+      "text": "Just nu: Varningar för plötslig ishalka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
+      "capturedAt": "2026-12-25T11:02:35.039Z"
+    },
+    {
+      "text": "Just nu: Förmodligen rysk robot i Finland",
+      "articleUrl": "https://www.sverigesradio.se/artikel/finland-antagligen-en-rysk-robot-i-finskt-luftrum",
+      "capturedAt": "2026-12-25T11:02:35.039Z"
+    },
     {
       "text": "Just nu: Stadsdeler utan vatten efter läcka",
       "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
@@ -491,16 +501,6 @@
       "text": "Just nu: Den svenska järvstammen ökar",
       "articleUrl": "https://www.sverigesradio.se/artikel/den-svenska-jarvstammen-okar",
       "capturedAt": "2026-12-22T03:07:29.991Z"
-    },
-    {
-      "text": "Just nu: Misstänkt mordbrand i Skutskär",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brand-i-flerfamiljshus-i-skutskar",
-      "capturedAt": "2026-12-21T21:27:51.960Z"
-    },
-    {
-      "text": "Just nu: Polis utreder mordbrand Skutskär",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brand-i-flerfamiljshus-i-skutskar",
-      "capturedAt": "2026-12-21T21:22:30.535Z"
     }
   ]
 }
