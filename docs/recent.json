@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12654,
+  "total": 12655,
   "headlines": [
+    {
+      "text": "Just nu: Stadsdeler utan vatten efter läcka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
+      "capturedAt": "2026-12-25T10:22:32.675Z"
+    },
     {
       "text": "Just nu: Ytterligare varning för ishalka",
       "articleUrl": "https://www.sverigesradio.se/artikel/smhi-varnar-for-ishalka-langs-norrlandskusten",
@@ -496,11 +501,6 @@
       "text": "Just nu: Polis utreder mordbrand Skutskär",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-brand-i-flerfamiljshus-i-skutskar",
       "capturedAt": "2026-12-21T21:22:30.535Z"
-    },
-    {
-      "text": "Just nu: Svensk jätteskräll i slalomcupen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-skrall-karriarsbasta-av-21-aring",
-      "capturedAt": "2026-12-21T21:02:32.281Z"
     }
   ]
 }
