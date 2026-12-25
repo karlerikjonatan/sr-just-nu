@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12661,
+  "total": 12662,
   "headlines": [
+    {
+      "text": "Just nu: Olycka i Eslöv – en till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trafikolycka-i-eslov-en-person-ford-till-sjukhus",
+      "capturedAt": "2026-12-25T20:07:33.318Z"
+    },
     {
       "text": "Just nu: Olycka E18 – köer mot Stockholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-med-flera-fordon-e18-avstangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: Minibussolycka i Växjö",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-osterleden-i-vaxjo",
       "capturedAt": "2026-12-22T06:52:35.642Z"
-    },
-    {
-      "text": "Just nu: Kvinna överbord från Stenafärja",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-har-fallit-overbord-pa-stenafarja",
-      "capturedAt": "2026-12-22T06:37:32.373Z"
     }
   ]
 }
