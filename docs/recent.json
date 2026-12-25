@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12665,
+  "total": 12666,
   "headlines": [
+    {
+      "text": "Just nu: Dansbana nedbrunnen: ”Troligen anlagd”",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
+      "capturedAt": "2026-12-25T23:47:32.560Z"
+    },
     {
       "text": "Just nu: Dansbana nedbrunnen: ”Troligtvis anlagd”",
       "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Man häktas efter kryptorånet i Tyresö",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-man-haktas-efter-kryptoranet-i-tyreso",
       "capturedAt": "2026-12-22T09:42:36.541Z"
-    },
-    {
-      "text": "Just nu: Man hittad död i buskage",
-      "articleUrl": "https://www.sverigesradio.se/artikel/dod-man-hittad-pa-sodermalm",
-      "capturedAt": "2026-12-22T09:17:29.435Z"
     }
   ]
 }
