@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12657,
+  "total": 12658,
   "headlines": [
+    {
+      "text": "Just nu: Man frisläppt efter kvinnas död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dod-kvinna-i-vasteras-man-slappt-men-utredning-pagar",
+      "capturedAt": "2026-12-25T12:27:33.100Z"
+    },
     {
       "text": "Just nu: Varningar för plötslig ishalka",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Iran hävdar lyckat anfall",
       "articleUrl": "https://www.sverigesradio.se/artikel/iran-traffat-amerikanskt-patriot-system-i-kuwait",
       "capturedAt": "2026-12-22T04:07:34.186Z"
-    },
-    {
-      "text": "Just nu: Den svenska järvstammen ökar",
-      "articleUrl": "https://www.sverigesradio.se/artikel/den-svenska-jarvstammen-okar",
-      "capturedAt": "2026-12-22T03:07:29.991Z"
     }
   ]
 }
