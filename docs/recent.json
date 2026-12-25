@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12650,
+  "total": 12651,
   "headlines": [
+    {
+      "text": "Just nu: Stor vattenläcka i Uppsala",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
+      "capturedAt": "2026-12-25T08:52:30.967Z"
+    },
     {
       "text": "Just nu: Ambulanspersonal knivhotad",
       "articleUrl": "https://www.sverigesradio.se/artikel/ambulanspersonal-knivhotad-gomde-sig-i-ambulansen",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Hizbollah-topp ska ha dödats av USA",
       "articleUrl": "https://www.sverigesradio.se/artikel/fyra-dodade-i-irak-uppgifter-om-amerikansk-dronarattack",
-      "capturedAt": "2026-12-21T18:47:35.107Z"
-    },
-    {
-      "text": "Just nu: Infantino uppges ha rundat kollegorna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/infantino-uppges-ha-rundat-kollegorna-for-trump",
       "capturedAt": "2026-12-21T18:47:35.107Z"
     }
   ]
