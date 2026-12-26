@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12674,
+  "total": 12675,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkt epa-attack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
+      "capturedAt": "2026-12-26T08:27:38.611Z"
+    },
     {
       "text": "Just nu: 100 frihetsberövade i Västsverige",
       "articleUrl": "https://www.sverigesradio.se/artikel/fylla-och-brak-i-vastsverige-runt-100-tagna-av-polisen",
@@ -496,11 +501,6 @@
       "text": "Just nu: En till gripen efter kryptorånet i Tyresö",
       "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-gripen-efter-kryptoranet-i-tyreso-greps-pa-buss-till-tyskland",
       "capturedAt": "2026-12-22T11:47:30.069Z"
-    },
-    {
-      "text": "Just nu: En till misstänkt för kryptorånet i Tyresö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-gripen-efter-kryptoranet-i-tyreso-greps-pa-buss-till-tyskland",
-      "capturedAt": "2026-12-22T11:07:31.713Z"
     }
   ]
 }
