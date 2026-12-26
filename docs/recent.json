@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12675,
+  "total": 12676,
   "headlines": [
+    {
+      "text": "Just nu: Häst räddad ur rökig transport",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hast-raddad-ur-rokig-transport",
+      "capturedAt": "2026-12-26T12:37:35.039Z"
+    },
     {
       "text": "Just nu: Misstänkt epa-attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Person genom isen i Östersund",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-genom-isen-i-ostersund",
       "capturedAt": "2026-12-22T12:22:30.911Z"
-    },
-    {
-      "text": "Just nu: En till gripen efter kryptorånet i Tyresö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-gripen-efter-kryptoranet-i-tyreso-greps-pa-buss-till-tyskland",
-      "capturedAt": "2026-12-22T11:47:30.069Z"
     }
   ]
 }
