@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12686,
+  "total": 12687,
   "headlines": [
+    {
+      "text": "Just nu: Kraftig verkstadsbrand – väg stängd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
+      "capturedAt": "2026-12-26T18:47:33.088Z"
+    },
     {
       "text": "Just nu: Bilverkstad brinner – utom kontroll",
       "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
@@ -496,11 +501,6 @@
       "text": "Just nu: Nibes vd Gerteric Lindquist död",
       "articleUrl": "https://www.sverigesradio.se/artikel/gerteric-lindquist-har-avlidit-blev-75-ar",
       "capturedAt": "2026-12-22T18:47:29.285Z"
-    },
-    {
-      "text": "Just nu: USA:s militär övar nära Kuba",
-      "articleUrl": "https://www.sverigesradio.se/artikel/amerikanska-militarovningar-nara-kuba-trump-gor-utspel",
-      "capturedAt": "2026-12-22T18:42:31.377Z"
     }
   ]
 }
