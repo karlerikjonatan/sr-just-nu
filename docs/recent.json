@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12679,
+  "total": 12680,
   "headlines": [
+    {
+      "text": "Just nu: Häst räddad ur rykande transport",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hast-raddad-ur-rokig-transport",
+      "capturedAt": "2026-12-26T13:12:33.617Z"
+    },
     {
       "text": "Just nu: Bil har voltat utanför Bruzaholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: Helena Gissén om politiken under året som gått",
       "articleUrl": null,
       "capturedAt": "2026-12-22T13:12:32.393Z"
-    },
-    {
-      "text": "Just nu: Stort antal exotiska djur hittade i bostad",
-      "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-      "capturedAt": "2026-12-22T13:07:30.598Z"
     }
   ]
 }
