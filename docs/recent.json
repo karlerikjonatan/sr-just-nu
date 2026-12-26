@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12669,
+  "total": 12671,
   "headlines": [
+    {
+      "text": "Just nu: Dansbana nedbrunnen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
+      "capturedAt": "2026-12-26T05:42:30.648Z"
+    },
+    {
+      "text": "Just nu: Hotellbråk i Vimmerby – två anhållna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brak-pa-hotell-i-vimmerby-tva-anhallna",
+      "capturedAt": "2026-12-26T05:42:30.648Z"
+    },
     {
       "text": "Just nu: Nya skyfall i Ecuador – minst 17 döda",
       "articleUrl": "https://www.sverigesradio.se/artikel/nya-skyfall-i-ecuador-minst-17-doda",
@@ -491,16 +501,6 @@
       "text": "Just nu: Kulturprofil utreds för sexuella övergrepp",
       "articleUrl": "https://www.sverigesradio.se/artikel/konstnaren-odd-nedrum-utreds-for-sexuella-overgrepp",
       "capturedAt": "2026-12-22T10:17:31.684Z"
-    },
-    {
-      "text": "Just nu: Döms för grova folkrättsbrott i Syrien",
-      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-doms-till-livstid-for-folkrattsbrott-i-syrien",
-      "capturedAt": "2026-12-22T10:12:37.364Z"
-    },
-    {
-      "text": "Just nu: 20-åringar döms efter dödsmisshandel",
-      "articleUrl": "https://www.sverigesradio.se/artikel/dodsmisshandeln-i-karlstad-20-aringar-doms-till-fangelse",
-      "capturedAt": "2026-12-22T10:07:30.393Z"
     }
   ]
 }
