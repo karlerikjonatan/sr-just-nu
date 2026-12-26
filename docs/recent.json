@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12678,
+  "total": 12679,
   "headlines": [
+    {
+      "text": "Just nu: Bil har voltat utanför Bruzaholm",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
+      "capturedAt": "2026-12-26T13:02:30.903Z"
+    },
     {
       "text": "Just nu: Bil voltade utanför Bruzaholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: Stort antal exotiska djur hittade i bostad",
       "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
       "capturedAt": "2026-12-22T13:07:30.598Z"
-    },
-    {
-      "text": "Just nu: Hade exotiska djur hemma trots förbud",
-      "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-      "capturedAt": "2026-12-22T13:02:59.787Z"
     }
   ]
 }
