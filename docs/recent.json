@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12671,
+  "total": 12672,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkt påkörningsförsök med epa",
+      "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
+      "capturedAt": "2026-12-26T05:57:32.977Z"
+    },
     {
       "text": "Just nu: Dansbana nedbrunnen",
       "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Konstnär utreds för sexuella övergrepp",
       "articleUrl": "https://www.sverigesradio.se/artikel/konstnaren-odd-nedrum-utreds-for-sexuella-overgrepp",
       "capturedAt": "2026-12-22T10:22:32.364Z"
-    },
-    {
-      "text": "Just nu: Kulturprofil utreds för sexuella övergrepp",
-      "articleUrl": "https://www.sverigesradio.se/artikel/konstnaren-odd-nedrum-utreds-for-sexuella-overgrepp",
-      "capturedAt": "2026-12-22T10:17:31.684Z"
     }
   ]
 }
