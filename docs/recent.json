@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12681,
+  "total": 12682,
   "headlines": [
+    {
+      "text": "Just nu: S-ledamoten Rose-Marie Carlsson död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/riksdagsledamoten-rose-marie-carlsson-s-ar-dod",
+      "capturedAt": "2026-12-26T15:52:35.285Z"
+    },
     {
       "text": "Just nu: Tre bilar i krock – väg 27 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/vag-27-avstangd-efter-kokrock-med-tre-bilar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Talkshow i P1 med Felix och Katherine",
       "articleUrl": null,
       "capturedAt": "2026-12-22T14:12:29.993Z"
-    },
-    {
-      "text": "Just nu: Exotiska djur hittades i bostad",
-      "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-      "capturedAt": "2026-12-22T13:12:32.393Z"
     }
   ]
 }
