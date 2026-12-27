@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12711,
+  "total": 12712,
   "headlines": [
+    {
+      "text": "Just nu: Stopp på väg 70 efter olycka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-bilar-i-krock-vag-70-avstangd-utanfor-mora",
+      "capturedAt": "2026-12-27T15:37:37.039Z"
+    },
     {
       "text": "Just nu: Polisanställd kvinna en av de dödade",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: E4 avstängd på flera håll efter olyckor",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T11:57:41.652Z"
-    },
-    {
-      "text": "Just nu: Finländska jaktplan sköt  ner misstänkt drönare",
-      "articleUrl": "https://www.sverigesradio.se/artikel/finland-har-skjutit-ner-dronare-over-osterbotten",
       "capturedAt": "2026-12-23T11:57:41.652Z"
     }
   ]
