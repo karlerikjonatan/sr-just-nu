@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12694,
+  "total": 12695,
   "headlines": [
+    {
+      "text": "Just nu: Hizbollahledare bekräftad död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/israel-attack-mot-hizbollahledare-i-libanon",
+      "capturedAt": "2026-12-27T05:57:27.223Z"
+    },
     {
       "text": "Just nu: Våldsamma protester i Tel Aviv",
       "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
@@ -496,11 +501,6 @@
       "text": "Just nu: Svensk förlust i natt",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
       "capturedAt": "2026-12-23T05:17:48.665Z"
-    },
-    {
-      "text": "Just nu: Svenska förlusten i natt",
-      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
-      "capturedAt": "2026-12-23T04:22:34.509Z"
     }
   ]
 }
