@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12697,
+  "total": 12698,
   "headlines": [
+    {
+      "text": "Just nu: Kor intog rondell i Kristianstad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ovantad-rusningstrafik-20-kor-intog-rondellen",
+      "capturedAt": "2026-12-27T07:42:36.049Z"
+    },
     {
       "text": "Just nu: Rop på hjälp i Skövde – flera gripna",
       "articleUrl": "https://www.sverigesradio.se/artikel/skadad-man-ropade-pa-hjalp-poliser-i-narheten-jagade-upp-misstankta",
@@ -496,11 +501,6 @@
       "text": "Just nu: Hus totalförstört i brand i Malmö",
       "articleUrl": "https://www.sverigesradio.se/artikel/hus-brann-ner-i-toftanas-borjade-i-en-rok",
       "capturedAt": "2026-12-23T06:57:27.093Z"
-    },
-    {
-      "text": "Just nu: Misstänkta övergrepp i hemtjänsten",
-      "articleUrl": "https://www.sverigesradio.se/artikel/misstanken-sexuella-overgrepp-i-hemtjansten-polisen-utreder",
-      "capturedAt": "2026-12-23T06:42:36.492Z"
     }
   ]
 }
