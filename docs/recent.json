@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12693,
+  "total": 12694,
   "headlines": [
+    {
+      "text": "Just nu: Våldsamma protester i Tel Aviv",
+      "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
+      "capturedAt": "2026-12-27T05:42:42.116Z"
+    },
     {
       "text": "Just nu: Över 120 skadade i protester i Tel Aviv",
       "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
@@ -496,11 +501,6 @@
       "text": "Just nu: Svenska förlusten i natt",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
       "capturedAt": "2026-12-23T04:22:34.509Z"
-    },
-    {
-      "text": "Just nu: Filmlegendaren Clint Eastwood är död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/clint-eastwood-ar-dod-blev-96-ar",
-      "capturedAt": "2026-12-23T02:32:32.043Z"
     }
   ]
 }
