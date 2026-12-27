@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12691,
+  "total": 12692,
   "headlines": [
+    {
+      "text": "Just nu: Två döda efter skjutning i Stockholm",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
+      "capturedAt": "2026-12-27T05:17:50.442Z"
+    },
     {
       "text": "Just nu: Skjutning i Stockholm – stor insats",
       "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Clint Eastwood är död – blev 96 år",
       "articleUrl": "https://www.sverigesradio.se/artikel/clint-eastwood-ar-dod-blev-96-ar",
       "capturedAt": "2026-12-23T01:52:27.460Z"
-    },
-    {
-      "text": "Just nu: Trump har inga planer på Iranattack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trump-inga-omedelbara-planer-pa-ny-iranattack",
-      "capturedAt": "2026-12-23T00:12:37.509Z"
     }
   ]
 }
