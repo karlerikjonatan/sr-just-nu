@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12707,
+  "total": 12708,
   "headlines": [
+    {
+      "text": "Just nu: Polisanställd en av de ihjälskjutna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen",
+      "capturedAt": "2026-12-27T13:37:45.342Z"
+    },
     {
       "text": "Just nu: E45 avstängd mellan Orsa och Sveg",
       "articleUrl": "https://www.sverigesradio.se/artikel/e45-avstangd-mellan-orsa-och-sveg",
@@ -496,11 +501,6 @@
       "text": "Just nu: Köer på E4 Söderhamn – masskrock",
       "articleUrl": "https://www.sverigesradio.se/artikel/koer-pa-e4-soderhamn-flera-bilar-i-olycka",
       "capturedAt": "2026-12-23T11:37:34.065Z"
-    },
-    {
-      "text": "Just nu: Finland har skjutit ner drönare över Österbotten",
-      "articleUrl": "https://www.sverigesradio.se/artikel/finland-har-skjutit-ner-dronare-over-osterbotten",
-      "capturedAt": "2026-12-23T11:32:39.791Z"
     }
   ]
 }
