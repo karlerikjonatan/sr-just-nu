@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12695,
+  "total": 12696,
   "headlines": [
+    {
+      "text": "Just nu: Skjutning vid villa – två döda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
+      "capturedAt": "2026-12-27T06:32:32.968Z"
+    },
     {
       "text": "Just nu: Hizbollahledare bekräftad död",
       "articleUrl": "https://www.sverigesradio.se/artikel/israel-attack-mot-hizbollahledare-i-libanon",
@@ -496,11 +501,6 @@
       "text": "Just nu: Experternas tips för en fröjdefull jul",
       "articleUrl": null,
       "capturedAt": "2026-12-23T06:17:32.167Z"
-    },
-    {
-      "text": "Just nu: Svensk förlust i natt",
-      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
-      "capturedAt": "2026-12-23T05:17:48.665Z"
     }
   ]
 }
