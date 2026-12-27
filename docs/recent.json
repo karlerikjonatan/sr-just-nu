@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12712,
+  "total": 12713,
   "headlines": [
+    {
+      "text": "Just nu: Studentlistan utropar presidentseger",
+      "articleUrl": "https://www.sverigesradio.se/artikel/studentlistan-saicic-vann-presidentvalet-i-serbien",
+      "capturedAt": "2026-12-27T21:12:33.508Z"
+    },
     {
       "text": "Just nu: Stopp på väg 70 efter olycka",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-bilar-i-krock-vag-70-avstangd-utanfor-mora",
@@ -496,11 +501,6 @@
       "text": "Just nu: Lastbil brinner",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
       "capturedAt": "2026-12-23T12:17:32.220Z"
-    },
-    {
-      "text": "Just nu: E4 avstängd på flera håll efter olyckor",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T11:57:41.652Z"
     }
   ]
 }
