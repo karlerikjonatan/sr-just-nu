@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12706,
+  "total": 12707,
   "headlines": [
+    {
+      "text": "Just nu: E45 avstängd mellan Orsa och Sveg",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e45-avstangd-mellan-orsa-och-sveg",
+      "capturedAt": "2026-12-27T13:02:29.995Z"
+    },
     {
       "text": "Just nu: Ny tränare klar för IFK Göteborg",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-ny-tranare-klar-for-ifk-goteborg",
@@ -496,11 +501,6 @@
       "text": "Just nu: Finland har skjutit ner drönare över Österbotten",
       "articleUrl": "https://www.sverigesradio.se/artikel/finland-har-skjutit-ner-dronare-over-osterbotten",
       "capturedAt": "2026-12-23T11:32:39.791Z"
-    },
-    {
-      "text": "Just nu: Influensa och covid-19 fortsätter öka",
-      "articleUrl": "https://www.sverigesradio.se/artikel/influensa-och-covid-19-okar-smittoppen-vantas-snart",
-      "capturedAt": "2026-12-23T11:02:40.461Z"
     }
   ]
 }
