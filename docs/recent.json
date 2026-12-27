@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12704,
+  "total": 12705,
   "headlines": [
+    {
+      "text": "Just nu: Åtalas efter inlägg om muslimer",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skrev-om-muslimer-och-sopstationer-nu-atalas-79-aring",
+      "capturedAt": "2026-12-27T12:37:32.924Z"
+    },
     {
       "text": "Just nu: 79-åring åtalas för hets mot folkgrupp",
       "articleUrl": "https://www.sverigesradio.se/artikel/skrev-om-muslimer-och-sopstationer-nu-atalas-79-aring",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kvinna döms för barnpornografi",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hade-barnpornografi-pa-telefonen-doms",
       "capturedAt": "2026-12-23T10:57:30.099Z"
-    },
-    {
-      "text": "Just nu: Tågstopp Kristianstad-Karlskrona",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-mellan-kristianstad-och-karlskrona--3",
-      "capturedAt": "2026-12-23T10:47:30.222Z"
     }
   ]
 }
