@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12696,
+  "total": 12697,
   "headlines": [
+    {
+      "text": "Just nu: Rop på hjälp i Skövde – flera gripna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skadad-man-ropade-pa-hjalp-poliser-i-narheten-jagade-upp-misstankta",
+      "capturedAt": "2026-12-27T07:37:27.509Z"
+    },
     {
       "text": "Just nu: Skjutning vid villa – två döda",
       "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
@@ -496,11 +501,6 @@
       "text": "Just nu: Misstänkta övergrepp i hemtjänsten",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstanken-sexuella-overgrepp-i-hemtjansten-polisen-utreder",
       "capturedAt": "2026-12-23T06:42:36.492Z"
-    },
-    {
-      "text": "Just nu: Experternas tips för en fröjdefull jul",
-      "articleUrl": null,
-      "capturedAt": "2026-12-23T06:17:32.167Z"
     }
   ]
 }
