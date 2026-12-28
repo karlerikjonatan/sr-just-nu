@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12723,
+  "total": 12724,
   "headlines": [
+    {
+      "text": "Just nu: Man döms – våldtog sitt barnbarn",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-i-vastmanland-doms-for-valdtakt-mot-sitt-barnbarn",
+      "capturedAt": "2026-12-28T11:57:34.050Z"
+    },
     {
       "text": "Just nu: Larm om brand var tv-brasa",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-brand-i-soraker-var-digital-brasa",
@@ -496,11 +501,6 @@
       "text": "Just nu: Nära 100 magsjuka efter julbord",
       "articleUrl": "https://www.sverigesradio.se/artikel/narmare-100-magsjuka-efter-julbord-i-sodertalje",
       "capturedAt": "2026-12-23T19:32:41.215Z"
-    },
-    {
-      "text": "Just nu: Strul för Bingolotto",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
-      "capturedAt": "2026-12-23T18:57:57.037Z"
     }
   ]
 }
