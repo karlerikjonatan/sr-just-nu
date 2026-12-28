@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12718,
+  "total": 12719,
   "headlines": [
+    {
+      "text": "Just nu: Tredje person anhållen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-en-person-anhallen-for-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-28T06:47:47.795Z"
+    },
     {
       "text": "Just nu: Här är årets nyord",
       "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-nyordslistan-2026",
@@ -496,11 +501,6 @@
       "text": "Just nu: Elavbrott i Kalmar – sjukhus drabbat",
       "articleUrl": "https://www.sverigesradio.se/artikel/1-000-utan-strom-och-sjukhuset-pa-reservkraft-mitt-i-julskinkan",
       "capturedAt": "2026-12-23T16:17:38.539Z"
-    },
-    {
-      "text": "Just nu: Carl-Oskar Bohlin KU-anmäls",
-      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
-      "capturedAt": "2026-12-23T15:17:28.327Z"
     }
   ]
 }
