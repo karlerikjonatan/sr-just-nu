@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12726,
+  "total": 12727,
   "headlines": [
+    {
+      "text": "Just nu: President Trump håller presskonferens",
+      "articleUrl": null,
+      "capturedAt": "2026-12-28T14:52:39.394Z"
+    },
     {
       "text": "Just nu: En släppt efter dubbelmordet i Tallkrogen",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-av-de-gripna-efter-dubbelmordet-i-tallkrogen-slappt",
@@ -496,11 +501,6 @@
       "text": "Just nu: Julaftonsnatt med Vaken",
       "articleUrl": null,
       "capturedAt": "2026-12-23T23:07:40.301Z"
-    },
-    {
-      "text": "Just nu: Fler problem för Bingolotto: ”Ständig kamp”",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
-      "capturedAt": "2026-12-23T21:07:28.272Z"
     }
   ]
 }
