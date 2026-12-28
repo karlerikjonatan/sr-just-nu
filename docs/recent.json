@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12727,
+  "total": 12728,
   "headlines": [
+    {
+      "text": "Just nu: Trump hyllar attacken mot Kuba",
+      "articleUrl": null,
+      "capturedAt": "2026-12-28T15:02:36.071Z"
+    },
     {
       "text": "Just nu: President Trump håller presskonferens",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Landet stänger ner digitala tjänster",
       "articleUrl": "https://www.sverigesradio.se/artikel/australien-stanger-ner-tjanster-efter-cyberangreppen",
       "capturedAt": "2026-12-24T03:02:37.171Z"
-    },
-    {
-      "text": "Just nu: Julaftonsnatt med Vaken",
-      "articleUrl": null,
-      "capturedAt": "2026-12-23T23:07:40.301Z"
     }
   ]
 }
