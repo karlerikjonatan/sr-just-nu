@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12721,
+  "total": 12722,
   "headlines": [
+    {
+      "text": "Just nu: Attacken mot Kuba – detta vet vi",
+      "articleUrl": "https://www.sverigesradio.se/artikel/usa-har-attackerat-kuba-lager-i-havanas-hamn-malet",
+      "capturedAt": "2026-12-28T09:42:34.772Z"
+    },
     {
       "text": "Just nu: ”Vi ska segra”",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
@@ -496,11 +501,6 @@
       "text": "Just nu: Röda korsets byggnad i Kyjiv brinner",
       "articleUrl": "https://www.sverigesradio.se/artikel/roda-korsets-byggnad-i-kyjiv-i-brand-efter-rysk-attack",
       "capturedAt": "2026-12-23T18:22:57.517Z"
-    },
-    {
-      "text": "Just nu: Mardömsbesked inför handbolls-VM",
-      "articleUrl": "https://www.sverigesradio.se/artikel/nikola-roganovic-missar-handbolls-vm",
-      "capturedAt": "2026-12-23T17:17:37.119Z"
     }
   ]
 }
