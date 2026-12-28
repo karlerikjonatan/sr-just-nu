@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12731,
+  "total": 12732,
   "headlines": [
+    {
+      "text": "Just nu: E4 avstängd efter lastbilsolycka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-efter-lastbilsolycka--6",
+      "capturedAt": "2026-12-28T17:37:26.766Z"
+    },
     {
       "text": "Just nu: Putin medger att roboten var rysk, enligt Stubb",
       "articleUrl": "https://www.sverigesradio.se/artikel/stubb-putin-medger-att-roboten-var-rysk",
@@ -496,11 +501,6 @@
       "text": "Just nu: Nedskjutna luftfarkosten har hittats",
       "articleUrl": "https://www.sverigesradio.se/artikel/nedskjutna-luftfarkosten-har-hittats-i-finland",
       "capturedAt": "2026-12-24T06:12:38.614Z"
-    },
-    {
-      "text": "Just nu: Räddades ur guldgruva i Bolivia",
-      "articleUrl": "https://www.sverigesradio.se/artikel/minst-25-gruvarbetare-raddade-ur-guldgruva-i-bolivia",
-      "capturedAt": "2026-12-24T05:57:28.649Z"
     }
   ]
 }
