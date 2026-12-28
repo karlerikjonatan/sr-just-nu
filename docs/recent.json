@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12729,
+  "total": 12730,
   "headlines": [
+    {
+      "text": "Just nu: Stubb: Putin medger att roboten var rysk",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stubb-putin-medger-att-roboten-var-rysk",
+      "capturedAt": "2026-12-28T15:27:35.597Z"
+    },
     {
       "text": "Just nu: Omvärldens reaktioner på attacken",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Australien stänger ner digitala tjänster",
       "articleUrl": "https://www.sverigesradio.se/artikel/australien-stanger-ner-tjanster-efter-cyberangreppen",
       "capturedAt": "2026-12-24T05:07:31.489Z"
-    },
-    {
-      "text": "Just nu: Brand i verkstad i Ljungbyhed",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brinner-i-verkstad-slar-lagor-fran-taket",
-      "capturedAt": "2026-12-24T05:02:30.785Z"
     }
   ]
 }
