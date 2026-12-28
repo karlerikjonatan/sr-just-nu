@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12717,
+  "total": 12718,
   "headlines": [
+    {
+      "text": "Just nu: Här är årets nyord",
+      "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-nyordslistan-2026",
+      "capturedAt": "2026-12-28T06:02:34.581Z"
+    },
     {
       "text": "Just nu: Tomten bröt sig in – polisen nedringd",
       "articleUrl": "https://www.sverigesradio.se/artikel/stoldtomte-fick-polisen-nedringda-efter-inbrott-i-norrkoping",
@@ -496,11 +501,6 @@
       "text": "Just nu: Carl-Oskar Bohlin KU-anmäls",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
       "capturedAt": "2026-12-23T15:17:28.327Z"
-    },
-    {
-      "text": "Just nu: Energiministern KU-anmäls",
-      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
-      "capturedAt": "2026-12-23T14:37:30.519Z"
     }
   ]
 }
