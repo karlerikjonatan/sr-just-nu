@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12728,
+  "total": 12729,
   "headlines": [
+    {
+      "text": "Just nu: Omvärldens reaktioner på attacken",
+      "articleUrl": null,
+      "capturedAt": "2026-12-28T15:17:30.435Z"
+    },
     {
       "text": "Just nu: Trump hyllar attacken mot Kuba",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Brand i verkstad i Ljungbyhed",
       "articleUrl": "https://www.sverigesradio.se/artikel/brinner-i-verkstad-slar-lagor-fran-taket",
       "capturedAt": "2026-12-24T05:02:30.785Z"
-    },
-    {
-      "text": "Just nu: Landet stänger ner digitala tjänster",
-      "articleUrl": "https://www.sverigesradio.se/artikel/australien-stanger-ner-tjanster-efter-cyberangreppen",
-      "capturedAt": "2026-12-24T03:02:37.171Z"
     }
   ]
 }
