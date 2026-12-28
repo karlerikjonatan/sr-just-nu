@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12714,
+  "total": 12715,
   "headlines": [
+    {
+      "text": "Just nu: Ukrainsk attack mot rysk vapenfabrik",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-uppges-ha-attackerat-rysk-vapenfabrik",
+      "capturedAt": "2026-12-28T02:42:40.709Z"
+    },
     {
       "text": "Just nu: Sverige tog första vinsten i JVM",
       "articleUrl": "https://www.sverigesradio.se/artikel/sverige-tog-forsta-vinsten-i-jvm-besegrade-slovakien",
@@ -496,11 +501,6 @@
       "text": "Just nu: Par döms – mördade sin hyresvärd",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-hittades-i-utbrand-bil-par-doms-for-mord",
       "capturedAt": "2026-12-23T13:07:35.718Z"
-    },
-    {
-      "text": "Just nu: Stökigt på E4 – olyckor på flera håll",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T12:52:30.923Z"
     }
   ]
 }
