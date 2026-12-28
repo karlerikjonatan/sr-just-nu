@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12724,
+  "total": 12725,
   "headlines": [
+    {
+      "text": "Just nu: Kommunen varnar – uppgifter läckta",
+      "articleUrl": "https://www.sverigesradio.se/artikel/foretag-i-emmaboda-varnas-efter-datalacka",
+      "capturedAt": "2026-12-28T13:27:30.056Z"
+    },
     {
       "text": "Just nu: Man döms – våldtog sitt barnbarn",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-i-vastmanland-doms-for-valdtakt-mot-sitt-barnbarn",
@@ -496,11 +501,6 @@
       "text": "Just nu: Lägenhetsbrand – kvinna till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-till-sjukhus-efter-lagenhetsbrand-i-biskopsgarden",
       "capturedAt": "2026-12-23T20:47:29.802Z"
-    },
-    {
-      "text": "Just nu: Nära 100 magsjuka efter julbord",
-      "articleUrl": "https://www.sverigesradio.se/artikel/narmare-100-magsjuka-efter-julbord-i-sodertalje",
-      "capturedAt": "2026-12-23T19:32:41.215Z"
     }
   ]
 }
