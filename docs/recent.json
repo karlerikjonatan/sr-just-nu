@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12719,
+  "total": 12720,
   "headlines": [
+    {
+      "text": "Just nu: USA har attackerat Kuba",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-ha-attackerat-kuba",
+      "capturedAt": "2026-12-28T07:22:40.810Z"
+    },
     {
       "text": "Just nu: Tredje person anhållen",
       "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-en-person-anhallen-for-dubbelmordet-i-tallkrogen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Bingolotto drabbat av överbelastningsattack",
       "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
       "capturedAt": "2026-12-23T16:57:27.224Z"
-    },
-    {
-      "text": "Just nu: Elavbrott i Kalmar – sjukhus drabbat",
-      "articleUrl": "https://www.sverigesradio.se/artikel/1-000-utan-strom-och-sjukhuset-pa-reservkraft-mitt-i-julskinkan",
-      "capturedAt": "2026-12-23T16:17:38.539Z"
     }
   ]
 }
