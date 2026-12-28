@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12716,
+  "total": 12717,
   "headlines": [
+    {
+      "text": "Just nu: Tomten bröt sig in – polisen nedringd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stoldtomte-fick-polisen-nedringda-efter-inbrott-i-norrkoping",
+      "capturedAt": "2026-12-28T05:07:30.314Z"
+    },
     {
       "text": "Just nu: Rysk vapenfabrik attackerad",
       "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-uppges-ha-attackerat-rysk-vapenfabrik",
@@ -496,11 +501,6 @@
       "text": "Just nu: Energiministern KU-anmäls",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
       "capturedAt": "2026-12-23T14:37:30.519Z"
-    },
-    {
-      "text": "Just nu: En häktad för förberedelse till sabotage",
-      "articleUrl": "https://www.sverigesradio.se/artikel/person-haktad-misstankt-for-forberedelse-till-sabotage",
-      "capturedAt": "2026-12-23T14:17:37.457Z"
     }
   ]
 }
