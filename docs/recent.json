@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12720,
+  "total": 12721,
   "headlines": [
+    {
+      "text": "Just nu: ”Vi ska segra”",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
+      "capturedAt": "2026-12-28T08:52:28.175Z"
+    },
     {
       "text": "Just nu: USA har attackerat Kuba",
       "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-ha-attackerat-kuba",
@@ -496,11 +501,6 @@
       "text": "Just nu: Mardömsbesked inför handbolls-VM",
       "articleUrl": "https://www.sverigesradio.se/artikel/nikola-roganovic-missar-handbolls-vm",
       "capturedAt": "2026-12-23T17:17:37.119Z"
-    },
-    {
-      "text": "Just nu: Bingolotto drabbat av överbelastningsattack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
-      "capturedAt": "2026-12-23T16:57:27.224Z"
     }
   ]
 }
