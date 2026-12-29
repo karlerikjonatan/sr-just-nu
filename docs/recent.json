@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12743,
+  "total": 12744,
   "headlines": [
+    {
+      "text": "Just nu: Tonårspojke häktas för dubbelmordet i Tallkrogen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tonarspojke-haktas-for-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-29T12:57:28.518Z"
+    },
     {
       "text": "Just nu: Stopp på riksväg 50 – krock med älg",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-riksvag-50-husbil-krockat-med-alg",
@@ -496,11 +501,6 @@
       "text": "Just nu: Drunkningslarm – sökinsats pågår",
       "articleUrl": "https://www.sverigesradio.se/artikel/sokinsats-efter-drunkningslarm-i-helsingborg",
       "capturedAt": "2026-12-24T21:52:43.582Z"
-    },
-    {
-      "text": "Just nu: Villabrand i Likenäs",
-      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-villa-i-torsby-kommun",
-      "capturedAt": "2026-12-24T20:47:30.458Z"
     }
   ]
 }
