@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12755,
+  "total": 12756,
   "headlines": [
+    {
+      "text": "Just nu: Busch fördömer USA:s attack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
+      "capturedAt": "2026-12-29T18:27:27.024Z"
+    },
     {
       "text": "Just nu: Bil i mitträcket – E18 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-mall-vag-skapa-kopia--16",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Varningar för plötslig ishalka",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-25T11:02:35.039Z"
-    },
-    {
-      "text": "Just nu: Förmodligen rysk robot i Finland",
-      "articleUrl": "https://www.sverigesradio.se/artikel/finland-antagligen-en-rysk-robot-i-finskt-luftrum",
       "capturedAt": "2026-12-25T11:02:35.039Z"
     }
   ]
