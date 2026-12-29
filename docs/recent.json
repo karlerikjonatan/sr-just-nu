@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12752,
+  "total": 12753,
   "headlines": [
+    {
+      "text": "Just nu: Brand i lägenhetshus – kraftig rök",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-lagenhetshus-i-eskilstuna",
+      "capturedAt": "2026-12-29T15:17:26.698Z"
+    },
     {
       "text": "Just nu: Två tonårspojkar häktas för dubbelmordet",
       "articleUrl": "https://www.sverigesradio.se/artikel/tonarspojke-haktas-for-dubbelmordet-i-tallkrogen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ytterligare varning för ishalka",
       "articleUrl": "https://www.sverigesradio.se/artikel/smhi-varnar-for-ishalka-langs-norrlandskusten",
       "capturedAt": "2026-12-25T09:57:31.886Z"
-    },
-    {
-      "text": "Just nu: Stor läcka – flera stadsdelar utan vatten",
-      "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
-      "capturedAt": "2026-12-25T09:47:31.605Z"
     }
   ]
 }
