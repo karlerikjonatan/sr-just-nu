@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12750,
+  "total": 12751,
   "headlines": [
+    {
+      "text": "Just nu: Husbil brinner på E4:an vid Gränna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/husbil-brinner-pa-e4-norr-om-brahehus",
+      "capturedAt": "2026-12-29T14:52:32.518Z"
+    },
     {
       "text": "Just nu: Husbil brinner på E4 vid Gränna",
       "articleUrl": "https://www.sverigesradio.se/artikel/husbil-brinner-pa-e4-norr-om-brahehus",
@@ -496,11 +501,6 @@
       "text": "Just nu: Sökinsats avslutad – man hittad död",
       "articleUrl": "https://www.sverigesradio.se/artikel/sokinsats-avslutad-efter-aldre-par-man-hittad-dod-i-bil",
       "capturedAt": "2026-12-25T09:42:37.031Z"
-    },
-    {
-      "text": "Just nu: Stor vattenläcka i Uppsala",
-      "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
-      "capturedAt": "2026-12-25T08:52:30.967Z"
     }
   ]
 }
