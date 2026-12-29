@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12754,
+  "total": 12755,
   "headlines": [
+    {
+      "text": "Just nu: Bil i mitträcket – E18 avstängd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-mall-vag-skapa-kopia--16",
+      "capturedAt": "2026-12-29T17:47:42.252Z"
+    },
     {
       "text": "Just nu: Stabsläge på Visby lasarett",
       "articleUrl": "https://www.sverigesradio.se/artikel/stabslage-pa-visby-lasarett-pa-grund-av-covid-och-influensa",
@@ -496,11 +501,6 @@
       "text": "Just nu: Förmodligen rysk robot i Finland",
       "articleUrl": "https://www.sverigesradio.se/artikel/finland-antagligen-en-rysk-robot-i-finskt-luftrum",
       "capturedAt": "2026-12-25T11:02:35.039Z"
-    },
-    {
-      "text": "Just nu: Stadsdeler utan vatten efter läcka",
-      "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
-      "capturedAt": "2026-12-25T10:22:32.675Z"
     }
   ]
 }
