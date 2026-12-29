@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12741,
+  "total": 12742,
   "headlines": [
+    {
+      "text": "Just nu: Döms till livstid efter brand i Karlstad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/efter-branden-pa-kronoparken-doms-till-livstids-fangelse",
+      "capturedAt": "2026-12-29T11:02:38.252Z"
+    },
     {
       "text": "Just nu: Suki Ewers är död",
       "articleUrl": "https://www.sverigesradio.se/artikel/suki-ewers-fran-mazzy-star-ar-dod",
@@ -496,11 +501,6 @@
       "text": "Just nu: Christmas with my Friends",
       "articleUrl": null,
       "capturedAt": "2026-12-24T20:02:56.495Z"
-    },
-    {
-      "text": "Just nu: Spårvagnsolycka – man svårt skadad",
-      "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-sparvagn-i-goteborg",
-      "capturedAt": "2026-12-24T19:27:28.015Z"
     }
   ]
 }
