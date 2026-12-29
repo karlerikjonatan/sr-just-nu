@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12735,
+  "total": 12736,
   "headlines": [
+    {
+      "text": "Just nu: Kommunen utsatt för dataintrång",
+      "articleUrl": "https://www.sverigesradio.se/artikel/degerfors-foretagsregister-ligger-nere-efter-dataintrang",
+      "capturedAt": "2026-12-29T07:22:33.497Z"
+    },
     {
       "text": "Just nu: Lastbilskrock – vägen avstängd mot Örebro",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilskrock-utanfor-lindesberg-vagen-avstangd-mot-orebro",
@@ -496,11 +501,6 @@
       "text": "Just nu: Skyltdocka beslagtagen – brott utreds",
       "articleUrl": "https://www.sverigesradio.se/artikel/skyltdocka-beslagtagen-i-centrala-stockholm-polisen-utreder-brott",
       "capturedAt": "2026-12-24T09:47:30.632Z"
-    },
-    {
-      "text": "Just nu: Tränarduon sparkas",
-      "articleUrl": "https://www.sverigesradio.se/artikel/luleas-guldtranares-julklapp-far-sparken-i-tyskland",
-      "capturedAt": "2026-12-24T09:42:34.455Z"
     }
   ]
 }
