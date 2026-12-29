@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12737,
+  "total": 12738,
   "headlines": [
+    {
+      "text": "Just nu: Två begärs häktade för dubbelmordet i Tallkrogen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-tonarspojkar-begars-haktade-for-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-29T07:52:32.554Z"
+    },
     {
       "text": "Just nu: En till misstänkt efter dubbelmordet i Tallkrogen",
       "articleUrl": "https://www.sverigesradio.se/artikel/annu-en-misstankt-efter-dubbelmordet-i-tallkrogen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kvinna försvunnen – stor polisinsats",
       "articleUrl": "https://www.sverigesradio.se/artikel/aldre-kvinna-forsvunnen-stor-polisinsats-i-norrtalje",
       "capturedAt": "2026-12-24T11:47:33.208Z"
-    },
-    {
-      "text": "Just nu: Metas AI-glasögon stoppas i Nederländerna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/meta-far-inte-salja-smarta-glasogon-i-nederlanderna",
-      "capturedAt": "2026-12-24T11:42:35.873Z"
     }
   ]
 }
