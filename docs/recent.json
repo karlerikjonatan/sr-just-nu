@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12746,
+  "total": 12747,
   "headlines": [
+    {
+      "text": "Just nu: Två tonårspojkar häktas misstänkt för dubbelmord",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tonarspojke-haktas-for-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-29T13:32:34.211Z"
+    },
     {
       "text": "Just nu: Köer på riksväg 50 – krock med älg",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-riksvag-50-husbil-krockat-med-alg",
@@ -496,11 +501,6 @@
       "text": "Just nu: Man svårt skadad i Finspång",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-svart-skadad-i-finspang-flera-gripna",
       "capturedAt": "2026-12-25T06:37:28.552Z"
-    },
-    {
-      "text": "Just nu: Brand i flerfamiljshus i Falköping",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-flerfamiljshus-i-falkoping-en-person-skadad",
-      "capturedAt": "2026-12-25T05:12:39.301Z"
     }
   ]
 }
