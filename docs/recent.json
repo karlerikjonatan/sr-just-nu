@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12734,
+  "total": 12735,
   "headlines": [
+    {
+      "text": "Just nu: Lastbilskrock – vägen avstängd mot Örebro",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilskrock-utanfor-lindesberg-vagen-avstangd-mot-orebro",
+      "capturedAt": "2026-12-29T06:22:38.057Z"
+    },
     {
       "text": "Just nu: Nya serien slår tittarrekord",
       "articleUrl": "https://www.sverigesradio.se/artikel/nya-harry-potter-satter-tittarrekord",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tränarduon sparkas",
       "articleUrl": "https://www.sverigesradio.se/artikel/luleas-guldtranares-julklapp-far-sparken-i-tyskland",
       "capturedAt": "2026-12-24T09:42:34.455Z"
-    },
-    {
-      "text": "Just nu: Hemtjänst utreds efter misstankar",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kungsbacka-ska-utreda-hemtjansten-efter-misstankta-sexovergrepp",
-      "capturedAt": "2026-12-24T07:47:30.628Z"
     }
   ]
 }
