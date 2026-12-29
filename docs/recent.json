@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12742,
+  "total": 12743,
   "headlines": [
+    {
+      "text": "Just nu: Stopp på riksväg 50 – krock med älg",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-riksvag-50-husbil-krockat-med-alg",
+      "capturedAt": "2026-12-29T12:32:29.715Z"
+    },
     {
       "text": "Just nu: Döms till livstid efter brand i Karlstad",
       "articleUrl": "https://www.sverigesradio.se/artikel/efter-branden-pa-kronoparken-doms-till-livstids-fangelse",
@@ -496,11 +501,6 @@
       "text": "Just nu: Villabrand i Likenäs",
       "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-villa-i-torsby-kommun",
       "capturedAt": "2026-12-24T20:47:30.458Z"
-    },
-    {
-      "text": "Just nu: Christmas with my Friends",
-      "articleUrl": null,
-      "capturedAt": "2026-12-24T20:02:56.495Z"
     }
   ]
 }
