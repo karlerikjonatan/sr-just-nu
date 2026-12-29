@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12739,
+  "total": 12740,
   "headlines": [
+    {
+      "text": "Just nu: Se ovanliga väderfenomenet",
+      "articleUrl": "https://www.sverigesradio.se/artikel/parlemormoln-syntes-over-vastsverige",
+      "capturedAt": "2026-12-29T09:12:36.291Z"
+    },
     {
       "text": "Just nu: Seriekrock på E18 mot Karlskoga",
       "articleUrl": "https://www.sverigesradio.se/artikel/seriekrock-pa-e18-i-orebro",
@@ -496,11 +501,6 @@
       "text": "Just nu: Lastbil blockerar E4 mot Sundsvall",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-vagen-blockerad",
       "capturedAt": "2026-12-24T17:57:38.178Z"
-    },
-    {
-      "text": "Just nu: Kvinna hittad död – man anhållen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hittad-dod-i-bostad-man-anhallen-misstankt-for-mord--2",
-      "capturedAt": "2026-12-24T13:22:40.248Z"
     }
   ]
 }
