@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12748,
+  "total": 12749,
   "headlines": [
+    {
+      "text": "Just nu: Bilar har voltat på E4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bilar-har-voltat-pa-e4-flera-drabbade",
+      "capturedAt": "2026-12-29T14:37:30.386Z"
+    },
     {
       "text": "Just nu: Livstids fängelse för dödlig brand",
       "articleUrl": "https://www.sverigesradio.se/artikel/efter-branden-pa-kronoparken-doms-till-livstids-fangelse",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ambulanspersonal knivhotad",
       "articleUrl": "https://www.sverigesradio.se/artikel/ambulanspersonal-knivhotad-gomde-sig-i-ambulansen",
       "capturedAt": "2026-12-25T07:42:28.065Z"
-    },
-    {
-      "text": "Just nu: En död efter brand i Falköping",
-      "articleUrl": "https://www.sverigesradio.se/artikel/en-dod-efter-brand-i-flerfamiljshus-i-falkoping",
-      "capturedAt": "2026-12-25T06:52:40.104Z"
     }
   ]
 }
