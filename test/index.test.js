@@ -518,6 +518,7 @@ test('states that the archive is unofficial on the site, in the README, and in l
   assert.ok(html.includes(`<p class="disclaimer">${linkedDisclaimer}</p>`));
   assert.match(html, /\.disclaimer a\s*\{[^}]*text-decoration:\s*underline/s);
   assert.doesNotMatch(html, /\.disclaimer a:hover/);
-  assert.ok(read('README.md').includes(disclaimer));
+  const markdownDisclaimer = disclaimer.replace('sverigesradio.se', '[sverigesradio.se](https://www.sverigesradio.se/)');
+  assert.ok(read('README.md').includes(markdownDisclaimer));
   assert.ok(read('docs/llms.txt').includes(disclaimer));
 });
