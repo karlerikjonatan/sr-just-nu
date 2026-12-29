@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12756,
+  "total": 12757,
   "headlines": [
+    {
+      "text": "Just nu: Man till sjukhus – öppnade pulverbrev",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-till-sjukhus-oppnade-brev-med-pulverliknande-innehall",
+      "capturedAt": "2026-12-29T20:07:38.262Z"
+    },
     {
       "text": "Just nu: Busch fördömer USA:s attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
@@ -496,11 +501,6 @@
       "text": "Just nu: Man frisläppt efter kvinnas död",
       "articleUrl": "https://www.sverigesradio.se/artikel/dod-kvinna-i-vasteras-man-slappt-men-utredning-pagar",
       "capturedAt": "2026-12-25T12:27:33.100Z"
-    },
-    {
-      "text": "Just nu: Varningar för plötslig ishalka",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-25T11:02:35.039Z"
     }
   ]
 }
