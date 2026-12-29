@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12740,
+  "total": 12741,
   "headlines": [
+    {
+      "text": "Just nu: Suki Ewers är död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/suki-ewers-fran-mazzy-star-ar-dod",
+      "capturedAt": "2026-12-29T10:07:55.267Z"
+    },
     {
       "text": "Just nu: Se ovanliga väderfenomenet",
       "articleUrl": "https://www.sverigesradio.se/artikel/parlemormoln-syntes-over-vastsverige",
@@ -496,11 +501,6 @@
       "text": "Just nu: Spårvagnsolycka – man svårt skadad",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-sparvagn-i-goteborg",
       "capturedAt": "2026-12-24T19:27:28.015Z"
-    },
-    {
-      "text": "Just nu: Lastbil blockerar E4 mot Sundsvall",
-      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-vagen-blockerad",
-      "capturedAt": "2026-12-24T17:57:38.178Z"
     }
   ]
 }
