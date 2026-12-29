@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12733,
+  "total": 12734,
   "headlines": [
+    {
+      "text": "Just nu: Nya serien slår tittarrekord",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nya-harry-potter-satter-tittarrekord",
+      "capturedAt": "2026-12-29T05:27:55.502Z"
+    },
     {
       "text": "Just nu: Krock med träd – en till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-ford-i-ambulans-till-sjukhus-krock-med-trad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Hemtjänst utreds efter misstankar",
       "articleUrl": "https://www.sverigesradio.se/artikel/kungsbacka-ska-utreda-hemtjansten-efter-misstankta-sexovergrepp",
       "capturedAt": "2026-12-24T07:47:30.628Z"
-    },
-    {
-      "text": "Just nu: Misstänkt mordförsök – en anhållen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/mordforsok-i-kristianstad-en-anhallen",
-      "capturedAt": "2026-12-24T06:27:26.996Z"
     }
   ]
 }
