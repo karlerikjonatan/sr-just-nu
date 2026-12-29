@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12747,
+  "total": 12748,
   "headlines": [
+    {
+      "text": "Just nu: Livstids fängelse för dödlig brand",
+      "articleUrl": "https://www.sverigesradio.se/artikel/efter-branden-pa-kronoparken-doms-till-livstids-fangelse",
+      "capturedAt": "2026-12-29T14:22:31.137Z"
+    },
     {
       "text": "Just nu: Två tonårspojkar häktas misstänkt för dubbelmord",
       "articleUrl": "https://www.sverigesradio.se/artikel/tonarspojke-haktas-for-dubbelmordet-i-tallkrogen",
@@ -496,11 +501,6 @@
       "text": "Just nu: En död efter brand i Falköping",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-dod-efter-brand-i-flerfamiljshus-i-falkoping",
       "capturedAt": "2026-12-25T06:52:40.104Z"
-    },
-    {
-      "text": "Just nu: Man svårt skadad i Finspång",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-svart-skadad-i-finspang-flera-gripna",
-      "capturedAt": "2026-12-25T06:37:28.552Z"
     }
   ]
 }
