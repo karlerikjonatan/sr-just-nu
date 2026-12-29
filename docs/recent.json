@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12759,
+  "total": 12760,
   "headlines": [
+    {
+      "text": "Just nu: Rysk robotattack mot Ukraina",
+      "articleUrl": "https://www.sverigesradio.se/artikel/rysk-robotattack-mot-ukraina",
+      "capturedAt": "2026-12-29T23:27:34.545Z"
+    },
     {
       "text": "Just nu: Flera bilar i olycka på väg 19",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-bilar-i-olycka-vag-19-avstangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: Olycka E18 – köer mot Stockholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-med-flera-fordon-e18-avstangd",
       "capturedAt": "2026-12-25T17:57:32.225Z"
-    },
-    {
-      "text": "Just nu: Olycka E18 – avstängt mot Stockholm",
-      "articleUrl": "https://www.sverigesradio.se/artikel/olycka-med-flera-fordon-e18-avstangd",
-      "capturedAt": "2026-12-25T17:22:29.907Z"
     }
   ]
 }
