@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12736,
+  "total": 12737,
   "headlines": [
+    {
+      "text": "Just nu: En till misstänkt efter dubbelmordet i Tallkrogen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/annu-en-misstankt-efter-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-29T07:42:32.610Z"
+    },
     {
       "text": "Just nu: Kommunen utsatt för dataintrång",
       "articleUrl": "https://www.sverigesradio.se/artikel/degerfors-foretagsregister-ligger-nere-efter-dataintrang",
@@ -496,11 +501,6 @@
       "text": "Just nu: Metas AI-glasögon stoppas i Nederländerna",
       "articleUrl": "https://www.sverigesradio.se/artikel/meta-far-inte-salja-smarta-glasogon-i-nederlanderna",
       "capturedAt": "2026-12-24T11:42:35.873Z"
-    },
-    {
-      "text": "Just nu: Skyltdocka beslagtagen – brott utreds",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skyltdocka-beslagtagen-i-centrala-stockholm-polisen-utreder-brott",
-      "capturedAt": "2026-12-24T09:47:30.632Z"
     }
   ]
 }
