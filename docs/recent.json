@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12732,
+  "total": 12733,
   "headlines": [
+    {
+      "text": "Just nu: Krock med träd – en till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-ford-i-ambulans-till-sjukhus-krock-med-trad",
+      "capturedAt": "2026-12-29T05:12:39.943Z"
+    },
     {
       "text": "Just nu: E4 avstängd efter lastbilsolycka",
       "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-efter-lastbilsolycka--6",
@@ -496,11 +501,6 @@
       "text": "Just nu: Misstänkt mordförsök – en anhållen",
       "articleUrl": "https://www.sverigesradio.se/artikel/mordforsok-i-kristianstad-en-anhallen",
       "capturedAt": "2026-12-24T06:27:26.996Z"
-    },
-    {
-      "text": "Just nu: Nedskjutna luftfarkosten har hittats",
-      "articleUrl": "https://www.sverigesradio.se/artikel/nedskjutna-luftfarkosten-har-hittats-i-finland",
-      "capturedAt": "2026-12-24T06:12:38.614Z"
     }
   ]
 }
