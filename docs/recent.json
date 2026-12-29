@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12751,
+  "total": 12752,
   "headlines": [
+    {
+      "text": "Just nu: Två tonårspojkar häktas för dubbelmordet",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tonarspojke-haktas-for-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-29T14:57:28.112Z"
+    },
     {
       "text": "Just nu: Husbil brinner på E4:an vid Gränna",
       "articleUrl": "https://www.sverigesradio.se/artikel/husbil-brinner-pa-e4-norr-om-brahehus",
@@ -496,11 +501,6 @@
       "text": "Just nu: Stor läcka – flera stadsdelar utan vatten",
       "articleUrl": "https://www.sverigesradio.se/artikel/vattenlacka-i-uppsala-flera-stadsdelar-utan-vatten",
       "capturedAt": "2026-12-25T09:47:31.605Z"
-    },
-    {
-      "text": "Just nu: Sökinsats avslutad – man hittad död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sokinsats-avslutad-efter-aldre-par-man-hittad-dod-i-bil",
-      "capturedAt": "2026-12-25T09:42:37.031Z"
     }
   ]
 }
