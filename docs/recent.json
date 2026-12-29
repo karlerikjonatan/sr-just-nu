@@ -1,7 +1,412 @@
 {
   "schemaVersion": 2,
-  "total": 12661,
+  "total": 12742,
   "headlines": [
+    {
+      "text": "Just nu: Döms till livstid efter brand i Karlstad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/efter-branden-pa-kronoparken-doms-till-livstids-fangelse",
+      "capturedAt": "2026-12-29T11:02:38.252Z"
+    },
+    {
+      "text": "Just nu: Suki Ewers är död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/suki-ewers-fran-mazzy-star-ar-dod",
+      "capturedAt": "2026-12-29T10:07:55.267Z"
+    },
+    {
+      "text": "Just nu: Se ovanliga väderfenomenet",
+      "articleUrl": "https://www.sverigesradio.se/artikel/parlemormoln-syntes-over-vastsverige",
+      "capturedAt": "2026-12-29T09:12:36.291Z"
+    },
+    {
+      "text": "Just nu: Seriekrock på E18 mot Karlskoga",
+      "articleUrl": "https://www.sverigesradio.se/artikel/seriekrock-pa-e18-i-orebro",
+      "capturedAt": "2026-12-29T08:47:32.958Z"
+    },
+    {
+      "text": "Just nu: Två begärs häktade för dubbelmordet i Tallkrogen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-tonarspojkar-begars-haktade-for-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-29T07:52:32.554Z"
+    },
+    {
+      "text": "Just nu: En till misstänkt efter dubbelmordet i Tallkrogen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/annu-en-misstankt-efter-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-29T07:42:32.610Z"
+    },
+    {
+      "text": "Just nu: Kommunen utsatt för dataintrång",
+      "articleUrl": "https://www.sverigesradio.se/artikel/degerfors-foretagsregister-ligger-nere-efter-dataintrang",
+      "capturedAt": "2026-12-29T07:22:33.497Z"
+    },
+    {
+      "text": "Just nu: Lastbilskrock – vägen avstängd mot Örebro",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilskrock-utanfor-lindesberg-vagen-avstangd-mot-orebro",
+      "capturedAt": "2026-12-29T06:22:38.057Z"
+    },
+    {
+      "text": "Just nu: Nya serien slår tittarrekord",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nya-harry-potter-satter-tittarrekord",
+      "capturedAt": "2026-12-29T05:27:55.502Z"
+    },
+    {
+      "text": "Just nu: Krock med träd – en till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-ford-i-ambulans-till-sjukhus-krock-med-trad",
+      "capturedAt": "2026-12-29T05:12:39.943Z"
+    },
+    {
+      "text": "Just nu: E4 avstängd efter lastbilsolycka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-efter-lastbilsolycka--6",
+      "capturedAt": "2026-12-28T17:37:26.766Z"
+    },
+    {
+      "text": "Just nu: Putin medger att roboten var rysk, enligt Stubb",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stubb-putin-medger-att-roboten-var-rysk",
+      "capturedAt": "2026-12-28T15:32:58.291Z"
+    },
+    {
+      "text": "Just nu: Stubb: Putin medger att roboten var rysk",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stubb-putin-medger-att-roboten-var-rysk",
+      "capturedAt": "2026-12-28T15:27:35.597Z"
+    },
+    {
+      "text": "Just nu: Omvärldens reaktioner på attacken",
+      "articleUrl": null,
+      "capturedAt": "2026-12-28T15:17:30.435Z"
+    },
+    {
+      "text": "Just nu: Trump hyllar attacken mot Kuba",
+      "articleUrl": null,
+      "capturedAt": "2026-12-28T15:02:36.071Z"
+    },
+    {
+      "text": "Just nu: President Trump håller presskonferens",
+      "articleUrl": null,
+      "capturedAt": "2026-12-28T14:52:39.394Z"
+    },
+    {
+      "text": "Just nu: En släppt efter dubbelmordet i Tallkrogen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-av-de-gripna-efter-dubbelmordet-i-tallkrogen-slappt",
+      "capturedAt": "2026-12-28T14:27:54.337Z"
+    },
+    {
+      "text": "Just nu: Kommunen varnar – uppgifter läckta",
+      "articleUrl": "https://www.sverigesradio.se/artikel/foretag-i-emmaboda-varnas-efter-datalacka",
+      "capturedAt": "2026-12-28T13:27:30.056Z"
+    },
+    {
+      "text": "Just nu: Man döms – våldtog sitt barnbarn",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-i-vastmanland-doms-for-valdtakt-mot-sitt-barnbarn",
+      "capturedAt": "2026-12-28T11:57:34.050Z"
+    },
+    {
+      "text": "Just nu: Larm om brand var tv-brasa",
+      "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-brand-i-soraker-var-digital-brasa",
+      "capturedAt": "2026-12-28T09:52:32.369Z"
+    },
+    {
+      "text": "Just nu: Attacken mot Kuba – detta vet vi",
+      "articleUrl": "https://www.sverigesradio.se/artikel/usa-har-attackerat-kuba-lager-i-havanas-hamn-malet",
+      "capturedAt": "2026-12-28T09:42:34.772Z"
+    },
+    {
+      "text": "Just nu: ”Vi ska segra”",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
+      "capturedAt": "2026-12-28T08:52:28.175Z"
+    },
+    {
+      "text": "Just nu: USA har attackerat Kuba",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-ha-attackerat-kuba",
+      "capturedAt": "2026-12-28T07:22:40.810Z"
+    },
+    {
+      "text": "Just nu: Tredje person anhållen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-en-person-anhallen-for-dubbelmordet-i-tallkrogen",
+      "capturedAt": "2026-12-28T06:47:47.795Z"
+    },
+    {
+      "text": "Just nu: Här är årets nyord",
+      "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-nyordslistan-2026",
+      "capturedAt": "2026-12-28T06:02:34.581Z"
+    },
+    {
+      "text": "Just nu: Tomten bröt sig in – polisen nedringd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stoldtomte-fick-polisen-nedringda-efter-inbrott-i-norrkoping",
+      "capturedAt": "2026-12-28T05:07:30.314Z"
+    },
+    {
+      "text": "Just nu: Rysk vapenfabrik attackerad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-uppges-ha-attackerat-rysk-vapenfabrik",
+      "capturedAt": "2026-12-28T02:47:31.803Z"
+    },
+    {
+      "text": "Just nu: Ukrainsk attack mot rysk vapenfabrik",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-uppges-ha-attackerat-rysk-vapenfabrik",
+      "capturedAt": "2026-12-28T02:42:40.709Z"
+    },
+    {
+      "text": "Just nu: Sverige tog första vinsten i JVM",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-tog-forsta-vinsten-i-jvm-besegrade-slovakien",
+      "capturedAt": "2026-12-27T23:27:30.928Z"
+    },
+    {
+      "text": "Just nu: Studentlistan utropar presidentseger",
+      "articleUrl": "https://www.sverigesradio.se/artikel/studentlistan-saicic-vann-presidentvalet-i-serbien",
+      "capturedAt": "2026-12-27T21:12:33.508Z"
+    },
+    {
+      "text": "Just nu: Stopp på väg 70 efter olycka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-bilar-i-krock-vag-70-avstangd-utanfor-mora",
+      "capturedAt": "2026-12-27T15:37:37.039Z"
+    },
+    {
+      "text": "Just nu: Polisanställd kvinna en av de dödade",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen",
+      "capturedAt": "2026-12-27T14:22:30.367Z"
+    },
+    {
+      "text": "Just nu: Lastbilsbrand skapar långa köer på E4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsbrand-skapar-langa-koer-pa-e4",
+      "capturedAt": "2026-12-27T14:17:35.592Z"
+    },
+    {
+      "text": "Just nu: Polisanställd kvinna en av de mördade",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen",
+      "capturedAt": "2026-12-27T14:12:31.313Z"
+    },
+    {
+      "text": "Just nu: Polisanställd en av de ihjälskjutna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen",
+      "capturedAt": "2026-12-27T13:37:45.342Z"
+    },
+    {
+      "text": "Just nu: E45 avstängd mellan Orsa och Sveg",
+      "articleUrl": "https://www.sverigesradio.se/artikel/e45-avstangd-mellan-orsa-och-sveg",
+      "capturedAt": "2026-12-27T13:02:29.995Z"
+    },
+    {
+      "text": "Just nu: Ny tränare klar för IFK Göteborg",
+      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-ny-tranare-klar-for-ifk-goteborg",
+      "capturedAt": "2026-12-27T12:47:31.911Z"
+    },
+    {
+      "text": "Just nu: Åtalas efter inlägg om muslimer",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skrev-om-muslimer-och-sopstationer-nu-atalas-79-aring",
+      "capturedAt": "2026-12-27T12:37:32.924Z"
+    },
+    {
+      "text": "Just nu: 79-åring åtalas för hets mot folkgrupp",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skrev-om-muslimer-och-sopstationer-nu-atalas-79-aring",
+      "capturedAt": "2026-12-27T12:22:29.764Z"
+    },
+    {
+      "text": "Just nu: E4 avstängd utanför Gävle",
+      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
+      "capturedAt": "2026-12-27T10:57:32.325Z"
+    },
+    {
+      "text": "Just nu: E4 avstängd strax norr om Gävle",
+      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
+      "capturedAt": "2026-12-27T10:52:37.526Z"
+    },
+    {
+      "text": "Just nu: VM-förare död i olycka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/enduroforaren-robert-kvarnstrom-har-gatt-bort",
+      "capturedAt": "2026-12-27T09:37:29.166Z"
+    },
+    {
+      "text": "Just nu: Dödskjutning vid villa – två anhållna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
+      "capturedAt": "2026-12-27T09:12:37.802Z"
+    },
+    {
+      "text": "Just nu: Sköt raketer mot polisbil i Kristianstad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skot-raketer-mot-person-sedan-mot-polisbil",
+      "capturedAt": "2026-12-27T08:12:32.947Z"
+    },
+    {
+      "text": "Just nu: Kor intog rondell i Kristianstad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ovantad-rusningstrafik-20-kor-intog-rondellen",
+      "capturedAt": "2026-12-27T07:42:36.049Z"
+    },
+    {
+      "text": "Just nu: Rop på hjälp i Skövde – flera gripna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skadad-man-ropade-pa-hjalp-poliser-i-narheten-jagade-upp-misstankta",
+      "capturedAt": "2026-12-27T07:37:27.509Z"
+    },
+    {
+      "text": "Just nu: Skjutning vid villa – två döda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
+      "capturedAt": "2026-12-27T06:32:32.968Z"
+    },
+    {
+      "text": "Just nu: Hizbollahledare bekräftad död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/israel-attack-mot-hizbollahledare-i-libanon",
+      "capturedAt": "2026-12-27T05:57:27.223Z"
+    },
+    {
+      "text": "Just nu: Våldsamma protester i Tel Aviv",
+      "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
+      "capturedAt": "2026-12-27T05:42:42.116Z"
+    },
+    {
+      "text": "Just nu: Över 120 skadade i protester i Tel Aviv",
+      "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
+      "capturedAt": "2026-12-27T05:32:36.098Z"
+    },
+    {
+      "text": "Just nu: Två döda efter skjutning i Stockholm",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
+      "capturedAt": "2026-12-27T05:17:50.442Z"
+    },
+    {
+      "text": "Just nu: Skjutning i Stockholm – stor insats",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
+      "capturedAt": "2026-12-27T05:12:35.836Z"
+    },
+    {
+      "text": "Just nu: Skjutning i södra Stockholm – stor polisinsats",
+      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
+      "capturedAt": "2026-12-27T04:27:41.853Z"
+    },
+    {
+      "text": "Just nu: Flera skadade efter protester i Tel Aviv",
+      "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
+      "capturedAt": "2026-12-27T00:02:54.149Z"
+    },
+    {
+      "text": "Just nu: Ryssland har kränkt polskt luftrum",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polens-forsvarsmakt-rysk-dronare-krankte-luftrummet",
+      "capturedAt": "2026-12-26T19:32:34.059Z"
+    },
+    {
+      "text": "Just nu: Kraftig verkstadsbrand – väg stängd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
+      "capturedAt": "2026-12-26T18:47:33.088Z"
+    },
+    {
+      "text": "Just nu: Bilverkstad brinner – utom kontroll",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
+      "capturedAt": "2026-12-26T18:32:31.647Z"
+    },
+    {
+      "text": "Just nu: Brand på bilverkstad i Helsingborg",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
+      "capturedAt": "2026-12-26T18:17:36.467Z"
+    },
+    {
+      "text": "Just nu: Omringade villan – tjuven lyckades fly",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polis-omringade-villa-pa-lidingo-inbrottstjuven-lyckades-anda-fly",
+      "capturedAt": "2026-12-26T18:12:33.566Z"
+    },
+    {
+      "text": "Just nu: S-ledamot Rose-Marie Carlsson död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/riksdagsledamoten-rose-marie-carlsson-s-ar-dod",
+      "capturedAt": "2026-12-26T16:07:30.073Z"
+    },
+    {
+      "text": "Just nu: S-ledamoten Rose-Marie Carlsson död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/riksdagsledamoten-rose-marie-carlsson-s-ar-dod",
+      "capturedAt": "2026-12-26T15:52:35.285Z"
+    },
+    {
+      "text": "Just nu: Tre bilar i krock – väg 27 avstängd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vag-27-avstangd-efter-kokrock-med-tre-bilar",
+      "capturedAt": "2026-12-26T15:47:53.614Z"
+    },
+    {
+      "text": "Just nu: Häst räddad ur rykande transport",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hast-raddad-ur-rokig-transport",
+      "capturedAt": "2026-12-26T13:12:33.617Z"
+    },
+    {
+      "text": "Just nu: Bil har voltat utanför Bruzaholm",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
+      "capturedAt": "2026-12-26T13:02:30.903Z"
+    },
+    {
+      "text": "Just nu: Bil voltade utanför Bruzaholm",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
+      "capturedAt": "2026-12-26T12:57:28.799Z"
+    },
+    {
+      "text": "Just nu: Matbutik tvingas stänga efter brand",
+      "articleUrl": "https://www.sverigesradio.se/artikel/butikschefen-kommer-behova-totalsaneras",
+      "capturedAt": "2026-12-26T12:57:28.799Z"
+    },
+    {
+      "text": "Just nu: Häst räddad ur rökig transport",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hast-raddad-ur-rokig-transport",
+      "capturedAt": "2026-12-26T12:37:35.039Z"
+    },
+    {
+      "text": "Just nu: Misstänkt epa-attack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
+      "capturedAt": "2026-12-26T08:27:38.611Z"
+    },
+    {
+      "text": "Just nu: 100 frihetsberövade i Västsverige",
+      "articleUrl": "https://www.sverigesradio.se/artikel/fylla-och-brak-i-vastsverige-runt-100-tagna-av-polisen",
+      "capturedAt": "2026-12-26T06:32:34.659Z"
+    },
+    {
+      "text": "Just nu: Tonåringar kraschade in i hus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/bil-kraschade-in-i-hus-i-danmark-sju-tonaringar-skadade",
+      "capturedAt": "2026-12-26T06:07:28.830Z"
+    },
+    {
+      "text": "Just nu: Misstänkt påkörningsförsök med epa",
+      "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
+      "capturedAt": "2026-12-26T05:57:32.977Z"
+    },
+    {
+      "text": "Just nu: Dansbana nedbrunnen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
+      "capturedAt": "2026-12-26T05:42:30.648Z"
+    },
+    {
+      "text": "Just nu: Hotellbråk i Vimmerby – två anhållna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brak-pa-hotell-i-vimmerby-tva-anhallna",
+      "capturedAt": "2026-12-26T05:42:30.648Z"
+    },
+    {
+      "text": "Just nu: Nya skyfall i Ecuador – minst 17 döda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/nya-skyfall-i-ecuador-minst-17-doda",
+      "capturedAt": "2026-12-26T03:12:35.161Z"
+    },
+    {
+      "text": "Just nu: Attacker mot Kyjiv efter vapenvilan",
+      "articleUrl": "https://www.sverigesradio.se/artikel/attacker-mot-ukraina-borgmastaren-manar-till-skydd",
+      "capturedAt": "2026-12-25T23:57:29.463Z"
+    },
+    {
+      "text": "Just nu: Dansbana brann ner: ”Troligen anlagd”",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
+      "capturedAt": "2026-12-25T23:52:42.229Z"
+    },
+    {
+      "text": "Just nu: Dansbana nedbrunnen: ”Troligen anlagd”",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
+      "capturedAt": "2026-12-25T23:47:32.560Z"
+    },
+    {
+      "text": "Just nu: Dansbana nedbrunnen: ”Troligtvis anlagd”",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
+      "capturedAt": "2026-12-25T23:42:39.501Z"
+    },
+    {
+      "text": "Just nu: Attacker mot Ukraina efter vapenvilan",
+      "articleUrl": "https://www.sverigesradio.se/artikel/attacker-mot-ukraina-borgmastaren-manar-till-skydd",
+      "capturedAt": "2026-12-25T23:07:32.771Z"
+    },
+    {
+      "text": "Just nu: Ryssland misstänks ha kränkt Finlands luftrum",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ryskt-militarflyg-misstanks-ha-krankt-finlands-luftrum",
+      "capturedAt": "2026-12-25T20:47:36.153Z"
+    },
+    {
+      "text": "Just nu: Olycka i Eslöv – en till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/trafikolycka-i-eslov-en-person-ford-till-sjukhus",
+      "capturedAt": "2026-12-25T20:07:33.318Z"
+    },
     {
       "text": "Just nu: Olycka E18 – köer mot Stockholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/olycka-med-flera-fordon-e18-avstangd",
@@ -96,411 +501,6 @@
       "text": "Just nu: Christmas with my Friends",
       "articleUrl": null,
       "capturedAt": "2026-12-24T20:02:56.495Z"
-    },
-    {
-      "text": "Just nu: Spårvagnsolycka – man svårt skadad",
-      "articleUrl": "https://www.sverigesradio.se/artikel/person-pakord-av-sparvagn-i-goteborg",
-      "capturedAt": "2026-12-24T19:27:28.015Z"
-    },
-    {
-      "text": "Just nu: Lastbil blockerar E4 mot Sundsvall",
-      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-e4-vagen-blockerad",
-      "capturedAt": "2026-12-24T17:57:38.178Z"
-    },
-    {
-      "text": "Just nu: Kvinna hittad död – man anhållen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hittad-dod-i-bostad-man-anhallen-misstankt-for-mord--2",
-      "capturedAt": "2026-12-24T13:22:40.248Z"
-    },
-    {
-      "text": "Just nu: Kvinna försvunnen – stor polisinsats",
-      "articleUrl": "https://www.sverigesradio.se/artikel/aldre-kvinna-forsvunnen-stor-polisinsats-i-norrtalje",
-      "capturedAt": "2026-12-24T11:47:33.208Z"
-    },
-    {
-      "text": "Just nu: Metas AI-glasögon stoppas i Nederländerna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/meta-far-inte-salja-smarta-glasogon-i-nederlanderna",
-      "capturedAt": "2026-12-24T11:42:35.873Z"
-    },
-    {
-      "text": "Just nu: Skyltdocka beslagtagen – brott utreds",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skyltdocka-beslagtagen-i-centrala-stockholm-polisen-utreder-brott",
-      "capturedAt": "2026-12-24T09:47:30.632Z"
-    },
-    {
-      "text": "Just nu: Tränarduon sparkas",
-      "articleUrl": "https://www.sverigesradio.se/artikel/luleas-guldtranares-julklapp-far-sparken-i-tyskland",
-      "capturedAt": "2026-12-24T09:42:34.455Z"
-    },
-    {
-      "text": "Just nu: Hemtjänst utreds efter misstankar",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kungsbacka-ska-utreda-hemtjansten-efter-misstankta-sexovergrepp",
-      "capturedAt": "2026-12-24T07:47:30.628Z"
-    },
-    {
-      "text": "Just nu: Misstänkt mordförsök – en anhållen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/mordforsok-i-kristianstad-en-anhallen",
-      "capturedAt": "2026-12-24T06:27:26.996Z"
-    },
-    {
-      "text": "Just nu: Nedskjutna luftfarkosten har hittats",
-      "articleUrl": "https://www.sverigesradio.se/artikel/nedskjutna-luftfarkosten-har-hittats-i-finland",
-      "capturedAt": "2026-12-24T06:12:38.614Z"
-    },
-    {
-      "text": "Just nu: Räddades ur guldgruva i Bolivia",
-      "articleUrl": "https://www.sverigesradio.se/artikel/minst-25-gruvarbetare-raddade-ur-guldgruva-i-bolivia",
-      "capturedAt": "2026-12-24T05:57:28.649Z"
-    },
-    {
-      "text": "Just nu: Australien stänger ner digitala tjänster",
-      "articleUrl": "https://www.sverigesradio.se/artikel/australien-stanger-ner-tjanster-efter-cyberangreppen",
-      "capturedAt": "2026-12-24T05:07:31.489Z"
-    },
-    {
-      "text": "Just nu: Brand i verkstad i Ljungbyhed",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brinner-i-verkstad-slar-lagor-fran-taket",
-      "capturedAt": "2026-12-24T05:02:30.785Z"
-    },
-    {
-      "text": "Just nu: Landet stänger ner digitala tjänster",
-      "articleUrl": "https://www.sverigesradio.se/artikel/australien-stanger-ner-tjanster-efter-cyberangreppen",
-      "capturedAt": "2026-12-24T03:02:37.171Z"
-    },
-    {
-      "text": "Just nu: Julaftonsnatt med Vaken",
-      "articleUrl": null,
-      "capturedAt": "2026-12-23T23:07:40.301Z"
-    },
-    {
-      "text": "Just nu: Fler problem för Bingolotto: ”Ständig kamp”",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
-      "capturedAt": "2026-12-23T21:07:28.272Z"
-    },
-    {
-      "text": "Just nu: Lägenhetsbrand – kvinna till sjukhus",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-till-sjukhus-efter-lagenhetsbrand-i-biskopsgarden",
-      "capturedAt": "2026-12-23T20:47:29.802Z"
-    },
-    {
-      "text": "Just nu: Nära 100 magsjuka efter julbord",
-      "articleUrl": "https://www.sverigesradio.se/artikel/narmare-100-magsjuka-efter-julbord-i-sodertalje",
-      "capturedAt": "2026-12-23T19:32:41.215Z"
-    },
-    {
-      "text": "Just nu: Strul för Bingolotto",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
-      "capturedAt": "2026-12-23T18:57:57.037Z"
-    },
-    {
-      "text": "Just nu: Röda korsets byggnad i Kyjiv brinner",
-      "articleUrl": "https://www.sverigesradio.se/artikel/roda-korsets-byggnad-i-kyjiv-i-brand-efter-rysk-attack",
-      "capturedAt": "2026-12-23T18:22:57.517Z"
-    },
-    {
-      "text": "Just nu: Mardömsbesked inför handbolls-VM",
-      "articleUrl": "https://www.sverigesradio.se/artikel/nikola-roganovic-missar-handbolls-vm",
-      "capturedAt": "2026-12-23T17:17:37.119Z"
-    },
-    {
-      "text": "Just nu: Bingolotto drabbat av överbelastningsattack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bingolotto-drabbat-av-overbelastningsattack",
-      "capturedAt": "2026-12-23T16:57:27.224Z"
-    },
-    {
-      "text": "Just nu: Elavbrott i Kalmar – sjukhus drabbat",
-      "articleUrl": "https://www.sverigesradio.se/artikel/1-000-utan-strom-och-sjukhuset-pa-reservkraft-mitt-i-julskinkan",
-      "capturedAt": "2026-12-23T16:17:38.539Z"
-    },
-    {
-      "text": "Just nu: Carl-Oskar Bohlin KU-anmäls",
-      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
-      "capturedAt": "2026-12-23T15:17:28.327Z"
-    },
-    {
-      "text": "Just nu: Energiministern KU-anmäls",
-      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-svensk-politik-efter-valet-2026",
-      "capturedAt": "2026-12-23T14:37:30.519Z"
-    },
-    {
-      "text": "Just nu: En häktad för förberedelse till sabotage",
-      "articleUrl": "https://www.sverigesradio.se/artikel/person-haktad-misstankt-for-forberedelse-till-sabotage",
-      "capturedAt": "2026-12-23T14:17:37.457Z"
-    },
-    {
-      "text": "Just nu: Par döms – mördade sin hyresvärd",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-hittades-i-utbrand-bil-par-doms-for-mord",
-      "capturedAt": "2026-12-23T13:07:35.718Z"
-    },
-    {
-      "text": "Just nu: Stökigt på E4 – olyckor på flera håll",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T12:52:30.923Z"
-    },
-    {
-      "text": "Just nu: Lastbil brinner",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T12:17:32.220Z"
-    },
-    {
-      "text": "Just nu: E4 avstängd på flera håll efter olyckor",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T11:57:41.652Z"
-    },
-    {
-      "text": "Just nu: Finländska jaktplan sköt  ner misstänkt drönare",
-      "articleUrl": "https://www.sverigesradio.se/artikel/finland-har-skjutit-ner-dronare-over-osterbotten",
-      "capturedAt": "2026-12-23T11:57:41.652Z"
-    },
-    {
-      "text": "Just nu: Flerbilsolycka på E4 – folk på vägen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T11:52:34.469Z"
-    },
-    {
-      "text": "Just nu: Köer på E4 efter masskrock",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-23T11:42:36.439Z"
-    },
-    {
-      "text": "Just nu: Köer på E4 Söderhamn – masskrock",
-      "articleUrl": "https://www.sverigesradio.se/artikel/koer-pa-e4-soderhamn-flera-bilar-i-olycka",
-      "capturedAt": "2026-12-23T11:37:34.065Z"
-    },
-    {
-      "text": "Just nu: Finland har skjutit ner drönare över Österbotten",
-      "articleUrl": "https://www.sverigesradio.se/artikel/finland-har-skjutit-ner-dronare-over-osterbotten",
-      "capturedAt": "2026-12-23T11:32:39.791Z"
-    },
-    {
-      "text": "Just nu: Influensa och covid-19 fortsätter öka",
-      "articleUrl": "https://www.sverigesradio.se/artikel/influensa-och-covid-19-okar-smittoppen-vantas-snart",
-      "capturedAt": "2026-12-23T11:02:40.461Z"
-    },
-    {
-      "text": "Just nu: Kvinna döms för barnpornografi",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-hade-barnpornografi-pa-telefonen-doms",
-      "capturedAt": "2026-12-23T10:57:30.099Z"
-    },
-    {
-      "text": "Just nu: Tågstopp Kristianstad-Karlskrona",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-mellan-kristianstad-och-karlskrona--3",
-      "capturedAt": "2026-12-23T10:47:30.222Z"
-    },
-    {
-      "text": "Just nu: Kvarlevor funna efter brand i Finspång",
-      "articleUrl": "https://www.sverigesradio.se/artikel/manskliga-kvarlevor-hittade-efter-brand",
-      "capturedAt": "2026-12-23T09:27:28.879Z"
-    },
-    {
-      "text": "Just nu: 300 000 utan ström i Ukraina",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sju-doda-i-ryska-attacker-infor-planerade-vapenvilan",
-      "capturedAt": "2026-12-23T09:12:30.623Z"
-    },
-    {
-      "text": "Just nu: Förmiddag i P1 med Louise Epstein",
-      "articleUrl": null,
-      "capturedAt": "2026-12-23T09:07:28.772Z"
-    },
-    {
-      "text": "Just nu: Tappat släp skapar köer på E20",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tappat-slap-blockerar-e20-i-sodertalje",
-      "capturedAt": "2026-12-23T07:32:31.185Z"
-    },
-    {
-      "text": "Just nu: Tappat släp blockerar E20",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tappat-slap-blockerar-e20-i-sodertalje",
-      "capturedAt": "2026-12-23T07:07:28.405Z"
-    },
-    {
-      "text": "Just nu: Hus totalförstört i brand i Malmö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/hus-brann-ner-i-toftanas-borjade-i-en-rok",
-      "capturedAt": "2026-12-23T06:57:27.093Z"
-    },
-    {
-      "text": "Just nu: Misstänkta övergrepp i hemtjänsten",
-      "articleUrl": "https://www.sverigesradio.se/artikel/misstanken-sexuella-overgrepp-i-hemtjansten-polisen-utreder",
-      "capturedAt": "2026-12-23T06:42:36.492Z"
-    },
-    {
-      "text": "Just nu: Experternas tips för en fröjdefull jul",
-      "articleUrl": null,
-      "capturedAt": "2026-12-23T06:17:32.167Z"
-    },
-    {
-      "text": "Just nu: Svensk förlust i natt",
-      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
-      "capturedAt": "2026-12-23T05:17:48.665Z"
-    },
-    {
-      "text": "Just nu: Svenska förlusten i natt",
-      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-forlust-i-jvm-genrepet",
-      "capturedAt": "2026-12-23T04:22:34.509Z"
-    },
-    {
-      "text": "Just nu: Filmlegendaren Clint Eastwood är död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/clint-eastwood-ar-dod-blev-96-ar",
-      "capturedAt": "2026-12-23T02:32:32.043Z"
-    },
-    {
-      "text": "Just nu: Clint Eastwood är död – blev 96 år",
-      "articleUrl": "https://www.sverigesradio.se/artikel/clint-eastwood-ar-dod-blev-96-ar",
-      "capturedAt": "2026-12-23T01:52:27.460Z"
-    },
-    {
-      "text": "Just nu: Trump har inga planer på Iranattack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trump-inga-omedelbara-planer-pa-ny-iranattack",
-      "capturedAt": "2026-12-23T00:12:37.509Z"
-    },
-    {
-      "text": "Just nu: Drönare bakom explosionerna i Serbien – enligt uppgifter",
-      "articleUrl": "https://www.sverigesradio.se/artikel/dronare-tros-ha-orsakat-explosioner-pa-fabrik-i-serbien",
-      "capturedAt": "2026-12-22T21:57:29.985Z"
-    },
-    {
-      "text": "Just nu: Uppgifter: Drönare bakom explosionerna i Serbien",
-      "articleUrl": "https://www.sverigesradio.se/artikel/dronare-tros-ha-orsakat-explosioner-pa-fabrik-i-serbien",
-      "capturedAt": "2026-12-22T21:42:39.466Z"
-    },
-    {
-      "text": "Just nu: Storbråk i Uppsala",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brak-mellan-flera-personer-i-centrala-uppsala-polisen-efterlyser-vittnen",
-      "capturedAt": "2026-12-22T19:52:48.057Z"
-    },
-    {
-      "text": "Just nu: Nibes vd Gerteric Lindquist död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/gerteric-lindquist-har-avlidit-blev-75-ar",
-      "capturedAt": "2026-12-22T18:47:29.285Z"
-    },
-    {
-      "text": "Just nu: USA:s militär övar nära Kuba",
-      "articleUrl": "https://www.sverigesradio.se/artikel/amerikanska-militarovningar-nara-kuba-trump-gor-utspel",
-      "capturedAt": "2026-12-22T18:42:31.377Z"
-    },
-    {
-      "text": "Just nu: Pojke påkörd – busschaufför åtalas",
-      "articleUrl": "https://www.sverigesradio.se/artikel/busschauffor-atalas-efter-att-ha-kort-pa-pojke-i-nacka",
-      "capturedAt": "2026-12-22T16:02:35.484Z"
-    },
-    {
-      "text": "Just nu: Flera döms efter Maradonas död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sex-personer-doms-till-fangelse-efter-maradonas-dod",
-      "capturedAt": "2026-12-22T15:47:32.006Z"
-    },
-    {
-      "text": "Just nu: Minderårig häktad – rånförsök utreds",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-en-gripen-i-belgien-misstankt-for-ranforsok-i-goteborg",
-      "capturedAt": "2026-12-22T15:18:11.133Z"
-    },
-    {
-      "text": "Just nu: Talkshow i P1 med Felix och Katherine",
-      "articleUrl": null,
-      "capturedAt": "2026-12-22T14:12:29.993Z"
-    },
-    {
-      "text": "Just nu: Exotiska djur hittades i bostad",
-      "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-      "capturedAt": "2026-12-22T13:12:32.393Z"
-    },
-    {
-      "text": "Just nu: Helena Gissén om politiken under året som gått",
-      "articleUrl": null,
-      "capturedAt": "2026-12-22T13:12:32.393Z"
-    },
-    {
-      "text": "Just nu: Stort antal exotiska djur hittade i bostad",
-      "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-      "capturedAt": "2026-12-22T13:07:30.598Z"
-    },
-    {
-      "text": "Just nu: Hade exotiska djur hemma trots förbud",
-      "articleUrl": "https://www.sverigesradio.se/nyheter/p4-kalmar/direktrapport/senaste-nytt-kalmar-lan",
-      "capturedAt": "2026-12-22T13:02:59.787Z"
-    },
-    {
-      "text": "Just nu: Stjärnan står över Tour de Ski",
-      "articleUrl": "https://www.sverigesradio.se/artikel/jonna-sundling-star-over-tour-de-ski--2",
-      "capturedAt": "2026-12-22T12:52:31.468Z"
-    },
-    {
-      "text": "Just nu: Person genom isen i Östersund",
-      "articleUrl": "https://www.sverigesradio.se/artikel/person-genom-isen-i-ostersund",
-      "capturedAt": "2026-12-22T12:22:30.911Z"
-    },
-    {
-      "text": "Just nu: En till gripen efter kryptorånet i Tyresö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-gripen-efter-kryptoranet-i-tyreso-greps-pa-buss-till-tyskland",
-      "capturedAt": "2026-12-22T11:47:30.069Z"
-    },
-    {
-      "text": "Just nu: En till misstänkt för kryptorånet i Tyresö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-gripen-efter-kryptoranet-i-tyreso-greps-pa-buss-till-tyskland",
-      "capturedAt": "2026-12-22T11:07:31.713Z"
-    },
-    {
-      "text": "Just nu: 45-åringen frias helt för dubbelmordet i Brattås",
-      "articleUrl": "https://www.sverigesradio.se/artikel/hovrattens-dom-45-aringen-frias-helt-for-dubbelmordet",
-      "capturedAt": "2026-12-22T10:32:48.408Z"
-    },
-    {
-      "text": "Just nu: Konstnär utreds för sexuella övergrepp",
-      "articleUrl": "https://www.sverigesradio.se/artikel/konstnaren-odd-nedrum-utreds-for-sexuella-overgrepp",
-      "capturedAt": "2026-12-22T10:22:32.364Z"
-    },
-    {
-      "text": "Just nu: Kulturprofil utreds för sexuella övergrepp",
-      "articleUrl": "https://www.sverigesradio.se/artikel/konstnaren-odd-nedrum-utreds-for-sexuella-overgrepp",
-      "capturedAt": "2026-12-22T10:17:31.684Z"
-    },
-    {
-      "text": "Just nu: Döms för grova folkrättsbrott i Syrien",
-      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-doms-till-livstid-for-folkrattsbrott-i-syrien",
-      "capturedAt": "2026-12-22T10:12:37.364Z"
-    },
-    {
-      "text": "Just nu: 20-åringar döms efter dödsmisshandel",
-      "articleUrl": "https://www.sverigesradio.se/artikel/dodsmisshandeln-i-karlstad-20-aringar-doms-till-fangelse",
-      "capturedAt": "2026-12-22T10:07:30.393Z"
-    },
-    {
-      "text": "Just nu: Man frias för dubbelmordet i Brattås",
-      "articleUrl": null,
-      "capturedAt": "2026-12-22T10:07:30.393Z"
-    },
-    {
-      "text": "Just nu: Hovrättens dom om Brattåsmorden",
-      "articleUrl": null,
-      "capturedAt": "2026-12-22T10:02:37.638Z"
-    },
-    {
-      "text": "Just nu: Man häktas efter kryptorånet i Tyresö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/en-man-haktas-efter-kryptoranet-i-tyreso",
-      "capturedAt": "2026-12-22T09:42:36.541Z"
-    },
-    {
-      "text": "Just nu: Man hittad död i buskage",
-      "articleUrl": "https://www.sverigesradio.se/artikel/dod-man-hittad-pa-sodermalm",
-      "capturedAt": "2026-12-22T09:17:29.435Z"
-    },
-    {
-      "text": "Just nu: Tappade flaskor på Söderleden",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tappade-flaskor-pa-soderleden-i-norrkoping",
-      "capturedAt": "2026-12-22T09:17:29.435Z"
-    },
-    {
-      "text": "Just nu: Man knivattackerad  i lägenhet",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-knivattackerad-i-lagenhet-i-spanga-en-gripen",
-      "capturedAt": "2026-12-22T07:22:31.992Z"
-    },
-    {
-      "text": "Just nu: Minibussolycka i Växjö",
-      "articleUrl": "https://www.sverigesradio.se/artikel/lastbilsolycka-pa-osterleden-i-vaxjo",
-      "capturedAt": "2026-12-22T06:52:35.642Z"
-    },
-    {
-      "text": "Just nu: Kvinna överbord från Stenafärja",
-      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-har-fallit-overbord-pa-stenafarja",
-      "capturedAt": "2026-12-22T06:37:32.373Z"
     }
   ]
 }
