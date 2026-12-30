@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12782,
+  "total": 12783,
   "headlines": [
+    {
+      "text": "Just nu: Brand i radhuslänga – gruppboende utrymt",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
+      "capturedAt": "2026-12-30T22:07:49.004Z"
+    },
     {
       "text": "Just nu: Brand i radhus –  kan spridas till äldreboende",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
@@ -496,11 +501,6 @@
       "text": "Just nu: Omringade villan – tjuven lyckades fly",
       "articleUrl": "https://www.sverigesradio.se/artikel/polis-omringade-villa-pa-lidingo-inbrottstjuven-lyckades-anda-fly",
       "capturedAt": "2026-12-26T18:12:33.566Z"
-    },
-    {
-      "text": "Just nu: S-ledamot Rose-Marie Carlsson död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/riksdagsledamoten-rose-marie-carlsson-s-ar-dod",
-      "capturedAt": "2026-12-26T16:07:30.073Z"
     }
   ]
 }
