@@ -18,7 +18,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 | Panel | `#ffffff` | `#17191c` |
 | Sidbakgrund | `#f1f2f4` | `#050505` |
 | Linje | `#e2e5e9` | `#303236` |
-| Flytande knapp | `#ffffff` | `#303236` |
+| Flytande knapp | `#f1f2f4` | `#303236` |
 | Fokus | `#3c4c69` | `#adbcd8` |
 
 ## Typography
