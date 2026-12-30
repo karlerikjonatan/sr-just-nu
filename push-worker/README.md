@@ -6,25 +6,72 @@ Det som sparas är webbläsarens pushadress och dess två krypteringsnycklar. Pr
 
 ## Driftsättning
 
-Kör i `push-worker/`:
+Workern hanteras med Cloudflares kommandoradsverktyg [`cf`](https://developers.cloudflare.com/cf/) och konfigureras i `cloudflare.config.ts`. `cf` använder i sin tur Wrangler för att bygga den, så båda installeras. Det kräver ett Cloudflare-konto; gratisplanen räcker.
 
-```sh
-npx wrangler login
-npx wrangler d1 create sr-just-nu-push   # klistra in database_id i wrangler.jsonc
-npx wrangler d1 execute sr-just-nu-push --remote --file schema.sql
-npx wrangler deploy
-openssl rand -hex 32                     # skapa PUSH_API_TOKEN
-npx wrangler secret put API_TOKEN        # samma värde som PUSH_API_TOKEN
-npx web-push generate-vapid-keys
-```
+Kör kommandona i en egen terminal, i `push-worker/`.
 
-Lägg sedan in följande i GitHub under Settings → Secrets and variables → Actions:
+1. Installera verktygen och logga in:
 
-| Typ | Namn | Värde |
-|---|---|---|
-| Secret | `PUSH_API_TOKEN` | Samma värde som Workerns `API_TOKEN` |
-| Secret | `VAPID_PRIVATE_KEY` | Den privata VAPID-nyckeln |
-| Variable | `VAPID_PUBLIC_KEY` | Den publika VAPID-nyckeln |
-| Variable | `PUSH_WORKER_URL` | Workerns adress, utan avslutande snedstreck |
+   ```sh
+   npm ci
+   npx cf auth login
+   ```
 
-Lägg in `PUSH_WORKER_URL` sist. Så länge den saknas skickas inga notiser. Byt inte VAPID-nycklar i onödan: befintliga prenumerationer slutar då att fungera.
+2. Skapa databasen. `--jurisdiction eu` gör att uppgifterna lagras inom EU och kan inte ändras i efterhand:
+
+   ```sh
+   npx cf d1 create --name sr-just-nu-push --jurisdiction eu
+   ```
+
+   Ersätt nollorna vid `id` i `cloudflare.config.ts` med databasens id från svaret, och checka in ändringen. Id:t är inte hemligt.
+
+3. Skapa tabellen:
+
+   ```sh
+   npx cf d1 migrations apply DATABAS-ID
+   ```
+
+4. Skapa en API-token i `.env`, som ignoreras av Git, och driftsätt:
+
+   ```sh
+   echo "API_TOKEN=$(openssl rand -hex 32)" > .env
+   npx cf deploy --secrets-file .env
+   ```
+
+   Spara Workerns adress från svaret.
+
+5. Lägg in samma token i GitHub:
+
+   ```sh
+   sed 's/^API_TOKEN=//' .env | gh secret set PUSH_API_TOKEN
+   ```
+
+6. Skapa VAPID-nycklar från repots rot, spara dem i en lösenordshanterare och lägg in dem i GitHub. `gh` frågar efter värdena:
+
+   ```sh
+   cd ..
+   npx web-push generate-vapid-keys
+   gh variable set VAPID_PUBLIC_KEY
+   gh secret set VAPID_PRIVATE_KEY
+   ```
+
+7. Kontrollera att Workern svarar med `401`, vilket betyder att den är igång och att listan är skyddad:
+
+   ```sh
+   curl -i https://WORKERNS-ADRESS/subscriptions
+   ```
+
+8. Slå på utskicken genom att ange Workerns adress, utan avslutande snedstreck:
+
+   ```sh
+   gh variable set PUSH_WORKER_URL
+   ```
+
+Så länge `PUSH_WORKER_URL` saknas skickas inga notiser. Byt inte VAPID-nycklar i onödan: befintliga prenumerationer slutar då att fungera.
+
+## Ändringar
+
+- `npm run check` bygger Workern och kontrollerar konfigurationen utan att driftsätta.
+- `npm run dev` startar Workern lokalt med en lokal databas. Kör först `npx cf d1 migrations apply DATABAS-ID --local`.
+- `npm run deploy` driftsätter en ny version. Hemligheten i Cloudflare behöver inte skickas med igen.
+- Ändra tabellen genom att lägga till en ny numrerad fil i `migrations/`, inte genom att ändra en som redan har körts.

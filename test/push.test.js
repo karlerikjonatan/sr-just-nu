@@ -53,7 +53,7 @@ function captureLog(t) {
 async function createWorker({ allowed = true, token = TOKEN } = {}) {
   const { default: worker } = await import('../push-worker/index.mjs');
   const database = new DatabaseSync(':memory:');
-  database.exec(fs.readFileSync(path.join(__dirname, '..', 'push-worker', 'schema.sql'), 'utf8'));
+  database.exec(fs.readFileSync(path.join(__dirname, '..', 'push-worker', 'migrations', '0001_create_subscriptions.sql'), 'utf8'));
   const prepare = (sql, values = []) => ({
     bind: (...bound) => prepare(sql, bound),
     run: async () => database.prepare(sql).run(...values),
