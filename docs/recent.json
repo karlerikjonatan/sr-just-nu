@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12772,
+  "total": 12773,
   "headlines": [
+    {
+      "text": "Just nu: Brasiliansk målvakt död i olycka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/neymars-lagkamrat-diogenes-vinicius-dod-efter-batolycka",
+      "capturedAt": "2026-12-30T13:57:31.655Z"
+    },
     {
       "text": "Just nu: Snöskoter genom isen i Njurunda",
       "articleUrl": "https://www.sverigesradio.se/artikel/snoskoter-genom-isen-i-njurunda",
@@ -496,11 +501,6 @@
       "text": "Just nu: 100 frihetsberövade i Västsverige",
       "articleUrl": "https://www.sverigesradio.se/artikel/fylla-och-brak-i-vastsverige-runt-100-tagna-av-polisen",
       "capturedAt": "2026-12-26T06:32:34.659Z"
-    },
-    {
-      "text": "Just nu: Tonåringar kraschade in i hus",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bil-kraschade-in-i-hus-i-danmark-sju-tonaringar-skadade",
-      "capturedAt": "2026-12-26T06:07:28.830Z"
     }
   ]
 }
