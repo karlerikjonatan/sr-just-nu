@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12765,
+  "total": 12766,
   "headlines": [
+    {
+      "text": "Just nu: Uddamålsseger för Juniorkronorna",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-vinner-mot-tyskland-med-2-1",
+      "capturedAt": "2026-12-30T06:27:45.135Z"
+    },
     {
       "text": "Just nu: 200 fast i gruva efter rysk attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-over-200-gruvarbetare-fast-efter-rysk-attack",
@@ -496,11 +501,6 @@
       "text": "Just nu: Dansbana brann ner: ”Troligen anlagd”",
       "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
       "capturedAt": "2026-12-25T23:52:42.229Z"
-    },
-    {
-      "text": "Just nu: Dansbana nedbrunnen: ”Troligen anlagd”",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
-      "capturedAt": "2026-12-25T23:47:32.560Z"
     }
   ]
 }
