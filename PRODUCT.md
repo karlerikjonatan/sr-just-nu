@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Besökare som snabbt vill följa historiska "Just nu:"-notiser från Sveriges Radio.
+Besökare som snabbt vill se de senaste Just nu-notiserna från Sveriges Radio, eller bläddra bland äldre.
 
 ## Product Purpose
 
@@ -20,16 +20,17 @@ Ett enkelt, kronologiskt svenskt nyhetsarkiv i Sveriges Radios stil.
 
 ## Operating Context
 
-Statisk GitHub Pages-sida. Data hämtas från `docs/archive.json`; varje post kan länka till Sveriges Radios källartikel.
+Statisk GitHub Pages-sida. De 100 senaste rubrikerna läses från `docs/recent.json`, äldre från `docs/archive.json` vid scroll. En rubrik kan länka till källartikeln hos Sveriges Radio.
 
 ## Capabilities and Constraints
 
-- Arkiverar unika rubriker.
-- Behåller rubriker som bakgrundsbundna data.
+- Arkiverar varje unik rubriktext en gång och ändrar den inte i efterhand.
+- Tidpunkten anger när rubriken först observerades, inte när den publicerades. Äldre rubriker saknar tidpunkt och länk.
+- Går att installera på hemskärmen och visar de senast hämtade rubrikerna offline.
 - Skickar pushnotiser om nya rubriker till besökare som själva har slagit på dem.
 - Webbplatsen har ingen server och inget ramverk. Undantaget är en Cloudflare Worker med en databas som bara lagrar pushprenumerationer.
 - Sidvisningar räknas med Cloudflare Web Analytics, utan kakor och utan att besökare identifieras. Sidan ska fungera lika bra när skriptet blockeras.
-- Ny designfil ska kunna fungera utan bilder.
+- Gränssnittet ska fungera utan bilder.
 
 ## Brand Commitments
 
@@ -40,11 +41,11 @@ Statisk GitHub Pages-sida. Data hämtas från `docs/archive.json`; varje post ka
 
 ## Evidence on Hand
 
-- `docs/archive.json`: kanonisk textbaserad datakälla.
-- `docs/index.html`: textbaserat flöde.
+- `docs/archive.json`: hela arkivet och den kanoniska datakällan.
+- `docs/index.html`: hela webbplatsen.
 
 ## Product Principles
 
 - Text före bild.
-- Senaste uppdatering synlig först.
+- Senaste rubriken först.
 - Tillgänglighet och mobilbeteende före dekor.
