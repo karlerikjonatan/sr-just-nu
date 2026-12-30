@@ -11,8 +11,7 @@ export default defineConfig({
       API_TOKEN: bindings.secret(),
       DB: bindings.d1({
         name: "sr-just-nu-push",
-        // Replace with the id printed by `cf d1 create`.
-        id: "00000000-0000-0000-0000-000000000000",
+        id: "08da16d5-f49e-4ac7-b107-ba1d09f8be31",
       }),
       RATE_LIMITER: bindings.rateLimit({
         namespace: "1001",
