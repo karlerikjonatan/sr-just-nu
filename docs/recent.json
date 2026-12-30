@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12762,
+  "total": 12763,
   "headlines": [
+    {
+      "text": "Just nu: Stopp för tågen på Södra stambanan",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-pa-sodra-stambanan--11",
+      "capturedAt": "2026-12-30T05:17:31.202Z"
+    },
     {
       "text": "Just nu: Pojke skadad i fyrverkeriolycka",
       "articleUrl": "https://www.sverigesradio.se/artikel/pojke-skadad-av-fyrverkeri-i-kinna",
@@ -496,11 +501,6 @@
       "text": "Just nu: Attacker mot Ukraina efter vapenvilan",
       "articleUrl": "https://www.sverigesradio.se/artikel/attacker-mot-ukraina-borgmastaren-manar-till-skydd",
       "capturedAt": "2026-12-25T23:07:32.771Z"
-    },
-    {
-      "text": "Just nu: Ryssland misstänks ha kränkt Finlands luftrum",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ryskt-militarflyg-misstanks-ha-krankt-finlands-luftrum",
-      "capturedAt": "2026-12-25T20:47:36.153Z"
     }
   ]
 }
