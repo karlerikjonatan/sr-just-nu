@@ -80,3 +80,32 @@ self.addEventListener("fetch", event => {
     })());
   }
 });
+
+self.addEventListener("push", event => {
+  let message = {};
+  try {
+    message = event.data.json() || {};
+  } catch {
+    // Browsers require a visible notification for every push, so show a generic one.
+  }
+  event.waitUntil(self.registration.showNotification(message.title || "Just nu – inofficiellt arkiv", {
+    body: message.body || "En ny rubrik har arkiverats.",
+    tag: message.tag || "just-nu",
+    timestamp: message.timestamp || Date.now(),
+    lang: "sv",
+    icon: new URL("./icon-192.png", self.registration.scope).href,
+    data: { url: message.url || null },
+  }));
+});
+
+self.addEventListener("notificationclick", event => {
+  event.notification.close();
+  let target = self.registration.scope;
+  try {
+    const url = new URL(event.notification.data.url);
+    if (["http:", "https:"].includes(url.protocol)) target = url.href;
+  } catch {
+    // Headlines without an article link open the archive.
+  }
+  event.waitUntil(self.clients.openWindow(target));
+});
