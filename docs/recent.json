@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12779,
+  "total": 12780,
   "headlines": [
+    {
+      "text": "Just nu: Radhusbrand hotar äldreboende",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
+      "capturedAt": "2026-12-30T19:57:28.793Z"
+    },
     {
       "text": "Just nu: Kvinna död i trafikolycka på E22",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-e22-efter-olycka-en-person-med-livshotande-skador",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tre bilar i krock – väg 27 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/vag-27-avstangd-efter-kokrock-med-tre-bilar",
       "capturedAt": "2026-12-26T15:47:53.614Z"
-    },
-    {
-      "text": "Just nu: Häst räddad ur rykande transport",
-      "articleUrl": "https://www.sverigesradio.se/artikel/hast-raddad-ur-rokig-transport",
-      "capturedAt": "2026-12-26T13:12:33.617Z"
     }
   ]
 }
