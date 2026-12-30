@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12769,
+  "total": 12770,
   "headlines": [
+    {
+      "text": "Just nu: Uppmanade till självmord – döms",
+      "articleUrl": "https://www.sverigesradio.se/artikel/norske-dodshjalparen-falls-i-hovratten-friande-dom-rivs-upp",
+      "capturedAt": "2026-12-30T10:32:47.519Z"
+    },
     {
       "text": "Just nu: Kunderna rasar efter lyxchefens ord",
       "articleUrl": "https://www.sverigesradio.se/artikel/lyxkoncernens-vd-vi-mjolkar-vara-toppklienter-som-kor",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Dansbana nedbrunnen",
       "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
-      "capturedAt": "2026-12-26T05:42:30.648Z"
-    },
-    {
-      "text": "Just nu: Hotellbråk i Vimmerby – två anhållna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/brak-pa-hotell-i-vimmerby-tva-anhallna",
       "capturedAt": "2026-12-26T05:42:30.648Z"
     }
   ]
