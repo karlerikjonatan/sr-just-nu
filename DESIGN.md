@@ -17,8 +17,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 | Sekundär text | `#494b50` | `#acb1b9` |
 | Panel | `#ffffff` | `#17191c` |
 | Sidbakgrund | `#f1f2f4` | `#050505` |
-| Linje | `#e2e5e9` | `#303236` |
-| Flytande knapp | `#f1f2f4` | `#303236` |
+| Linje och flytande knapp | `#e2e5e9` | `#303236` |
 | Fokus | `#3c4c69` | `#adbcd8` |
 
 ## Typography
@@ -33,7 +32,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 - Tunn avskiljare mellan varje Just nu-rad.
 - Rader med datum och källänk är klickbara; övriga rubriker visas som text.
 - Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll. Länken till sverigesradio.se är alltid understruken, har samma färg som texten och saknar hover-effekt.
-- Flytande rund knapp för notiser i nedre högra hörnet, utan synlig text: Material Symbols ”campaign”, 24 px i en cirkel på 56 px utan kant och skugga. Den ligger kvar när sidan scrollas.
+- Flytande rund knapp för notiser i nedre högra hörnet, utan synlig text: Material Symbols ”campaign”, 24 px i en cirkel på 56 px utan kant och skugga. Bakgrunden har linjefärgen i både ljust och mörkt läge. Den ligger kvar när sidan scrollas.
 - Ingen masthead, sök, hero eller sektionstitel.
 
 ## Layout
