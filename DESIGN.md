@@ -46,7 +46,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 - Rubriken visas i två textspan för rött prefix och svart notis.
 - Arkivfel visas som en enkel vit textnotis.
 - Notisknappen har konturikon i sekundär textfärg när notiser är av och fylld ikon i Just nu-rött när de är på. Skärmläsare får namn och läge. Tillstånd efterfrågas först vid klick.
-- Text om notiser visas bara efter ett klick som inte lyckas: vid fel, när notiser är blockerade, eller när sidan måste läggas till på hemskärmen på iPhone och iPad. Texten visas i en ruta med samma bakgrund ovanför knappen och försvinner vid scroll. I webbläsare utan stöd visas ingen knapp.
+- Om notiser inte kan slås på eller av behåller knappen sitt läge och inget felmeddelande visas. Där notiser inte stöds, till exempel på iPhone och iPad innan sidan har lagts till på hemskärmen, visas ingen knapp.
 - Källlänkar öppnas i nytt fönster och har tydligt fokus.
 
 ## Motion

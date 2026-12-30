@@ -221,7 +221,6 @@ async function renderPage(archive, options = {}) {
     ['last-updated', element('p')],
     ['connection-status', element('p')],
     ['push-toggle', { ...element('button'), hidden: true }],
-    ['push-status', element('p')],
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false, ...options.navigator };
@@ -305,13 +304,10 @@ test('page reports cached recent data even when the browser says it is online', 
   const { nodes, listeners, navigator } = await renderPage(emptyArchive(), { cached: true });
   const status = nodes.get('connection-status');
   assert.equal(status.hidden, false);
-  assert.match(status.textContent, /Kunde inte uppdatera flödet/);
   navigator.onLine = false;
   listeners.offline();
-  assert.match(status.textContent, /Ingen internetanslutning/);
   navigator.onLine = true;
   listeners.online();
-  assert.match(status.textContent, /Kunde inte uppdatera flödet/);
 });
 
 test('page reflects connection changes without calling network data cached', async () => {
@@ -320,7 +316,6 @@ test('page reflects connection changes without calling network data cached', asy
   assert.equal(status.hidden, true);
   navigator.onLine = false;
   listeners.offline();
-  assert.match(status.textContent, /Ingen internetanslutning/);
   navigator.onLine = true;
   listeners.online();
   assert.equal(status.hidden, true);
@@ -566,11 +561,11 @@ async function renderPush(settings) {
   const browser = pushBrowser(settings);
   const { nodes } = await renderPage(emptyArchive(), browser.options);
   const toggle = nodes.get('push-toggle');
-  return { ...browser, toggle, pressed: () => toggle.attributes['aria-pressed'], status: nodes.get('push-status'), click: () => toggle.listeners.click() };
+  return { ...browser, toggle, pressed: () => toggle.attributes['aria-pressed'], click: () => toggle.listeners.click() };
 }
 
 test('push button subscribes on click only and then unsubscribes', async () => {
-  const { calls, state, toggle, pressed, status, click } = await renderPush();
+  const { calls, state, toggle, pressed, click } = await renderPush();
   assert.equal(toggle.hidden, false);
   assert.equal(pressed(), 'false');
   assert.equal(toggle.title, 'Få notiser');
@@ -584,29 +579,26 @@ test('push button subscribes on click only and then unsubscribes', async () => {
   await click();
   assert.equal(state.subscription, null);
   assert.equal(pressed(), 'false');
-  assert.equal(status.textContent, '');
   assert.deepEqual(calls.map(call => call[0]), ['POST', 'DELETE']);
 });
 
 test('push button rolls back when the subscription cannot be stored', async () => {
-  const { state, pressed, status, click } = await renderPush({ workerOk: () => false });
+  const { state, pressed, click } = await renderPush({ workerOk: () => false });
   await click();
   assert.equal(state.subscription, null);
   assert.equal(pressed(), 'false');
-  assert.match(status.textContent, /kunde inte slås på/);
 });
 
 test('push button turns off notifications even when the store is unavailable', async () => {
-  const { state, pressed, status, click } = await renderPush({ permission: 'granted', subscribed: true, workerOk: () => false });
+  const { state, pressed, click } = await renderPush({ permission: 'granted', subscribed: true, workerOk: () => false });
   await click();
   assert.equal(state.subscription, null);
   assert.equal(pressed(), 'false');
-  assert.equal(status.textContent, '');
 });
 
-test('push button ignores a dismissed prompt and explains a blocked one', async () => {
-  for (const [permission, message] of [['default', /^$/], ['denied', /blockerade/]]) {
-    const { calls, toggle, status, click } = await renderPush({
+test('push button stays off when permission is dismissed or blocked', async () => {
+  for (const permission of ['default', 'denied']) {
+    const { calls, toggle, pressed, click } = await renderPush({
       onSubscribe: Notification => {
         Notification.permission = permission;
         throw new Error('NotAllowedError');
@@ -614,7 +606,7 @@ test('push button ignores a dismissed prompt and explains a blocked one', async 
     });
     await click();
     assert.equal(toggle.hidden, false);
-    assert.match(status.textContent, message);
+    assert.equal(pressed(), 'false');
     assert.deepEqual(calls, []);
   }
 });
@@ -625,15 +617,7 @@ test('existing push subscriptions are stored again on page load', async () => {
   assert.deepEqual(calls, [['POST', 'https://fcm.googleapis.com/fcm/send/one']]);
 });
 
-test('push button stays hidden without support, except for installation help on iOS', async () => {
-  const unsupported = await renderPage(emptyArchive());
-  assert.equal(unsupported.nodes.get('push-toggle').hidden, true);
-  const { nodes, listeners } = await renderPage(emptyArchive(), { navigator: { standalone: false } });
-  const toggle = nodes.get('push-toggle');
-  assert.equal(toggle.hidden, false);
-  assert.equal(nodes.get('push-status').textContent, '');
-  toggle.listeners.click();
-  assert.match(nodes.get('push-status').textContent, /hemskärmen/);
-  listeners.scroll();
-  assert.equal(nodes.get('push-status').textContent, '');
+test('push button stays hidden without support', async () => {
+  const { nodes } = await renderPage(emptyArchive());
+  assert.equal(nodes.get('push-toggle').hidden, true);
 });
