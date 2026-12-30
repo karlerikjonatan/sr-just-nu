@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "check": "cf deploy --dry-run",
-    "deploy": "cf deploy"
+    "deploy": "cf deploy",
+    "dev": "cf dev",
+    "build": "cf build"
   },
   "devDependencies": {
     "cf": "^1.4.0",

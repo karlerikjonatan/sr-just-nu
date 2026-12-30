@@ -35,3 +35,5 @@ npm test
 ```
 
 `node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar filerna i `docs/`. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
+
+Pushnotiser är under uppbyggnad. Prenumerationerna hanteras av en Cloudflare Worker som beskrivs i [`push-worker/README.md`](push-worker/README.md).

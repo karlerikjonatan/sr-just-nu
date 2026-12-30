@@ -6,6 +6,7 @@ Archive of `Just nu:` headlines from Sveriges Radio. A Node.js scraper runs in G
 
 - `npm ci`: install. Set `PUPPETEER_SKIP_DOWNLOAD=1` to skip the browser download; tests do not need it.
 - `npm test`: full suite; fast and offline. Run it after every change. There is no linter.
+- `npm run check` in `push-worker/`: builds the Worker and checks its configuration without deploying. Needs `npm ci` there first. Do not run `cf deploy` or remote `cf d1` commands unless deployment is requested.
 - `node index.js`: scrapes the live site and rewrites `docs/*.json`. Do not run it unless live scraping is requested.
 
 CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to `main`.
@@ -15,7 +16,7 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 - `index.js`: scraper. `main()` accepts injected browser, headline finder, and archive path for tests.
 - `archive.js`: validation, ordering, and atomic JSON writes.
 - `notify.js`: sends new headlines as push notifications after the archive has been pushed. Its logs are public: never print endpoints.
-- `push-worker/`: Cloudflare Worker storing push subscriptions, deployed by hand. See its `README.md`.
+- `push-worker/`: Cloudflare Worker storing push subscriptions, with its own `package.json`. Configured in `cloudflare.config.ts` and deployed by hand with the `cf` CLI. See its `README.md`.
 - `docs/index.html`: the whole website, with inline CSS and JavaScript.
 - `docs/service-worker.js`: offline caching and push notifications.
 - `docs/archive.json`: complete archive, in insertion order. Source of truth.
