@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12773,
+  "total": 12774,
   "headlines": [
+    {
+      "text": "Just nu: Man gripen efter politikerattack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-anhallen-for-overfall-pa-bollnaspolitiker",
+      "capturedAt": "2026-12-30T14:27:30.889Z"
+    },
     {
       "text": "Just nu: Brasiliansk målvakt död i olycka",
       "articleUrl": "https://www.sverigesradio.se/artikel/neymars-lagkamrat-diogenes-vinicius-dod-efter-batolycka",
@@ -496,11 +501,6 @@
       "text": "Just nu: Misstänkt epa-attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
       "capturedAt": "2026-12-26T08:27:38.611Z"
-    },
-    {
-      "text": "Just nu: 100 frihetsberövade i Västsverige",
-      "articleUrl": "https://www.sverigesradio.se/artikel/fylla-och-brak-i-vastsverige-runt-100-tagna-av-polisen",
-      "capturedAt": "2026-12-26T06:32:34.659Z"
     }
   ]
 }
