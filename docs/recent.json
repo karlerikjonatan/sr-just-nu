@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12777,
+  "total": 12778,
   "headlines": [
+    {
+      "text": "Just nu: Bil har voltat – en svårt skadad",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-e22-efter-olycka-en-person-med-livshotande-skador",
+      "capturedAt": "2026-12-30T16:47:31.873Z"
+    },
     {
       "text": "Just nu: ”Ville tala med kungen” – döms",
       "articleUrl": "https://www.sverigesradio.se/artikel/knivmannen-vid-slottet-doms-till-psykvard",
@@ -496,11 +501,6 @@
       "text": "Just nu: Bil har voltat utanför Bruzaholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
       "capturedAt": "2026-12-26T13:02:30.903Z"
-    },
-    {
-      "text": "Just nu: Bil voltade utanför Bruzaholm",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
-      "capturedAt": "2026-12-26T12:57:28.799Z"
     }
   ]
 }
