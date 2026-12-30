@@ -465,6 +465,13 @@ test('page exposes its data to crawlers and tools that do not run JavaScript', (
   assert.ok(sitemap.includes(`<loc>${canonical}</loc>`));
 });
 
+test('page counts views with a deferred analytics beacon', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
+  const beacon = html.match(/<script defer src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js" data-cf-beacon='([^']+)'><\/script>/);
+  assert.ok(beacon);
+  assert.match(JSON.parse(beacon[1]).token, /^[0-9a-f]{32}$/);
+});
+
 test('page retains recent headlines when older archive loading is unavailable', async () => {
   const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
   const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {

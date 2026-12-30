@@ -46,3 +46,5 @@ npm test
 `node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar filerna i `docs/`. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
 
 `notify.js` skickar pushnotiserna från GitHub Actions. Prenumerationerna lagras av en Cloudflare Worker, som beskrivs i [`push-worker/README.md`](push-worker/README.md).
+
+Sidvisningar räknas med [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/), utan kakor. Statistiken visas i Cloudflares kontrollpanel under Web Analytics.
