@@ -11,6 +11,19 @@ Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, [sv
 3. GitHub Pages publicerar arkivet som en webbplats, med de senaste rubrikerna först.
 4. Processen skickar en pushnotis om varje ny rubrik till dem som har slagit på notiser.
 
+```mermaid
+flowchart TD
+    cron["cron-job.org"] -->|"startar var femte minut"| actions["GitHub Actions"]
+    sr["sverigesradio.se"] -->|"rubriker"| actions
+    actions -->|"sparar nya rubriker"| docs[("JSON i docs/")]
+    docs --> pages["GitHub Pages"]
+    pages -->|"webbplats och data"| browser["Besökarens webbläsare"]
+    browser -->|"slår på eller av notiser"| worker[("Cloudflare Worker")]
+    worker -->|"pushprenumerationer"| actions
+    actions -->|"nya rubriker"| push["Webbläsarens pushtjänst"]
+    push -->|"pushnotis"| browser
+```
+
 Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrikerna, högst 100, även offline. Äldre rubriker hämtas vid scroll och kräver internetanslutning.
 
 ## Notiser
