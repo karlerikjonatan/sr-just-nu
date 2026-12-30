@@ -96,7 +96,7 @@ test('main writes only newly saved headlines for the push sender', async t => {
 test('push messages drop the prefix and share a tag per article', () => {
   const first = createMessage(headline('Just nu: First', 'https://example.com/story'));
   const reworded = createMessage(headline('Just nu: Reworded', 'https://example.com/story'));
-  assert.equal(first.title, '📣');
+  assert.equal(first.title, 'Ny rubrik');
   assert.equal(first.body, 'First');
   assert.equal(first.url, 'https://example.com/story');
   assert.equal(first.tag, reworded.tag);
