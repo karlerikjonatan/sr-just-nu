@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12763,
+  "total": 12764,
   "headlines": [
+    {
+      "text": "Just nu: 200 personer fast i gruva efter rysk attack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-over-200-gruvarbetare-fast-efter-rysk-attack",
+      "capturedAt": "2026-12-30T05:42:35.629Z"
+    },
     {
       "text": "Just nu: Stopp för tågen på Södra stambanan",
       "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-pa-sodra-stambanan--11",
@@ -496,11 +501,6 @@
       "text": "Just nu: Dansbana nedbrunnen: ”Troligtvis anlagd”",
       "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
       "capturedAt": "2026-12-25T23:42:39.501Z"
-    },
-    {
-      "text": "Just nu: Attacker mot Ukraina efter vapenvilan",
-      "articleUrl": "https://www.sverigesradio.se/artikel/attacker-mot-ukraina-borgmastaren-manar-till-skydd",
-      "capturedAt": "2026-12-25T23:07:32.771Z"
     }
   ]
 }
