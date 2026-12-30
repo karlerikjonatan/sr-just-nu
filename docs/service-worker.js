@@ -88,7 +88,7 @@ self.addEventListener("push", event => {
   } catch {
     // Browsers require a visible notification for every push, so show a generic one.
   }
-  event.waitUntil(self.registration.showNotification(message.title || "Just nu – inofficiellt arkiv", {
+  event.waitUntil(self.registration.showNotification(message.title || "Just nu: Sveriges Radio", {
     body: message.body || "En ny rubrik har arkiverats.",
     tag: message.tag || "just-nu",
     timestamp: message.timestamp || Date.now(),

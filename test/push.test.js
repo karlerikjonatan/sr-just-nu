@@ -96,6 +96,7 @@ test('main writes only newly saved headlines for the push sender', async t => {
 test('push messages drop the prefix and share a tag per article', () => {
   const first = createMessage(headline('Just nu: First', 'https://example.com/story'));
   const reworded = createMessage(headline('Just nu: Reworded', 'https://example.com/story'));
+  assert.equal(first.title, 'Just nu: Sveriges Radio');
   assert.equal(first.body, 'First');
   assert.equal(first.url, 'https://example.com/story');
   assert.equal(first.tag, reworded.tag);
@@ -243,7 +244,8 @@ test('service worker shows the sent message, or a generic one when it is unreada
   assert.equal(shown[0].tag, message.tag);
   assert.equal(shown[0].data.url, 'https://example.com/story');
   assert.equal(shown[0].icon, 'https://example.com/app/icon-192.png');
-  assert.ok(shown[1].title && shown[1].body);
+  assert.equal(shown[1].title, 'Just nu: Sveriges Radio');
+  assert.ok(shown[1].body);
 });
 
 test('notification clicks open the article, or the archive without a safe link', () => {

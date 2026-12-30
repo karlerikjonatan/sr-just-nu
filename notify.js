@@ -9,7 +9,7 @@ const CONCURRENCY = 20;
 // Reworded headlines for one article share a tag, so the newest replaces the previous one.
 function createMessage({ text, capturedAt, articleUrl }) {
   return {
-    title: 'Just nu – inofficiellt arkiv',
+    title: 'Just nu: Sveriges Radio',
     body: text.replace(/^Just nu:\s*/i, '') || text,
     url: articleUrl,
     tag: crypto.createHash('sha256').update(articleUrl || text).digest('base64url').slice(0, 32),
