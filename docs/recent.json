@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12770,
+  "total": 12771,
   "headlines": [
+    {
+      "text": "Just nu: Bilolycka i Östersund – en till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/person-uppges-pakord-vid-tallbacken-vagen-avstangd",
+      "capturedAt": "2026-12-30T12:27:30.094Z"
+    },
     {
       "text": "Just nu: Uppmanade till självmord – döms",
       "articleUrl": "https://www.sverigesradio.se/artikel/norske-dodshjalparen-falls-i-hovratten-friande-dom-rivs-upp",
@@ -496,11 +501,6 @@
       "text": "Just nu: Misstänkt påkörningsförsök med epa",
       "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
       "capturedAt": "2026-12-26T05:57:32.977Z"
-    },
-    {
-      "text": "Just nu: Dansbana nedbrunnen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
-      "capturedAt": "2026-12-26T05:42:30.648Z"
     }
   ]
 }
