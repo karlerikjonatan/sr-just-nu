@@ -14,13 +14,16 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 
 - `index.js`: scraper. `main()` accepts injected browser, headline finder, and archive path for tests.
 - `archive.js`: validation, ordering, and atomic JSON writes.
+- `notify.js`: sends new headlines as push notifications after the archive has been pushed. Its logs are public: never print endpoints.
+- `push-worker/`: Cloudflare Worker storing push subscriptions, deployed by hand. See its `README.md`.
 - `docs/index.html`: the whole website, with inline CSS and JavaScript.
-- `docs/service-worker.js`: offline caching.
+- `docs/service-worker.js`: offline caching and push notifications.
 - `docs/archive.json`: complete archive, in insertion order. Source of truth.
 - `docs/recent.json`: derived from the archive for initial page loading.
 - `docs/llms.txt`: data guide for outside AI tools, in Swedish.
 - `docs/sitemap.xml`: lists the homepage for search engines.
-- `test/index.test.js`: all tests.
+- `test/index.test.js`: tests for the scraper, archive, and website.
+- `test/push.test.js`: tests for the push sender, Worker, and service worker events.
 - `.github/workflows/archive.yml`: collector, triggered externally through `workflow_dispatch`.
 - `.github/workflows/test.yml`: runs `npm test` on pull requests.
 - `PRODUCT.md`, `DESIGN.md`: product and visual rules, in Swedish. Read before changing the UI; update when a change alters them.
@@ -49,6 +52,7 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 - The `X-SR-Just-Nu-Cache` header links the service worker to the offline notice in `docs/index.html`.
 - The data format is also described in `docs/llms.txt` and in the JSON-LD `Dataset` in `docs/index.html`. Update both when fields, files, or URLs change.
 - Tests run the first plain `<script>` in `docs/index.html` against a minimal fake DOM, and match some CSS and metadata by regex. New DOM APIs may need stubs in `renderPage`.
+- The push message built in `notify.js` is read by the `push` handler in `docs/service-worker.js`. Installed clients may run an older handler.
 
 ## Conventions
 

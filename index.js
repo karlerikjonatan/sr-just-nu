@@ -1,3 +1,4 @@
+const fs = require('node:fs');
 const path = require('node:path');
 const { ARCHIVE_PATH, loadArchive, saveArchive, saveRecentArchive } = require('./archive');
 
@@ -40,6 +41,7 @@ async function main({
   launchBrowser = options => require('puppeteer').launch(options),
   findHeadlines = getHeadlines,
   archivePath = ARCHIVE_PATH,
+  newHeadlinesPath = process.env.NEW_HEADLINES_FILE,
 } = {}) {
   let browser;
   try {
@@ -59,12 +61,14 @@ async function main({
     }
 
     const capturedAt = new Date().toISOString();
+    const newHeadlines = headlines.map(headline => ({ ...headline, capturedAt }));
     const updatedArchive = {
       schemaVersion: 2,
-      headlines: [...archive.headlines, ...headlines.map(headline => ({ ...headline, capturedAt }))],
+      headlines: [...archive.headlines, ...newHeadlines],
     };
     saveArchive(updatedArchive, archivePath);
     saveRecentArchive(updatedArchive, path.join(path.dirname(archivePath), 'recent.json'));
+    if (newHeadlinesPath) fs.writeFileSync(newHeadlinesPath, JSON.stringify(newHeadlines));
     console.log(`Saved ${headlines.length} new headline(s)`);
   } catch (err) {
     console.error('Error:', err);
