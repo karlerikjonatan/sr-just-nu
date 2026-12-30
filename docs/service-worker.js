@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "sr-just-nu-";
-const CACHE_NAME = `${CACHE_PREFIX}v9`;
+const CACHE_NAME = `${CACHE_PREFIX}v10`;
 const SHELL_FILES = [
   "./",
   "./index.html",
