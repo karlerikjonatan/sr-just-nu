@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12771,
+  "total": 12772,
   "headlines": [
+    {
+      "text": "Just nu: Snöskoter genom isen i Njurunda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/snoskoter-genom-isen-i-njurunda",
+      "capturedAt": "2026-12-30T12:57:39.255Z"
+    },
     {
       "text": "Just nu: Bilolycka i Östersund – en till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/person-uppges-pakord-vid-tallbacken-vagen-avstangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tonåringar kraschade in i hus",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-kraschade-in-i-hus-i-danmark-sju-tonaringar-skadade",
       "capturedAt": "2026-12-26T06:07:28.830Z"
-    },
-    {
-      "text": "Just nu: Misstänkt påkörningsförsök med epa",
-      "articleUrl": "https://www.sverigesradio.se/artikel/till-attack-med-a-traktor-ska-ha-forsokt-kora-pa-tonaringar",
-      "capturedAt": "2026-12-26T05:57:32.977Z"
     }
   ]
 }
