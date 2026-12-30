@@ -4,7 +4,7 @@
 
 ## Visual World
 
-Sveriges Radio-flödet för Just nu:, med paneler på en kontrasterande sidbakgrund. Rött bär Just nu-prefixet; text och tunna avskiljare skapar listans struktur. Ljust eller mörkt läge följer systeminställningen.
+Sveriges Radios Just nu-flöde, med paneler på en kontrasterande sidbakgrund. Rött bär Just nu-prefixet; text och tunna avskiljare skapar listans struktur. Ljust eller mörkt läge följer systeminställningen.
 
 ## Color
 
@@ -22,15 +22,17 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 
 ## Typography
 
-- Samtliga rubriker använder sans-serif.
-- Primärt typsnitt: system sans-serif.
-- Rubriken har 18 px/22 px på desktop och 16 px/20 px på mobil.
+- All text använder systemets sans-serif.
+- Rubriker: 18 px/22 px, eller 16 px/20 px på smala skärmar.
+- Datumrubriker: 13 px/16 px.
+- Sidhuvudets små texter: 13 px/16 px, eller 12 px/16 px på smala skärmar.
 
 ## Components
 
-- Datumrubrik ovanför panelen på kontrasterande bakgrund.
+- Sidhuvud med ”Just nu: Sveriges Radio” som länk till sverigesradio.se, följt av när den senaste rubriken arkiverades.
+- Datumrubrik med antal rubriker, ovanför panelen på sidbakgrunden. Rubriker utan tidpunkt samlas under ”Datum saknas”.
 - Tunn avskiljare mellan varje Just nu-rad.
-- Rader med datum och källänk är klickbara; övriga rubriker visas som text.
+- Rader med datum och källänk är klickbara; övriga visas som text.
 - Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll. Länken till sverigesradio.se är alltid understruken, har samma färg som texten och saknar hover-effekt.
 - Flytande rund knapp för notiser i nedre högra hörnet, utan synlig text: Material Symbols ”campaign”, 24 px i en cirkel på 56 px utan kant och skugga. Bakgrunden har linjefärgen i både ljust och mörkt läge. Den ligger kvar när sidan scrollas.
 - Ingen masthead, sök, hero eller sektionstitel.
@@ -38,24 +40,25 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 ## Layout
 
 - Flödespanelerna fyller tillgänglig bredd utan maxbredd, med 16 px yttre padding upptill och på sidorna.
-- Panelernas text har 24 px sidpadding, eller 16 px på smala skärmar.
+- Panelernas text har 24 px sidpadding, eller 16 px på smala skärmar (högst 420 px).
 - Datumrubriken fäster längst upp medan dess datumgrupp visas.
 
 ## States
 
-- Rubriken visas i två textspan för rött prefix och svart notis.
-- Arkivfel visas som en enkel vit textnotis.
+- Rubriken visas i två textspan: prefixet i rött och notisen i textfärgen.
+- Offline, eller när flödet inte kan uppdateras, visas en panel ovanför flödet om att rubrikerna är de senast hämtade.
+- Om inga rubriker kan laddas visas en enkel textrad.
 - Notisknappen har konturikon i sekundär textfärg när notiser är av och fylld ikon i Just nu-rött när de är på. Den har ingen hover-effekt. Skärmläsare får namn och läge. Tillstånd efterfrågas först vid klick.
 - Om notiser inte kan slås på eller av behåller knappen sitt läge och inget felmeddelande visas. Där notiser inte stöds, till exempel på iPhone och iPad innan sidan har lagts till på hemskärmen, visas ingen knapp.
-- Källlänkar öppnas i nytt fönster och har tydligt fokus.
+- Källänkar öppnas i nytt fönster och har tydligt fokus.
 
 ## Motion
 
 - Ingen sekvensanimation.
-- Hover visar understrykning på notistexten.
-- Reducerat rörelsemönster kräver ingen anpassning.
+- Hover på en länkad rubrik visar understrykning på notistexten, inte på prefixet.
+- Inget rör sig, så reducerad rörelse kräver ingen anpassning.
 
 ## Responsive
 
-- På mobil anpassas marginaler och typsnitt men radstruktur är oförändrad.
-- Inga horisontella överflöden.
+- På smala skärmar anpassas marginaler och textstorlek; radstrukturen är oförändrad.
+- Ingen horisontell scroll.

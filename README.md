@@ -6,12 +6,12 @@ Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, [sv
 
 ## Så fungerar det
 
-1. Ett externt schemalagt anrop startar en process i GitHub Actions flera gånger om dagen.
-2. Processen läser rubrikerna på Sveriges Radios webbplats och sparar nya Just nu-notiser i `docs/`.
+1. Ett externt schemalagt anrop startar en process i GitHub Actions var femte minut.
+2. Processen läser rubrikerna på Sveriges Radios startsida och sparar nya Just nu-notiser i `docs/`.
 3. GitHub Pages publicerar arkivet som en webbplats, med de senaste rubrikerna först.
 4. Processen skickar en pushnotis om varje ny rubrik till dem som har slagit på notiser.
 
-Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrikerna även offline. Äldre rubriker hämtas när de behövs och kräver internetanslutning, om de inte redan har laddats under besöket.
+Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrikerna, högst 100, även offline. Äldre rubriker hämtas vid scroll och kräver internetanslutning.
 
 ## Notiser
 
@@ -19,13 +19,13 @@ Megafonen nere till höger på webbplatsen slår på pushnotiser om nya rubriker
 
 Notisen kommer strax efter att rubriken har arkiverats. Ett klick öppnar artikeln, eller arkivet om rubriken saknar länk. När en rubrik om samma artikel formuleras om ersätter den nya notisen den tidigare, om den fortfarande visas.
 
-Det som lagras är webbläsarens pushadress och de nycklar som krypterar notiserna. Uppgifterna tas bort när notiserna stängs av med samma knapp. Om det inte går just då tas de bort efter att pushtjänsten har meddelat att adressen har upphört.
+Det som lagras är webbläsarens pushadress och de nycklar som krypterar notiserna. Uppgifterna tas bort när notiserna stängs av med samma knapp, eller senare när pushtjänsten meddelar att adressen har upphört.
 
 ## Data
 
 Rubrikerna finns som JSON och kan hämtas direkt:
 
-- [`recent.json`](https://karlerikjonatan.github.io/sr-just-nu/recent.json): de senaste 100 rubrikerna.
+- [`recent.json`](https://karlerikjonatan.github.io/sr-just-nu/recent.json): de 100 senaste rubrikerna.
 - [`archive.json`](https://karlerikjonatan.github.io/sr-just-nu/archive.json): hela arkivet.
 
 Tidpunkter och artikellänkar finns från och med den 16 oktober 2026. Tidpunkten anger när rubriken först observerades, inte när den publicerades. Formatet beskrivs i [`llms.txt`](docs/llms.txt).
@@ -43,7 +43,7 @@ npm ci
 npm test
 ```
 
-`node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar filerna i `docs/`. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
+`node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar JSON-filerna i `docs/`. Då behövs även webbläsaren som `npm ci` laddar ner. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
 
 `notify.js` skickar pushnotiserna från GitHub Actions. Prenumerationerna lagras av en Cloudflare Worker, som beskrivs i [`push-worker/README.md`](push-worker/README.md).
 

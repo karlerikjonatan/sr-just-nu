@@ -1,6 +1,6 @@
 # Agent guide
 
-Archive of `Just nu:` headlines from Sveriges Radio. A Node.js scraper runs in GitHub Actions and commits JSON to `docs/`, which GitHub Pages serves as a static PWA. No build step, framework, or server.
+Archive of `Just nu:` headlines from Sveriges Radio. A Node.js scraper runs in GitHub Actions and commits JSON to `docs/`, which GitHub Pages serves as a static PWA. No build step or framework, and no server except the push subscription Worker.
 
 ## Commands
 
@@ -22,10 +22,11 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 - `docs/archive.json`: complete archive, in insertion order. Source of truth.
 - `docs/recent.json`: derived from the archive for initial page loading.
 - `docs/llms.txt`: data guide for outside AI tools, in Swedish.
+- `docs/site.webmanifest`: name, icons, and colors for the installed app.
 - `docs/sitemap.xml`: lists the homepage for search engines.
 - `test/index.test.js`: tests for the scraper, archive, and website.
 - `test/push.test.js`: tests for the push sender, Worker, and service worker events.
-- `.github/workflows/archive.yml`: collector, triggered externally through `workflow_dispatch`.
+- `.github/workflows/archive.yml`: collector, triggered every five minutes by an external scheduler through `workflow_dispatch`.
 - `.github/workflows/test.yml`: runs `npm test` on pull requests.
 - `PRODUCT.md`, `DESIGN.md`: product and visual rules, in Swedish. Read before changing the UI; update when a change alters them.
 
@@ -33,7 +34,7 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 
 - `docs/archive.json` is over 1.7 MB. Never read it whole; use `head`, `tail`, or a Node.js one-liner. Exclude `docs/*.json` and `.worktrees/` from searches.
 - Do not edit or reformat the JSON files by hand. For data fixes, use `loadArchive`, `saveArchive`, and `saveRecentArchive` from `archive.js`, and save both files.
-- The collector pushes `Update archive` commits to `main` many times a day. Keep data files out of code commits, and pull with rebase before pushing. To see code history: `git log --invert-grep --grep='Update archive'`.
+- The collector runs every five minutes and pushes an `Update archive` commit to `main` when it finds new headlines. Keep data files out of code commits, and pull with rebase before pushing. To see code history: `git log --invert-grep --grep='Update archive'`.
 
 ## Data invariants
 
