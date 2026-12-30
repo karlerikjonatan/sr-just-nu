@@ -220,9 +220,13 @@ async function renderPage(archive, options = {}) {
     ['main', element('main')],
     ['last-updated', element('p')],
     ['connection-status', element('p')],
+    ['push', { ...element('div'), hidden: true }],
+    ['push-toggle', element('button')],
+    ['push-note', element('p')],
+    ['push-status', element('p')],
   ]);
   const listeners = {};
-  const navigator = { onLine: options.online !== false };
+  const navigator = { onLine: options.online !== false, ...options.navigator };
   const dated = archive.headlines.filter(item => item.capturedAt);
   dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
   const textOnly = archive.headlines.filter(item => !item.capturedAt).reverse();
@@ -245,12 +249,14 @@ async function renderPage(archive, options = {}) {
       navigator,
       addEventListener(name, callback) { listeners[name] = callback; },
       IntersectionObserver,
+      ...options.window,
     },
     IntersectionObserver,
     console: { error() {} },
     Intl,
     URL,
-    fetch: async url => {
+    fetch: async (url, request) => {
+      if (url.startsWith('https:')) return options.callWorker(url, request);
       requests.push(url);
       if (url === 'archive.json' && options.failOlder && options.failOlder()) return { ok: false };
       if (url === 'archive.json' && options.waitForArchive) await options.waitForArchive;
@@ -521,4 +527,109 @@ test('states that the archive is unofficial on the site, in the README, and in l
   const markdownDisclaimer = disclaimer.replace('sverigesradio.se', '[sverigesradio.se](https://www.sverigesradio.se/)');
   assert.ok(read('README.md').includes(markdownDisclaimer));
   assert.ok(read('docs/llms.txt').includes(disclaimer));
+});
+
+function pushBrowser({ permission = 'default', subscribed = false, workerOk = () => true, onSubscribe = () => {} } = {}) {
+  const calls = [];
+  const Notification = { permission };
+  const state = { subscription: null, options: null };
+  const createSubscription = () => ({
+    endpoint: 'https://fcm.googleapis.com/fcm/send/one',
+    unsubscribe: async () => { state.subscription = null; return true; },
+  });
+  if (subscribed) state.subscription = createSubscription();
+  const registration = {
+    pushManager: {
+      getSubscription: async () => state.subscription,
+      subscribe: async options => {
+        onSubscribe(Notification);
+        state.options = options;
+        Notification.permission = 'granted';
+        return (state.subscription = createSubscription());
+      },
+    },
+  };
+  return {
+    calls,
+    state,
+    options: {
+      navigator: { serviceWorker: { register: async () => registration, ready: Promise.resolve(registration) } },
+      window: { PushManager: {}, Notification },
+      callWorker: async (url, { method, body }) => {
+        calls.push([method, JSON.parse(body).endpoint]);
+        assert.match(url, /^https:\/\/[^/]+\/subscriptions$/);
+        return { ok: workerOk() };
+      },
+    },
+  };
+}
+
+async function renderPush(settings) {
+  const browser = pushBrowser(settings);
+  const { nodes } = await renderPage(emptyArchive(), browser.options);
+  const toggle = nodes.get('push-toggle');
+  return { ...browser, container: nodes.get('push'), toggle, status: nodes.get('push-status'), click: () => toggle.listeners.click() };
+}
+
+test('push button subscribes on click only and then unsubscribes', async () => {
+  const { calls, state, container, toggle, status, click } = await renderPush();
+  assert.equal(container.hidden, false);
+  assert.equal(toggle.textContent, 'Få notiser');
+  assert.deepEqual(calls, []);
+  assert.equal(state.options, null);
+  await click();
+  assert.equal(state.options.userVisibleOnly, true);
+  assert.match(state.options.applicationServerKey, /^B[\w-]{86}$/);
+  assert.equal(toggle.textContent, 'Stäng av notiser');
+  assert.equal(status.textContent, 'Notiser är på.');
+  await click();
+  assert.equal(state.subscription, null);
+  assert.equal(toggle.textContent, 'Få notiser');
+  assert.deepEqual(calls.map(call => call[0]), ['POST', 'DELETE']);
+});
+
+test('push button rolls back when the subscription cannot be stored', async () => {
+  const { state, toggle, status, click } = await renderPush({ workerOk: () => false });
+  await click();
+  assert.equal(state.subscription, null);
+  assert.equal(toggle.textContent, 'Få notiser');
+  assert.match(status.textContent, /kunde inte slås på/);
+});
+
+test('push button turns off notifications even when the store is unavailable', async () => {
+  const { state, status, click } = await renderPush({ permission: 'granted', subscribed: true, workerOk: () => false });
+  await click();
+  assert.equal(state.subscription, null);
+  assert.equal(status.textContent, 'Notiser är av.');
+});
+
+test('push button ignores a dismissed prompt and explains a blocked one', async () => {
+  for (const [permission, message] of [['default', /^$/], ['denied', /blockerade/]]) {
+    const { calls, toggle, status, click } = await renderPush({
+      onSubscribe: Notification => {
+        Notification.permission = permission;
+        throw new Error('NotAllowedError');
+      },
+    });
+    await click();
+    assert.equal(toggle.hidden, permission === 'denied');
+    assert.match(status.textContent, message);
+    assert.deepEqual(calls, []);
+  }
+  assert.equal((await renderPush({ permission: 'denied' })).toggle.hidden, true);
+});
+
+test('existing push subscriptions are stored again on page load', async () => {
+  const { calls, toggle } = await renderPush({ permission: 'granted', subscribed: true });
+  assert.equal(toggle.textContent, 'Stäng av notiser');
+  assert.deepEqual(calls, [['POST', 'https://fcm.googleapis.com/fcm/send/one']]);
+});
+
+test('push controls stay hidden without support, except for installation help on iOS', async () => {
+  const unsupported = await renderPage(emptyArchive());
+  assert.equal(unsupported.nodes.get('push').hidden, true);
+  const { nodes } = await renderPage(emptyArchive(), { navigator: { standalone: false } });
+  assert.equal(nodes.get('push').hidden, false);
+  assert.equal(nodes.get('push-toggle').hidden, true);
+  assert.match(nodes.get('push-note').textContent, /hemskärmen/);
 });

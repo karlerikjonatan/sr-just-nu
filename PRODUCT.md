@@ -26,13 +26,14 @@ Statisk GitHub Pages-sida. Data hämtas från `docs/archive.json`; varje post ka
 
 - Arkiverar unika rubriker.
 - Behåller rubriker som bakgrundsbundna data.
-- Ingen server, databas eller ramverk.
+- Skickar pushnotiser om nya rubriker till besökare som själva har slagit på dem.
+- Webbplatsen har ingen server och inget ramverk. Undantaget är en Cloudflare Worker med en databas som bara lagrar pushprenumerationer.
 - Ny designfil ska kunna fungera utan bilder.
 
 ## Brand Commitments
 
 - Sveriges Radio som produktkontext och namn.
-- Tydligt att arkivet är inofficiellt och inte drivs av Sveriges Radio.
+- Tydligt att arkivet är inofficiellt och inte drivs av Sveriges Radio, även där notiser slås på.
 - SR:s vita yta, svarta text, röda nyhetsmarkeringar och robusta sansserif-typsnitt.
 - Rättvis, tät och lättläst nyhetsinformation.
 

@@ -12,6 +12,12 @@ Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, [sv
 
 Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrikerna även offline. Äldre rubriker hämtas när de behövs och kräver internetanslutning, om de inte redan har laddats under besöket.
 
+## Notiser
+
+Knappen ”Få notiser” på webbplatsen slår på pushnotiser om nya rubriker. På iPhone och iPad måste webbplatsen först läggas till på hemskärmen. Notiserna skickas av arkivet, inte av Sveriges Radio.
+
+Det som lagras är webbläsarens pushadress och de nycklar som krypterar notiserna. Uppgifterna tas bort när notiserna stängs av med samma knapp. Om det inte går just då tas de bort efter att pushtjänsten har meddelat att adressen har upphört.
+
 ## Data
 
 Rubrikerna finns som JSON och kan hämtas direkt:
@@ -36,4 +42,4 @@ npm test
 
 `node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar filerna i `docs/`. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
 
-Pushnotiser är under uppbyggnad. Prenumerationerna hanteras av en Cloudflare Worker som beskrivs i [`push-worker/README.md`](push-worker/README.md).
+Prenumerationer på pushnotiser lagras av en Cloudflare Worker som beskrivs i [`push-worker/README.md`](push-worker/README.md).
