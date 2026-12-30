@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12781,
+  "total": 12782,
   "headlines": [
+    {
+      "text": "Just nu: Brand i radhus –  kan spridas till äldreboende",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
+      "capturedAt": "2026-12-30T21:37:32.209Z"
+    },
     {
       "text": "Just nu: 48 timmars vapenvila",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: S-ledamot Rose-Marie Carlsson död",
       "articleUrl": "https://www.sverigesradio.se/artikel/riksdagsledamoten-rose-marie-carlsson-s-ar-dod",
       "capturedAt": "2026-12-26T16:07:30.073Z"
-    },
-    {
-      "text": "Just nu: S-ledamoten Rose-Marie Carlsson död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/riksdagsledamoten-rose-marie-carlsson-s-ar-dod",
-      "capturedAt": "2026-12-26T15:52:35.285Z"
     }
   ]
 }
