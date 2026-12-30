@@ -28,6 +28,7 @@ Statisk GitHub Pages-sida. Data hämtas från `docs/archive.json`; varje post ka
 - Behåller rubriker som bakgrundsbundna data.
 - Skickar pushnotiser om nya rubriker till besökare som själva har slagit på dem.
 - Webbplatsen har ingen server och inget ramverk. Undantaget är en Cloudflare Worker med en databas som bara lagrar pushprenumerationer.
+- Sidvisningar räknas med Cloudflare Web Analytics, utan kakor och utan att besökare identifieras. Sidan ska fungera lika bra när skriptet blockeras.
 - Ny designfil ska kunna fungera utan bilder.
 
 ## Brand Commitments
