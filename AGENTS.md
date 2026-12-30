@@ -26,7 +26,7 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 - `docs/sitemap.xml`: lists the homepage for search engines.
 - `test/index.test.js`: tests for the scraper, archive, and website.
 - `test/push.test.js`: tests for the push sender, Worker, and service worker events.
-- `.github/workflows/archive.yml`: collector, triggered every five minutes by an external scheduler through `workflow_dispatch`.
+- `.github/workflows/archive.yml`: collector, triggered every five minutes by cron-job.org through `workflow_dispatch`. The schedule is configured there, not in this repository.
 - `.github/workflows/test.yml`: runs `npm test` on pull requests.
 - `PRODUCT.md`, `DESIGN.md`: product and visual rules, in Swedish. Read before changing the UI; update when a change alters them.
 

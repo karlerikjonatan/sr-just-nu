@@ -45,6 +45,8 @@ npm test
 
 `node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar JSON-filerna i `docs/`. Då behövs även webbläsaren som `npm ci` laddar ner. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
 
+Insamlingen startas av [cron-job.org](https://cron-job.org/), som var femte minut anropar GitHubs API och kör arbetsflödet [`archive.yml`](.github/workflows/archive.yml). Schemat ligger i cron-job.org, inte i det här repot.
+
 `notify.js` skickar pushnotiserna från GitHub Actions. Prenumerationerna lagras av en Cloudflare Worker, som beskrivs i [`push-worker/README.md`](push-worker/README.md).
 
 Sidvisningar räknas med [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/), utan kakor. Statistiken visas i Cloudflares kontrollpanel under Web Analytics.
