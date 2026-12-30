@@ -9,12 +9,15 @@ Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, [sv
 1. Ett externt schemalagt anrop startar en process i GitHub Actions flera gånger om dagen.
 2. Processen läser rubrikerna på Sveriges Radios webbplats och sparar nya Just nu-notiser i `docs/`.
 3. GitHub Pages publicerar arkivet som en webbplats, med de senaste rubrikerna först.
+4. Processen skickar en pushnotis om varje ny rubrik till dem som har slagit på notiser.
 
 Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrikerna även offline. Äldre rubriker hämtas när de behövs och kräver internetanslutning, om de inte redan har laddats under besöket.
 
 ## Notiser
 
 Knappen ”Få notiser” på webbplatsen slår på pushnotiser om nya rubriker. På iPhone och iPad måste webbplatsen först läggas till på hemskärmen. Notiserna skickas av arkivet, inte av Sveriges Radio.
+
+Notisen kommer strax efter att rubriken har arkiverats. Ett klick öppnar artikeln, eller arkivet om rubriken saknar länk. När en rubrik om samma artikel formuleras om ersätter den nya notisen den tidigare, om den fortfarande visas.
 
 Det som lagras är webbläsarens pushadress och de nycklar som krypterar notiserna. Uppgifterna tas bort när notiserna stängs av med samma knapp. Om det inte går just då tas de bort efter att pushtjänsten har meddelat att adressen har upphört.
 
@@ -42,4 +45,4 @@ npm test
 
 `node index.js` hämtar rubriker från den riktiga webbplatsen och uppdaterar filerna i `docs/`. Mer om koden finns i [`AGENTS.md`](AGENTS.md).
 
-Prenumerationer på pushnotiser lagras av en Cloudflare Worker som beskrivs i [`push-worker/README.md`](push-worker/README.md).
+`notify.js` skickar pushnotiserna från GitHub Actions. Prenumerationerna lagras av en Cloudflare Worker, som beskrivs i [`push-worker/README.md`](push-worker/README.md).
