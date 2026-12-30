@@ -88,6 +88,7 @@
       --live: #e32444;
       --muted: #494b50;
       --divider: #e2e5e9;
+      --floating: #ffffff;
       --focus: #3c4c69;
       color-scheme: light dark;
     }
@@ -100,6 +101,7 @@
         --live: #f53152;
         --muted: #acb1b9;
         --divider: #303236;
+        --floating: #303236;
         --focus: #adbcd8;
       }
     }
@@ -178,7 +180,8 @@
       padding: 16px;
       border: 0;
       border-radius: 50%;
-      background: var(--divider);
+      background: var(--floating);
+      box-shadow: 0 2px 8px rgb(0 0 0 / 25%);
       color: var(--muted);
       cursor: pointer;
     }
@@ -217,7 +220,7 @@
       z-index: 2;
       max-width: 280px;
       margin: 0;
-      background: var(--divider);
+      background: var(--floating);
       color: var(--ink);
       font-size: 14px;
       line-height: 20px;
@@ -225,6 +228,7 @@
 
     .push-status:not(:empty) {
       padding: 12px 16px;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 25%);
     }
 
     .flow {

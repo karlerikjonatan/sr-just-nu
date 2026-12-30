@@ -18,7 +18,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 | Panel | `#ffffff` | `#17191c` |
 | Sidbakgrund | `#f1f2f4` | `#050505` |
 | Linje | `#e2e5e9` | `#303236` |
-| Knappkant | `#494b50` | `#acb1b9` |
+| Flytande knapp | `#ffffff` | `#303236` |
 | Fokus | `#3c4c69` | `#adbcd8` |
 
 ## Typography
@@ -33,7 +33,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 - Tunn avskiljare mellan varje Just nu-rad.
 - Rader med datum och källänk är klickbara; övriga rubriker visas som text.
 - Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll. Länken till sverigesradio.se är alltid understruken, har samma färg som texten och saknar hover-effekt.
-- Flytande rund knapp för notiser i nedre högra hörnet, utan synlig text: Material Symbols ”campaign”, 24 px i en cirkel på 56 px utan kant. Bakgrunden har linjefärgen, så att cirkeln syns mot både panel och sidbakgrund. Den ligger kvar när sidan scrollas.
+- Flytande rund knapp för notiser i nedre högra hörnet, utan synlig text: Material Symbols ”campaign”, 24 px i en cirkel på 56 px utan kant. En mjuk skugga gör att den vita cirkeln syns mot vita paneler. Den ligger kvar när sidan scrollas.
 - Ingen masthead, sök, hero eller sektionstitel.
 
 ## Layout
@@ -47,7 +47,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 - Rubriken visas i två textspan för rött prefix och svart notis.
 - Arkivfel visas som en enkel vit textnotis.
 - Notisknappen har konturikon i sekundär textfärg när notiser är av och fylld ikon i Just nu-rött när de är på. Skärmläsare får namn och läge. Tillstånd efterfrågas först vid klick.
-- Text om notiser visas bara efter ett klick som inte lyckas: vid fel, när notiser är blockerade, eller när sidan måste läggas till på hemskärmen på iPhone och iPad. Texten visas i en ruta med samma bakgrund ovanför knappen och försvinner vid scroll. I webbläsare utan stöd visas ingen knapp.
+- Text om notiser visas bara efter ett klick som inte lyckas: vid fel, när notiser är blockerade, eller när sidan måste läggas till på hemskärmen på iPhone och iPad. Texten visas i en ruta med samma bakgrund och skugga ovanför knappen och försvinner vid scroll. I webbläsare utan stöd visas ingen knapp.
 - Källlänkar öppnas i nytt fönster och har tydligt fokus.
 
 ## Motion
