@@ -419,7 +419,7 @@ test('page keeps date headings sticky above their day sections', () => {
 
 test('last-updated status is displayed on its own line below the brand', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
-  assert.match(html, /\.top-bar\s*\{[^}]*display:\s*grid;/s);
+  assert.match(html, /\.top-bar\s*\{[^}]*display:\s*block;/s);
   assert.match(html, /\.last-updated\s*\{[^}]*margin:\s*0 24px 16px;/s);
 });
 
@@ -628,10 +628,12 @@ test('existing push subscriptions are stored again on page load', async () => {
 test('push button stays hidden without support, except for installation help on iOS', async () => {
   const unsupported = await renderPage(emptyArchive());
   assert.equal(unsupported.nodes.get('push-toggle').hidden, true);
-  const { nodes } = await renderPage(emptyArchive(), { navigator: { standalone: false } });
+  const { nodes, listeners } = await renderPage(emptyArchive(), { navigator: { standalone: false } });
   const toggle = nodes.get('push-toggle');
   assert.equal(toggle.hidden, false);
   assert.equal(nodes.get('push-status').textContent, '');
   toggle.listeners.click();
   assert.match(nodes.get('push-status').textContent, /hemskärmen/);
+  listeners.scroll();
+  assert.equal(nodes.get('push-status').textContent, '');
 });

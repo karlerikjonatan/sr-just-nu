@@ -133,9 +133,7 @@
     }
 
     .top-bar {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      justify-items: start;
+      display: block;
     }
 
     .disclaimer,
@@ -144,11 +142,6 @@
       color: var(--muted);
       font-size: 13px;
       line-height: 16px;
-    }
-
-    .disclaimer,
-    .last-updated {
-      grid-column: 1 / -1;
     }
 
     .disclaimer a {
@@ -170,18 +163,22 @@
       padding:
         calc(16px + env(safe-area-inset-top, 0px))
         calc(16px + env(safe-area-inset-right, 0px))
-        calc(32px + env(safe-area-inset-bottom, 0px))
+        calc(88px + env(safe-area-inset-bottom, 0px))
         calc(16px + env(safe-area-inset-left, 0px));
     }
 
     .push-toggle {
-      grid-area: 1 / 2;
-      width: 44px;
-      height: 44px;
-      margin: -11px 14px -11px 0;
-      padding: 10px;
-      border: 0;
-      background: none;
+      position: fixed;
+      right: calc(16px + env(safe-area-inset-right, 0px));
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      z-index: 2;
+      width: 56px;
+      height: 56px;
+      margin: 0;
+      padding: 15px;
+      border: 1px solid var(--muted);
+      border-radius: 50%;
+      background: var(--panel);
       color: var(--muted);
       cursor: pointer;
     }
@@ -200,7 +197,7 @@
 
     .push-toggle:focus-visible {
       outline: 3px solid var(--focus);
-      outline-offset: -3px;
+      outline-offset: 4px;
     }
 
     .push-toggle svg {
@@ -214,15 +211,21 @@
     }
 
     .push-status {
-      grid-column: 1 / -1;
+      position: fixed;
+      right: calc(16px + env(safe-area-inset-right, 0px));
+      bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+      z-index: 2;
+      max-width: 280px;
       margin: 0;
+      background: var(--panel);
       color: var(--ink);
-      font-size: 13px;
-      line-height: 16px;
+      font-size: 14px;
+      line-height: 20px;
     }
 
     .push-status:not(:empty) {
-      margin: 0 24px 16px;
+      padding: 12px 16px;
+      border: 1px solid var(--muted);
     }
 
     .flow {
@@ -362,16 +365,6 @@
 
       .disclaimer,
       .last-updated {
-        margin-left: 16px;
-        margin-right: 16px;
-        font-size: 12px;
-      }
-
-      .push-toggle {
-        margin-right: 6px;
-      }
-
-      .push-status:not(:empty) {
         margin-left: 16px;
         margin-right: 16px;
         font-size: 12px;
@@ -656,6 +649,9 @@
       const toggle = document.getElementById("push-toggle");
       const status = document.getElementById("push-status");
       const navigator = window.navigator;
+
+      // The message floats above the feed, so it goes away when the visitor moves on.
+      window.addEventListener("scroll", () => { status.textContent = ""; }, { passive: true });
 
       if (!navigator || !("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) {
         // Only iOS and iPadOS define navigator.standalone; push requires an installed app there.
