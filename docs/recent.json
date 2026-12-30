@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12776,
+  "total": 12777,
   "headlines": [
+    {
+      "text": "Just nu: ”Ville tala med kungen” – döms",
+      "articleUrl": "https://www.sverigesradio.se/artikel/knivmannen-vid-slottet-doms-till-psykvard",
+      "capturedAt": "2026-12-30T16:22:52.509Z"
+    },
     {
       "text": "Just nu: Fem döms – våldtog 14-åring",
       "articleUrl": "https://www.sverigesradio.se/artikel/valdtog-14-aring-fem-man-doms-till-flerariga-fangelsestraff",
@@ -495,11 +500,6 @@
     {
       "text": "Just nu: Bil voltade utanför Bruzaholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/bil-voltade-utanfor-bruzaholm-vag-40-avstangd",
-      "capturedAt": "2026-12-26T12:57:28.799Z"
-    },
-    {
-      "text": "Just nu: Matbutik tvingas stänga efter brand",
-      "articleUrl": "https://www.sverigesradio.se/artikel/butikschefen-kommer-behova-totalsaneras",
       "capturedAt": "2026-12-26T12:57:28.799Z"
     }
   ]
