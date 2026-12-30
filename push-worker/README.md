@@ -67,6 +67,8 @@ Kör kommandona i en egen terminal, i `push-worker/`.
    gh variable set PUSH_WORKER_URL
    ```
 
+Workerns adress och den publika VAPID-nyckeln står också i `docs/index.html` och måste vara samma som i GitHub.
+
 Så länge `PUSH_WORKER_URL` saknas skickas inga notiser. Byt inte VAPID-nycklar i onödan: befintliga prenumerationer slutar då att fungera.
 
 ## Ändringar

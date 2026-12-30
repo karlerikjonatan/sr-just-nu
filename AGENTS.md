@@ -53,6 +53,7 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 - The `X-SR-Just-Nu-Cache` header links the service worker to the offline notice in `docs/index.html`.
 - The data format is also described in `docs/llms.txt` and in the JSON-LD `Dataset` in `docs/index.html`. Update both when fields, files, or URLs change.
 - Tests run the first plain `<script>` in `docs/index.html` against a minimal fake DOM, and match some CSS and metadata by regex. New DOM APIs may need stubs in `renderPage`.
+- The Worker URL and public VAPID key in `docs/index.html` must match the `PUSH_WORKER_URL` and `VAPID_PUBLIC_KEY` Actions variables.
 - The push message built in `notify.js` is read by the `push` handler in `docs/service-worker.js`. Installed clients may run an older handler.
 
 ## Conventions
