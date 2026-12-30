@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12783,
+  "total": 12784,
   "headlines": [
+    {
+      "text": "Just nu: Stor brand – gruppboende utrymt",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
+      "capturedAt": "2026-12-30T22:27:31.457Z"
+    },
     {
       "text": "Just nu: Brand i radhuslänga – gruppboende utrymt",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
@@ -496,11 +501,6 @@
       "text": "Just nu: Brand på bilverkstad i Helsingborg",
       "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
       "capturedAt": "2026-12-26T18:17:36.467Z"
-    },
-    {
-      "text": "Just nu: Omringade villan – tjuven lyckades fly",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polis-omringade-villa-pa-lidingo-inbrottstjuven-lyckades-anda-fly",
-      "capturedAt": "2026-12-26T18:12:33.566Z"
     }
   ]
 }
