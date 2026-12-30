@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12766,
+  "total": 12767,
   "headlines": [
+    {
+      "text": "Just nu: Google utsatt för hackerattack",
+      "articleUrl": "https://www.sverigesradio.se/artikel/hackare-kom-over-kallkoden-till-tva-av-googles-sprakmodeller",
+      "capturedAt": "2026-12-30T07:02:37.124Z"
+    },
     {
       "text": "Just nu: Uddamålsseger för Juniorkronorna",
       "articleUrl": "https://www.sverigesradio.se/artikel/sverige-vinner-mot-tyskland-med-2-1",
@@ -496,11 +501,6 @@
       "text": "Just nu: Attacker mot Kyjiv efter vapenvilan",
       "articleUrl": "https://www.sverigesradio.se/artikel/attacker-mot-ukraina-borgmastaren-manar-till-skydd",
       "capturedAt": "2026-12-25T23:57:29.463Z"
-    },
-    {
-      "text": "Just nu: Dansbana brann ner: ”Troligen anlagd”",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polketten-nedbrunnen-i-halmstad",
-      "capturedAt": "2026-12-25T23:52:42.229Z"
     }
   ]
 }
