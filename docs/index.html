@@ -133,7 +133,9 @@
     }
 
     .top-bar {
-      display: block;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      justify-items: start;
     }
 
     .disclaimer,
@@ -142,6 +144,11 @@
       color: var(--muted);
       font-size: 13px;
       line-height: 16px;
+    }
+
+    .disclaimer,
+    .last-updated {
+      grid-column: 1 / -1;
     }
 
     .disclaimer a {
@@ -167,47 +174,55 @@
         calc(16px + env(safe-area-inset-left, 0px));
     }
 
-    .push {
-      margin: 0 24px 16px;
-    }
-
     .push-toggle {
-      min-height: 44px;
-      margin: 0 0 8px;
-      padding: 8px 16px;
-      border: 1px solid var(--muted);
-      border-radius: 0;
-      background: var(--panel);
-      color: var(--ink);
-      font: inherit;
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 20px;
+      grid-area: 1 / 2;
+      width: 44px;
+      height: 44px;
+      margin: -11px 14px -11px 0;
+      padding: 10px;
+      border: 0;
+      background: none;
+      color: var(--muted);
       cursor: pointer;
     }
 
+    .push-toggle[hidden] {
+      display: none;
+    }
+
     .push-toggle:hover {
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 2px;
+      color: var(--ink);
+    }
+
+    .push-toggle[aria-pressed="true"] {
+      color: var(--live);
     }
 
     .push-toggle:focus-visible {
       outline: 3px solid var(--focus);
-      outline-offset: 4px;
+      outline-offset: -3px;
     }
 
-    .push-note,
+    .push-toggle svg {
+      display: block;
+      fill: currentColor;
+    }
+
+    .push-toggle[aria-pressed="true"] .icon-off,
+    .push-toggle[aria-pressed="false"] .icon-on {
+      display: none;
+    }
+
     .push-status {
+      grid-column: 1 / -1;
       margin: 0;
-      color: var(--muted);
+      color: var(--ink);
       font-size: 13px;
       line-height: 16px;
     }
 
     .push-status:not(:empty) {
-      margin-top: 8px;
-      color: var(--ink);
+      margin: 0 24px 16px;
     }
 
     .flow {
@@ -352,13 +367,13 @@
         font-size: 12px;
       }
 
-      .push {
-        margin-left: 16px;
-        margin-right: 16px;
+      .push-toggle {
+        margin-right: 6px;
       }
 
-      .push-note,
-      .push-status {
+      .push-status:not(:empty) {
+        margin-left: 16px;
+        margin-right: 16px;
         font-size: 12px;
       }
     }
@@ -375,12 +390,13 @@
         <span class="brand-mark">Just nu:</span> <span class="headline">Sveriges Radio</span>
       </a>
       <p class="last-updated" id="last-updated" hidden></p>
+      <button class="push-toggle" id="push-toggle" type="button" aria-label="Notiser" aria-pressed="false" title="Få notiser" hidden>
+        <!-- Material Symbols "campaign", outlined and filled, Apache License 2.0 -->
+        <svg class="icon-off" aria-hidden="true" width="24" height="24" viewBox="0 -960 960 960"><path d="M720-440v-80h160v80H720Zm48 280-128-96 48-64 128 96-48 64Zm-80-480-48-64 128-96 48 64-128 96ZM200-200v-160h-40q-33 0-56.5-23.5T80-440v-80q0-33 23.5-56.5T160-600h160l200-120v480L320-360h-40v160h-80Zm240-182v-196l-98 58H160v80h182l98 58Zm120 36v-268q27 24 43.5 58.5T620-480q0 41-16.5 75.5T560-346ZM300-480Z"/></svg>
+        <svg class="icon-on" aria-hidden="true" width="24" height="24" viewBox="0 -960 960 960"><path d="M720-440v-80h160v80H720Zm48 280-128-96 48-64 128 96-48 64Zm-80-480-48-64 128-96 48 64-128 96ZM200-200v-160h-40q-33 0-56.5-23.5T80-440v-80q0-33 23.5-56.5T160-600h160l200-120v480L320-360h-40v160h-80Zm360-146v-268q27 24 43.5 58.5T620-480q0 41-16.5 75.5T560-346Z"/></svg>
+      </button>
       <p class="disclaimer">Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från <a href="https://www.sverigesradio.se/">sverigesradio.se</a>, och eventuella rättigheter till dem tillhör Sveriges Radio.</p>
-      <div class="push" id="push" hidden>
-        <button class="push-toggle" id="push-toggle" type="button">Få notiser</button>
-        <p class="push-note" id="push-note">Notiserna skickas av det inofficiella arkivet, inte av Sveriges Radio.</p>
-        <p class="push-status" id="push-status" role="status"></p>
-      </div>
+      <p class="push-status" id="push-status" role="status"></p>
     </div>
     <p class="connection-status" id="connection-status" role="status" hidden></p>
     <noscript>
@@ -637,18 +653,17 @@
       // Both values must match the GitHub Actions variables used by notify.js.
       const workerUrl = "https://sr-just-nu-push.pettersson-jonatan-cloudflare.workers.dev";
       const vapidPublicKey = "BF0_7oNOgtWDkW_97qRKEPSVG-Uzxwe6JZBryjNoI7PeMe0Z86F4fkbtR4OYfw7L2nd1eC75PPXDE-WYnqJZUY0";
-      const container = document.getElementById("push");
       const toggle = document.getElementById("push-toggle");
-      const note = document.getElementById("push-note");
       const status = document.getElementById("push-status");
       const navigator = window.navigator;
 
       if (!navigator || !("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) {
         // Only iOS and iPadOS define navigator.standalone; push requires an installed app there.
         if (navigator && navigator.standalone === false) {
-          toggle.hidden = true;
-          note.textContent = "Lägg till sidan på hemskärmen för att kunna få notiser på iPhone och iPad.";
-          container.hidden = false;
+          toggle.addEventListener("click", () => {
+            status.textContent = "Lägg till sidan på hemskärmen för att kunna få notiser på iPhone och iPad.";
+          });
+          toggle.hidden = false;
         }
         return;
       }
@@ -662,14 +677,10 @@
         if (!response.ok) throw new Error(`Subscription store responded with ${response.status}`);
       }
 
-      function update(message = "") {
-        const blocked = !subscription && window.Notification.permission === "denied";
-        toggle.hidden = blocked;
-        toggle.textContent = subscription ? "Stäng av notiser" : "Få notiser";
-        status.textContent = blocked
-          ? "Notiser är blockerade. Tillåt dem i webbläsarens inställningar och ladda om sidan."
-          : message;
-        container.hidden = false;
+      function update() {
+        toggle.setAttribute("aria-pressed", String(Boolean(subscription)));
+        toggle.title = subscription ? "Stäng av notiser" : "Få notiser";
+        toggle.hidden = false;
       }
 
       async function subscribe() {
@@ -701,13 +712,16 @@
         status.textContent = "";
         try {
           await (enabling ? subscribe() : unsubscribe());
-          update(enabling ? "Notiser är på." : "Notiser är av.");
+          update();
         } catch (error) {
-          // Dismissing the permission prompt is a choice, not a failure.
-          const dismissed = enabling && window.Notification.permission !== "granted";
-          update(dismissed ? "" : enabling
-            ? "Notiser kunde inte slås på. Försök igen senare."
-            : "Notiser kunde inte stängas av. Försök igen senare.");
+          if (!enabling) {
+            status.textContent = "Notiser kunde inte stängas av. Försök igen senare.";
+          } else if (window.Notification.permission === "denied") {
+            status.textContent = "Notiser är blockerade. Tillåt dem i webbläsarens inställningar och försök igen.";
+          } else if (window.Notification.permission === "granted") {
+            status.textContent = "Notiser kunde inte slås på. Försök igen senare.";
+          }
+          // Otherwise the permission prompt was dismissed, which is a choice and not a failure.
         } finally {
           busy = false;
         }

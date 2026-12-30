@@ -220,9 +220,7 @@ async function renderPage(archive, options = {}) {
     ['main', element('main')],
     ['last-updated', element('p')],
     ['connection-status', element('p')],
-    ['push', { ...element('div'), hidden: true }],
-    ['push-toggle', element('button')],
-    ['push-note', element('p')],
+    ['push-toggle', { ...element('button'), hidden: true }],
     ['push-status', element('p')],
   ]);
   const listeners = {};
@@ -421,7 +419,7 @@ test('page keeps date headings sticky above their day sections', () => {
 
 test('last-updated status is displayed on its own line below the brand', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
-  assert.match(html, /\.top-bar\s*\{[^}]*display:\s*block;/s);
+  assert.match(html, /\.top-bar\s*\{[^}]*display:\s*grid;/s);
   assert.match(html, /\.last-updated\s*\{[^}]*margin:\s*0 24px 16px;/s);
 });
 
@@ -568,39 +566,42 @@ async function renderPush(settings) {
   const browser = pushBrowser(settings);
   const { nodes } = await renderPage(emptyArchive(), browser.options);
   const toggle = nodes.get('push-toggle');
-  return { ...browser, container: nodes.get('push'), toggle, status: nodes.get('push-status'), click: () => toggle.listeners.click() };
+  return { ...browser, toggle, pressed: () => toggle.attributes['aria-pressed'], status: nodes.get('push-status'), click: () => toggle.listeners.click() };
 }
 
 test('push button subscribes on click only and then unsubscribes', async () => {
-  const { calls, state, container, toggle, status, click } = await renderPush();
-  assert.equal(container.hidden, false);
-  assert.equal(toggle.textContent, 'Få notiser');
+  const { calls, state, toggle, pressed, status, click } = await renderPush();
+  assert.equal(toggle.hidden, false);
+  assert.equal(pressed(), 'false');
+  assert.equal(toggle.title, 'Få notiser');
   assert.deepEqual(calls, []);
   assert.equal(state.options, null);
   await click();
   assert.equal(state.options.userVisibleOnly, true);
   assert.match(state.options.applicationServerKey, /^B[\w-]{86}$/);
-  assert.equal(toggle.textContent, 'Stäng av notiser');
-  assert.equal(status.textContent, 'Notiser är på.');
+  assert.equal(pressed(), 'true');
+  assert.equal(toggle.title, 'Stäng av notiser');
   await click();
   assert.equal(state.subscription, null);
-  assert.equal(toggle.textContent, 'Få notiser');
+  assert.equal(pressed(), 'false');
+  assert.equal(status.textContent, '');
   assert.deepEqual(calls.map(call => call[0]), ['POST', 'DELETE']);
 });
 
 test('push button rolls back when the subscription cannot be stored', async () => {
-  const { state, toggle, status, click } = await renderPush({ workerOk: () => false });
+  const { state, pressed, status, click } = await renderPush({ workerOk: () => false });
   await click();
   assert.equal(state.subscription, null);
-  assert.equal(toggle.textContent, 'Få notiser');
+  assert.equal(pressed(), 'false');
   assert.match(status.textContent, /kunde inte slås på/);
 });
 
 test('push button turns off notifications even when the store is unavailable', async () => {
-  const { state, status, click } = await renderPush({ permission: 'granted', subscribed: true, workerOk: () => false });
+  const { state, pressed, status, click } = await renderPush({ permission: 'granted', subscribed: true, workerOk: () => false });
   await click();
   assert.equal(state.subscription, null);
-  assert.equal(status.textContent, 'Notiser är av.');
+  assert.equal(pressed(), 'false');
+  assert.equal(status.textContent, '');
 });
 
 test('push button ignores a dismissed prompt and explains a blocked one', async () => {
@@ -612,24 +613,25 @@ test('push button ignores a dismissed prompt and explains a blocked one', async 
       },
     });
     await click();
-    assert.equal(toggle.hidden, permission === 'denied');
+    assert.equal(toggle.hidden, false);
     assert.match(status.textContent, message);
     assert.deepEqual(calls, []);
   }
-  assert.equal((await renderPush({ permission: 'denied' })).toggle.hidden, true);
 });
 
 test('existing push subscriptions are stored again on page load', async () => {
-  const { calls, toggle } = await renderPush({ permission: 'granted', subscribed: true });
-  assert.equal(toggle.textContent, 'Stäng av notiser');
+  const { calls, pressed } = await renderPush({ permission: 'granted', subscribed: true });
+  assert.equal(pressed(), 'true');
   assert.deepEqual(calls, [['POST', 'https://fcm.googleapis.com/fcm/send/one']]);
 });
 
-test('push controls stay hidden without support, except for installation help on iOS', async () => {
+test('push button stays hidden without support, except for installation help on iOS', async () => {
   const unsupported = await renderPage(emptyArchive());
-  assert.equal(unsupported.nodes.get('push').hidden, true);
+  assert.equal(unsupported.nodes.get('push-toggle').hidden, true);
   const { nodes } = await renderPage(emptyArchive(), { navigator: { standalone: false } });
-  assert.equal(nodes.get('push').hidden, false);
-  assert.equal(nodes.get('push-toggle').hidden, true);
-  assert.match(nodes.get('push-note').textContent, /hemskärmen/);
+  const toggle = nodes.get('push-toggle');
+  assert.equal(toggle.hidden, false);
+  assert.equal(nodes.get('push-status').textContent, '');
+  toggle.listeners.click();
+  assert.match(nodes.get('push-status').textContent, /hemskärmen/);
 });

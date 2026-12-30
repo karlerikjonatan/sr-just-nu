@@ -15,7 +15,7 @@ Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrike
 
 ## Notiser
 
-Knappen ”Få notiser” på webbplatsen slår på pushnotiser om nya rubriker. På iPhone och iPad måste webbplatsen först läggas till på hemskärmen. Notiserna skickas av arkivet, inte av Sveriges Radio.
+Megafonen uppe till höger på webbplatsen slår på pushnotiser om nya rubriker. På iPhone och iPad måste webbplatsen först läggas till på hemskärmen. Notiserna skickas av arkivet, inte av Sveriges Radio.
 
 Notisen kommer strax efter att rubriken har arkiverats. Ett klick öppnar artikeln, eller arkivet om rubriken saknar länk. När en rubrik om samma artikel formuleras om ersätter den nya notisen den tidigare, om den fortfarande visas.
 
