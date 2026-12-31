@@ -1,17 +1,34 @@
 const CACHE_PREFIX = "sr-just-nu-";
-const CACHE_NAME = `${CACHE_PREFIX}v13`;
-const SHELL_FILES = [
-  "./",
-  "./index.html",
-  "./site.webmanifest",
-  "./favicon.svg",
-  "./apple-touch-icon.png",
-  "./icon-192.png",
-  "./icon-512.png",
-  "./recent.json",
-];
+const CACHE_NAME = `${CACHE_PREFIX}offline`;
+const PAGE = "./";
+const RECENT = "./recent.json";
+// The offline copy: refreshed on every online visit, and served when the network fails.
+const OFFLINE_FILES = [PAGE, RECENT];
 
-function markCached(response) {
+const siteUrl = file => new URL(file, self.registration.scope).href;
+
+function offlineFile(url) {
+  const { origin, pathname } = new URL(url);
+  const address = origin + pathname;
+  if (address === siteUrl("./index.html")) return PAGE;
+  return OFFLINE_FILES.find(file => siteUrl(file) === address);
+}
+
+async function save(file, response) {
+  try {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.put(siteUrl(file), response);
+  } catch (error) {
+    // The visitor already has the live response, so a full disk must not break the visit.
+    console.error("Could not save offline copy:", error);
+  }
+}
+
+// The header tells the page that the headlines may be out of date.
+async function readOfflineCopy(file) {
+  const cache = await caches.open(CACHE_NAME);
+  const response = await cache.match(siteUrl(file));
+  if (!response) return null;
   const headers = new Headers(response.headers);
   headers.set("X-SR-Just-Nu-Cache", "fallback");
   return new Response(response.body, {
@@ -21,10 +38,30 @@ function markCached(response) {
   });
 }
 
+async function respond(event, file) {
+  let response;
+  try {
+    response = await fetch(event.request);
+  } catch (error) {
+    // Any other address opened offline shows the page.
+    const copy = await readOfflineCopy(file || PAGE);
+    if (copy) return copy;
+    throw error;
+  }
+  if (!file) return response;
+  if (response.ok) {
+    event.waitUntil(save(file, response.clone()));
+    return response;
+  }
+  // A missing page is shown as missing, but headlines are kept whatever the error is.
+  if (response.status >= 500 || file === RECENT) return await readOfflineCopy(file) || response;
+  return response;
+}
+
 self.addEventListener("install", event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(SHELL_FILES.map(file => new URL(file, self.registration.scope).href)))
+      .then(cache => cache.addAll(OFFLINE_FILES.map(siteUrl)))
       .then(() => self.skipWaiting())
   );
 });
@@ -40,44 +77,11 @@ self.addEventListener("activate", event => {
 });
 
 self.addEventListener("fetch", event => {
-  const request = event.request;
+  const { request } = event;
   if (request.method !== "GET") return;
-
-  const scope = new URL(self.registration.scope);
-  const url = new URL(request.url);
-  if (url.origin !== scope.origin || !url.pathname.startsWith(scope.pathname)) return;
-
-  const recentPath = new URL("./recent.json", scope).pathname;
-  if (url.pathname === recentPath) {
-    event.respondWith((async () => {
-      try {
-        const response = await fetch(request);
-        if (response.ok) {
-          const cache = await caches.open(CACHE_NAME);
-          await cache.put(request, response.clone());
-          return response;
-        }
-        const cached = await caches.match(request);
-        return cached ? markCached(cached) : response;
-      } catch (error) {
-        const cached = await caches.match(request);
-        if (cached) return markCached(cached);
-        throw error;
-      }
-    })());
-    return;
-  }
-
-  if (request.mode === "navigate") {
-    event.respondWith((async () => {
-      try {
-        return await fetch(request);
-      } catch (error) {
-        const cached = await caches.match(new URL("./index.html", scope).href);
-        if (cached) return cached;
-        throw error;
-      }
-    })());
+  const file = offlineFile(request.url);
+  if (file || (request.mode === "navigate" && request.url.startsWith(self.registration.scope))) {
+    event.respondWith(respond(event, file));
   }
 });
 
