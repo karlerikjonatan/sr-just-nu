@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12799,
+  "total": 12800,
   "headlines": [
+    {
+      "text": "Just nu: Kvinna till sjukhus efter överfall i Upplands Väsby",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-till-sjukhus-efter-overfall-i-upplands-vasby",
+      "capturedAt": "2026-12-31T18:57:24.770Z"
+    },
     {
       "text": "Just nu: Bil i lågor på E18",
       "articleUrl": "https://www.sverigesradio.se/artikel/bilbrand-pa-e18-vagen-mot-norrtalje-stangd",
@@ -496,11 +501,6 @@
       "text": "Just nu: VM-förare död i olycka",
       "articleUrl": "https://www.sverigesradio.se/artikel/enduroforaren-robert-kvarnstrom-har-gatt-bort",
       "capturedAt": "2026-12-27T09:37:29.166Z"
-    },
-    {
-      "text": "Just nu: Dödskjutning vid villa – två anhållna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
-      "capturedAt": "2026-12-27T09:12:37.802Z"
     }
   ]
 }
