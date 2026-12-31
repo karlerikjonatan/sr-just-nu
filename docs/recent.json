@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12807,
+  "total": 12808,
   "headlines": [
+    {
+      "text": "Just nu: Flerbilsolycka på E12",
+      "articleUrl": "https://www.sverigesradio.se/artikel/flerbilsolycka-pa-e12",
+      "capturedAt": "2026-12-31T22:02:31.008Z"
+    },
     {
       "text": "Just nu: Man skadad med vasst föremål i Växjö",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-i-vaxjo-skadad-med-vasst-foremal-i-bostad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Polisanställd kvinna en av de mördade",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen",
       "capturedAt": "2026-12-27T14:12:31.313Z"
-    },
-    {
-      "text": "Just nu: Polisanställd en av de ihjälskjutna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polisanstalld-en-av-de-ihjalskjutna-i-tallkrogen",
-      "capturedAt": "2026-12-27T13:37:45.342Z"
     }
   ]
 }
