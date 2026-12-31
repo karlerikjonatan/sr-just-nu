@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12785,
+  "total": 12786,
   "headlines": [
+    {
+      "text": "Just nu: 60-tal viltolyckor i norr senaste dygnet",
+      "articleUrl": "https://www.sverigesradio.se/artikel/60-tal-viltolyckor-i-norr-senaste-dygnet",
+      "capturedAt": "2026-12-31T02:32:32.622Z"
+    },
     {
       "text": "Just nu: Stor brand – vårdboende utrymt",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kraftig verkstadsbrand – väg stängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
       "capturedAt": "2026-12-26T18:47:33.088Z"
-    },
-    {
-      "text": "Just nu: Bilverkstad brinner – utom kontroll",
-      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-helsingborg",
-      "capturedAt": "2026-12-26T18:32:31.647Z"
     }
   ]
 }
