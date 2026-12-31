@@ -64,3 +64,17 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 - Use relative URLs for site assets; the site is served from `/sr-just-nu/`.
 - Do not add `docs/robots.txt`: crawlers only read it at the domain root, which this repository does not control.
 - Add or update focused tests for behavior changes.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs are tracked in GitHub Issues, using the `gh` CLI. See `agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `adr/` at the repo root. Never use `docs/adr/`, because `docs/` is the published website. See `agents/domain.md`.
