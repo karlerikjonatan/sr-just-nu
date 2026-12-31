@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12796,
+  "total": 12797,
   "headlines": [
+    {
+      "text": "Just nu: Snökaos – Tour de ski flyttar lopp",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tour-de-ski-lopp-flyttas-pa-nyarsdagen",
+      "capturedAt": "2026-12-31T14:42:32.456Z"
+    },
     {
       "text": "Just nu: Bil hittad på botten – en till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-drunkning-bil-upptackt-i-vattnet",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kor intog rondell i Kristianstad",
       "articleUrl": "https://www.sverigesradio.se/artikel/ovantad-rusningstrafik-20-kor-intog-rondellen",
       "capturedAt": "2026-12-27T07:42:36.049Z"
-    },
-    {
-      "text": "Just nu: Rop på hjälp i Skövde – flera gripna",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skadad-man-ropade-pa-hjalp-poliser-i-narheten-jagade-upp-misstankta",
-      "capturedAt": "2026-12-27T07:37:27.509Z"
     }
   ]
 }
