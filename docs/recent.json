@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12797,
+  "total": 12798,
   "headlines": [
+    {
+      "text": "Just nu: 4 000 poliser på Berlins gator",
+      "articleUrl": "https://www.sverigesradio.se/artikel/vansterextrema-uppmanar-anhangare-till-kravaller-i-berlin",
+      "capturedAt": "2026-12-31T16:42:54.849Z"
+    },
     {
       "text": "Just nu: Snökaos – Tour de ski flyttar lopp",
       "articleUrl": "https://www.sverigesradio.se/artikel/tour-de-ski-lopp-flyttas-pa-nyarsdagen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Sköt raketer mot polisbil i Kristianstad",
       "articleUrl": "https://www.sverigesradio.se/artikel/skot-raketer-mot-person-sedan-mot-polisbil",
       "capturedAt": "2026-12-27T08:12:32.947Z"
-    },
-    {
-      "text": "Just nu: Kor intog rondell i Kristianstad",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ovantad-rusningstrafik-20-kor-intog-rondellen",
-      "capturedAt": "2026-12-27T07:42:36.049Z"
     }
   ]
 }
