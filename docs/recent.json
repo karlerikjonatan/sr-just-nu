@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12789,
+  "total": 12790,
   "headlines": [
+    {
+      "text": "Just nu: Gul varning för ishalka längs E4",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gul-varning-for-ishalka-langs-e4-fran-gavleborg-till-harnosand",
+      "capturedAt": "2026-12-31T08:42:27.664Z"
+    },
     {
       "text": "Just nu: Hemlig polisinsats i Eskilstuna i natt",
       "articleUrl": "https://www.sverigesradio.se/artikel/storre-polisinsats-i-stenby-i-eskilstuna-i-natt-polisen-lagger-locket-pa",
@@ -496,11 +501,6 @@
       "text": "Just nu: Skjutning i Stockholm – stor insats",
       "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
       "capturedAt": "2026-12-27T05:12:35.836Z"
-    },
-    {
-      "text": "Just nu: Skjutning i södra Stockholm – stor polisinsats",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
-      "capturedAt": "2026-12-27T04:27:41.853Z"
     }
   ]
 }
