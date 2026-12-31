@@ -7,6 +7,7 @@ const test = require('node:test');
 
 const { loadArchive, addHeadlines, saveArchive, orderHeadlines } = require('../archive');
 const { getHeadlines, main } = require('../index');
+const { createMessage } = require('../notify');
 
 const emptyArchive = () => ({ schemaVersion: 2, headlines: [] });
 const headline = (text, capturedAt = null, articleUrl = null) => ({ text, capturedAt, articleUrl });
@@ -37,28 +38,40 @@ function browser() {
   return { newPage: async () => ({ goto: async () => {} }), close: async () => {} };
 }
 
-test('archive saves and loads only exact unique texts, nullable metadata and supported URLs', t => {
-  const { archivePath } = fixture(t);
-  const archive = {
-    schemaVersion: 2,
-    headlines: [headline('Just nu: A'), headline('Just nu: a', '2026-06-18T18:59:34.400Z', 'https://example.com')],
-  };
-  saveArchive(archive, archivePath);
-  assert.deepEqual(loadArchive(archivePath), archive);
-  for (const invalid of [
-    null,
-    { ...archive, schemaVersion: 1 },
-    { ...archive, headlines: [...archive.headlines, archive.headlines[0]] },
-    { ...archive, headlines: [headline('  ')] },
-    { ...archive, headlines: [headline('Just nu: A', 'not a date')] },
-    { ...archive, headlines: [headline('Just nu: A', null, 'javascript:alert(1)')] },
-    { ...archive, headlines: [{ text: 'Just nu: A' }] },
-  ]) {
-    assert.throws(() => saveArchive(invalid, archivePath), /Invalid archive/);
-    assert.deepEqual(loadArchive(archivePath), archive);
-    const invalidPath = path.join(path.dirname(archivePath), 'invalid.json');
+// The collector and the page validate separately, so both are tested with these.
+const validArchive = {
+  schemaVersion: 2,
+  headlines: [headline('Just nu: A'), headline('Just nu: a', '2026-06-18T18:59:34.400Z', 'https://example.com')],
+};
+const withHeadline = item => ({ schemaVersion: 2, headlines: [item] });
+const invalidArchives = {
+  'no archive': null,
+  'old schema version': { ...validArchive, schemaVersion: 1 },
+  'no headlines array': { schemaVersion: 2, headlines: {} },
+  'empty item': withHeadline(null),
+  'blank text': withHeadline(headline('  ')),
+  'text of another type': withHeadline(headline(1)),
+  'invalid time': withHeadline(headline('Just nu: A', 'not a date')),
+  'time in another format': withHeadline(headline('Just nu: A', '2026-06-18')),
+  'time of another type': withHeadline(headline('Just nu: A', 1)),
+  'missing time': withHeadline({ text: 'Just nu: A', articleUrl: null }),
+  'unsafe link': withHeadline(headline('Just nu: A', null, 'javascript:alert(1)')),
+  'relative link': withHeadline(headline('Just nu: A', null, '/article')),
+  'link of another type': withHeadline(headline('Just nu: A', null, 1)),
+  'missing link': withHeadline({ text: 'Just nu: A', capturedAt: null }),
+};
+const duplicateArchive = { schemaVersion: 2, headlines: [headline('Just nu: A'), headline('Just nu: A')] };
+
+test('archive saves and loads only valid data with exact unique texts', t => {
+  const { directory, archivePath } = fixture(t);
+  saveArchive(validArchive, archivePath);
+  assert.deepEqual(loadArchive(archivePath), validArchive);
+  const invalidPath = path.join(directory, 'invalid.json');
+  for (const [name, invalid] of Object.entries({ ...invalidArchives, duplicate: duplicateArchive })) {
+    assert.throws(() => saveArchive(invalid, archivePath), /Invalid archive/, name);
+    assert.deepEqual(loadArchive(archivePath), validArchive, name);
     fs.writeFileSync(invalidPath, JSON.stringify(invalid));
-    assert.throws(() => loadArchive(invalidPath), /Invalid archive/);
+    assert.throws(() => loadArchive(invalidPath), /Invalid archive/, name);
   }
 });
 
@@ -266,7 +279,7 @@ async function renderPage(archive, options = {}) {
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false, ...options.navigator };
-  const recent = recentArchive(archive.headlines);
+  const recent = 'recent' in options ? options.recent : recentArchive(archive.headlines);
   const requests = [];
   let intersection;
   const IntersectionObserver = class {
@@ -436,6 +449,46 @@ test('page adds the count to a cut-off day without redrawing it', async () => {
   assert.equal(list.attributes['aria-label'], heading.textContent);
   assert.equal(list.children[0], firstItem);
   assert.equal(list.children.length, 101);
+});
+
+test('page accepts and rejects the same data as the collector, except duplicates', async () => {
+  const load = async archive => {
+    const recent = archive && { ...archive, total: 2 };
+    const { nodes } = await renderPage(emptyArchive(), { recent });
+    return { shown: renderedHeadlines(nodes).length, failed: nodes.get('main').children.some(node => node.className === 'error') };
+  };
+  assert.deepEqual(await load(validArchive), { shown: 2, failed: false });
+  for (const [name, invalid] of Object.entries(invalidArchives)) {
+    assert.deepEqual(await load(invalid), { shown: 0, failed: true }, name);
+  }
+  // The collector never saves duplicates. One repeated headline should not hide the whole feed.
+  assert.deepEqual(await load(duplicateArchive), { shown: 2, failed: false });
+});
+
+test('page orders older headlines like the collector orders recent ones', async () => {
+  // Shuffled times, several headlines per time, and undated headlines in between.
+  const items = Array.from({ length: 240 }, (_, i) => headline(
+    `Just nu: ${i}`, i % 3 ? new Date(Date.UTC(2026, 5, 1, (i * 37) % 50)).toISOString() : null
+  ));
+  const { showMore } = await openFeed(items);
+  let view;
+  do view = await showMore(); while (view.hasMore);
+  assert.deepEqual(shownTexts(view), orderHeadlines(items).map(item => item.text));
+});
+
+test('page and notifications remove the same prefix', async () => {
+  for (const [text, rest] of [
+    ['Just nu: Nyhet', 'Nyhet'],
+    ['just nu:Nyhet', 'Nyhet'],
+    ['Just nu:  Nyhet', 'Nyhet'],
+    ['Extra: Just nu: Nyhet', 'Extra: Just nu: Nyhet'],
+    ['Just nu Nyhet', 'Just nu Nyhet'],
+  ]) {
+    const { nodes } = await renderPage(withHeadline(headline(text)));
+    const [, shown] = nodes.get('flow').children[0].children[1].children[0].children[0].children[0].children[0].children;
+    assert.equal(shown.textContent, rest);
+    assert.equal(createMessage(headline(text)).title, rest);
+  }
 });
 
 test('page does not expose search controls', async () => {

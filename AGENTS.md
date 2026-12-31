@@ -49,7 +49,7 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 
 ## Changes that span files
 
-- Validation and ordering exist in both `archive.js` and `docs/index.html`. Change them together.
+- Validation and ordering exist in both `archive.js` and `docs/index.html`, and removal of the `Just nu:` prefix in both `notify.js` and `docs/index.html`. The copies are deliberate, so the page depends on no extra script. Change them together; tests run the same examples through both. Only the collector rejects duplicates.
 - In `docs/index.html`, `createFeed` owns paging, archive loading and day grouping, and never touches the DOM. Test that behavior through `openFeed`; use `renderPage` for markup, links and connection messages.
 - Every online visit refreshes the offline copy, so `CACHE_NAME` in `docs/service-worker.js` stays fixed. Add any new file the page needs to run to `OFFLINE_FILES`.
 - The `X-SR-Just-Nu-Cache` header links the service worker to the offline notice in `docs/index.html`.
