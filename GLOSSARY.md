@@ -20,6 +20,10 @@ _Avoid_: Latest, first page
 The headlines a visitor sees, newest first and grouped by day. It covers the headlines known when the page was opened.
 _Avoid_: List, timeline
 
+**Offline copy**:
+The page and recent headlines saved on a visitor's device at their last online visit.
+_Avoid_: Cache, shell, fallback
+
 **Day**:
 A calendar date in the visitor's time zone, based on when a headline was first seen, not when it was published. Headlines without a time are grouped together under "Datum saknas".
 _Avoid_: Date group, section

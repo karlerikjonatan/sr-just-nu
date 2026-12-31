@@ -445,43 +445,128 @@ test('page reflects connection changes without calling network data cached', asy
   assert.equal(status.hidden, true);
 });
 
-test('service worker marks only cached recent responses as fallback', async () => {
+function offlineWorker() {
+  const scope = 'https://example.com/app/';
   const handlers = {};
-  const cached = () => new Response('cached', { headers: { 'Content-Type': 'application/json' } });
-  let network = async () => new Response('network');
-  let stored;
-  const cache = { put: async (_request, response) => { stored = await response.text(); } };
+  const stores = new Map();
+  const worker = { stores, network: null, storageFull: false };
+  const open = async name => {
+    if (!stores.has(name)) stores.set(name, new Map());
+    const store = stores.get(name);
+    return {
+      addAll: async urls => {
+        for (const url of urls) store.set(url, await worker.network(url));
+      },
+      put: async (url, response) => {
+        if (worker.storageFull) throw new Error('QuotaExceededError');
+        store.set(url, response);
+      },
+      match: async url => store.get(url)?.clone(),
+    };
+  };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'docs', 'service-worker.js'), 'utf8'), {
     self: {
-      registration: { scope: 'https://example.com/app/' },
+      registration: { scope },
+      skipWaiting: async () => {},
+      clients: { claim: async () => {} },
       addEventListener(name, handler) { handlers[name] = handler; },
     },
     URL, Headers, Response,
-    fetch: (...args) => network(...args),
-    caches: { open: async () => cache, match: async () => cached() },
+    console: { error() {} },
+    fetch: request => worker.network(request.url),
+    caches: { open, keys: async () => [...stores.keys()], delete: async name => stores.delete(name) },
   });
-  async function requestRecent() {
-    let result;
-    handlers.fetch({
-      request: { method: 'GET', url: 'https://example.com/app/recent.json' },
-      respondWith(promise) { result = promise; },
-    });
+  const dispatch = async (name, event = {}) => {
+    const pending = [];
+    let response;
+    handlers[name]({ ...event, waitUntil: promise => pending.push(promise), respondWith: promise => { response = promise; } });
+    const result = await response;
+    await Promise.all(pending);
     return result;
+  };
+  const request = (file, mode = 'navigate', method = 'GET') =>
+    dispatch('fetch', { request: { method, mode, url: new URL(file, scope).href } });
+  // Reads a response as [body, whether it came from the offline copy].
+  const read = async (...args) => {
+    const response = await request(...args);
+    return [await response.text(), response.headers.get('X-SR-Just-Nu-Cache') === 'fallback'];
+  };
+  return Object.assign(worker, { dispatch, request, read });
+}
+
+const respondWith = (body, status = 200) => async () => new Response(body, { status });
+const offline = async () => { throw new Error('offline'); };
+
+test('service worker refreshes the offline copy on every online visit', async () => {
+  const worker = offlineWorker();
+  for (const version of ['first', 'second']) {
+    worker.network = async url => new Response(`${version} ${url}`);
+    assert.deepEqual(await worker.read('./'), [`${version} https://example.com/app/`, false]);
+    assert.deepEqual(await worker.read('./recent.json', 'cors'), [`${version} https://example.com/app/recent.json`, false]);
   }
-  const live = await requestRecent();
-  assert.equal(await live.text(), 'network');
-  assert.equal(live.headers.get('X-SR-Just-Nu-Cache'), null);
-  assert.equal(stored, 'network');
-  for (const fail of [
-    async () => { throw new Error('offline'); },
-    async () => new Response('unavailable', { status: 503 }),
-  ]) {
-    network = fail;
-    const response = await requestRecent();
-    assert.equal(await response.text(), 'cached');
-    assert.equal(response.headers.get('X-SR-Just-Nu-Cache'), 'fallback');
-    assert.equal(response.headers.get('Content-Type'), 'application/json');
+  worker.network = offline;
+  for (const address of ['./', './index.html', './?source=home', './other']) {
+    assert.deepEqual(await worker.read(address), ['second https://example.com/app/', true], address);
   }
+  assert.deepEqual(await worker.read('./recent.json', 'cors'), ['second https://example.com/app/recent.json', true]);
+});
+
+test('service worker serves the offline copy on server errors but shows a missing page as missing', async () => {
+  const worker = offlineWorker();
+  worker.network = respondWith('saved');
+  await worker.request('./');
+  await worker.request('./recent.json', 'cors');
+  worker.network = respondWith('unavailable', 503);
+  assert.deepEqual(await worker.read('./'), ['saved', true]);
+  assert.deepEqual(await worker.read('./recent.json', 'cors'), ['saved', true]);
+  assert.deepEqual(await worker.read('./llms.txt'), ['unavailable', false]);
+  worker.network = respondWith('missing', 404);
+  assert.deepEqual(await worker.read('./'), ['missing', false]);
+  assert.deepEqual(await worker.read('./recent.json', 'cors'), ['saved', true]);
+  worker.network = offline;
+  assert.deepEqual(await worker.read('./'), ['saved', true]);
+});
+
+test('service worker never saves another address as the page', async () => {
+  const worker = offlineWorker();
+  worker.network = respondWith('page');
+  await worker.request('./');
+  worker.network = respondWith('other');
+  await worker.request('./archive.json');
+  worker.network = offline;
+  assert.deepEqual(await worker.read('./'), ['page', true]);
+});
+
+test('service worker returns live headlines when they cannot be saved', async () => {
+  const worker = offlineWorker();
+  worker.network = respondWith('old');
+  await worker.request('./recent.json', 'cors');
+  worker.storageFull = true;
+  worker.network = respondWith('new');
+  assert.deepEqual(await worker.read('./recent.json', 'cors'), ['new', false]);
+});
+
+test('service worker leaves other requests alone and fails without an offline copy', async () => {
+  const worker = offlineWorker();
+  worker.network = async () => assert.fail('unexpected request');
+  assert.equal(await worker.request('./archive.json', 'cors'), undefined);
+  assert.equal(await worker.request('./', 'navigate', 'POST'), undefined);
+  assert.equal(await worker.request('https://other.example/'), undefined);
+  worker.network = offline;
+  await assert.rejects(worker.request('./'), /offline/);
+});
+
+test('service worker saves the offline copy on install and removes older versions', async () => {
+  const worker = offlineWorker();
+  worker.network = respondWith('installed');
+  worker.stores.set('sr-just-nu-v13', new Map());
+  worker.stores.set('unrelated', new Map());
+  await worker.dispatch('install');
+  await worker.dispatch('activate');
+  assert.deepEqual([...worker.stores.keys()].sort(), ['sr-just-nu-offline', 'unrelated']);
+  worker.network = offline;
+  assert.deepEqual(await worker.read('./'), ['installed', true]);
+  assert.deepEqual(await worker.read('./recent.json', 'cors'), ['installed', true]);
 });
 
 test('page displays dated entries under dates and entries without dates or links as text only', async () => {
