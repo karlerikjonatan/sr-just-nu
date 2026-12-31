@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12805,
+  "total": 12806,
   "headlines": [
+    {
+      "text": "Just nu: Gott nytt år!",
+      "articleUrl": null,
+      "capturedAt": "2026-12-31T21:27:37.927Z"
+    },
     {
       "text": "Just nu: Skjuter fyrverkerier mot polis",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisbil-beskjuten-med-fyrverkerier-i-lund",
@@ -496,11 +501,6 @@
       "text": "Just nu: E45 avstängd mellan Orsa och Sveg",
       "articleUrl": "https://www.sverigesradio.se/artikel/e45-avstangd-mellan-orsa-och-sveg",
       "capturedAt": "2026-12-27T13:02:29.995Z"
-    },
-    {
-      "text": "Just nu: Ny tränare klar för IFK Göteborg",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-ny-tranare-klar-for-ifk-goteborg",
-      "capturedAt": "2026-12-27T12:47:31.911Z"
     }
   ]
 }
