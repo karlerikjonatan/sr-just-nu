@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12804,
+  "total": 12805,
   "headlines": [
+    {
+      "text": "Just nu: Skjuter fyrverkerier mot polis",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisbil-beskjuten-med-fyrverkerier-i-lund",
+      "capturedAt": "2026-12-31T20:27:29.148Z"
+    },
     {
       "text": "Just nu: Varnar för snösmocka på nyårsdagen",
       "articleUrl": "https://www.sverigesradio.se/artikel/smhi-kraftigt-snofall-under-arets-forsta-dag",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ny tränare klar för IFK Göteborg",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-ny-tranare-klar-for-ifk-goteborg",
       "capturedAt": "2026-12-27T12:47:31.911Z"
-    },
-    {
-      "text": "Just nu: Åtalas efter inlägg om muslimer",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skrev-om-muslimer-och-sopstationer-nu-atalas-79-aring",
-      "capturedAt": "2026-12-27T12:37:32.924Z"
     }
   ]
 }
