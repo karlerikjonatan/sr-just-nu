@@ -394,17 +394,19 @@
 
       function showBatch() {
         shown = Math.min(shown + batchSize, headlines.length);
-        const counts = new Map();
         const days = [];
         headlines.forEach((headline, index) => {
           const date = headline.capturedAt ? localDate(headline.capturedAt) : null;
-          counts.set(date, (counts.get(date) || 0) + 1);
-          if (index >= shown) return;
-          if (!days.length || days.at(-1).date !== date) days.push({ date, headlines: [] });
-          days.at(-1).headlines.push(headline);
+          if (!days.length || days.at(-1).date !== date) days.push({ date, headlines: [], count: 0 });
+          days.at(-1).count++;
+          if (index < shown) days.at(-1).headlines.push(headline);
         });
-        for (const day of days) day.count = counts.get(day.date);
-        return { days, hasMore: shown < headlines.length || hasOlder };
+        // The last day may continue in the archive, so its count is unknown until that has loaded.
+        if (hasOlder && days.length) days.at(-1).count = null;
+        return {
+          days: days.filter(day => day.headlines.length),
+          hasMore: shown < headlines.length || hasOlder,
+        };
       }
 
       async function loadOlder() {
@@ -413,7 +415,10 @@
         const dated = archive.headlines.filter(headline => headline.capturedAt);
         dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
         const undated = archive.headlines.filter(headline => !headline.capturedAt).reverse();
-        headlines = headlines.concat(dated.concat(undated).filter(headline => !seen.has(headline.text)));
+        const ordered = dated.concat(undated);
+        // Headlines archived after the page was opened come first. They wait until the next visit.
+        const start = Math.max(0, ordered.findIndex(headline => seen.has(headline.text)));
+        headlines = headlines.concat(ordered.slice(start).filter(headline => !seen.has(headline.text)));
         hasOlder = false;
       }
 
@@ -489,7 +494,7 @@
             day: "numeric", month: "long", year: "numeric"
           }).format(new Date(capturedAt))
           : "Datum saknas";
-        return `${date} · ${count} ${count === 1 ? "rubrik" : "rubriker"}`;
+        return count === null ? date : `${date} · ${count} ${count === 1 ? "rubrik" : "rubriker"}`;
       }
 
       function drawDay(day, index) {
@@ -502,9 +507,7 @@
         const heading = document.createElement("h2");
         heading.className = "date-heading";
         heading.id = `date-heading-${index}`;
-        heading.textContent = dayLabel(day);
         section.setAttribute("aria-labelledby", heading.id);
-        list.setAttribute("aria-label", heading.textContent);
         section.append(list);
         group.append(heading, section);
         flow.append(group);
@@ -545,6 +548,11 @@
         days.forEach((day, index) => {
           if (!drawnDays[index]) drawnDays.push(drawDay(day, index));
           const drawnDay = drawnDays[index];
+          const label = dayLabel(day);
+          if (drawnDay.heading.textContent !== label) {
+            drawnDay.heading.textContent = label;
+            drawnDay.list.setAttribute("aria-label", label);
+          }
           for (const item of day.headlines.slice(drawnDay.drawn)) drawnDay.list.append(drawHeadline(item));
           drawnDay.drawn = day.headlines.length;
         });

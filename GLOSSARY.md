@@ -1,0 +1,25 @@
+# Just nu: Sveriges Radio
+
+An unofficial archive of the `Just nu:` headlines on Sveriges Radio's website, and the page where visitors read them.
+
+## Language
+
+**Headline**:
+A unique `Just nu:` text, archived the first time it is seen. A reworded text is a new headline.
+_Avoid_: Notice, news item, entry
+
+**Archive**:
+Every headline ever collected.
+_Avoid_: History, database
+
+**Recent headlines**:
+The latest 100 headlines in the archive.
+_Avoid_: Latest, first page
+
+**Feed**:
+The headlines a visitor sees, newest first and grouped by day. It covers the headlines known when the page was opened.
+_Avoid_: List, timeline
+
+**Day**:
+A calendar date in the visitor's time zone, based on when a headline was first seen, not when it was published. Headlines without a time are grouped together under "Datum saknas".
+_Avoid_: Date group, section

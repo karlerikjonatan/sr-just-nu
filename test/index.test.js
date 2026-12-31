@@ -355,6 +355,51 @@ test('feed answers overlapping requests for more with one batch', async () => {
   assert.deepEqual(requests, ['recent.json', 'archive.json']);
 });
 
+test('feed leaves the count of a cut-off day unknown until the archive has loaded', async () => {
+  const items = [
+    ...numbered(30, '2026-06-18T10:00:00.000Z'),
+    ...numbered(90, '2026-06-19T10:00:00.000Z'),
+  ];
+  const counts = view => view.days.map(day => [day.date, day.count]);
+  const { first, showMore, settings } = await openFeed(items);
+  assert.deepEqual(counts(first), [['2026-06-19', 90], ['2026-06-18', null]]);
+  settings.fail = true;
+  await assert.rejects(showMore());
+  settings.fail = false;
+  assert.deepEqual(counts(await showMore()), [['2026-06-19', 90], ['2026-06-18', 30]]);
+
+  const undated = await openFeed(numbered(101));
+  assert.deepEqual(counts(undated.first), [[null, null]]);
+  assert.deepEqual(counts(await undated.showMore()), [[null, 101]]);
+});
+
+test('feed leaves out headlines archived after the page was opened', async () => {
+  const known = numbered(150, '2026-06-19T10:00:00.000Z');
+  const { showMore } = await openFeed(known, [...known, headline('Just nu: New', '2026-06-19T11:00:00.000Z')]);
+  const view = await showMore();
+  assert.deepEqual(shownTexts(view), known.map(item => item.text));
+  assert.deepEqual(view.days.map(day => day.count), [150]);
+});
+
+test('page adds the count to a cut-off day without redrawing it', async () => {
+  const { nodes, intersect } = await renderPage({
+    schemaVersion: 2, headlines: numbered(101, '2026-06-19T10:00:00.000Z'),
+  });
+  const [group] = nodes.get('flow').children;
+  const [heading, section] = group.children;
+  const [list] = section.children;
+  const firstItem = list.children[0];
+  assert.equal(heading.textContent, '19 juni 2026');
+  assert.equal(list.attributes['aria-label'], '19 juni 2026');
+  intersect();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(nodes.get('flow').children.length, 1);
+  assert.equal(heading.textContent, '19 juni 2026 · 101 rubriker');
+  assert.equal(list.attributes['aria-label'], heading.textContent);
+  assert.equal(list.children[0], firstItem);
+  assert.equal(list.children.length, 101);
+});
+
 test('page does not expose search controls', async () => {
   await renderPage({ schemaVersion: 2, headlines: [
     headline('Just nu: Exempel', '2026-06-19T10:00:00.000Z', 'https://example.com/'),
