@@ -377,22 +377,73 @@
   </main>
 
   <script>
+    // The feed: paging, loading older headlines and grouping by day. It knows nothing about the DOM.
+    // load(file) resolves to validated archive data. A failed showMore() changes nothing and can be retried.
+    function createFeed(load) {
+      const batchSize = 100;
+      let headlines = [];
+      let shown = 0;
+      let hasOlder = false;
+      let pending;
+
+      function localDate(timestamp) {
+        const date = new Date(timestamp);
+        return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"),
+          String(date.getDate()).padStart(2, "0")].join("-");
+      }
+
+      function showBatch() {
+        shown = Math.min(shown + batchSize, headlines.length);
+        const counts = new Map();
+        const days = [];
+        headlines.forEach((headline, index) => {
+          const date = headline.capturedAt ? localDate(headline.capturedAt) : null;
+          counts.set(date, (counts.get(date) || 0) + 1);
+          if (index >= shown) return;
+          if (!days.length || days.at(-1).date !== date) days.push({ date, headlines: [] });
+          days.at(-1).headlines.push(headline);
+        });
+        for (const day of days) day.count = counts.get(day.date);
+        return { days, hasMore: shown < headlines.length || hasOlder };
+      }
+
+      async function loadOlder() {
+        const archive = await load("archive.json");
+        const seen = new Set(headlines.map(headline => headline.text));
+        const dated = archive.headlines.filter(headline => headline.capturedAt);
+        dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
+        const undated = archive.headlines.filter(headline => !headline.capturedAt).reverse();
+        headlines = headlines.concat(dated.concat(undated).filter(headline => !seen.has(headline.text)));
+        hasOlder = false;
+      }
+
+      // Both return every day shown so far, not only what was added.
+      return {
+        async open() {
+          const recent = await load("recent.json");
+          headlines = recent.headlines;
+          hasOlder = recent.total > headlines.length;
+          return showBatch();
+        },
+        showMore() {
+          if (!pending) {
+            pending = (async () => {
+              if (shown >= headlines.length && hasOlder) await loadOlder();
+              return showBatch();
+            })().finally(() => { pending = null; });
+          }
+          return pending;
+        },
+      };
+    }
+
     (function () {
       const flow = document.getElementById("flow");
       const sentinel = document.getElementById("pagination-sentinel");
       const status = document.getElementById("connection-status");
       const lastUpdated = document.getElementById("last-updated");
-      const batchSize = 100;
-      let items = [];
-      let allItems = [];
-      let cursor = 0;
-      let hasOlder = false;
-      let loading = false;
-      let archivePromise;
+      const drawnDays = [];
       let archiveError = false;
-      let groupKey;
-      let groupIndex = 0;
-      let list;
       let observer;
       let recentLoaded = false;
       let recentFromCache = false;
@@ -422,95 +473,82 @@
         };
       }
 
-      function localDateKey(timestamp) {
-        const date = new Date(timestamp);
-        return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"),
-          String(date.getDate()).padStart(2, "0")].join("-");
-      }
-
-      function updateLastUpdated() {
-        const latest = allItems
-          .map(item => item.capturedAt ? new Date(item.capturedAt) : null)
-          .filter(date => date && !Number.isNaN(date.getTime()))
-          .sort((a, b) => b - a)[0];
-        if (!latest) {
-          lastUpdated.hidden = true;
-          lastUpdated.textContent = "";
-          return;
-        }
-        const dateLabel = new Intl.DateTimeFormat("sv-SE", {
+      function updateLastUpdated(days) {
+        const latest = days.length ? days[0].headlines[0].capturedAt : null;
+        lastUpdated.hidden = !latest;
+        lastUpdated.textContent = latest ? `Senast uppdaterad ${new Intl.DateTimeFormat("sv-SE", {
           day: "numeric", month: "long", year: "numeric",
           hour: "2-digit", minute: "2-digit"
-        }).format(latest);
-        lastUpdated.textContent = `Senast uppdaterad ${dateLabel}`;
-        lastUpdated.hidden = false;
+        }).format(new Date(latest))}` : "";
       }
 
-      function renderBatch() {
-        const groupCounts = new Map();
-        for (const item of items) {
-          const dateKey = item.capturedAt ? localDateKey(item.capturedAt) : "";
-          groupCounts.set(dateKey, (groupCounts.get(dateKey) || 0) + 1);
-        }
-        const end = Math.min(cursor + batchSize, items.length);
-        for (; cursor < end; cursor++) {
-          const item = items[cursor];
-          const date = item.capturedAt ? new Date(item.capturedAt) : null;
-          const hasArticleLink = date && item.articleUrl;
-          const dateKey = date ? localDateKey(item.capturedAt) : "";
-          if (dateKey !== groupKey) {
-            groupKey = dateKey;
-            const group = document.createElement("div");
-            group.className = "date-group";
-            const section = document.createElement("section");
-            section.className = "day-section";
-            list = document.createElement("ol");
-            list.className = "day-list";
-            const heading = document.createElement("h2");
-            heading.className = "date-heading";
-            heading.id = `date-heading-${groupIndex++}`;
-            const dateLabel = date
-              ? new Intl.DateTimeFormat("sv-SE", {
-                day: "numeric", month: "long", year: "numeric"
-              }).format(date)
-              : "Datum saknas";
-            const count = groupCounts.get(dateKey) || 0;
-            heading.textContent = `${dateLabel} · ${count} ${count === 1 ? "rubrik" : "rubriker"}`;
-            section.setAttribute("aria-labelledby", heading.id);
-            list.setAttribute("aria-label", heading.textContent);
-            group.append(heading);
-            section.append(list);
-            group.append(section);
-            flow.append(group);
-          }
+      function dayLabel({ headlines, count }) {
+        const { capturedAt } = headlines[0];
+        const date = capturedAt
+          ? new Intl.DateTimeFormat("sv-SE", {
+            day: "numeric", month: "long", year: "numeric"
+          }).format(new Date(capturedAt))
+          : "Datum saknas";
+        return `${date} · ${count} ${count === 1 ? "rubrik" : "rubriker"}`;
+      }
 
-          const parts = splitHeadline(item.text);
-          const li = document.createElement("li");
-          li.className = "flow-item";
-          const link = document.createElement(hasArticleLink ? "a" : "div");
-          link.className = "flow-link";
-          if (hasArticleLink) {
-            link.href = item.articleUrl;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-          }
-          const headlineHeading = document.createElement("h3");
-          headlineHeading.className = "headline-heading";
-          const live = document.createElement("span");
-          live.className = "live";
-          live.textContent = parts.live;
-          const headline = document.createElement("span");
-          headline.className = "headline";
-          headline.textContent = parts.headline;
-          headlineHeading.append(live, headline);
-          const divider = document.createElement("div");
-          divider.className = "divider";
-          divider.setAttribute("aria-hidden", "true");
-          link.append(headlineHeading);
-          li.append(link, divider);
-          list.append(li);
+      function drawDay(day, index) {
+        const group = document.createElement("div");
+        group.className = "date-group";
+        const section = document.createElement("section");
+        section.className = "day-section";
+        const list = document.createElement("ol");
+        list.className = "day-list";
+        const heading = document.createElement("h2");
+        heading.className = "date-heading";
+        heading.id = `date-heading-${index}`;
+        heading.textContent = dayLabel(day);
+        section.setAttribute("aria-labelledby", heading.id);
+        list.setAttribute("aria-label", heading.textContent);
+        section.append(list);
+        group.append(heading, section);
+        flow.append(group);
+        return { heading, list, drawn: 0 };
+      }
+
+      function drawHeadline(item) {
+        const hasArticleLink = item.capturedAt && item.articleUrl;
+        const parts = splitHeadline(item.text);
+        const li = document.createElement("li");
+        li.className = "flow-item";
+        const link = document.createElement(hasArticleLink ? "a" : "div");
+        link.className = "flow-link";
+        if (hasArticleLink) {
+          link.href = item.articleUrl;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
         }
-        if (cursor >= items.length && !hasOlder) {
+        const headlineHeading = document.createElement("h3");
+        headlineHeading.className = "headline-heading";
+        const live = document.createElement("span");
+        live.className = "live";
+        live.textContent = parts.live;
+        const headline = document.createElement("span");
+        headline.className = "headline";
+        headline.textContent = parts.headline;
+        headlineHeading.append(live, headline);
+        const divider = document.createElement("div");
+        divider.className = "divider";
+        divider.setAttribute("aria-hidden", "true");
+        link.append(headlineHeading);
+        li.append(link, divider);
+        return li;
+      }
+
+      // Adds only what is missing, so scroll position and focus are kept.
+      function draw({ days, hasMore }) {
+        days.forEach((day, index) => {
+          if (!drawnDays[index]) drawnDays.push(drawDay(day, index));
+          const drawnDay = drawnDays[index];
+          for (const item of day.headlines.slice(drawnDay.drawn)) drawnDay.list.append(drawHeadline(item));
+          drawnDay.drawn = day.headlines.length;
+        });
+        if (!hasMore) {
           sentinel.style.display = "none";
           if (observer) observer.disconnect();
         } else if (observer) {
@@ -552,54 +590,38 @@
         });
       }
 
-      function loadOlder() {
-        if (!hasOlder) return Promise.resolve();
-        if (!archivePromise) {
-          archivePromise = fetchArchive("archive.json").then(({ data }) => {
-            const seen = new Set(allItems.map(item => item.text));
-            const dated = data.headlines.filter(item => item.capturedAt);
-            dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
-            const textOnly = data.headlines.filter(item => !item.capturedAt).reverse();
-            allItems = allItems.concat(dated.concat(textOnly).filter(item => !seen.has(item.text)));
-            hasOlder = false;
-          }).finally(() => { archivePromise = null; });
-        }
-        return archivePromise;
-      }
-
-      async function showMore() {
-        if (loading) return;
-        if (cursor >= items.length && hasOlder) {
-          loading = true;
-          try {
-            await loadOlder();
-            items = allItems;
-            archiveError = false;
-          } catch (error) {
-            console.error("Could not load archive:", error);
-            if (observer) observer.disconnect();
-            archiveError = true;
-            return;
-          } finally {
-            loading = false;
-          }
-        }
-        renderBatch();
-      }
-
-      fetchArchive("recent.json")
-        .then(({ data, fromCache }) => {
+      const feed = createFeed(async file => {
+        const { data, fromCache } = await fetchArchive(file);
+        if (file === "recent.json") {
           if (!Number.isInteger(data.total) || data.total < data.headlines.length) {
             throw new Error("Arkivets format stöds inte");
           }
-          items = allItems = data.headlines;
-          hasOlder = data.total > items.length;
-          recentLoaded = true;
           recentFromCache = fromCache;
-          updateLastUpdated();
+        }
+        return data;
+      });
+
+      async function showMore() {
+        let view;
+        try {
+          view = await feed.showMore();
+          archiveError = false;
+        } catch (error) {
+          console.error("Could not load archive:", error);
+          if (observer) observer.disconnect();
+          archiveError = true;
+          return;
+        }
+        draw(view);
+      }
+
+      feed.open()
+        .then(view => {
+          recentLoaded = true;
+          updateLastUpdated(view.days);
           updateConnectionStatus();
-          renderBatch();
-          if ((cursor < items.length || hasOlder) && "IntersectionObserver" in window) {
+          draw(view);
+          if (view.hasMore && "IntersectionObserver" in window) {
             observer = new IntersectionObserver(entries => {
               if (entries[0].isIntersecting) showMore();
             });

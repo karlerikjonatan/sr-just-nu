@@ -49,7 +49,8 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 
 ## Changes that span files
 
-- Validation and ordering exist in both `archive.js` and `docs/index.html`; the `renderPage` test helper also copies the ordering. Change them together.
+- Validation and ordering exist in both `archive.js` and `docs/index.html`. Change them together.
+- In `docs/index.html`, `createFeed` owns paging, archive loading and day grouping, and never touches the DOM. Test that behavior through `openFeed`; use `renderPage` for markup, links and connection messages.
 - When changing a file in `SHELL_FILES`, other than `recent.json`, bump `CACHE_NAME` in `docs/service-worker.js`. Otherwise installed clients keep the old offline copy.
 - The `X-SR-Just-Nu-Cache` header links the service worker to the offline notice in `docs/index.html`.
 - The data format is also described in `docs/llms.txt` and in the JSON-LD `Dataset` in `docs/index.html`. Update both when fields, files, or URLs change.

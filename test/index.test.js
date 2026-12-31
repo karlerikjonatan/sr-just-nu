@@ -211,6 +211,10 @@ function element(tag) {
   };
 }
 
+function recentArchive(headlines) {
+  return { schemaVersion: 2, total: headlines.length, headlines: orderHeadlines(headlines).slice(0, 100) };
+}
+
 async function renderPage(archive, options = {}) {
   const sentinel = element('div');
   sentinel.style = {};
@@ -224,10 +228,7 @@ async function renderPage(archive, options = {}) {
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false, ...options.navigator };
-  const dated = archive.headlines.filter(item => item.capturedAt);
-  dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
-  const textOnly = archive.headlines.filter(item => !item.capturedAt).reverse();
-  const recent = { schemaVersion: 2, total: archive.headlines.length, headlines: dated.concat(textOnly).slice(0, 100) };
+  const recent = recentArchive(archive.headlines);
   const requests = [];
   let intersection;
   const IntersectionObserver = class {
@@ -237,7 +238,7 @@ async function renderPage(archive, options = {}) {
   };
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
   const script = html.match(/<script>([\s\S]*?)<\/script>/i)[1];
-  vm.runInNewContext(script, {
+  const context = vm.createContext({
     document: {
       getElementById: id => nodes.get(id),
       createElement: element,
@@ -264,8 +265,9 @@ async function renderPage(archive, options = {}) {
       };
     },
   });
+  vm.runInContext(script, context);
   await new Promise(resolve => setImmediate(resolve));
-  return { nodes, requests, listeners, navigator, intersect: () => intersection([{ isIntersecting: true }]) };
+  return { createFeed: context.createFeed, nodes, requests, listeners, navigator, intersect: () => intersection([{ isIntersecting: true }]) };
 }
 
 function renderedHeadlines(nodes) {
@@ -275,6 +277,83 @@ function renderedHeadlines(nodes) {
       item.children[0].children[0].children.map(span => span.textContent).join(''));
   });
 }
+
+// The files may differ, because the archive can change after the page was opened.
+async function openFeed(recentHeadlines, archiveHeadlines = recentHeadlines) {
+  const { createFeed } = await renderPage(emptyArchive());
+  const files = {
+    'recent.json': recentArchive(recentHeadlines),
+    'archive.json': { schemaVersion: 2, headlines: archiveHeadlines },
+  };
+  const requests = [];
+  const settings = { fail: false };
+  const feed = createFeed(async file => {
+    requests.push(file);
+    if (settings.fail) throw new Error('unavailable');
+    return files[file];
+  });
+  // Copies the result, since objects from another vm context never compare as equal.
+  const copy = view => JSON.parse(JSON.stringify(view));
+  return {
+    requests,
+    settings,
+    first: copy(await feed.open()),
+    showMore: async () => copy(await feed.showMore()),
+  };
+}
+
+const numbered = (count, capturedAt = null) =>
+  Array.from({ length: count }, (_, i) => headline(`Just nu: ${capturedAt || 'undated'} ${i}`, capturedAt));
+const shownTexts = view => view.days.flatMap(day => day.headlines.map(item => item.text));
+
+test('feed groups headlines by day, newest first and undated last', async () => {
+  const items = [
+    headline('Just nu: Old'),
+    headline('Just nu: Earlier', '2026-06-18T10:00:00.000Z'),
+    headline('Just nu: Latest', '2026-06-19T10:00:00.000Z'),
+    headline('Just nu: Also latest', '2026-06-19T10:00:00.000Z'),
+  ];
+  const { first } = await openFeed(items);
+  assert.deepEqual(first, {
+    days: [
+      { date: '2026-06-19', headlines: [items[2], items[3]], count: 2 },
+      { date: '2026-06-18', headlines: [items[1]], count: 1 },
+      { date: null, headlines: [items[0]], count: 1 },
+    ],
+    hasMore: false,
+  });
+});
+
+test('feed shows 100 headlines at a time and loads the archive once, when needed', async () => {
+  const items = numbered(205);
+  const { first, showMore, requests } = await openFeed(items);
+  assert.equal(shownTexts(first).length, 100);
+  assert.equal(first.hasMore, true);
+  assert.deepEqual(requests, ['recent.json']);
+  const second = await showMore();
+  assert.equal(shownTexts(second).length, 200);
+  assert.equal(second.hasMore, true);
+  const last = await showMore();
+  assert.deepEqual(shownTexts(last), orderHeadlines(items).map(item => item.text));
+  assert.equal(last.hasMore, false);
+  assert.deepEqual(requests, ['recent.json', 'archive.json']);
+});
+
+test('feed keeps its place when the archive is unavailable and can be retried', async () => {
+  const { showMore, settings, requests } = await openFeed(numbered(150));
+  settings.fail = true;
+  await assert.rejects(showMore(), /unavailable/);
+  settings.fail = false;
+  assert.equal(shownTexts(await showMore()).length, 150);
+  assert.deepEqual(requests, ['recent.json', 'archive.json', 'archive.json']);
+});
+
+test('feed answers overlapping requests for more with one batch', async () => {
+  const { showMore, requests } = await openFeed(numbered(305));
+  const views = await Promise.all([showMore(), showMore()]);
+  assert.deepEqual(views.map(view => shownTexts(view).length), [200, 200]);
+  assert.deepEqual(requests, ['recent.json', 'archive.json']);
+});
 
 test('page does not expose search controls', async () => {
   await renderPage({ schemaVersion: 2, headlines: [
@@ -392,15 +471,6 @@ test('page displays dated entries under dates and entries without dates or links
     ['Missing date', 'Old']);
 });
 
-test('page renders the first batch and keeps an invisible pagination sentinel', async () => {
-  const items = Array.from({ length: 205 }, (_, i) => headline(`Just nu: ${i}`));
-  const { nodes } = await renderPage({ schemaVersion: 2, headlines: items });
-  const flow = nodes.get('flow');
-  assert.equal(flow.children.length, 1);
-  assert.equal(flow.children[0].children[1].children[0].children.length, 100);
-  assert.equal(nodes.has('pagination-sentinel'), true);
-});
-
 test('page preserves text when Just nu is not a prefix', async () => {
   const { nodes } = await renderPage({ schemaVersion: 2, headlines: [headline('Extra: Just nu: Nyhet')] });
   const spans = nodes.get('flow').children[0].children[1].children[0].children[0].children[0].children[0].children;
@@ -470,15 +540,6 @@ test('page counts views with a deferred analytics beacon', () => {
   const beacon = html.match(/<script defer src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js" data-cf-beacon='([^']+)'><\/script>/);
   assert.ok(beacon);
   assert.match(JSON.parse(beacon[1]).token, /^[0-9a-f]{32}$/);
-});
-
-test('page retains recent headlines when older archive loading is unavailable', async () => {
-  const items = Array.from({ length: 101 }, (_, i) => headline(`Just nu: ${i}`));
-  const { nodes, requests } = await renderPage({ schemaVersion: 2, headlines: items }, {
-    failOlder: () => true,
-  });
-  assert.equal(nodes.get('flow').children[0].children[1].children[0].children.length, 100);
-  assert.deepEqual(requests, ['recent.json']);
 });
 
 test('page provides installable home-screen metadata and correctly sized icons', () => {
