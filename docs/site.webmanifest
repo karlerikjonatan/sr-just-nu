@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Just nu: Sveriges Radio",
-  "short_name": "Just nu: SR",
+  "short_name": "Just nu: Sveriges Radio",
   "description": "Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, sverigesradio.se.",
   "start_url": "./",
   "scope": "./",
