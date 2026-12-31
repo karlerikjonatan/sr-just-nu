@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12800,
+  "total": 12801,
   "headlines": [
+    {
+      "text": "Just nu: Kvinna överfallen i Upplands Väsby",
+      "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-till-sjukhus-efter-overfall-i-upplands-vasby",
+      "capturedAt": "2026-12-31T19:02:29.875Z"
+    },
     {
       "text": "Just nu: Kvinna till sjukhus efter överfall i Upplands Väsby",
       "articleUrl": "https://www.sverigesradio.se/artikel/kvinna-till-sjukhus-efter-overfall-i-upplands-vasby",
@@ -496,11 +501,6 @@
       "text": "Just nu: E4 avstängd strax norr om Gävle",
       "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
       "capturedAt": "2026-12-27T10:52:37.526Z"
-    },
-    {
-      "text": "Just nu: VM-förare död i olycka",
-      "articleUrl": "https://www.sverigesradio.se/artikel/enduroforaren-robert-kvarnstrom-har-gatt-bort",
-      "capturedAt": "2026-12-27T09:37:29.166Z"
     }
   ]
 }
