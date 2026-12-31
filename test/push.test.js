@@ -96,13 +96,13 @@ test('main writes only newly saved headlines for the push sender', async t => {
 test('push messages drop the prefix and share a tag per article', () => {
   const first = createMessage(headline('Just nu: First', 'https://example.com/story'));
   const reworded = createMessage(headline('Just nu: Reworded', 'https://example.com/story'));
-  assert.equal(first.title, 'Ny rubrik');
-  assert.equal(first.body, 'First');
+  assert.equal(first.title, 'First');
+  assert.equal('body' in first, false);
   assert.equal(first.url, 'https://example.com/story');
   assert.equal(first.tag, reworded.tag);
   assert.match(first.tag, /^[\w-]{32}$/);
   assert.notEqual(createMessage(headline('Just nu: A')).tag, createMessage(headline('Just nu: B')).tag);
-  assert.equal(createMessage(headline('Extra: Just nu: C')).body, 'Extra: Just nu: C');
+  assert.equal(createMessage(headline('Extra: Just nu: C')).title, 'Extra: Just nu: C');
 });
 
 test('sender does nothing when unconfigured or without new headlines', async t => {
@@ -128,7 +128,7 @@ test('sender pushes every headline, prunes expired subscriptions and logs no end
     headlinesPath: headlinesFile(t, [headline('Just nu: A'), headline('Just nu: B')]),
     sendNotification: async ({ endpoint }, payload, options) => {
       const id = endpoint.split('/').pop();
-      sent.push(`${id} ${JSON.parse(payload).body}`);
+      sent.push(`${id} ${JSON.parse(payload).title}`);
       assert.equal(options.topic, JSON.parse(payload).tag);
       if (id !== 'working') throw Object.assign(new Error(endpoint), { statusCode: id === 'gone' ? 410 : 500 });
     },
@@ -239,8 +239,8 @@ test('service worker shows the sent message, or a generic one when it is unreada
   const message = createMessage(headline('Just nu: A', 'https://example.com/story'));
   handlers.push({ data: { json: () => message }, waitUntil() {} });
   handlers.push({ data: null, waitUntil() {} });
-  assert.equal(shown[0].title, message.title);
-  assert.equal(shown[0].body, 'A');
+  assert.equal(shown[0].title, 'A');
+  assert.equal(shown[0].body, undefined);
   assert.equal(shown[0].tag, message.tag);
   assert.equal(shown[0].data.url, 'https://example.com/story');
   assert.equal(shown[0].icon, 'https://example.com/app/icon-192.png');
