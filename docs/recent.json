@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12794,
+  "total": 12795,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkt mord i Övertorneå",
+      "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-mord-i-overtornea-man-gripen",
+      "capturedAt": "2026-12-31T11:57:41.844Z"
+    },
     {
       "text": "Just nu: Senaste nytt i Lunchekot",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Skjutning vid villa – två döda",
       "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
       "capturedAt": "2026-12-27T06:32:32.968Z"
-    },
-    {
-      "text": "Just nu: Hizbollahledare bekräftad död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/israel-attack-mot-hizbollahledare-i-libanon",
-      "capturedAt": "2026-12-27T05:57:27.223Z"
     }
   ]
 }
