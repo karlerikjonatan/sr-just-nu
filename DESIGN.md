@@ -30,7 +30,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 ## Components
 
 - Sidhuvud med ”Just nu: Sveriges Radio” som länk till sverigesradio.se, följt av när den senaste rubriken arkiverades.
-- Datumrubrik med antal rubriker, ovanför panelen på sidbakgrunden. Rubriker utan tidpunkt samlas under ”Datum saknas”.
+- Datumrubrik med antal rubriker, ovanför panelen på sidbakgrunden. Antalet utelämnas tills det är känt, eftersom den sista dagen kan fortsätta bland äldre rubriker som inte har hämtats. Rubriker utan tidpunkt samlas under ”Datum saknas”.
 - Tunn avskiljare mellan varje Just nu-rad.
 - Rader med datum och källänk är klickbara; övriga visas som text.
 - Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll. Länken till sverigesradio.se är alltid understruken, har samma färg som texten och saknar hover-effekt.
