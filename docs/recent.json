@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12788,
+  "total": 12789,
   "headlines": [
+    {
+      "text": "Just nu: Hemlig polisinsats i Eskilstuna i natt",
+      "articleUrl": "https://www.sverigesradio.se/artikel/storre-polisinsats-i-stenby-i-eskilstuna-i-natt-polisen-lagger-locket-pa",
+      "capturedAt": "2026-12-31T07:22:40.772Z"
+    },
     {
       "text": "Just nu: Buss störtade ut för stup – minst 23 döda",
       "articleUrl": "https://www.sverigesradio.se/artikel/buss-stortade-ner-for-stup-manga-doda-i-turkiet",
@@ -496,11 +501,6 @@
       "text": "Just nu: Skjutning i södra Stockholm – stor polisinsats",
       "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
       "capturedAt": "2026-12-27T04:27:41.853Z"
-    },
-    {
-      "text": "Just nu: Flera skadade efter protester i Tel Aviv",
-      "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
-      "capturedAt": "2026-12-27T00:02:54.149Z"
     }
   ]
 }
