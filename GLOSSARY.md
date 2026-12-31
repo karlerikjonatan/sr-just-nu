@@ -27,3 +27,7 @@ _Avoid_: Cache, shell, fallback
 **Day**:
 A calendar date in the visitor's time zone, based on when a headline was first seen, not when it was published. Headlines without a time are grouped together under "Datum saknas".
 _Avoid_: Date group, section
+
+**Badge**:
+A marker without a number on the installed app's icon. It means headlines have arrived since the visitor last looked at the archive, whether or not their notifications have been dismissed.
+_Avoid_: Counter, unread count
