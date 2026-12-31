@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12787,
+  "total": 12788,
   "headlines": [
+    {
+      "text": "Just nu: Buss störtade ut för stup – minst 23 döda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/buss-stortade-ner-for-stup-manga-doda-i-turkiet",
+      "capturedAt": "2026-12-31T05:52:34.230Z"
+    },
     {
       "text": "Just nu: Storbrand – vårdboende utrymt",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhus-kan-spridas-till-aldreboende",
@@ -496,11 +501,6 @@
       "text": "Just nu: Flera skadade efter protester i Tel Aviv",
       "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
       "capturedAt": "2026-12-27T00:02:54.149Z"
-    },
-    {
-      "text": "Just nu: Ryssland har kränkt polskt luftrum",
-      "articleUrl": "https://www.sverigesradio.se/artikel/polens-forsvarsmakt-rysk-dronare-krankte-luftrummet",
-      "capturedAt": "2026-12-26T19:32:34.059Z"
     }
   ]
 }
