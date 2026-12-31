@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12790,
+  "total": 12791,
   "headlines": [
+    {
+      "text": "Just nu: Gott nytt år alla Kiribatsier – är först ut",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gott-nytt-ar-kiribati",
+      "capturedAt": "2026-12-31T09:52:35.118Z"
+    },
     {
       "text": "Just nu: Gul varning för ishalka längs E4",
       "articleUrl": "https://www.sverigesradio.se/artikel/gul-varning-for-ishalka-langs-e4-fran-gavleborg-till-harnosand",
@@ -496,11 +501,6 @@
       "text": "Just nu: Två döda efter skjutning i Stockholm",
       "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
       "capturedAt": "2026-12-27T05:17:50.442Z"
-    },
-    {
-      "text": "Just nu: Skjutning i Stockholm – stor insats",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
-      "capturedAt": "2026-12-27T05:12:35.836Z"
     }
   ]
 }
