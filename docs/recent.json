@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12793,
+  "total": 12794,
   "headlines": [
+    {
+      "text": "Just nu: Senaste nytt i Lunchekot",
+      "articleUrl": null,
+      "capturedAt": "2026-12-31T11:32:37.882Z"
+    },
     {
       "text": "Just nu: Misstänkt mord i Borlänge",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-misstankt-mord-i-borlange",
@@ -496,11 +501,6 @@
       "text": "Just nu: Hizbollahledare bekräftad död",
       "articleUrl": "https://www.sverigesradio.se/artikel/israel-attack-mot-hizbollahledare-i-libanon",
       "capturedAt": "2026-12-27T05:57:27.223Z"
-    },
-    {
-      "text": "Just nu: Våldsamma protester i Tel Aviv",
-      "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
-      "capturedAt": "2026-12-27T05:42:42.116Z"
     }
   ]
 }
