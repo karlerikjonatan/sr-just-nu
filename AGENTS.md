@@ -14,7 +14,7 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 ## Files
 
 - `index.js`: scraper. `main()` accepts injected browser, headline finder, and archive path for tests.
-- `archive.js`: validation, ordering, and atomic JSON writes.
+- `archive.js`: loads, adds to, and saves the archive. Owns validation, uniqueness, ordering, `recent.json`, and atomic writes.
 - `notify.js`: sends new headlines as push notifications after the archive has been pushed. Its logs are public: never print endpoints.
 - `push-worker/`: Cloudflare Worker storing push subscriptions, with its own `package.json`. Configured in `cloudflare.config.ts` and deployed by hand with the `cf` CLI. See its `README.md`.
 - `docs/index.html`: the whole website, with inline CSS and JavaScript.
@@ -33,7 +33,7 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 ## Working with the data
 
 - `docs/archive.json` is over 1.7 MB. Never read it whole; use `head`, `tail`, or a Node.js one-liner. Exclude `docs/*.json` and `.worktrees/` from searches.
-- Do not edit or reformat the JSON files by hand. For data fixes, use `loadArchive`, `saveArchive`, and `saveRecentArchive` from `archive.js`, and save both files.
+- Do not edit or reformat the JSON files by hand. For data fixes, use `loadArchive` and `saveArchive` from `archive.js`; saving also updates `recent.json`.
 - The collector runs every five minutes and pushes an `Update archive` commit to `main` when it finds new headlines. Keep data files out of code commits, and pull with rebase before pushing. To see code history: `git log --invert-grep --grep='Update archive'`.
 
 ## Data invariants

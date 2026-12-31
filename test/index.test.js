@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const test = require('node:test');
 
-const { validateArchive, loadArchive, saveArchive, saveRecentArchive, orderHeadlines } = require('../archive');
+const { loadArchive, addHeadlines, saveArchive, orderHeadlines } = require('../archive');
 const { getHeadlines, main } = require('../index');
 
 const emptyArchive = () => ({ schemaVersion: 2, headlines: [] });
@@ -37,21 +37,29 @@ function browser() {
   return { newPage: async () => ({ goto: async () => {} }), close: async () => {} };
 }
 
-test('archive validates exact unique texts, nullable metadata and supported URLs', () => {
+test('archive saves and loads only exact unique texts, nullable metadata and supported URLs', t => {
+  const { archivePath } = fixture(t);
   const archive = {
     schemaVersion: 2,
     headlines: [headline('Just nu: A'), headline('Just nu: a', '2026-06-18T18:59:34.400Z', 'https://example.com')],
   };
-  assert.equal(validateArchive(archive), archive);
+  saveArchive(archive, archivePath);
+  assert.deepEqual(loadArchive(archivePath), archive);
   for (const invalid of [
     null,
     { ...archive, schemaVersion: 1 },
     { ...archive, headlines: [...archive.headlines, archive.headlines[0]] },
     { ...archive, headlines: [headline('  ')] },
     { ...archive, headlines: [headline('Just nu: A', 'not a date')] },
-    { ...archive, headlines: [headline('Just nu: A', undefined, 'javascript:alert(1)')] },
+    { ...archive, headlines: [headline('Just nu: A', null, 'javascript:alert(1)')] },
     { ...archive, headlines: [{ text: 'Just nu: A' }] },
-  ]) assert.throws(() => validateArchive(invalid));
+  ]) {
+    assert.throws(() => saveArchive(invalid, archivePath), /Invalid archive/);
+    assert.deepEqual(loadArchive(archivePath), archive);
+    const invalidPath = path.join(path.dirname(archivePath), 'invalid.json');
+    fs.writeFileSync(invalidPath, JSON.stringify(invalid));
+    assert.throws(() => loadArchive(invalidPath), /Invalid archive/);
+  }
 });
 
 test('missing or malformed archives fail rather than starting over', t => {
@@ -63,28 +71,58 @@ test('missing or malformed archives fail rather than starting over', t => {
 
 test('failed archive replacement preserves previous data and removes the temporary file', t => {
   const { directory, archivePath } = fixture(t);
-  const before = fs.readFileSync(archivePath, 'utf8');
-  const rename = fs.renameSync;
-  fs.renameSync = () => { throw new Error('disk write failure'); };
-  try {
-    assert.throws(() => saveArchive({
-      schemaVersion: 2, headlines: [headline('Just nu: New')],
-    }, archivePath), /disk write failure/);
-  } finally {
-    fs.renameSync = rename;
+  const read = () => ['archive.json', 'recent.json'].map(file => fs.readFileSync(path.join(directory, file), 'utf8'));
+  const before = read();
+  t.mock.method(fs, 'renameSync', () => { throw new Error('disk write failure'); });
+  assert.throws(() => saveArchive({
+    schemaVersion: 2, headlines: [headline('Just nu: New')],
+  }, archivePath), /disk write failure/);
+  assert.deepEqual(read(), before);
+  assert.deepEqual(fs.readdirSync(directory).sort(), ['archive.json', 'recent.json']);
+});
+
+test('saving writes only changed files and repairs recent headlines', t => {
+  const archive = { schemaVersion: 2, headlines: [headline('Just nu: A')] };
+  const { directory, archivePath } = fixture(t, archive);
+  const recentPath = path.join(directory, 'recent.json');
+  const before = fs.readFileSync(recentPath, 'utf8');
+  const rename = t.mock.method(fs, 'renameSync');
+  saveArchive(archive, archivePath);
+  assert.equal(rename.mock.callCount(), 0);
+  for (const damage of [() => fs.unlinkSync(recentPath), () => fs.writeFileSync(recentPath, '{')]) {
+    damage();
+    rename.mock.resetCalls();
+    saveArchive(archive, archivePath);
+    assert.deepEqual(rename.mock.calls.map(call => call.arguments[1]), [recentPath]);
+    assert.equal(fs.readFileSync(recentPath, 'utf8'), before);
   }
-  assert.equal(fs.readFileSync(archivePath, 'utf8'), before);
-  assert.deepEqual(fs.readdirSync(directory), ['archive.json']);
+});
+
+test('archive adds each text once, last and in the order found', () => {
+  const capturedAt = '2026-06-19T10:00:00.000Z';
+  const old = headline('Just nu: Old', null, 'https://example.com/old');
+  const archive = { schemaVersion: 2, headlines: [old] };
+  const found = [
+    { text: 'Just nu: New', articleUrl: 'https://example.com/new' },
+    { text: 'Just nu: Old', articleUrl: 'https://example.com/changed' },
+    { text: 'Just nu: New', articleUrl: null },
+    { text: 'Just nu: new', articleUrl: null },
+  ];
+  const result = addHeadlines(archive, found, capturedAt);
+  const added = [headline('Just nu: New', capturedAt, 'https://example.com/new'), headline('Just nu: new', capturedAt)];
+  assert.deepEqual(result, { archive: { schemaVersion: 2, headlines: [old, ...added] }, added });
+  assert.deepEqual(archive.headlines, [old]);
+  assert.deepEqual(addHeadlines(result.archive, found, capturedAt), { archive: result.archive, added: [] });
 });
 
 test('recent archive contains the first 100 items in display order', t => {
-  const { directory } = fixture(t);
+  const { directory, archivePath } = fixture(t);
   const recentPath = path.join(directory, 'recent.json');
   const items = Array.from({ length: 102 }, (_, i) => headline(`Just nu: ${i}`));
   items.push(headline('Just nu: Dated', '2026-06-19T10:00:00.000Z', 'https://example.com/'));
   assert.equal(orderHeadlines(items)[0].text, 'Just nu: Dated');
   assert.equal(orderHeadlines(items)[1].text, 'Just nu: 101');
-  saveRecentArchive({ schemaVersion: 2, headlines: items }, recentPath);
+  saveArchive({ schemaVersion: 2, headlines: items }, archivePath);
   const recent = JSON.parse(fs.readFileSync(recentPath, 'utf8'));
   assert.equal(recent.total, 103);
   assert.equal(recent.headlines.length, 100);
@@ -93,18 +131,17 @@ test('recent archive contains the first 100 items in display order', t => {
   assert.equal(recent.headlines.at(-1).text, 'Just nu: 3');
 });
 
-test('scraper deduplicates exact text and preserves homepage order', async () => {
+test('scraper returns every matching headline in homepage order', async () => {
   const info = [
     { text: 'Just nu: New', href: 'https://example.com/new' },
-    { text: 'Just nu: Seen', href: null },
-    { text: 'Just nu: New', href: null },
     { text: 'just nu: ignored', href: null },
-    { text: 'Just nu: new', href: null },
+    { text: 'Extra: Just nu: Inside', href: null },
+    { text: 'Just nu: New', href: null },
   ];
-  const result = await getHeadlines({ $$eval: async () => info }, new Set(['Just nu: Seen']));
-  assert.deepEqual(result, [
+  assert.deepEqual(await getHeadlines({ $$eval: async () => info }), [
     { text: 'Just nu: New', articleUrl: 'https://example.com/new' },
-    { text: 'Just nu: new', articleUrl: null },
+    { text: 'Extra: Just nu: Inside', articleUrl: null },
+    { text: 'Just nu: New', articleUrl: null },
   ]);
 });
 
@@ -134,7 +171,7 @@ test('scraper resolves relative and HTTP(S) article links and rejects other URLs
       });
     },
   };
-  const result = await getHeadlines(page, new Set());
+  const result = await getHeadlines(page);
   assert.deepEqual(result.map(item => item.articleUrl), [
     'https://www.sverigesradio.se/article',
     'https://example.com/secure',
@@ -149,7 +186,7 @@ test('main writes new text and metadata once, then skips writes when unchanged',
   const options = {
     archivePath,
     launchBrowser: async () => browser(),
-    findHeadlines: async (_page, seen) => seen.has('Just nu: New') ? [] : [
+    findHeadlines: async () => [
       { text: 'Just nu: New', articleUrl: 'https://example.com/new' },
       { text: 'Just nu: Other', articleUrl: null },
     ],
@@ -193,6 +230,7 @@ test('main rejects invalid storage before opening the browser', async t => {
 test('main repairs a missing recent archive even when there are no new headlines', async t => {
   quietMain(t);
   const { directory, archivePath } = fixture(t, { schemaVersion: 2, headlines: [headline('Just nu: Old')] });
+  fs.unlinkSync(path.join(directory, 'recent.json'));
   await main({ archivePath, launchBrowser: async () => browser(), findHeadlines: async () => [] });
   const recent = JSON.parse(fs.readFileSync(path.join(directory, 'recent.json'), 'utf8'));
   assert.equal(recent.total, 1);
