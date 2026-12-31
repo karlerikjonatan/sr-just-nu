@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12795,
+  "total": 12796,
   "headlines": [
+    {
+      "text": "Just nu: Bil hittad på botten – en till sjukhus",
+      "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-drunkning-bil-upptackt-i-vattnet",
+      "capturedAt": "2026-12-31T12:47:43.490Z"
+    },
     {
       "text": "Just nu: Misstänkt mord i Övertorneå",
       "articleUrl": "https://www.sverigesradio.se/artikel/misstankt-mord-i-overtornea-man-gripen",
@@ -496,11 +501,6 @@
       "text": "Just nu: Rop på hjälp i Skövde – flera gripna",
       "articleUrl": "https://www.sverigesradio.se/artikel/skadad-man-ropade-pa-hjalp-poliser-i-narheten-jagade-upp-misstankta",
       "capturedAt": "2026-12-27T07:37:27.509Z"
-    },
-    {
-      "text": "Just nu: Skjutning vid villa – två döda",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
-      "capturedAt": "2026-12-27T06:32:32.968Z"
     }
   ]
 }
