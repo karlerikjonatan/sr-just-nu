@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12802,
+  "total": 12804,
   "headlines": [
+    {
+      "text": "Just nu: Varnar för snösmocka på nyårsdagen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/smhi-kraftigt-snofall-under-arets-forsta-dag",
+      "capturedAt": "2026-12-31T19:57:26.632Z"
+    },
+    {
+      "text": "Just nu: Polisen beskjuten med fyrverkerier i Lund",
+      "articleUrl": "https://www.sverigesradio.se/artikel/polisbil-beskjuten-med-fyrverkerier-i-lund",
+      "capturedAt": "2026-12-31T19:57:26.632Z"
+    },
     {
       "text": "Just nu: Polisbil beskjuten med fyrverkerier i Lund",
       "articleUrl": "https://www.sverigesradio.se/artikel/polisbil-beskjuten-med-fyrverkerier-i-lund",
@@ -491,16 +501,6 @@
       "text": "Just nu: Åtalas efter inlägg om muslimer",
       "articleUrl": "https://www.sverigesradio.se/artikel/skrev-om-muslimer-och-sopstationer-nu-atalas-79-aring",
       "capturedAt": "2026-12-27T12:37:32.924Z"
-    },
-    {
-      "text": "Just nu: 79-åring åtalas för hets mot folkgrupp",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skrev-om-muslimer-och-sopstationer-nu-atalas-79-aring",
-      "capturedAt": "2026-12-27T12:22:29.764Z"
-    },
-    {
-      "text": "Just nu: E4 avstängd utanför Gävle",
-      "articleUrl": "https://www.sverigesradio.se/artikel/senaste-nytt-om-trafik-och-vader-under-julhelgen",
-      "capturedAt": "2026-12-27T10:57:32.325Z"
     }
   ]
 }
