@@ -42,9 +42,11 @@ function loadArchive(file = ARCHIVE_PATH) {
 }
 
 function writeJson(data, file) {
+  const content = `${JSON.stringify(data, null, 2)}\n`;
+  if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === content) return;
   const temporaryFile = path.join(path.dirname(file), `.archive-${crypto.randomUUID()}.tmp`);
   try {
-    fs.writeFileSync(temporaryFile, `${JSON.stringify(data, null, 2)}\n`, { flag: 'wx' });
+    fs.writeFileSync(temporaryFile, content, { flag: 'wx' });
     fs.renameSync(temporaryFile, file);
   } finally {
     if (fs.existsSync(temporaryFile)) fs.unlinkSync(temporaryFile);
@@ -61,20 +63,28 @@ function orderHeadlines(headlines) {
   return dated.concat(textOnly);
 }
 
+// Each text is archived once, the first time it is seen. Returns a new archive and what was added to it.
+function addHeadlines(archive, found, capturedAt) {
+  const seenTexts = new Set(archive.headlines.map(headline => headline.text));
+  const added = [];
+  for (const { text, articleUrl } of found) {
+    if (seenTexts.has(text)) continue;
+    seenTexts.add(text);
+    added.push({ text, articleUrl, capturedAt });
+  }
+  return { archive: { ...archive, headlines: [...archive.headlines, ...added] }, added };
+}
+
+// Also updates recent.json beside the archive. The archive goes first, as the source of truth:
+// if recent.json cannot be written, the next save repairs it.
 function saveArchive(archive, file = ARCHIVE_PATH) {
   validateArchive(archive);
   writeJson(archive, file);
-}
-
-function saveRecentArchive(archive, file) {
-  validateArchive(archive);
-  const recent = {
+  writeJson({
     schemaVersion: 2,
     total: archive.headlines.length,
     headlines: orderHeadlines(archive.headlines).slice(0, 100),
-  };
-  const content = `${JSON.stringify(recent, null, 2)}\n`;
-  if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== content) writeJson(recent, file);
+  }, path.join(path.dirname(file), 'recent.json'));
 }
 
-module.exports = { ARCHIVE_PATH, validateArchive, loadArchive, saveArchive, saveRecentArchive, orderHeadlines };
+module.exports = { ARCHIVE_PATH, loadArchive, addHeadlines, saveArchive, orderHeadlines };
