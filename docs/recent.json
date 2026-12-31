@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12791,
+  "total": 12792,
   "headlines": [
+    {
+      "text": "Just nu: Gott nytt år alla Kiribatier – ni är först ut",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gott-nytt-ar-kiribati",
+      "capturedAt": "2026-12-31T10:22:36.717Z"
+    },
     {
       "text": "Just nu: Gott nytt år alla Kiribatsier – är först ut",
       "articleUrl": "https://www.sverigesradio.se/artikel/gott-nytt-ar-kiribati",
@@ -496,11 +501,6 @@
       "text": "Just nu: Över 120 skadade i protester i Tel Aviv",
       "articleUrl": "https://www.sverigesradio.se/artikel/protesterna-i-israel-fortsatter-31-poliser-skadade",
       "capturedAt": "2026-12-27T05:32:36.098Z"
-    },
-    {
-      "text": "Just nu: Två döda efter skjutning i Stockholm",
-      "articleUrl": "https://www.sverigesradio.se/artikel/skottlossning-i-tallkrogen-polisinsats-pagar",
-      "capturedAt": "2026-12-27T05:17:50.442Z"
     }
   ]
 }
