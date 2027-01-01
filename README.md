@@ -32,7 +32,9 @@ Megafonen nere till höger på webbplatsen slår på pushnotiser om nya rubriker
 
 Notisen kommer strax efter att rubriken har arkiverats. Ett klick öppnar artikeln, eller arkivet om rubriken saknar länk. När en rubrik om samma artikel formuleras om ersätter den nya notisen den tidigare, om den fortfarande visas.
 
-Det som lagras är webbläsarens pushadress och de nycklar som krypterar notiserna. Uppgifterna tas bort när notiserna stängs av med samma knapp, eller senare när pushtjänsten meddelar att adressen har upphört.
+Om webbplatsen är installerad får appikonen ett märke utan siffra när en ny rubrik har kommit, på enheter som stöder det. Märket ligger kvar även om notisen avfärdas, och försvinner när rubriken visas i arkivet eller när notiserna stängs av. Tidpunkten som behövs för det sparas bara på enheten.
+
+Det som lagras på servern är webbläsarens pushadress och de nycklar som krypterar notiserna. Uppgifterna tas bort när notiserna stängs av med samma knapp, eller senare när pushtjänsten meddelar att adressen har upphört.
 
 ## Data
 

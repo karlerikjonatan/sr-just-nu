@@ -29,6 +29,7 @@ Statisk GitHub Pages-sida. De 100 senaste rubrikerna läses från `docs/recent.j
 - Går att installera på hemskärmen och visar de senast hämtade rubrikerna offline.
 - Söker efter nya rubriker när besökaren återvänder till en redan öppen sida.
 - Skickar pushnotiser om nya rubriker till besökare som själva har slagit på dem.
+- Markerar den installerade appens ikon när rubriker har kommit sedan besökaren senast såg arkivet. Märket är utan siffra, så att en dags frånvaro inte ser ut som en hög att beta av.
 - Webbplatsen har ingen server och inget ramverk. Undantaget är en Cloudflare Worker med en databas som bara lagrar pushprenumerationer.
 - Sidvisningar räknas med Cloudflare Web Analytics, utan kakor och utan att besökare identifieras. Sidan ska fungera lika bra när skriptet blockeras.
 - Gränssnittet ska fungera utan bilder.

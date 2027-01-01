@@ -442,6 +442,16 @@
       };
     }
 
+    async function clearBadge() {
+      const { navigator } = window;
+      if (!navigator || !("clearAppBadge" in navigator)) return;
+      try {
+        await navigator.clearAppBadge();
+      } catch (error) {
+        console.error("Could not clear badge:", error);
+      }
+    }
+
     (function () {
       const flow = document.getElementById("flow");
       const sentinel = document.getElementById("pagination-sentinel");
@@ -611,6 +621,22 @@
         return recent;
       }
 
+      // Notifications are sent before the headline has been published, so the badge stays until the feed has
+      // caught up with the time saved by the service worker. Both names must match service-worker.js.
+      async function clearSeenBadge(latest) {
+        if (document.visibilityState !== "visible" || !("caches" in window)) return;
+        try {
+          const cache = await window.caches.open("badge-sr-just-nu");
+          const saved = await cache.match("./badge-timestamp");
+          const timestamp = saved ? Number(await saved.text()) : 0;
+          if (timestamp <= (latest ? Date.parse(latest) : 0)) await clearBadge();
+        } catch (error) {
+          console.error("Could not read badge timestamp:", error);
+        }
+      }
+
+      const latestTime = headlines => headlines.length ? headlines[0].capturedAt : null;
+
       const feed = createFeed(async file => {
         if (file !== "recent.json") return (await fetchArchive(file)).data;
         const { data, fromCache } = await fetchRecent();
@@ -625,9 +651,12 @@
         checking = true;
         try {
           const { data, fromCache } = await fetchRecent();
-          if (!fromCache && data.headlines.some(headline => !openedWith.has(headline.text))) {
+          if (fromCache) return;
+          if (data.headlines.some(headline => !openedWith.has(headline.text))) {
             reloading = true;
             window.location.reload();
+          } else {
+            await clearSeenBadge(latestTime(data.headlines));
           }
         } catch (error) {
           // The visitor keeps the feed they have, and the next return tries again.
@@ -667,6 +696,7 @@
             });
             observer.observe(sentinel);
           }
+          if (!recentFromCache) clearSeenBadge(view.days.length ? latestTime(view.days[0].headlines) : null);
         })
         .catch(() => {
           const notice = document.createElement("p");
@@ -726,6 +756,7 @@
         const { endpoint } = subscription;
         if (!await subscription.unsubscribe()) throw new Error("Could not unsubscribe");
         subscription = null;
+        await clearBadge();
         // Nothing can be delivered any more, and the sender removes expired subscriptions.
         await callWorker("DELETE", { endpoint }).catch(() => {});
       }

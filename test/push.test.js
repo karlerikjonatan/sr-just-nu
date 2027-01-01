@@ -216,12 +216,13 @@ test('worker protects listing, origin and request rate', async () => {
   assert.equal((await unconfigured.call('GET', undefined, { Authorization: 'Bearer ' })).status, 401);
 });
 
-function serviceWorker() {
+function serviceWorker(globals = {}) {
   const handlers = {};
   const shown = [];
   const opened = [];
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'docs', 'service-worker.js'), 'utf8'), {
     self: {
+      navigator: globals.navigator,
       registration: {
         scope: 'https://example.com/app/',
         showNotification: async (title, options) => { shown.push({ title, ...options }); },
@@ -230,6 +231,9 @@ function serviceWorker() {
       addEventListener(name, handler) { handlers[name] = handler; },
     },
     URL,
+    Response,
+    console: { error() {} },
+    caches: globals.caches,
   });
   return { handlers, shown, opened };
 }
@@ -256,4 +260,37 @@ test('notification clicks open the article, or the archive without a safe link',
   }
   assert.equal(closed, 3);
   assert.deepEqual(opened, ['https://example.com/story', 'https://example.com/app/', 'https://example.com/app/']);
+});
+
+test('notifications are shown, and the badge set, whatever fails or is unsupported', async () => {
+  const failing = async () => { throw new Error('failed'); };
+  let badges = 0;
+  const working = { setAppBadge: async () => { badges++; } };
+  for (const [globals, expected] of [
+    [{}, 0],
+    [{ navigator: {} }, 0],
+    [{ navigator: { setAppBadge: failing } }, 0],
+    [{ navigator: { setAppBadge() { throw new Error('failed'); } } }, 0],
+    [{ navigator: working }, 1],
+    [{ navigator: working, caches: { open: failing } }, 1],
+  ]) {
+    badges = 0;
+    const { handlers, shown } = serviceWorker(globals);
+    const pending = [];
+    handlers.push({ data: { json: () => createMessage(headline('Just nu: A')) }, waitUntil: promise => pending.push(promise) });
+    assert.equal(shown.length, 1);
+    await Promise.all(pending);
+    assert.equal(badges, expected);
+  }
+});
+
+test('notification clicks and dismissals leave the badge alone', () => {
+  const navigator = {
+    setAppBadge: () => assert.fail('unexpected badge'),
+    clearAppBadge: () => assert.fail('unexpected badge'),
+  };
+  const { handlers } = serviceWorker({ navigator });
+  const event = { notification: { data: { url: null }, close() {} }, waitUntil() {} };
+  handlers.notificationclick(event);
+  if (handlers.notificationclose) handlers.notificationclose(event);
 });

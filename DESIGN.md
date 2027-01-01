@@ -51,6 +51,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 - Om inga rubriker kan laddas visas en enkel textrad.
 - Notisknappen har konturikon i sekundär textfärg när notiser är av och fylld ikon i Just nu-rött när de är på. Den har ingen hover-effekt. Skärmläsare får namn och läge. Tillstånd efterfrågas först vid klick.
 - Om notiser inte kan slås på eller av behåller knappen sitt läge och inget felmeddelande visas. Där notiser inte stöds, till exempel på iPhone och iPad innan sidan har lagts till på hemskärmen, visas ingen knapp.
+- Den installerade appens ikon får ett märke utan siffra när en notis kommer. Det försvinner när flödet visar rubriken, eller när notiser stängs av, men inte när notisen avfärdas eller klickas. Det ligger kvar när bara de senast hämtade rubrikerna visas offline. Utseendet styrs av operativsystemet. Där märken inte stöds fungerar allt annat som vanligt.
 - Källänkar öppnas i nytt fönster och har tydligt fokus.
 
 ## Motion

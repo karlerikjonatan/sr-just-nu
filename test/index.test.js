@@ -286,7 +286,7 @@ async function renderPage(archive, options = {}) {
     offline: false,
     wait: null,
   };
-  const page = { visibilityState: 'visible', reloads: 0 };
+  const page = { visibilityState: options.visibilityState || 'visible', reloads: 0 };
   const requests = [];
   let intersection;
   const IntersectionObserver = class {
@@ -308,6 +308,7 @@ async function renderPage(archive, options = {}) {
       location: { reload() { page.reloads++; } },
       addEventListener(name, callback) { listeners[name] = callback; },
       IntersectionObserver,
+      ...(options.caches && { caches: options.caches }),
       ...options.window,
     },
     IntersectionObserver,
@@ -629,28 +630,46 @@ test('returning to a page that could not load its headlines reloads it when they
   assert.equal(page.reloads, 1);
 });
 
-function offlineWorker() {
+// The badge on the app icon, shared by the service worker and the page like in a browser.
+function createBadge() {
+  const badge = {
+    set: false,
+    navigator: {
+      setAppBadge: async (...args) => {
+        assert.deepEqual(args, []);
+        badge.set = true;
+      },
+      clearAppBadge: async () => { badge.set = false; },
+    },
+  };
+  return badge;
+}
+
+function offlineWorker(badge = createBadge()) {
   const scope = 'https://example.com/app/';
   const handlers = {};
   const stores = new Map();
   const worker = { stores, network: null, storageFull: false };
   const open = async name => {
+    const key = url => new URL(url, scope).href;
     if (!stores.has(name)) stores.set(name, new Map());
     const store = stores.get(name);
     return {
       addAll: async urls => {
-        for (const url of urls) store.set(url, await worker.network(url));
+        for (const url of urls) store.set(key(url), await worker.network(url));
       },
       put: async (url, response) => {
         if (worker.storageFull) throw new Error('QuotaExceededError');
-        store.set(url, response);
+        store.set(key(url), response);
       },
-      match: async url => store.get(url)?.clone(),
+      match: async url => store.get(key(url))?.clone(),
     };
   };
+  const caches = { open, keys: async () => [...stores.keys()], delete: async name => stores.delete(name) };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'docs', 'service-worker.js'), 'utf8'), {
     self: {
-      registration: { scope },
+      navigator: badge.navigator,
+      registration: { scope, showNotification: async () => {} },
       skipWaiting: async () => {},
       clients: { claim: async () => {} },
       addEventListener(name, handler) { handlers[name] = handler; },
@@ -658,7 +677,7 @@ function offlineWorker() {
     URL, Headers, Response,
     console: { error() {} },
     fetch: request => worker.network(request.url),
-    caches: { open, keys: async () => [...stores.keys()], delete: async name => stores.delete(name) },
+    caches,
   });
   const dispatch = async (name, event = {}) => {
     const pending = [];
@@ -675,7 +694,9 @@ function offlineWorker() {
     const response = await request(...args);
     return [await response.text(), response.headers.get('X-SR-Just-Nu-Cache') === 'fallback'];
   };
-  return Object.assign(worker, { dispatch, request, read });
+  // Without a headline, the message is unreadable.
+  const push = item => dispatch('push', { data: item ? { json: () => createMessage(item) } : null });
+  return Object.assign(worker, { caches, dispatch, request, read, push });
 }
 
 const respondWith = (body, status = 200) => async () => new Response(body, { status });
@@ -1002,4 +1023,109 @@ test('existing push subscriptions are stored again on page load', async () => {
 test('push button stays hidden without support', async () => {
   const { nodes } = await renderPage(emptyArchive());
   assert.equal(nodes.get('push-toggle').hidden, true);
+});
+
+// The real service worker and the real page, sharing one badge and the same saved data.
+function installedApp() {
+  const badge = createBadge();
+  const worker = offlineWorker(badge);
+  worker.network = respondWith('page');
+  const open = (headlines, options = {}) => renderPage({ schemaVersion: 2, headlines }, {
+    caches: worker.caches, ...options, navigator: { ...badge.navigator, ...options.navigator },
+  });
+  return { badge, worker, open };
+}
+
+test('page clears the badge once it shows the headline that the service worker set it for', async () => {
+  const { badge, worker, open } = installedApp();
+  await worker.push(later);
+  assert.equal(badge.set, true);
+  // Notifications are sent before the headline has been published.
+  await open([earlier]);
+  assert.equal(badge.set, true);
+  await open([]);
+  assert.equal(badge.set, true);
+  await open([earlier, later]);
+  assert.equal(badge.set, false);
+});
+
+test('page needs the newest pushed headline to clear the badge, whatever order they arrive in', async () => {
+  const { badge, worker, open } = installedApp();
+  await Promise.all([worker.push(later), worker.push(earlier)]);
+  await open([earlier]);
+  assert.equal(badge.set, true);
+  await open([earlier, later]);
+  assert.equal(badge.set, false);
+});
+
+test('page clears the badge after an unreadable message', async () => {
+  const { badge, worker, open } = installedApp();
+  await worker.push();
+  assert.equal(badge.set, true);
+  await open([earlier]);
+  assert.equal(badge.set, false);
+});
+
+test('badge outlives service worker updates and the offline copy', async () => {
+  const { badge, worker, open } = installedApp();
+  await worker.push(later);
+  await worker.dispatch('install');
+  await worker.dispatch('activate');
+  await open([earlier]);
+  assert.equal(badge.set, true);
+  await open([earlier, later], { cached: true });
+  assert.equal(badge.set, true);
+});
+
+test('returning to the page clears the badge only when its headline is shown', async () => {
+  const { badge, worker, open } = installedApp();
+  const { site, page, hide, show } = await open([earlier, later]);
+  await hide();
+  await worker.push(later);
+  site.cached = true;
+  await show();
+  assert.equal(badge.set, true);
+  site.cached = false;
+  await hide();
+  await show();
+  assert.equal(badge.set, false);
+  assert.equal(page.reloads, 0);
+
+  const latest = headline('Just nu: Latest', '2026-12-30T10:00:00.000Z');
+  await hide();
+  await worker.push(latest);
+  await show();
+  assert.equal(badge.set, true);
+  site.recent = recentArchive([earlier, later, latest]);
+  await hide();
+  await show();
+  // The reloaded page clears it, since this one does not show the headline.
+  assert.equal(page.reloads, 1);
+  assert.equal(badge.set, true);
+});
+
+test('page opened in the background keeps the badge until the visitor looks', async () => {
+  const { badge, worker, open } = installedApp();
+  await worker.push(later);
+  const { show } = await open([later], { visibilityState: 'hidden' });
+  assert.equal(badge.set, true);
+  await show();
+  assert.equal(badge.set, false);
+});
+
+test('turning notifications off clears the badge', async () => {
+  const { badge, worker, open } = installedApp();
+  const { options } = pushBrowser({ permission: 'granted', subscribed: true, workerOk: () => false });
+  const { nodes } = await open([earlier], options);
+  await worker.push(later);
+  assert.equal(badge.set, true);
+  await nodes.get('push-toggle').listeners.click();
+  assert.equal(badge.set, false);
+});
+
+test('page works when the badge cannot be cleared', async () => {
+  const navigator = { clearAppBadge: async () => { throw new Error('NotAllowedError'); } };
+  const { nodes } = await renderPage(withHeadline(earlier), { navigator, caches: offlineWorker().caches });
+  assert.equal(renderedHeadlines(nodes).length, 1);
+  assert.deepEqual(nodes.get('main').children, []);
 });

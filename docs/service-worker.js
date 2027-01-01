@@ -5,6 +5,11 @@ const RECENT = "./recent.json";
 // The offline copy: refreshed on every online visit, and served when the network fails.
 const OFFLINE_FILES = [PAGE, RECENT];
 
+// The capture time of the newest headline that set the badge. The page reads it to know when to clear the badge.
+// The name lacks the prefix, so that it is never removed with older offline copies.
+const BADGE_CACHE = "badge-sr-just-nu";
+const BADGE_TIMESTAMP = "./badge-timestamp";
+
 const siteUrl = file => new URL(file, self.registration.scope).href;
 
 function offlineFile(url) {
@@ -85,6 +90,31 @@ self.addEventListener("fetch", event => {
   }
 });
 
+async function saveBadgeTimestamp(timestamp) {
+  try {
+    const cache = await caches.open(BADGE_CACHE);
+    const saved = await cache.match(siteUrl(BADGE_TIMESTAMP));
+    if (saved && Number(await saved.text()) >= timestamp) return;
+    await cache.put(siteUrl(BADGE_TIMESTAMP), new Response(String(timestamp)));
+  } catch (error) {
+    console.error("Could not save badge timestamp:", error);
+  }
+}
+
+// Saves first, so that a page opened in between does not clear the badge too early.
+async function setBadge(timestamp) {
+  if (!self.navigator || !("setAppBadge" in self.navigator)) return;
+  if (Number.isFinite(timestamp)) await saveBadgeTimestamp(timestamp);
+  try {
+    await self.navigator.setAppBadge();
+  } catch (error) {
+    console.error("Could not set badge:", error);
+  }
+}
+
+// One at a time, so that an older headline never replaces a newer one.
+let badgeQueue = Promise.resolve();
+
 self.addEventListener("push", event => {
   let message = {};
   try {
@@ -100,6 +130,8 @@ self.addEventListener("push", event => {
     icon: new URL("./icon-192.png", self.registration.scope).href,
     data: { url: message.url || null },
   }));
+  badgeQueue = badgeQueue.then(() => setBadge(message.timestamp));
+  event.waitUntil(badgeQueue);
 });
 
 self.addEventListener("notificationclick", event => {

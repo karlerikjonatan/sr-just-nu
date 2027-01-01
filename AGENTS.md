@@ -18,7 +18,7 @@ CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to 
 - `notify.js`: sends new headlines as push notifications after the archive has been pushed. Its logs are public: never print endpoints.
 - `push-worker/`: Cloudflare Worker storing push subscriptions, with its own `package.json`. Configured in `cloudflare.config.ts` and deployed by hand with the `cf` CLI. See its `README.md`.
 - `docs/index.html`: the whole website, with inline CSS and JavaScript.
-- `docs/service-worker.js`: offline caching and push notifications.
+- `docs/service-worker.js`: offline caching, push notifications and the app badge.
 - `docs/archive.json`: complete archive, in insertion order. Source of truth.
 - `docs/recent.json`: derived from the archive for initial page loading.
 - `docs/llms.txt`: data guide for outside AI tools, in Swedish.
@@ -56,6 +56,7 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 - The data format is also described in `docs/llms.txt` and in the JSON-LD `Dataset` in `docs/index.html`. Update both when fields, files, or URLs change.
 - Tests run the first plain `<script>` in `docs/index.html` against a minimal fake DOM, and match some CSS and metadata by regex. New DOM APIs may need stubs in `renderPage`.
 - The Worker URL and public VAPID key in `docs/index.html` must match the `PUSH_WORKER_URL` and `VAPID_PUBLIC_KEY` Actions variables.
+- The service worker saves the badge timestamp under a cache name and URL that `docs/index.html` repeats. Change them together. The name lacks the `sr-just-nu-` prefix, since those caches are removed on updates.
 - The push message built in `notify.js` is read by the `push` handler in `docs/service-worker.js`. Installed clients may run an older handler.
 
 ## Conventions
