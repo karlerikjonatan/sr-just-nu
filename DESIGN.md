@@ -47,6 +47,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 
 - Rubriken visas i två textspan: prefixet i rött och notisen i textfärgen.
 - Offline, eller när flödet inte kan uppdateras, visas en panel ovanför flödet om att rubrikerna är de senast hämtade.
+- När besökaren återvänder till en öppen sida laddas den om, utan meddelande, om det finns nya rubriker. Scrollpositionen kan då gå förlorad. Annars, eller om kontrollen misslyckas, ligger flödet och scrollpositionen kvar.
 - Om inga rubriker kan laddas visas en enkel textrad.
 - Notisknappen har konturikon i sekundär textfärg när notiser är av och fylld ikon i Just nu-rött när de är på. Den har ingen hover-effekt. Skärmläsare får namn och läge. Tillstånd efterfrågas först vid klick.
 - Om notiser inte kan slås på eller av behåller knappen sitt läge och inget felmeddelande visas. Där notiser inte stöds, till exempel på iPhone och iPad innan sidan har lagts till på hemskärmen, visas ingen knapp.

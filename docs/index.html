@@ -416,7 +416,7 @@
         dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
         const undated = archive.headlines.filter(headline => !headline.capturedAt).reverse();
         const ordered = dated.concat(undated);
-        // Headlines archived after the page was opened come first. They wait until the next visit.
+        // Headlines archived after the page was opened come first. They wait until the page is reloaded.
         const start = Math.max(0, ordered.findIndex(headline => seen.has(headline.text)));
         headlines = headlines.concat(ordered.slice(start).filter(headline => !seen.has(headline.text)));
         hasOlder = false;
@@ -452,6 +452,10 @@
       let observer;
       let recentLoaded = false;
       let recentFromCache = false;
+      let openedWith = new Set();
+      // Opening the page counts as a check, since it fetches the same headlines.
+      let checking = true;
+      let reloading = false;
 
       function updateConnectionStatus() {
         const offline = window.navigator && window.navigator.onLine === false;
@@ -598,15 +602,43 @@
         });
       }
 
-      const feed = createFeed(async file => {
-        const { data, fromCache } = await fetchArchive(file);
-        if (file === "recent.json") {
-          if (!Number.isInteger(data.total) || data.total < data.headlines.length) {
-            throw new Error("Arkivets format stöds inte");
-          }
-          recentFromCache = fromCache;
+      async function fetchRecent() {
+        const recent = await fetchArchive("recent.json");
+        const { total, headlines } = recent.data;
+        if (!Number.isInteger(total) || total < headlines.length) {
+          throw new Error("Arkivets format stöds inte");
         }
+        return recent;
+      }
+
+      const feed = createFeed(async file => {
+        if (file !== "recent.json") return (await fetchArchive(file)).data;
+        const { data, fromCache } = await fetchRecent();
+        recentFromCache = fromCache;
+        openedWith = new Set(data.headlines.map(headline => headline.text));
         return data;
+      });
+
+      // An installed app often resumes instead of reloading, so returning to the page looks for new headlines.
+      async function checkForNew() {
+        if (checking) return;
+        checking = true;
+        try {
+          const { data, fromCache } = await fetchRecent();
+          if (!fromCache && data.headlines.some(headline => !openedWith.has(headline.text))) {
+            reloading = true;
+            window.location.reload();
+          }
+        } catch (error) {
+          // The visitor keeps the feed they have, and the next return tries again.
+          console.error("Could not check for new headlines:", error);
+        } finally {
+          checking = reloading;
+        }
+      }
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") checkForNew();
       });
 
       async function showMore() {
@@ -641,7 +673,8 @@
           notice.className = "error";
           notice.textContent = "Just nu-flödet kunde inte laddas.";
           document.getElementById("main").append(notice);
-        });
+        })
+        .finally(() => { checking = false; });
     })();
 
     if (window.navigator && "serviceWorker" in window.navigator) {

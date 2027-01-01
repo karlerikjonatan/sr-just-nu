@@ -17,7 +17,7 @@ The latest 100 headlines in the archive.
 _Avoid_: Latest, first page
 
 **Feed**:
-The headlines a visitor sees, newest first and grouped by day. It covers the headlines known when the page was opened.
+The headlines a visitor sees, newest first and grouped by day. It covers the headlines known when the page was opened, and is brought up to date when the visitor returns to the page.
 _Avoid_: List, timeline
 
 **Offline copy**:

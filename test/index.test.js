@@ -279,7 +279,14 @@ async function renderPage(archive, options = {}) {
   ]);
   const listeners = {};
   const navigator = { onLine: options.online !== false, ...options.navigator };
-  const recent = 'recent' in options ? options.recent : recentArchive(archive.headlines);
+  // What the site answers with. Tests change it to let something happen while the page is open.
+  const site = {
+    recent: 'recent' in options ? options.recent : recentArchive(archive.headlines),
+    cached: Boolean(options.cached),
+    offline: false,
+    wait: null,
+  };
+  const page = { visibilityState: 'visible', reloads: 0 };
   const requests = [];
   let intersection;
   const IntersectionObserver = class {
@@ -293,9 +300,12 @@ async function renderPage(archive, options = {}) {
     document: {
       getElementById: id => nodes.get(id),
       createElement: element,
+      get visibilityState() { return page.visibilityState; },
+      addEventListener(name, callback) { listeners[name] = callback; },
     },
     window: {
       navigator,
+      location: { reload() { page.reloads++; } },
       addEventListener(name, callback) { listeners[name] = callback; },
       IntersectionObserver,
       ...options.window,
@@ -309,16 +319,29 @@ async function renderPage(archive, options = {}) {
       requests.push(url);
       if (url === 'archive.json' && options.failOlder && options.failOlder()) return { ok: false };
       if (url === 'archive.json' && options.waitForArchive) await options.waitForArchive;
+      if (site.wait) await site.wait;
+      if (site.offline) throw new TypeError('Failed to fetch');
       return {
         ok: true,
-        headers: new Headers(url === 'recent.json' && options.cached ? { 'X-SR-Just-Nu-Cache': 'fallback' } : {}),
-        json: async () => url === 'recent.json' ? recent : archive,
+        headers: new Headers(url === 'recent.json' && site.cached ? { 'X-SR-Just-Nu-Cache': 'fallback' } : {}),
+        json: async () => url === 'recent.json' ? site.recent : archive,
       };
     },
   });
   vm.runInContext(script, context);
-  await new Promise(resolve => setImmediate(resolve));
-  return { createFeed: context.createFeed, nodes, requests, listeners, navigator, intersect: () => intersection([{ isIntersecting: true }]) };
+  const settle = () => new Promise(resolve => setImmediate(resolve));
+  await settle();
+  const setVisibility = async state => {
+    page.visibilityState = state;
+    listeners.visibilitychange();
+    await settle();
+  };
+  return {
+    createFeed: context.createFeed, nodes, requests, listeners, navigator, site, page, settle,
+    intersect: () => intersection([{ isIntersecting: true }]),
+    hide: () => setVisibility('hidden'),
+    show: () => setVisibility('visible'),
+  };
 }
 
 function renderedHeadlines(nodes) {
@@ -534,6 +557,76 @@ test('page reflects connection changes without calling network data cached', asy
   navigator.onLine = true;
   listeners.online();
   assert.equal(status.hidden, true);
+});
+
+const earlier = headline('Just nu: Earlier', '2026-12-30T08:00:00.000Z');
+const later = headline('Just nu: Later', '2026-12-30T09:00:00.000Z');
+
+test('returning to the page reloads it once when there are new headlines', async () => {
+  const { site, page, requests, hide, show } = await renderPage(withHeadline(earlier));
+  site.recent = recentArchive([earlier, later]);
+  await hide();
+  assert.deepEqual(requests, ['recent.json']);
+  assert.equal(page.reloads, 0);
+  await show();
+  await hide();
+  await show();
+  assert.equal(page.reloads, 1);
+});
+
+test('returning to the page changes nothing without new headlines', async () => {
+  const { nodes, page, requests, hide, show } = await renderPage(withHeadline(earlier));
+  const before = [...nodes.get('flow').children];
+  await hide();
+  await show();
+  assert.deepEqual(requests, ['recent.json', 'recent.json']);
+  assert.equal(page.reloads, 0);
+  assert.deepEqual(nodes.get('flow').children, before);
+});
+
+test('returning to the page changes nothing when current headlines are unavailable', async () => {
+  for (const answer of [
+    { offline: true },
+    { cached: true },
+    { recent: null },
+    { recent: { ...recentArchive([earlier, later]), total: 0 } },
+  ]) {
+    const { nodes, site, page, hide, show } = await renderPage(withHeadline(earlier));
+    Object.assign(site, { recent: recentArchive([earlier, later]) }, answer);
+    await hide();
+    await show();
+    assert.equal(page.reloads, 0);
+    assert.deepEqual(nodes.get('main').children, []);
+    assert.equal(nodes.get('connection-status').hidden, true);
+    // The next return tries again.
+    Object.assign(site, { offline: false, cached: false, recent: recentArchive([earlier, later]) });
+    await hide();
+    await show();
+    assert.equal(page.reloads, 1);
+  }
+});
+
+test('quick repeated returns to the page share one check', async () => {
+  const { site, requests, settle, hide, show } = await renderPage(withHeadline(earlier));
+  let answer;
+  site.wait = new Promise(resolve => { answer = resolve; });
+  await show();
+  await hide();
+  await show();
+  assert.equal(requests.length, 2);
+  answer();
+  await settle();
+  await hide();
+  await show();
+  assert.equal(requests.length, 3);
+});
+
+test('returning to a page that could not load its headlines reloads it when they are available', async () => {
+  const { site, page, hide, show } = await renderPage(emptyArchive(), { recent: null });
+  site.recent = recentArchive([earlier]);
+  await hide();
+  await show();
+  assert.equal(page.reloads, 1);
 });
 
 function offlineWorker() {
