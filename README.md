@@ -16,7 +16,7 @@ Webbplatsen kan installeras på hemskärmen och visar de senast hämtade rubrike
 
 Megafonen nere till höger på webbplatsen slår på och av pushnotiser om nya rubriker. På iPhone och iPad måste webbplatsen först läggas till på hemskärmen. Notiserna skickas av arkivet, inte av Sveriges Radio.
 
-Om webbplatsen är installerad får appikonen också ett märke när nya rubriker har kommit, på enheter som stöder det.
+Om webbplatsen är installerad får appikonen också ett märke när nya rubriker har kommit, på enheter som stöder det. Märket är alltid siffran 1, oavsett hur många rubriker som har kommit.
 
 ## Integritet
 

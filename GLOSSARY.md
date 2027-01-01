@@ -29,5 +29,5 @@ A calendar date in the visitor's time zone, based on when a headline was first s
 _Avoid_: Date group, section
 
 **Badge**:
-A marker without a number on the installed app's icon. It means headlines have arrived since the visitor last looked at the archive, whether or not their notifications have been dismissed.
+A marker on the installed app's icon, always the number 1 and never a count. It means headlines have arrived since the visitor last looked at the archive, whether or not their notifications have been dismissed.
 _Avoid_: Counter, unread count

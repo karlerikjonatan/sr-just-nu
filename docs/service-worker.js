@@ -106,7 +106,8 @@ async function setBadge(timestamp) {
   if (!self.navigator || !("setAppBadge" in self.navigator)) return;
   if (Number.isFinite(timestamp)) await saveBadgeTimestamp(timestamp);
   try {
-    await self.navigator.setAppBadge();
+    // Always 1, not a count: iOS draws no badge without a number.
+    await self.navigator.setAppBadge(1);
   } catch (error) {
     console.error("Could not set badge:", error);
   }

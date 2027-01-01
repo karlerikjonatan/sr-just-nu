@@ -715,7 +715,8 @@ function createBadge() {
     set: false,
     navigator: {
       setAppBadge: async (...args) => {
-        assert.deepEqual(args, []);
+        // iOS draws nothing without a number, and the number must never count headlines.
+        assert.deepEqual(args, [1]);
         badge.set = true;
       },
       clearAppBadge: async () => { badge.set = false; },
