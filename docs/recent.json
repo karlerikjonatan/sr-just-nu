@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12827,
+  "total": 12828,
   "headlines": [
+    {
+      "text": "Just nu: Det är årets låt",
+      "articleUrl": "https://www.sverigesradio.se/artikel/midnight-sun-mest-spelade-laten-pa-svensktoppen-2026",
+      "capturedAt": "2027-01-01T17:02:32.290Z"
+    },
     {
       "text": "Just nu: Närmare 300 personer fast på färja",
       "articleUrl": "https://www.sverigesradio.se/artikel/narmare-300-personer-fast-pa-farja-utanfor-danmark",
@@ -496,11 +501,6 @@
       "text": "Just nu: Omvärldens reaktioner på attacken",
       "articleUrl": null,
       "capturedAt": "2026-12-28T15:17:30.435Z"
-    },
-    {
-      "text": "Just nu: Trump hyllar attacken mot Kuba",
-      "articleUrl": null,
-      "capturedAt": "2026-12-28T15:02:36.071Z"
     }
   ]
 }
