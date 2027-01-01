@@ -9,7 +9,7 @@ Archive of `Just nu:` headlines from Sveriges Radio. A Node.js scraper runs in G
 - `npm run check` in `push-worker/`: builds the Worker and checks its configuration without deploying. Needs `npm ci` there first. Do not run `cf deploy` or remote `cf d1` commands unless deployment is requested.
 - `node index.js`: scrapes the live site and rewrites `docs/*.json`. Do not run it unless live scraping is requested.
 
-CI uses Node.js 26 and runs the tests on pull requests, not on direct pushes to `main`.
+CI uses the Node.js version in `package.json` and runs the tests on pull requests, not on direct pushes to `main`.
 
 ## Files
 

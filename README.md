@@ -55,7 +55,7 @@ flowchart TD
 
 ## Utveckling
 
-Kräver Node.js; GitHub Actions använder version 26.
+Kräver den version av Node.js som anges i `package.json`.
 
 ```sh
 npm ci
