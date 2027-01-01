@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12823,
+  "total": 12824,
   "headlines": [
+    {
+      "text": "Just nu: Misstänkt mord – en anhållen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-anhallen-efter-misstankt-mord-i-vanersborg",
+      "capturedAt": "2027-01-01T14:47:26.378Z"
+    },
     {
       "text": "Just nu: Snökaos",
       "articleUrl": "https://www.sverigesradio.se/artikel/alla-bussar-i-vasteras-star-stilla",
@@ -496,11 +501,6 @@
       "text": "Just nu: Kommunen varnar – uppgifter läckta",
       "articleUrl": "https://www.sverigesradio.se/artikel/foretag-i-emmaboda-varnas-efter-datalacka",
       "capturedAt": "2026-12-28T13:27:30.056Z"
-    },
-    {
-      "text": "Just nu: Man döms – våldtog sitt barnbarn",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-i-vastmanland-doms-for-valdtakt-mot-sitt-barnbarn",
-      "capturedAt": "2026-12-28T11:57:34.050Z"
     }
   ]
 }
