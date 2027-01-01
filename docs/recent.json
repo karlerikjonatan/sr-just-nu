@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12820,
+  "total": 12821,
   "headlines": [
+    {
+      "text": "Just nu: Caroline Thompson är död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/caroline-thompson-dod-skrev-edward-scissorhands",
+      "capturedAt": "2027-01-01T13:07:50.058Z"
+    },
     {
       "text": "Just nu: Riksväg 70 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/riksvag-70-avstangd--2",
@@ -496,11 +501,6 @@
       "text": "Just nu: Attacken mot Kuba – detta vet vi",
       "articleUrl": "https://www.sverigesradio.se/artikel/usa-har-attackerat-kuba-lager-i-havanas-hamn-malet",
       "capturedAt": "2026-12-28T09:42:34.772Z"
-    },
-    {
-      "text": "Just nu: ”Vi ska segra”",
-      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
-      "capturedAt": "2026-12-28T08:52:28.175Z"
     }
   ]
 }
