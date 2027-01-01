@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12829,
+  "total": 12830,
   "headlines": [
+    {
+      "text": "Just nu: Masskrock på E20",
+      "articleUrl": "https://www.sverigesradio.se/artikel/masskrock-pa-e20",
+      "capturedAt": "2027-01-01T18:37:29.535Z"
+    },
     {
       "text": "Just nu: Pokémonligan har åkt fast",
       "articleUrl": "https://www.sverigesradio.se/artikel/tre-man-gripna-misstankta-for-stolder-av-pokemonkort",
@@ -496,11 +501,6 @@
       "text": "Just nu: Putin medger att roboten var rysk, enligt Stubb",
       "articleUrl": "https://www.sverigesradio.se/artikel/stubb-putin-medger-att-roboten-var-rysk",
       "capturedAt": "2026-12-28T15:32:58.291Z"
-    },
-    {
-      "text": "Just nu: Stubb: Putin medger att roboten var rysk",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stubb-putin-medger-att-roboten-var-rysk",
-      "capturedAt": "2026-12-28T15:27:35.597Z"
     }
   ]
 }
