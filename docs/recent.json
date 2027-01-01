@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12825,
+  "total": 12826,
   "headlines": [
+    {
+      "text": "Just nu: Snökaos",
+      "articleUrl": "https://www.sverigesradio.se/artikel/gul-varning-for-snofall-i-vastmanland-risk-for-halka",
+      "capturedAt": "2027-01-01T15:12:29.433Z"
+    },
     {
       "text": "Just nu: Misstänkt mord under nyårsnatten",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-anhallen-efter-misstankt-mord-i-vanersborg",
@@ -496,11 +501,6 @@
       "text": "Just nu: President Trump håller presskonferens",
       "articleUrl": null,
       "capturedAt": "2026-12-28T14:52:39.394Z"
-    },
-    {
-      "text": "Just nu: En släppt efter dubbelmordet i Tallkrogen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/en-av-de-gripna-efter-dubbelmordet-i-tallkrogen-slappt",
-      "capturedAt": "2026-12-28T14:27:54.337Z"
     }
   ]
 }
