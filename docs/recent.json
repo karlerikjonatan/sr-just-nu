@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12821,
+  "total": 12822,
   "headlines": [
+    {
+      "text": "Just nu: PL-spelare försvunnen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/pl-spelare-forsvunnen-aldrig-sett-nagot-liknande",
+      "capturedAt": "2027-01-01T13:47:25.132Z"
+    },
     {
       "text": "Just nu: Caroline Thompson är död",
       "articleUrl": "https://www.sverigesradio.se/artikel/caroline-thompson-dod-skrev-edward-scissorhands",
@@ -496,11 +501,6 @@
       "text": "Just nu: Larm om brand var tv-brasa",
       "articleUrl": "https://www.sverigesradio.se/artikel/larm-om-brand-i-soraker-var-digital-brasa",
       "capturedAt": "2026-12-28T09:52:32.369Z"
-    },
-    {
-      "text": "Just nu: Attacken mot Kuba – detta vet vi",
-      "articleUrl": "https://www.sverigesradio.se/artikel/usa-har-attackerat-kuba-lager-i-havanas-hamn-malet",
-      "capturedAt": "2026-12-28T09:42:34.772Z"
     }
   ]
 }
