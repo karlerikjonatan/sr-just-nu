@@ -40,7 +40,7 @@ CI uses the Node.js version in `package.json` and runs the tests on pull request
 
 - Archive JSON uses `schemaVersion: 2` and a `headlines` array.
 - Each headline has exact `text`, nullable ISO 8601 `capturedAt` (as produced by `toISOString()`), and nullable absolute HTTP(S) `articleUrl`.
-- Headline text is unique; comparison is exact and case-sensitive.
+- The pair of `text` and `articleUrl` is unique; comparison is exact and case-sensitive. `addHeadlines` is stricter: a repeated text is added only with a link that differs from every archived one, and not when a dated headline with that text has no link.
 - Dated entries display newest first; undated entries follow in reverse insertion order.
 - `recent.json` holds the first 100 items in display order plus `total`, the full archive count.
 - A missing or invalid archive must fail, never start over empty.
@@ -49,7 +49,7 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 
 ## Changes that span files
 
-- Validation and ordering exist in both `archive.js` and `docs/index.html`, and removal of the `Just nu:` prefix in both `notify.js` and `docs/index.html`. The copies are deliberate, so the page depends on no extra script. Change them together; tests run the same examples through both. Only the collector rejects duplicates.
+- Validation, ordering and `headlineKey` exist in both `archive.js` and `docs/index.html`, and removal of the `Just nu:` prefix in both `notify.js` and `docs/index.html`. The copies are deliberate, so the page depends on no extra script. Change them together; tests run the same examples through both. Only the collector rejects duplicates.
 - In `docs/index.html`, `createFeed` owns paging, archive loading and day grouping, and never touches the DOM. Test that behavior through `openFeed`; use `renderPage` for markup, links and connection messages.
 - Every online visit refreshes the offline copy, so `CACHE_NAME` in `docs/service-worker.js` stays fixed. Add any new file the page needs to run to `OFFLINE_FILES`.
 - The `X-SR-Just-Nu-Cache` header links the service worker to the offline notice in `docs/index.html`.

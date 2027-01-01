@@ -41,7 +41,7 @@ function browser() {
 // The collector and the page validate separately, so both are tested with these.
 const validArchive = {
   schemaVersion: 2,
-  headlines: [headline('Just nu: A'), headline('Just nu: a', '2026-06-18T18:59:34.400Z', 'https://example.com')],
+  headlines: [headline('Just nu: A'), headline('Just nu: A', '2026-06-18T18:59:34.400Z', 'https://example.com')],
 };
 const withHeadline = item => ({ schemaVersion: 2, headlines: [item] });
 const invalidArchives = {
@@ -62,12 +62,17 @@ const invalidArchives = {
 };
 const duplicateArchive = { schemaVersion: 2, headlines: [headline('Just nu: A'), headline('Just nu: A')] };
 
-test('archive saves and loads only valid data with exact unique texts', t => {
+test('archive saves and loads only valid data without duplicates', t => {
   const { directory, archivePath } = fixture(t);
   saveArchive(validArchive, archivePath);
   assert.deepEqual(loadArchive(archivePath), validArchive);
   const invalidPath = path.join(directory, 'invalid.json');
-  for (const [name, invalid] of Object.entries({ ...invalidArchives, duplicate: duplicateArchive })) {
+  const linked = headline('Just nu: A', null, 'https://example.com');
+  const duplicates = {
+    duplicate: duplicateArchive,
+    'duplicate with a link': { schemaVersion: 2, headlines: [linked, { ...linked, capturedAt: '2026-06-18T18:59:34.400Z' }] },
+  };
+  for (const [name, invalid] of Object.entries({ ...invalidArchives, ...duplicates })) {
     assert.throws(() => saveArchive(invalid, archivePath), /Invalid archive/, name);
     assert.deepEqual(loadArchive(archivePath), validArchive, name);
     fs.writeFileSync(invalidPath, JSON.stringify(invalid));
@@ -111,13 +116,13 @@ test('saving writes only changed files and repairs recent headlines', t => {
   }
 });
 
-test('archive adds each text once, last and in the order found', () => {
+test('archive adds each headline once, last and in the order found', () => {
   const capturedAt = '2026-06-19T10:00:00.000Z';
   const old = headline('Just nu: Old', null, 'https://example.com/old');
   const archive = { schemaVersion: 2, headlines: [old] };
   const found = [
     { text: 'Just nu: New', articleUrl: 'https://example.com/new' },
-    { text: 'Just nu: Old', articleUrl: 'https://example.com/changed' },
+    { text: 'Just nu: Old', articleUrl: 'https://example.com/old' },
     { text: 'Just nu: New', articleUrl: null },
     { text: 'Just nu: new', articleUrl: null },
   ];
@@ -126,6 +131,32 @@ test('archive adds each text once, last and in the order found', () => {
   assert.deepEqual(result, { archive: { schemaVersion: 2, headlines: [old, ...added] }, added });
   assert.deepEqual(archive.headlines, [old]);
   assert.deepEqual(addHeadlines(result.archive, found, capturedAt), { archive: result.archive, added: [] });
+});
+
+test('archive adds a repeated text only when it links to another article', () => {
+  const time = '2026-06-18T10:00:00.000Z';
+  const [a, b, c] = ['a', 'b', 'c'].map(name => `https://example.com/${name}`);
+  const undated = headline('Just nu: A');
+  const unlinked = headline('Just nu: A', time);
+  const linked = url => headline('Just nu: A', time, url);
+  const cases = [
+    ['same link', [linked(a)], a, false],
+    ['same link as an earlier repeat', [linked(a), linked(b)], a, false],
+    ['another link', [linked(a), linked(b)], c, true],
+    ['link after an undated headline', [undated], a, true],
+    ['another link after an undated headline and a repeat', [undated, linked(a)], b, true],
+    ['link added to a dated headline', [unlinked], a, false],
+    ['another link, but a dated headline lacks one', [unlinked, linked(a)], b, false],
+    ['no link after a link', [linked(a)], null, false],
+    ['no link after an undated headline', [undated], null, false],
+    ['no link again', [unlinked], null, false],
+  ];
+  for (const [name, headlines, articleUrl, isNew] of cases) {
+    const { added } = addHeadlines({ schemaVersion: 2, headlines }, [{ text: 'Just nu: A', articleUrl }], time);
+    assert.equal(added.length, isNew ? 1 : 0, name);
+  }
+  const found = [a, b, a].map(articleUrl => ({ text: 'Just nu: A', articleUrl }));
+  assert.deepEqual(addHeadlines(emptyArchive(), found, time).added, [linked(a), linked(b)]);
 });
 
 test('recent archive contains the first 100 items in display order', t => {
@@ -456,6 +487,17 @@ test('feed leaves out headlines archived after the page was opened', async () =>
   assert.deepEqual(view.days.map(day => day.count), [150]);
 });
 
+test('feed shows a repeated text for every article', async () => {
+  const repeat = (time, name) => headline('Just nu: Repeat', time, `https://example.com/${name}`);
+  const latest = repeat('2026-06-20T10:00:00.000Z', 'latest');
+  const late = repeat('2026-06-21T10:00:00.000Z', 'late');
+  const known = [repeat('2026-06-01T10:00:00.000Z', 'old'), ...numbered(120, '2026-06-19T10:00:00.000Z'), latest];
+  // The late one was archived after the page was opened, so it waits until the page is reloaded.
+  const { showMore } = await openFeed(known, [...known, late]);
+  const shown = (await showMore()).days.flatMap(day => day.headlines);
+  assert.deepEqual(shown, orderHeadlines(known));
+});
+
 test('page adds the count to a cut-off day without redrawing it', async () => {
   const { nodes, intersect } = await renderPage({
     schemaVersion: 2, headlines: numbered(101, '2026-06-19T10:00:00.000Z'),
@@ -570,6 +612,16 @@ test('returning to the page reloads it once when there are new headlines', async
   assert.deepEqual(requests, ['recent.json']);
   assert.equal(page.reloads, 0);
   await show();
+  await hide();
+  await show();
+  assert.equal(page.reloads, 1);
+});
+
+test('returning to the page reloads it when a text is repeated for another article', async () => {
+  const first = { ...earlier, articleUrl: 'https://example.com/first' };
+  const repeat = { ...first, capturedAt: later.capturedAt, articleUrl: 'https://example.com/second' };
+  const { site, page, hide, show } = await renderPage(withHeadline(first));
+  site.recent = recentArchive([first, repeat]);
   await hide();
   await show();
   assert.equal(page.reloads, 1);

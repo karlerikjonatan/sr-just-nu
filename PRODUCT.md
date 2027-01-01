@@ -24,7 +24,7 @@ Statisk GitHub Pages-sida. De 100 senaste rubrikerna läses från `docs/recent.j
 
 ## Capabilities and Constraints
 
-- Arkiverar varje unik rubriktext en gång och ändrar den inte i efterhand.
+- Arkiverar varje rubrik en gång och ändrar den inte i efterhand. Samma rubriktext arkiveras igen bara när den länkar till en annan artikel, och visas då som vilken ny rubrik som helst.
 - Tidpunkten anger när rubriken först observerades, inte när den publicerades. Äldre rubriker saknar tidpunkt och länk.
 - Går att installera på hemskärmen och visar de senast hämtade rubrikerna offline.
 - Söker efter nya rubriker när besökaren återvänder till en redan öppen sida.

@@ -377,6 +377,11 @@
   </main>
 
   <script>
+    // The same text may appear again for another article.
+    function headlineKey({ text, articleUrl }) {
+      return JSON.stringify([text, articleUrl]);
+    }
+
     // The feed: paging, loading older headlines and grouping by day. It knows nothing about the DOM.
     // load(file) resolves to validated archive data. A failed showMore() changes nothing and can be retried.
     function createFeed(load) {
@@ -411,14 +416,14 @@
 
       async function loadOlder() {
         const archive = await load("archive.json");
-        const seen = new Set(headlines.map(headline => headline.text));
+        const seen = new Set(headlines.map(headlineKey));
         const dated = archive.headlines.filter(headline => headline.capturedAt);
         dated.sort((a, b) => new Date(b.capturedAt) - new Date(a.capturedAt));
         const undated = archive.headlines.filter(headline => !headline.capturedAt).reverse();
         const ordered = dated.concat(undated);
         // Headlines archived after the page was opened come first. They wait until the page is reloaded.
-        const start = Math.max(0, ordered.findIndex(headline => seen.has(headline.text)));
-        headlines = headlines.concat(ordered.slice(start).filter(headline => !seen.has(headline.text)));
+        const start = Math.max(0, ordered.findIndex(headline => seen.has(headlineKey(headline))));
+        headlines = headlines.concat(ordered.slice(start).filter(headline => !seen.has(headlineKey(headline))));
         hasOlder = false;
       }
 
@@ -651,8 +656,8 @@
         const { data, fromCache } = await fetchRecent();
         // GitHub Pages may briefly answer with an older version than the one the page was opened with.
         if (fromCache || latestTime(data.headlines) < latestTime(openedWith)) return;
-        const known = new Set(openedWith.map(headline => headline.text));
-        if (data.headlines.some(headline => !known.has(headline.text))) {
+        const known = new Set(openedWith.map(headlineKey));
+        if (data.headlines.some(headline => !known.has(headlineKey(headline)))) {
           reloading = true;
           window.location.reload();
           return;

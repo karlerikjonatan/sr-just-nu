@@ -13,7 +13,7 @@ Webbsidan läser in rubrikerna med JavaScript. Hämta JSON-filerna direkt i stä
 
 Båda filerna är JSON-objekt med `schemaVersion` (2) och listan `headlines`. Varje rubrik har:
 
-- `text` (sträng): exakt rubriktext, unik i arkivet.
+- `text` (sträng): exakt rubriktext. Samma text kan förekomma flera gånger med olika `articleUrl`, så använd inte texten ensam som nyckel.
 - `capturedAt` (sträng eller null): när rubriken först observerades, i UTC enligt ISO 8601. Det är inte publiceringstiden.
 - `articleUrl` (sträng eller null): länk som hittades intill rubriken, oftast till artikeln hos Sveriges Radio.
 
