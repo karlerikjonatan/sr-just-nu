@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12832,
+  "total": 12833,
   "headlines": [
+    {
+      "text": "Just nu: Brasiliansk fotbollsspelare död",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brasiliansk-fotbollsspelare-dod-efter-skada-pa-traning",
+      "capturedAt": "2027-01-01T19:32:54.315Z"
+    },
     {
       "text": "Just nu: En svårt skadad efter lägenhetsbrand",
       "articleUrl": "https://www.sverigesradio.se/artikel/lagenhetsbrand-i-vallby-kvinna-allvarligt-skadad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Nya serien slår tittarrekord",
       "articleUrl": "https://www.sverigesradio.se/artikel/nya-harry-potter-satter-tittarrekord",
       "capturedAt": "2026-12-29T05:27:55.502Z"
-    },
-    {
-      "text": "Just nu: Krock med träd – en till sjukhus",
-      "articleUrl": "https://www.sverigesradio.se/artikel/en-person-ford-i-ambulans-till-sjukhus-krock-med-trad",
-      "capturedAt": "2026-12-29T05:12:39.943Z"
     }
   ]
 }
