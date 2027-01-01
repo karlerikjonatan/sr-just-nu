@@ -1,12 +1,14 @@
 {
   "name": "sr-just-nu",
-  "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
   "repository": {
     "type": "git",
     "url": "git+https://github.com/karlerikjonatan/sr-just-nu.git"
   },
   "homepage": "https://karlerikjonatan.github.io/sr-just-nu/",
+  "engines": {
+    "node": "26"
+  },
   "scripts": {
     "test": "node --test"
   },
