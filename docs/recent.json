@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12813,
+  "total": 12814,
   "headlines": [
+    {
+      "text": "Just nu: Sverige krossat av USA i natt",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-krossat-av-usa-med-6-2-i-jvm",
+      "capturedAt": "2027-01-01T04:52:32.344Z"
+    },
     {
       "text": "Just nu: Stor brand – åtta hus nu obeboeliga",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhuslanga-i-lextorp-stor-insats",
@@ -496,11 +501,6 @@
       "text": "Just nu: Ukrainsk attack mot rysk vapenfabrik",
       "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-uppges-ha-attackerat-rysk-vapenfabrik",
       "capturedAt": "2026-12-28T02:42:40.709Z"
-    },
-    {
-      "text": "Just nu: Sverige tog första vinsten i JVM",
-      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-tog-forsta-vinsten-i-jvm-besegrade-slovakien",
-      "capturedAt": "2026-12-27T23:27:30.928Z"
     }
   ]
 }
