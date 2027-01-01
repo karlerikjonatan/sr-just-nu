@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12826,
+  "total": 12827,
   "headlines": [
+    {
+      "text": "Just nu: Närmare 300 personer fast på färja",
+      "articleUrl": "https://www.sverigesradio.se/artikel/narmare-300-personer-fast-pa-farja-utanfor-danmark",
+      "capturedAt": "2027-01-01T16:02:27.400Z"
+    },
     {
       "text": "Just nu: Snökaos",
       "articleUrl": "https://www.sverigesradio.se/artikel/gul-varning-for-snofall-i-vastmanland-risk-for-halka",
@@ -496,11 +501,6 @@
       "text": "Just nu: Trump hyllar attacken mot Kuba",
       "articleUrl": null,
       "capturedAt": "2026-12-28T15:02:36.071Z"
-    },
-    {
-      "text": "Just nu: President Trump håller presskonferens",
-      "articleUrl": null,
-      "capturedAt": "2026-12-28T14:52:39.394Z"
     }
   ]
 }
