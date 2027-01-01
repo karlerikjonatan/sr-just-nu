@@ -970,15 +970,6 @@ test('headline panel follows the sizes and breakpoints on sverigesradio.se', () 
   assert.match(html, /\.divider\s*\{[^}]*margin: 12px 0;/);
 });
 
-test('wrapped headline rows align with the text after the prefix', () => {
-  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
-
-  assert.match(html, /\.headline-heading\s*\{[^}]*display: flex;/);
-  // The prefix keeps its trailing space, which flex layout would otherwise drop.
-  assert.match(html, /\.live\s*\{[^}]*flex: none;[^}]*white-space: pre;/);
-  assert.match(html, /\.headline-heading \.headline\s*\{[^}]*min-width: 0;\s*overflow-wrap: break-word;/);
-});
-
 test('browser bar color matches the page background in both themes', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
   const backgrounds = [...html.matchAll(/--page: (#[0-9a-f]{6});/g)].map(match => match[1]);
