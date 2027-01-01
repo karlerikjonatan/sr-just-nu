@@ -8,11 +8,11 @@ web
 
 ## Users
 
-Besökare som snabbt vill se de senaste Just nu-notiserna från Sveriges Radio, eller bläddra bland äldre.
+Besökare som snabbt vill se de senaste Just nu-rubrikerna från Sveriges Radio, eller bläddra bland äldre.
 
 ## Product Purpose
 
-Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, sverigesradio.se.
+Ett inofficiellt arkiv över Just nu-rubriker från Sveriges Radios webbplats, sverigesradio.se.
 
 ## Positioning
 
@@ -28,7 +28,7 @@ Statisk GitHub Pages-sida. De 100 senaste rubrikerna läses från `docs/recent.j
 - Tidpunkten anger när rubriken först observerades, inte när den publicerades. Äldre rubriker saknar tidpunkt och länk.
 - Går att installera på hemskärmen och visar de senast hämtade rubrikerna offline.
 - Söker efter nya rubriker när besökaren återvänder till en redan öppen sida.
-- Skickar pushnotiser om nya rubriker till besökare som själva har slagit på dem.
+- Skickar pushnotiser om nya rubriker till besökare som själva har slagit på dem. När en rubrik om samma artikel formuleras om ersätter den nya notisen den tidigare, om den fortfarande visas.
 - Markerar den installerade appens ikon när rubriker har kommit sedan besökaren senast såg arkivet. Märket är utan siffra, så att en dags frånvaro inte ser ut som en hög att beta av.
 - Webbplatsen har ingen server och inget ramverk. Undantaget är en Cloudflare Worker med en databas som bara lagrar pushprenumerationer.
 - Sidvisningar räknas med Cloudflare Web Analytics, utan kakor och utan att besökare identifieras. Sidan ska fungera lika bra när skriptet blockeras.

@@ -1,6 +1,6 @@
 # Just nu: Sveriges Radio
 
-> Ett automatiskt arkiv över Just nu-notiser från Sveriges Radios webbplats, sverigesradio.se. Alla rubriker finns som öppet läsbar JSON, utan inloggning eller API-nyckel.
+> Ett inofficiellt arkiv över Just nu-rubriker från Sveriges Radios webbplats, sverigesradio.se. Alla rubriker finns som öppet läsbar JSON, utan inloggning eller API-nyckel.
 
 Webbsidan läser in rubrikerna med JavaScript. Hämta JSON-filerna direkt i stället för att tolka HTML-sidan. Börja med `recent.json`; hämta `archive.json` (cirka 1,8 MB) bara när äldre rubriker behövs.
 
@@ -21,7 +21,7 @@ Båda filerna är JSON-objekt med `schemaVersion` (2) och listan `headlines`. Va
 
 - Ett inofficiellt arkiv som inte drivs av Sveriges Radio. Rubrikerna kommer från sverigesradio.se, och eventuella rättigheter till dem tillhör Sveriges Radio.
 - Tidpunkter finns från och med den 16 oktober 2026. Äldre rubriker har `capturedAt: null` och `articleUrl: null`. Ange inget datum för dem.
-- Sveriges Radios startsida läses av var femte minut. Arkivet kan ändå sakna notiser.
+- Sveriges Radios startsida läses av var femte minut. Arkivet kan ändå sakna rubriker.
 - En rubrik beskriver läget när den publicerades. Kontrollera källartikeln innan uppgiften återges som aktuell.
 - Ange Sveriges Radio som källa till rubrikerna och länka till `articleUrl` när den finns.
 

@@ -53,6 +53,7 @@ Preserve validation, URL scheme checks, and atomic writes when changing storage 
 - In `docs/index.html`, `createFeed` owns paging, archive loading and day grouping, and never touches the DOM. Test that behavior through `openFeed`; use `renderPage` for markup, links and connection messages.
 - Every online visit refreshes the offline copy, so `CACHE_NAME` in `docs/service-worker.js` stays fixed. Add any new file the page needs to run to `OFFLINE_FILES`.
 - The `X-SR-Just-Nu-Cache` header links the service worker to the offline notice in `docs/index.html`.
+- The short Swedish description is repeated in `README.md`, `PRODUCT.md`, `docs/index.html`, `docs/site.webmanifest` and `docs/llms.txt`; a test keeps them identical. The GitHub repository description uses it too, and is updated by hand with `gh repo edit`.
 - The data format is also described in `docs/llms.txt` and in the JSON-LD `Dataset` in `docs/index.html`. Update both when fields, files, or URLs change.
 - Tests run the first plain `<script>` in `docs/index.html` against a minimal fake DOM, and match some CSS and metadata by regex. New DOM APIs may need stubs in `renderPage`.
 - The Worker URL and public VAPID key in `docs/index.html` must match the `PUSH_WORKER_URL` and `VAPID_PUBLIC_KEY` Actions variables.
