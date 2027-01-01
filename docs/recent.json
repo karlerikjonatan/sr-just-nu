@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12815,
+  "total": 12816,
   "headlines": [
+    {
+      "text": "Just nu: Stökig nyårsnatt – fyrverkerier mot polisen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/stokig-nyarsnatt-raketer-mot-polisen-och-radhusbrand",
+      "capturedAt": "2027-01-01T06:17:29.984Z"
+    },
     {
       "text": "Just nu: ”La Bamba”-stjärnan har dött",
       "articleUrl": "https://www.sverigesradio.se/artikel/louie-perez-har-dott-blev-varldskand-med-la-bamba",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tomten bröt sig in – polisen nedringd",
       "articleUrl": "https://www.sverigesradio.se/artikel/stoldtomte-fick-polisen-nedringda-efter-inbrott-i-norrkoping",
       "capturedAt": "2026-12-28T05:07:30.314Z"
-    },
-    {
-      "text": "Just nu: Rysk vapenfabrik attackerad",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-uppges-ha-attackerat-rysk-vapenfabrik",
-      "capturedAt": "2026-12-28T02:47:31.803Z"
     }
   ]
 }
