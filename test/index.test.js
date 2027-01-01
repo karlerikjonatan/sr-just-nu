@@ -607,19 +607,46 @@ test('returning to the page changes nothing when current headlines are unavailab
   }
 });
 
-test('quick repeated returns to the page share one check', async () => {
-  const { site, requests, settle, hide, show } = await renderPage(withHeadline(earlier));
-  let answer;
-  site.wait = new Promise(resolve => { answer = resolve; });
+test('returns during a check lead to one more check afterwards, never an overlapping one', async () => {
+  const { site, page, requests, settle, hide, show } = await renderPage(withHeadline(earlier));
+  let fail;
+  site.wait = new Promise((resolve, reject) => { fail = reject; });
   await show();
-  await hide();
-  await show();
+  for (let i = 0; i < 3; i++) {
+    await hide();
+    await show();
+  }
   assert.equal(requests.length, 2);
-  answer();
+  // An app suspended during a check may come back much later, when the old request fails.
+  site.wait = null;
+  site.recent = recentArchive([earlier, later]);
+  fail(new TypeError('Failed to fetch'));
   await settle();
+  assert.equal(requests.length, 3);
+  assert.equal(page.reloads, 1);
+});
+
+test('returning to the page ignores a response older than the feed', async () => {
+  const items = Array.from({ length: 101 }, (_, i) =>
+    headline(`Just nu: ${i}`, new Date(Date.UTC(2026, 11, 30, 8, i)).toISOString()));
+  const { site, page, hide, show } = await renderPage({ schemaVersion: 2, headlines: items });
+  site.recent = recentArchive(items.slice(0, 100));
   await hide();
   await show();
-  assert.equal(requests.length, 3);
+  assert.equal(page.reloads, 0);
+});
+
+test('returning to the page removes the offline message once the feed is known to be current', async () => {
+  const { nodes, site, page, hide, show } = await renderPage(withHeadline(earlier), { cached: true });
+  const status = nodes.get('connection-status');
+  await hide();
+  await show();
+  assert.equal(status.hidden, false);
+  site.cached = false;
+  await hide();
+  await show();
+  assert.equal(status.hidden, true);
+  assert.equal(page.reloads, 0);
 });
 
 test('returning to a page that could not load its headlines reloads it when they are available', async () => {

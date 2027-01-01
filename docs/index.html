@@ -462,9 +462,10 @@
       let observer;
       let recentLoaded = false;
       let recentFromCache = false;
-      let openedWith = new Set();
+      let openedWith = [];
       // Opening the page counts as a check, since it fetches the same headlines.
       let checking = true;
+      let returned = false;
       let reloading = false;
 
       function updateConnectionStatus() {
@@ -621,53 +622,66 @@
         return recent;
       }
 
+      const latestTime = headlines => headlines.length && headlines[0].capturedAt ? Date.parse(headlines[0].capturedAt) : 0;
+
       // Notifications are sent before the headline has been published, so the badge stays until the feed has
       // caught up with the time saved by the service worker. Both names must match service-worker.js.
-      async function clearSeenBadge(latest) {
+      async function clearSeenBadge(headlines) {
         if (document.visibilityState !== "visible" || !("caches" in window)) return;
         try {
           const cache = await window.caches.open("badge-sr-just-nu");
           const saved = await cache.match("./badge-timestamp");
           const timestamp = saved ? Number(await saved.text()) : 0;
-          if (timestamp <= (latest ? Date.parse(latest) : 0)) await clearBadge();
+          if (timestamp <= latestTime(headlines)) await clearBadge();
         } catch (error) {
           console.error("Could not read badge timestamp:", error);
         }
       }
 
-      const latestTime = headlines => headlines.length ? headlines[0].capturedAt : null;
-
       const feed = createFeed(async file => {
         if (file !== "recent.json") return (await fetchArchive(file)).data;
         const { data, fromCache } = await fetchRecent();
         recentFromCache = fromCache;
-        openedWith = new Set(data.headlines.map(headline => headline.text));
+        openedWith = data.headlines;
         return data;
       });
 
       // An installed app often resumes instead of reloading, so returning to the page looks for new headlines.
       async function checkForNew() {
+        const { data, fromCache } = await fetchRecent();
+        // GitHub Pages may briefly answer with an older version than the one the page was opened with.
+        if (fromCache || latestTime(data.headlines) < latestTime(openedWith)) return;
+        const known = new Set(openedWith.map(headline => headline.text));
+        if (data.headlines.some(headline => !known.has(headline.text))) {
+          reloading = true;
+          window.location.reload();
+          return;
+        }
+        recentFromCache = false;
+        updateConnectionStatus();
+        await clearSeenBadge(data.headlines);
+      }
+
+      // A return during a check leads to one more afterwards, since the app may have been suspended in between.
+      async function handleReturns() {
         if (checking) return;
         checking = true;
-        try {
-          const { data, fromCache } = await fetchRecent();
-          if (fromCache) return;
-          if (data.headlines.some(headline => !openedWith.has(headline.text))) {
-            reloading = true;
-            window.location.reload();
-          } else {
-            await clearSeenBadge(latestTime(data.headlines));
+        while (returned && !reloading) {
+          returned = false;
+          try {
+            await checkForNew();
+          } catch (error) {
+            // The visitor keeps the feed they have, and the next return tries again.
+            console.error("Could not check for new headlines:", error);
           }
-        } catch (error) {
-          // The visitor keeps the feed they have, and the next return tries again.
-          console.error("Could not check for new headlines:", error);
-        } finally {
-          checking = reloading;
         }
+        checking = false;
       }
 
       document.addEventListener("visibilitychange", () => {
-        if (document.visibilityState === "visible") checkForNew();
+        if (document.visibilityState !== "visible") return;
+        returned = true;
+        handleReturns();
       });
 
       async function showMore() {
@@ -696,7 +710,7 @@
             });
             observer.observe(sentinel);
           }
-          if (!recentFromCache) clearSeenBadge(view.days.length ? latestTime(view.days[0].headlines) : null);
+          if (!recentFromCache) clearSeenBadge(openedWith);
         })
         .catch(() => {
           const notice = document.createElement("p");
@@ -704,7 +718,10 @@
           notice.textContent = "Just nu-flödet kunde inte laddas.";
           document.getElementById("main").append(notice);
         })
-        .finally(() => { checking = false; });
+        .finally(() => {
+          checking = false;
+          handleReturns();
+        });
     })();
 
     if (window.navigator && "serviceWorker" in window.navigator) {
