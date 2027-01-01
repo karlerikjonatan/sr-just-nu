@@ -4,18 +4,22 @@ const path = require('node:path');
 
 const ARCHIVE_PATH = path.join(__dirname, 'docs', 'archive.json');
 
+// The same text may be archived again for another article.
+const headlineKey = ({ text, articleUrl }) => JSON.stringify([text, articleUrl]);
+
 function validateArchive(archive) {
   const fail = message => { throw new Error(`Invalid archive: ${message}`); };
   if (!archive || archive.schemaVersion !== 2 || !Array.isArray(archive.headlines)) {
     fail('expected schemaVersion 2 with a headlines array');
   }
-  const texts = new Set();
+  const keys = new Set();
   for (const headline of archive.headlines) {
     if (!headline || typeof headline.text !== 'string' || !headline.text.trim()) {
       fail('headline must have nonempty text');
     }
-    if (texts.has(headline.text)) fail('duplicate headline');
-    texts.add(headline.text);
+    const key = headlineKey(headline);
+    if (keys.has(key)) fail('duplicate headline');
+    keys.add(key);
     if (headline.capturedAt !== null) {
       if (typeof headline.capturedAt !== 'string') fail('invalid observation time');
       const date = new Date(headline.capturedAt);
@@ -63,14 +67,21 @@ function orderHeadlines(headlines) {
   return dated.concat(textOnly);
 }
 
-// Each text is archived once, the first time it is seen. Returns a new archive and what was added to it.
+// Whether a found headline is the same as an archived one with the same text. A missing link is not
+// a different article, so only a link can tell them apart. Undated headlines are from before links
+// and times were saved, and are assumed to be about something else when the text returns with a link.
+function isSameHeadline(archived, articleUrl) {
+  if (!articleUrl || archived.articleUrl === articleUrl) return true;
+  return !archived.articleUrl && archived.capturedAt !== null;
+}
+
+// Each headline is archived once, the first time it is seen. Returns a new archive and what was added to it.
 function addHeadlines(archive, found, capturedAt) {
-  const seenTexts = new Set(archive.headlines.map(headline => headline.text));
   const added = [];
   for (const { text, articleUrl } of found) {
-    if (seenTexts.has(text)) continue;
-    seenTexts.add(text);
-    added.push({ text, articleUrl, capturedAt });
+    const isKnown = [...archive.headlines, ...added]
+      .some(headline => headline.text === text && isSameHeadline(headline, articleUrl));
+    if (!isKnown) added.push({ text, articleUrl, capturedAt });
   }
   return { archive: { ...archive, headlines: [...archive.headlines, ...added] }, added };
 }

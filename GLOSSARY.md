@@ -5,7 +5,7 @@ An unofficial archive of the `Just nu:` headlines on Sveriges Radio's website, a
 ## Language
 
 **Headline**:
-A unique `Just nu:` text, archived the first time it is seen. A reworded text is a new headline. In Swedish: "Just nu-rubrik", or "rubrik" for short; "notis" means only a push notification.
+A `Just nu:` text for one article, archived the first time it is seen. A reworded text is a new headline, and so is a repeated text that links to a different article. A missing link is not a different article, except that older headlines without a time are assumed to be about something else. In Swedish: "Just nu-rubrik", or "rubrik" for short; "notis" means only a push notification.
 _Avoid_: Notice, news item, entry
 
 **Archive**:
