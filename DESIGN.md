@@ -33,7 +33,7 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 - Datumrubrik med antal rubriker, ovanför panelen på sidbakgrunden. Antalet utelämnas tills det är känt, eftersom den sista dagen kan fortsätta bland äldre rubriker som inte har hämtats. Rubriker utan tidpunkt samlas under ”Datum saknas”.
 - Tunn avskiljare mellan varje Just nu-rad.
 - Rader med datum och källänk är klickbara; övriga visas som text.
-- Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll. Länken till sverigesradio.se är alltid understruken, har samma färg som texten och saknar hover-effekt.
+- Dämpad text i sidhuvudet om att arkivet är inofficiellt. Den ligger inte längst ner, eftersom flödet laddar fler rubriker vid scroll. ”Inofficiellt arkiv” länkar till GitHub-repot och ”sverigesradio.se” till webbplatsen. Länkarna är alltid understrukna, har samma färg som texten och saknar hover-effekt.
 - Flytande rund knapp för notiser i nedre högra hörnet, utan synlig text: Material Symbols ”campaign”, 24 px i en cirkel på 56 px utan kant och skugga. Bakgrunden har linjefärgen i både ljust och mörkt läge. Den ligger kvar när sidan scrollas.
 - Ingen masthead, sök, hero eller sektionstitel.
 
