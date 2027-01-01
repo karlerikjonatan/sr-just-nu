@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12816,
+  "total": 12817,
   "headlines": [
+    {
+      "text": "Just nu: Två allvarligt skadade i skoterolycka",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-allvarligt-skadade-i-skoterolycka",
+      "capturedAt": "2027-01-01T07:52:35.350Z"
+    },
     {
       "text": "Just nu: Stökig nyårsnatt – fyrverkerier mot polisen",
       "articleUrl": "https://www.sverigesradio.se/artikel/stokig-nyarsnatt-raketer-mot-polisen-och-radhusbrand",
@@ -496,11 +501,6 @@
       "text": "Just nu: Här är årets nyord",
       "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-nyordslistan-2026",
       "capturedAt": "2026-12-28T06:02:34.581Z"
-    },
-    {
-      "text": "Just nu: Tomten bröt sig in – polisen nedringd",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stoldtomte-fick-polisen-nedringda-efter-inbrott-i-norrkoping",
-      "capturedAt": "2026-12-28T05:07:30.314Z"
     }
   ]
 }
