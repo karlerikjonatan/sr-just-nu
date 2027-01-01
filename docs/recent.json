@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12836,
+  "total": 12837,
   "headlines": [
+    {
+      "text": "Just nu: USA bekräftar – bombar Iran igen",
+      "articleUrl": null,
+      "capturedAt": "2027-01-01T23:32:29.211Z"
+    },
     {
       "text": "Just nu: USA och Israel uppges bomba Iran",
       "articleUrl": "https://www.sverigesradio.se/artikel/explosioner-i-teheran-och-mashad",
@@ -496,11 +501,6 @@
       "text": "Just nu: Två begärs häktade för dubbelmordet i Tallkrogen",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-tonarspojkar-begars-haktade-for-dubbelmordet-i-tallkrogen",
       "capturedAt": "2026-12-29T07:52:32.554Z"
-    },
-    {
-      "text": "Just nu: En till misstänkt efter dubbelmordet i Tallkrogen",
-      "articleUrl": "https://www.sverigesradio.se/artikel/annu-en-misstankt-efter-dubbelmordet-i-tallkrogen",
-      "capturedAt": "2026-12-29T07:42:32.610Z"
     }
   ]
 }
