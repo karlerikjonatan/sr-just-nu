@@ -50,7 +50,6 @@ Färgerna följer Sveriges Radios semantiska färgtoken:
 ## States
 
 - Rubriken visas i två textspan: prefixet i rött och notisen i textfärgen.
-- När en rubrik i flödet bryts över flera rader börjar varje rad under notistextens första bokstav, inte under prefixet. Det gäller alla skärmbredder. Det är ett medvetet avsteg: i Sveriges Radios panel börjar nya rader under prefixet.
 - Offline, eller när flödet inte kan uppdateras, visas en panel ovanför flödet om att rubrikerna är de senast hämtade.
 - När besökaren återvänder till en öppen sida laddas den om, utan meddelande, om det finns nya rubriker. Scrollpositionen kan då gå förlorad. Annars, eller om kontrollen misslyckas, ligger flödet och scrollpositionen kvar. Panelen om senast hämtade rubriker försvinner när kontrollen visar att flödet är aktuellt.
 - Om inga rubriker kan laddas visas en enkel textrad.
