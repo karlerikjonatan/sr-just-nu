@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12835,
+  "total": 12836,
   "headlines": [
+    {
+      "text": "Just nu: USA och Israel uppges bomba Iran",
+      "articleUrl": "https://www.sverigesradio.se/artikel/explosioner-i-teheran-och-mashad",
+      "capturedAt": "2027-01-01T23:02:28.846Z"
+    },
     {
       "text": "Just nu: Traktorkrock – en till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/en-person-till-sjukhus-efter-krock-mellan-bil-och-traktor-pa-e18",
@@ -496,11 +501,6 @@
       "text": "Just nu: En till misstänkt efter dubbelmordet i Tallkrogen",
       "articleUrl": "https://www.sverigesradio.se/artikel/annu-en-misstankt-efter-dubbelmordet-i-tallkrogen",
       "capturedAt": "2026-12-29T07:42:32.610Z"
-    },
-    {
-      "text": "Just nu: Kommunen utsatt för dataintrång",
-      "articleUrl": "https://www.sverigesradio.se/artikel/degerfors-foretagsregister-ligger-nere-efter-dataintrang",
-      "capturedAt": "2026-12-29T07:22:33.497Z"
     }
   ]
 }
