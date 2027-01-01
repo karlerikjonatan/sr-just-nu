@@ -899,7 +899,7 @@ test('page keeps date headings sticky above their day sections', () => {
 test('last-updated status is displayed on its own line below the brand', () => {
   const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
   assert.match(html, /\.top-bar\s*\{[^}]*display:\s*block;/s);
-  assert.match(html, /\.last-updated\s*\{[^}]*margin:\s*0 24px 16px;/s);
+  assert.match(html, /\.last-updated\s*\{[^}]*margin:\s*0 var\(--inset\) 16px;/s);
 });
 
 test('headline hover styling applies only to links', () => {
@@ -954,6 +954,31 @@ test('page counts views with a deferred analytics beacon', () => {
   const beacon = html.match(/<script defer src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js" data-cf-beacon='([^']+)'><\/script>/);
   assert.ok(beacon);
   assert.match(JSON.parse(beacon[1]).token, /^[0-9a-f]{32}$/);
+});
+
+test('headline panel follows the sizes and breakpoints on sverigesradio.se', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
+  const widths = [...html.matchAll(/@media \((?:min|max)-width: \d+px\)/g)].map(match => match[0]);
+
+  assert.deepEqual(widths, ['@media (min-width: 640px)', '@media (min-width: 1280px)']);
+  assert.match(html, /--gutter: 0px;\s*--inset: 16px;\s*--headline-size: 16px;/);
+  assert.match(html, /min-width: 640px\)\s*\{\s*:root\s*\{\s*--gutter: 16px;\s*--inset: 24px;\s*--headline-size: 17px;/);
+  assert.match(html, /min-width: 1280px\)\s*\{\s*:root\s*\{\s*--headline-size: 18px;/);
+  assert.match(html, /main\s*\{[^}]*max-width: 763px;\s*margin: 0 auto;/);
+  assert.match(html, /\.headline-heading\s*\{[^}]*font-weight: 600;\s*line-height: 24px;/);
+  assert.match(html, /\.divider\s*\{[^}]*margin: 12px 0;/);
+});
+
+test('browser bar color matches the page background in both themes', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'docs', 'index.html'), 'utf8');
+  const backgrounds = [...html.matchAll(/--page: (#[0-9a-f]{6});/g)].map(match => match[1]);
+  const bars = [...html.matchAll(/<meta name="theme-color" content="(#[0-9a-f]{6})"/g)].map(match => match[1]);
+
+  assert.equal(backgrounds.length, 2);
+  assert.deepEqual(bars, backgrounds);
+
+  const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'docs', 'site.webmanifest'), 'utf8'));
+  assert.equal(manifest.theme_color, backgrounds[0]);
 });
 
 test('page provides installable home-screen metadata and correctly sized icons', () => {
