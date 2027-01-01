@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12811,
+  "total": 12812,
   "headlines": [
+    {
+      "text": "Just nu: Stor brand – åtta hus nu obeboliga",
+      "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhuslanga-i-lextorp-stor-insats",
+      "capturedAt": "2027-01-01T03:22:31.881Z"
+    },
     {
       "text": "Just nu: Brand i radhuslänga i Trollhättan",
       "articleUrl": "https://www.sverigesradio.se/artikel/brand-i-radhuslanga-i-lextorp-stor-insats",
@@ -496,11 +501,6 @@
       "text": "Just nu: Studentlistan utropar presidentseger",
       "articleUrl": "https://www.sverigesradio.se/artikel/studentlistan-saicic-vann-presidentvalet-i-serbien",
       "capturedAt": "2026-12-27T21:12:33.508Z"
-    },
-    {
-      "text": "Just nu: Stopp på väg 70 efter olycka",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tva-bilar-i-krock-vag-70-avstangd-utanfor-mora",
-      "capturedAt": "2026-12-27T15:37:37.039Z"
     }
   ]
 }
