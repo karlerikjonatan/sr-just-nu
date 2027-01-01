@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12817,
+  "total": 12818,
   "headlines": [
+    {
+      "text": "Just nu: Mordförsök i Norrköping",
+      "articleUrl": "https://www.sverigesradio.se/artikel/en-man-i-20-arsaldern-har-skadats-allvarligt-med-ett-tillhygge-utomhus",
+      "capturedAt": "2027-01-01T10:52:55.625Z"
+    },
     {
       "text": "Just nu: Två allvarligt skadade i skoterolycka",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-allvarligt-skadade-i-skoterolycka",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tredje person anhållen",
       "articleUrl": "https://www.sverigesradio.se/artikel/ytterligare-en-person-anhallen-for-dubbelmordet-i-tallkrogen",
       "capturedAt": "2026-12-28T06:47:47.795Z"
-    },
-    {
-      "text": "Just nu: Här är årets nyord",
-      "articleUrl": "https://www.sverigesradio.se/artikel/har-ar-nyordslistan-2026",
-      "capturedAt": "2026-12-28T06:02:34.581Z"
     }
   ]
 }
