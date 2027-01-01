@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12819,
+  "total": 12820,
   "headlines": [
+    {
+      "text": "Just nu: Riksväg 70 avstängd",
+      "articleUrl": "https://www.sverigesradio.se/artikel/riksvag-70-avstangd--2",
+      "capturedAt": "2027-01-01T12:42:41.181Z"
+    },
     {
       "text": "Just nu: E18 avstängd mot Örebro",
       "articleUrl": "https://www.sverigesradio.se/artikel/lastbil-och-personbil-kolliderade-e18-avstangd-mot-orebro",
@@ -496,11 +501,6 @@
       "text": "Just nu: ”Vi ska segra”",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
       "capturedAt": "2026-12-28T08:52:28.175Z"
-    },
-    {
-      "text": "Just nu: USA har attackerat Kuba",
-      "articleUrl": "https://www.sverigesradio.se/artikel/trump-vi-ha-attackerat-kuba",
-      "capturedAt": "2026-12-28T07:22:40.810Z"
     }
   ]
 }
