@@ -952,6 +952,25 @@ test('states that the archive is unofficial on the site, in the README, and in l
   assert.ok(read('docs/llms.txt').includes(disclaimer));
 });
 
+test('uses the same short description everywhere', () => {
+  const read = file => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+  const description = 'Ett inofficiellt arkiv över Just nu-rubriker från Sveriges Radios webbplats, sverigesradio.se.';
+
+  const html = read('docs/index.html');
+  for (const attribute of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
+    assert.ok(html.includes(`<meta ${attribute} content="${description}">`), attribute);
+  }
+  const jsonLd = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const described = jsonLd['@graph'].filter(item => item.description);
+  assert.equal(described.length, 2);
+  for (const item of described) assert.ok(item.description.startsWith(description), item['@type']);
+
+  assert.equal(JSON.parse(read('docs/site.webmanifest')).description, description);
+  assert.ok(read('docs/llms.txt').includes(`\n> ${description} `));
+  assert.ok(read('README.md').includes(`\n${description}\n`));
+  assert.ok(read('PRODUCT.md').includes(`\n${description}\n`));
+});
+
 function pushBrowser({ permission = 'default', subscribed = false, workerOk = () => true, onSubscribe = () => {} } = {}) {
   const calls = [];
   const Notification = { permission };
