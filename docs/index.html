@@ -30,7 +30,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Just nu: Sveriges Radio">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#f1f2f4" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="./site.webmanifest">
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
@@ -89,6 +89,10 @@
       --muted: #494b50;
       --divider: #e2e5e9;
       --focus: #3c4c69;
+      --gutter: 0px;
+      --inset: 16px;
+      --headline-size: 16px;
+      --small-size: 12px;
       color-scheme: light dark;
     }
 
@@ -123,10 +127,10 @@
 
     .brand {
       display: inline-block;
-      margin: 0 0 4px 24px;
+      margin: 0 0 4px var(--inset);
       color: var(--ink);
-      font-size: 18px;
-      font-weight: 700;
+      font-size: var(--headline-size);
+      font-weight: 600;
       line-height: 22px;
       letter-spacing: -0.02em;
       text-decoration: none;
@@ -138,9 +142,9 @@
 
     .disclaimer,
     .last-updated {
-      margin: 0 24px 16px;
+      margin: 0 var(--inset) 16px;
       color: var(--muted);
-      font-size: 13px;
+      font-size: var(--small-size);
       line-height: 16px;
     }
 
@@ -160,11 +164,14 @@
     }
 
     main {
+      box-sizing: content-box;
+      max-width: 763px;
+      margin: 0 auto;
       padding:
         calc(16px + env(safe-area-inset-top, 0px))
-        calc(16px + env(safe-area-inset-right, 0px))
+        calc(var(--gutter) + env(safe-area-inset-right, 0px))
         calc(88px + env(safe-area-inset-bottom, 0px))
-        calc(16px + env(safe-area-inset-left, 0px));
+        calc(var(--gutter) + env(safe-area-inset-left, 0px));
     }
 
     .push-toggle {
@@ -214,7 +221,7 @@
 
     .connection-status {
       margin: 0 0 16px;
-      padding: 16px 24px;
+      padding: 16px var(--inset);
       background: var(--panel);
       color: var(--ink);
       font-size: 14px;
@@ -222,7 +229,6 @@
     }
 
     .date-group {
-      --day-inset: 24px;
       margin: 0;
       display: grid;
       gap: 8px;
@@ -230,13 +236,13 @@
 
     .day-section {
       margin: 0;
-      padding: 16px var(--day-inset);
+      padding: 16px var(--inset);
       background: var(--panel);
     }
 
     .date-heading {
       margin: 0;
-      padding-inline: var(--day-inset);
+      padding-inline: var(--inset);
       position: sticky;
       top: 8px;
       z-index: 1;
@@ -275,9 +281,9 @@
     .headline-heading {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 18px;
-      font-weight: 700;
-      line-height: 22px;
+      font-size: var(--headline-size);
+      font-weight: 600;
+      line-height: 24px;
       letter-spacing: -0.02em;
     }
 
@@ -305,7 +311,7 @@
 
     .divider {
       height: 1px;
-      margin: 15px 0;
+      margin: 12px 0;
       background: var(--divider);
     }
 
@@ -317,35 +323,18 @@
       height: 1px;
     }
 
-    @media (max-width: 420px) {
-      .date-group {
-        --day-inset: 16px;
+    @media (min-width: 640px) {
+      :root {
+        --gutter: 16px;
+        --inset: 24px;
+        --headline-size: 17px;
+        --small-size: 13px;
       }
+    }
 
-      .day-section {
-        padding: 14px var(--day-inset);
-      }
-
-      .connection-status {
-        padding: 14px 16px;
-      }
-
-      .headline-heading {
-        font-size: 16px;
-        line-height: 20px;
-      }
-
-      .brand {
-        margin-left: 16px;
-        font-size: 16px;
-        line-height: 20px;
-      }
-
-      .disclaimer,
-      .last-updated {
-        margin-left: 16px;
-        margin-right: 16px;
-        font-size: 12px;
+    @media (min-width: 1280px) {
+      :root {
+        --headline-size: 18px;
       }
     }
 
