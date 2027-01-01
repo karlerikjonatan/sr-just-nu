@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12830,
+  "total": 12831,
   "headlines": [
+    {
+      "text": "Just nu: Tre till sjukhus efter lägenhetsbrand",
+      "articleUrl": "https://www.sverigesradio.se/artikel/lagenhetsbrand-i-vallby-kvinna-allvarligt-skadad",
+      "capturedAt": "2027-01-01T19:02:52.308Z"
+    },
     {
       "text": "Just nu: Masskrock på E20",
       "articleUrl": "https://www.sverigesradio.se/artikel/masskrock-pa-e20",
@@ -496,11 +501,6 @@
       "text": "Just nu: E4 avstängd efter lastbilsolycka",
       "articleUrl": "https://www.sverigesradio.se/artikel/e4-avstangd-efter-lastbilsolycka--6",
       "capturedAt": "2026-12-28T17:37:26.766Z"
-    },
-    {
-      "text": "Just nu: Putin medger att roboten var rysk, enligt Stubb",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stubb-putin-medger-att-roboten-var-rysk",
-      "capturedAt": "2026-12-28T15:32:58.291Z"
     }
   ]
 }
