@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12855,
+  "total": 12856,
   "headlines": [
+    {
+      "text": "Just nu: Två ryska skidåkare topp tio",
+      "articleUrl": "https://www.sverigesradio.se/artikel/tva-ryska-skidakare-topp-tio-anmarkningsvart",
+      "capturedAt": "2027-01-02T11:22:28.863Z"
+    },
     {
       "text": "Just nu: Linn Svahn knäckte Frida Karlsson",
       "articleUrl": "https://www.sverigesradio.se/artikel/svensk-dubbel-i-tour-de-ski-linn-svahn-knackte-frida-karlsson",
@@ -496,11 +501,6 @@
       "text": "Just nu: Man till sjukhus – öppnade pulverbrev",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-till-sjukhus-oppnade-brev-med-pulverliknande-innehall",
       "capturedAt": "2026-12-29T20:07:38.262Z"
-    },
-    {
-      "text": "Just nu: Busch fördömer USA:s attack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
-      "capturedAt": "2026-12-29T18:27:27.024Z"
     }
   ]
 }
