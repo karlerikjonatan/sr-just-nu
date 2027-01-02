@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12851,
+  "total": 12852,
   "headlines": [
+    {
+      "text": "Just nu: Statsvetaren om nattens attack mot Iran",
+      "articleUrl": null,
+      "capturedAt": "2027-01-02T07:37:29.874Z"
+    },
     {
       "text": "Just nu: ”Svår halka” i Stockholmsområdet",
       "articleUrl": "https://www.sverigesradio.se/artikel/halka-staller-till-det-i-stockholmstrafiken",
@@ -496,11 +501,6 @@
       "text": "Just nu: Brand i lägenhetshus – kraftig rök",
       "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-lagenhetshus-i-eskilstuna",
       "capturedAt": "2026-12-29T15:17:26.698Z"
-    },
-    {
-      "text": "Just nu: Två tonårspojkar häktas för dubbelmordet",
-      "articleUrl": "https://www.sverigesradio.se/artikel/tonarspojke-haktas-for-dubbelmordet-i-tallkrogen",
-      "capturedAt": "2026-12-29T14:57:28.112Z"
     }
   ]
 }
