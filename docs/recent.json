@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12847,
+  "total": 12849,
   "headlines": [
+    {
+      "text": "Just nu: Ny enorm attack – skulle döda Khamenei",
+      "articleUrl": "https://www.sverigesradio.se/artikel/explosioner-i-teheran-och-mashad",
+      "capturedAt": "2027-01-02T05:17:25.446Z"
+    },
+    {
+      "text": "Just nu: Naturmorgon om norrsken",
+      "articleUrl": null,
+      "capturedAt": "2027-01-02T05:17:25.446Z"
+    },
     {
       "text": "Just nu: Ny massiv attack – ville döda Khamenei",
       "articleUrl": "https://www.sverigesradio.se/artikel/explosioner-i-teheran-och-mashad",
@@ -491,16 +501,6 @@
       "text": "Just nu: Husbil brinner på E4 vid Gränna",
       "articleUrl": "https://www.sverigesradio.se/artikel/husbil-brinner-pa-e4-norr-om-brahehus",
       "capturedAt": "2026-12-29T14:47:39.116Z"
-    },
-    {
-      "text": "Just nu: Bilar har voltat på E4",
-      "articleUrl": "https://www.sverigesradio.se/artikel/bilar-har-voltat-pa-e4-flera-drabbade",
-      "capturedAt": "2026-12-29T14:37:30.386Z"
-    },
-    {
-      "text": "Just nu: Livstids fängelse för dödlig brand",
-      "articleUrl": "https://www.sverigesradio.se/artikel/efter-branden-pa-kronoparken-doms-till-livstids-fangelse",
-      "capturedAt": "2026-12-29T14:22:31.137Z"
     }
   ]
 }
