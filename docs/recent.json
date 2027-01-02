@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12854,
+  "total": 12855,
   "headlines": [
+    {
+      "text": "Just nu: Linn Svahn knäckte Frida Karlsson",
+      "articleUrl": "https://www.sverigesradio.se/artikel/svensk-dubbel-i-tour-de-ski-linn-svahn-knackte-frida-karlsson",
+      "capturedAt": "2027-01-02T10:57:24.757Z"
+    },
     {
       "text": "Just nu: A-traktor körde in i polisbil",
       "articleUrl": "https://www.sverigesradio.se/artikel/korde-in-i-polisbil-i-ljungaverk-misstanks-for-brott",
@@ -496,11 +501,6 @@
       "text": "Just nu: Busch fördömer USA:s attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usas-attacker-mot-kuba",
       "capturedAt": "2026-12-29T18:27:27.024Z"
-    },
-    {
-      "text": "Just nu: Bil i mitträcket – E18 avstängd",
-      "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-mall-vag-skapa-kopia--16",
-      "capturedAt": "2026-12-29T17:47:42.252Z"
     }
   ]
 }
