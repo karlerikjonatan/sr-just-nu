@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12863,
+  "total": 12864,
   "headlines": [
+    {
+      "text": "Just nu: Missstänks för mord på nyårsafton",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-haktad-misstanks-for-mord-pa-nyarsafton",
+      "capturedAt": "2027-01-02T13:32:31.919Z"
+    },
     {
       "text": "Just nu: Villa står i lågor utanför Borlänge",
       "articleUrl": "https://www.sverigesradio.se/artikel/villa-star-i-lagor-utanfor-borlange-brandkar-pa-plats",
@@ -496,11 +501,6 @@
       "text": "Just nu: 200 fast i gruva efter rysk attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-over-200-gruvarbetare-fast-efter-rysk-attack",
       "capturedAt": "2026-12-30T05:57:28.810Z"
-    },
-    {
-      "text": "Just nu: 200 personer fast i gruva efter rysk attack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-over-200-gruvarbetare-fast-efter-rysk-attack",
-      "capturedAt": "2026-12-30T05:42:35.629Z"
     }
   ]
 }
