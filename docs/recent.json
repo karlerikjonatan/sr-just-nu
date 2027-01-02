@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12866,
+  "total": 12868,
   "headlines": [
+    {
+      "text": "Just nu: Stök i tvättstuga – en gripen",
+      "articleUrl": "https://www.sverigesradio.se/artikel/man-gripen-efter-stok-i-tvattstuga-i-vaxjo",
+      "capturedAt": "2027-01-02T14:57:25.236Z"
+    },
+    {
+      "text": "Just nu: Sverige tvåa efter tysk mardröm",
+      "articleUrl": "https://www.sverigesradio.se/artikel/sverige-vande-nattsvart-lage-tvaa-i-stafetten",
+      "capturedAt": "2027-01-02T14:57:25.236Z"
+    },
     {
       "text": "Just nu: Dödssiffran stiger",
       "articleUrl": "https://www.sverigesradio.se/artikel/dodssiffran-stiger-efter-anfallet-mot-iran",
@@ -491,16 +501,6 @@
       "text": "Just nu: Kunderna rasar efter lyxchefens ord",
       "articleUrl": "https://www.sverigesradio.se/artikel/lyxkoncernens-vd-vi-mjolkar-vara-toppklienter-som-kor",
       "capturedAt": "2026-12-30T08:07:36.022Z"
-    },
-    {
-      "text": "Just nu: 15-årig flicka åtalas för mordet i Vårby",
-      "articleUrl": "https://www.sverigesradio.se/artikel/15-arig-flicka-atalas-for-mordet-i-varby",
-      "capturedAt": "2026-12-30T08:07:36.022Z"
-    },
-    {
-      "text": "Just nu: Google utsatt för hackerattack",
-      "articleUrl": "https://www.sverigesradio.se/artikel/hackare-kom-over-kallkoden-till-tva-av-googles-sprakmodeller",
-      "capturedAt": "2026-12-30T07:02:37.124Z"
     }
   ]
 }
