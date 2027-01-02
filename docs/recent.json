@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12852,
+  "total": 12853,
   "headlines": [
+    {
+      "text": "Just nu: 27 av Irans 31 regioner attackerade",
+      "articleUrl": "https://www.sverigesradio.se/avsnitt/2919568",
+      "capturedAt": "2027-01-02T09:42:27.274Z"
+    },
     {
       "text": "Just nu: Statsvetaren om nattens attack mot Iran",
       "articleUrl": null,
@@ -496,11 +501,6 @@
       "text": "Just nu: Stabsläge på Visby lasarett",
       "articleUrl": "https://www.sverigesradio.se/artikel/stabslage-pa-visby-lasarett-pa-grund-av-covid-och-influensa",
       "capturedAt": "2026-12-29T16:22:33.810Z"
-    },
-    {
-      "text": "Just nu: Brand i lägenhetshus – kraftig rök",
-      "articleUrl": "https://www.sverigesradio.se/artikel/fullt-utvecklad-brand-i-lagenhetshus-i-eskilstuna",
-      "capturedAt": "2026-12-29T15:17:26.698Z"
     }
   ]
 }
