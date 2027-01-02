@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12856,
+  "total": 12857,
   "headlines": [
+    {
+      "text": "Just nu: ”Omfattande attack” mot kärnenergianläggning",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usa-och-israels-nya-anfall-mot-iran",
+      "capturedAt": "2027-01-02T11:32:57.064Z"
+    },
     {
       "text": "Just nu: Två ryska skidåkare topp tio",
       "articleUrl": "https://www.sverigesradio.se/artikel/tva-ryska-skidakare-topp-tio-anmarkningsvart",
@@ -496,11 +501,6 @@
       "text": "Just nu: Pulverbrev – tre till sjukhus",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-till-sjukhus-oppnade-brev-med-pulverliknande-innehall",
       "capturedAt": "2026-12-29T21:27:29.306Z"
-    },
-    {
-      "text": "Just nu: Man till sjukhus – öppnade pulverbrev",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-till-sjukhus-oppnade-brev-med-pulverliknande-innehall",
-      "capturedAt": "2026-12-29T20:07:38.262Z"
     }
   ]
 }
