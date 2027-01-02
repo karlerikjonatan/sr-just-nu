@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12857,
+  "total": 12858,
   "headlines": [
+    {
+      "text": "Just nu: Nära 100 döda i attacken",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usa-och-israels-nya-anfall-mot-iran",
+      "capturedAt": "2027-01-02T11:37:26.188Z"
+    },
     {
       "text": "Just nu: ”Omfattande attack” mot kärnenergianläggning",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usa-och-israels-nya-anfall-mot-iran",
@@ -496,11 +501,6 @@
       "text": "Just nu: Flera bilar i olycka på väg 19",
       "articleUrl": "https://www.sverigesradio.se/artikel/flera-bilar-i-olycka-vag-19-avstangd",
       "capturedAt": "2026-12-29T22:17:33.293Z"
-    },
-    {
-      "text": "Just nu: Pulverbrev – tre till sjukhus",
-      "articleUrl": "https://www.sverigesradio.se/artikel/man-till-sjukhus-oppnade-brev-med-pulverliknande-innehall",
-      "capturedAt": "2026-12-29T21:27:29.306Z"
     }
   ]
 }
