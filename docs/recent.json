@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12840,
+  "total": 12841,
   "headlines": [
+    {
+      "text": "Just nu: Explosioner i Dubai",
+      "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usa-och-israels-nya-anfall-mot-iran",
+      "capturedAt": "2027-01-02T00:57:25.073Z"
+    },
     {
       "text": "Just nu: Demokraterna vill stoppa kriget",
       "articleUrl": "https://www.sverigesradio.se/artikel/direktrapport-om-usa-och-israels-nya-anfall-mot-iran",
@@ -496,11 +501,6 @@
       "text": "Just nu: Döms till livstid efter brand i Karlstad",
       "articleUrl": "https://www.sverigesradio.se/artikel/efter-branden-pa-kronoparken-doms-till-livstids-fangelse",
       "capturedAt": "2026-12-29T11:02:38.252Z"
-    },
-    {
-      "text": "Just nu: Suki Ewers är död",
-      "articleUrl": "https://www.sverigesradio.se/artikel/suki-ewers-fran-mazzy-star-ar-dod",
-      "capturedAt": "2026-12-29T10:07:55.267Z"
     }
   ]
 }
