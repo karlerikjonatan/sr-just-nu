@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12842,
+  "total": 12843,
   "headlines": [
+    {
+      "text": "Just nu: USA och Israel försökte döda Khamenei",
+      "articleUrl": "https://www.sverigesradio.se/artikel/explosioner-i-teheran-och-mashad",
+      "capturedAt": "2027-01-02T03:37:56.325Z"
+    },
     {
       "text": "Just nu: USA använde ”Mother of all Bombs”",
       "articleUrl": "https://www.sverigesradio.se/artikel/cnn-usa-har-anvant-mother-of-all-bombs-i-iran",
@@ -496,11 +501,6 @@
       "text": "Just nu: Tonårspojke häktas för dubbelmordet i Tallkrogen",
       "articleUrl": "https://www.sverigesradio.se/artikel/tonarspojke-haktas-for-dubbelmordet-i-tallkrogen",
       "capturedAt": "2026-12-29T12:57:28.518Z"
-    },
-    {
-      "text": "Just nu: Stopp på riksväg 50 – krock med älg",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-pa-riksvag-50-husbil-krockat-med-alg",
-      "capturedAt": "2026-12-29T12:32:29.715Z"
     }
   ]
 }
