@@ -1,7 +1,17 @@
 {
   "schemaVersion": 2,
-  "total": 12861,
+  "total": 12863,
   "headlines": [
+    {
+      "text": "Just nu: Villa står i lågor utanför Borlänge",
+      "articleUrl": "https://www.sverigesradio.se/artikel/villa-star-i-lagor-utanfor-borlange-brandkar-pa-plats",
+      "capturedAt": "2027-01-02T12:22:28.280Z"
+    },
+    {
+      "text": "Just nu: Dödssiffran stiger – nära 100 döda",
+      "articleUrl": "https://www.sverigesradio.se/artikel/dodssiffran-stiger-efter-anfallet-mot-iran",
+      "capturedAt": "2027-01-02T12:22:28.280Z"
+    },
     {
       "text": "Just nu: Man häktas för attack mot politiker",
       "articleUrl": "https://www.sverigesradio.se/artikel/man-haktas-efter-politikerattack-i-bollnas",
@@ -491,16 +501,6 @@
       "text": "Just nu: 200 personer fast i gruva efter rysk attack",
       "articleUrl": "https://www.sverigesradio.se/artikel/ukraina-over-200-gruvarbetare-fast-efter-rysk-attack",
       "capturedAt": "2026-12-30T05:42:35.629Z"
-    },
-    {
-      "text": "Just nu: Stopp för tågen på Södra stambanan",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stopp-i-tagtrafiken-pa-sodra-stambanan--11",
-      "capturedAt": "2026-12-30T05:17:31.202Z"
-    },
-    {
-      "text": "Just nu: Pojke skadad i fyrverkeriolycka",
-      "articleUrl": "https://www.sverigesradio.se/artikel/pojke-skadad-av-fyrverkeri-i-kinna",
-      "capturedAt": "2026-12-30T04:57:31.052Z"
     }
   ]
 }
