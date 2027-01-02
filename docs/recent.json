@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12838,
+  "total": 12839,
   "headlines": [
+    {
+      "text": "Just nu: Detta vet vi om attackerna mot Iran",
+      "articleUrl": null,
+      "capturedAt": "2027-01-02T00:32:31.356Z"
+    },
     {
       "text": "Just nu: ”Bekräftar att kriget är igång igen”",
       "articleUrl": "https://www.sverigesradio.se/artikel/usa-bekraftar-nya-attacker-mot-iran",
@@ -496,11 +501,6 @@
       "text": "Just nu: Se ovanliga väderfenomenet",
       "articleUrl": "https://www.sverigesradio.se/artikel/parlemormoln-syntes-over-vastsverige",
       "capturedAt": "2026-12-29T09:12:36.291Z"
-    },
-    {
-      "text": "Just nu: Seriekrock på E18 mot Karlskoga",
-      "articleUrl": "https://www.sverigesradio.se/artikel/seriekrock-pa-e18-i-orebro",
-      "capturedAt": "2026-12-29T08:47:32.958Z"
     }
   ]
 }
