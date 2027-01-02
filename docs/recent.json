@@ -1,7 +1,12 @@
 {
   "schemaVersion": 2,
-  "total": 12853,
+  "total": 12854,
   "headlines": [
+    {
+      "text": "Just nu: A-traktor körde in i polisbil",
+      "articleUrl": "https://www.sverigesradio.se/artikel/korde-in-i-polisbil-i-ljungaverk-misstanks-for-brott",
+      "capturedAt": "2027-01-02T09:47:28.528Z"
+    },
     {
       "text": "Just nu: 27 av Irans 31 regioner attackerade",
       "articleUrl": "https://www.sverigesradio.se/avsnitt/2919568",
@@ -496,11 +501,6 @@
       "text": "Just nu: Bil i mitträcket – E18 avstängd",
       "articleUrl": "https://www.sverigesradio.se/artikel/just-nu-mall-vag-skapa-kopia--16",
       "capturedAt": "2026-12-29T17:47:42.252Z"
-    },
-    {
-      "text": "Just nu: Stabsläge på Visby lasarett",
-      "articleUrl": "https://www.sverigesradio.se/artikel/stabslage-pa-visby-lasarett-pa-grund-av-covid-och-influensa",
-      "capturedAt": "2026-12-29T16:22:33.810Z"
     }
   ]
 }
